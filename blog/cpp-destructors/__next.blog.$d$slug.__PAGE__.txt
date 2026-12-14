@@ -1,27 +1,29 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:Tc3c,<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念">（一）概念:</h3>
-<p>析构函数是一个特殊的成员函数。</p>
-<p>析构函数在对象销毁时执行资源清理。例如，自动存储期的局部对象在离开作用域时会析构，<code>delete</code> 一个由 <code>new</code> 创建的对象也会调用它的析构函数。显式调用析构函数会结束对象的生命周期，但不会因此释放该对象本身的存储空间；存储空间的释放由相应的存储管理操作负责。</p>
-<span id="二特性" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二特性">（二）特性：</h3>
-<ul>
+14:Teff,<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念" data-desk-line="2">（一）概念:</h3>
+<p data-desk-line="4">下面的 Time 类在构造时用 new 申请了一块内存，把得到的地址保存在指针成员 p 中。Time 对象销毁时，指针成员的生命周期也会结束。它指向的那块内存由谁释放？</p>
+<p data-desk-line="6"><strong>析构函数是对象销毁时调用的特殊成员函数。</strong> 例子里由 Time 管理这块内存，析构函数负责释放它。实际写代码时，如果成员本身已经能管理资源，比如使用智能指针，通常就可以利用成员自己的析构过程完成清理。</p>
+<p data-desk-line="8">析构函数在对象销毁时执行资源清理。例如，自动存储期的局部对象在离开作用域时会析构，<code>delete</code> 一个由 <code>new</code> 创建的对象也会调用它的析构函数。<strong>显式调用析构函数会结束对象的生命周期</strong>，但<strong>不会因此释放该对象本身的存储空间</strong>；存储空间的释放由相应的存储管理操作负责。</p>
+<span id="二特性" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二特性" data-desk-line="10">（二）特性：</h3>
+<ul data-desk-line="12">
 <li>析构函数的形式是：<em><strong>~类名(){ 析构函数体 }</strong></em>，其中 <code>~</code> 是析构函数名的组成部分。</li>
 <li>析构函数无参数，也无返回值。</li>
 <li>析构函数没有参数，因此不能通过不同的参数列表来重载。</li>
@@ -29,8 +31,8 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <li>已完成初始化的静态局部对象不会在每次函数返回时析构；正常程序终止时才执行其析构函数。</li>
 <li>对 <code>new</code> 创建并由原始指针管理的对象，通常用 <code>delete</code> 触发析构并释放存储空间。指针变量离开作用域不会自动完成这些操作。</li>
 </ul>
-<span id="三代码实现" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三代码实现">（三）代码实现：</h3>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include &#x3C;iostream>
+<span id="三代码实现" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三代码实现" data-desk-line="19">（三）代码实现：</h3>
+<div class="code-block" data-desk-line="21"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="21"><code>#include &#x3C;iostream>
 using namespace std;
 class Time
 {
@@ -67,25 +69,27 @@ int main()
 	return 0;//执行析构函数
 }
 </code></pre></div>
-<p>本次修订依据 C++ 工作草案的<a href="https://eel.is/c++draft/class.dtor" rel="noopener noreferrer">析构函数</a>与 <a href="https://eel.is/c++draft/expr.delete" rel="noopener noreferrer">delete 表达式</a>规则，保留原示例代码，未重新编译或运行。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——析构函数"}],["$","p",null,{"className":"article-deck","children":"介绍析构函数的调用时机和声明形式，用动态分配的成员数据说明资源清理"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-17","children":"2023-03-17"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"562"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",2," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一概念","text":"（一）概念:","level":3},{"id":"section-二特性","text":"（二）特性：","level":3},{"id":"section-三代码实现","text":"（三）代码实现：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="60">本次修订依据 C++ 工作草案的<a href="https://eel.is/c++draft/class.dtor" rel="noopener noreferrer">析构函数</a>与 <a href="https://eel.is/c++draft/expr.delete" rel="noopener noreferrer">delete 表达式</a>规则，保留原示例代码，未重新编译或运行。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——析构函数"]}],["$","p",null,{"className":"article-deck","children":"析构函数负责在 C++ 对象销毁时清理它管理的资源。对象什么时候析构，析构时又有哪些事需要自己写代码处理？下面用一个带指针成员的类来说明"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-17","children":"2023-03-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"698"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",3," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一概念","text":"（一）概念:","level":3},{"id":"section-二特性","text":"（二）特性：","level":3},{"id":"section-三代码实现","text":"（三）代码实现：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-destructors","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——析构函数 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍析构函数的调用时机和声明形式，用动态分配的成员数据说明资源清理。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-destructors/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-copy-constructors/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——复制构造函数(含深浅拷贝)"]}],["$","$Lf",null,{"href":"/blog/cpp-friends/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——友元"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-destructors"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——析构函数 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"析构函数负责在 C++ 对象销毁时清理它管理的资源。对象什么时候析构，析构时又有哪些事需要自己写代码处理？下面用一个带指针成员的类来说明。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-destructors/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-copy-constructors/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——复制构造函数(含深浅拷贝)"]}],["$","$L10",null,{"href":"/blog/cpp-friends/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——友元"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-destructors"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

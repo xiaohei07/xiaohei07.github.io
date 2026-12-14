@@ -1,39 +1,42 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1e:"ViewportBoundary"
-1f:I[887,[],"$1e"]
-20:"MetadataBoundary"
-21:I[887,[],"$20"]
-22:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+20:"ViewportBoundary"
+21:I[7884,[],"$20"]
+22:"MetadataBoundary"
+23:I[7884,[],"$22"]
+24:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压"}],["$","p",null,{"className":"article-deck","children":"按JDK21 ThreadPoolExecutor的接收顺序推演7次提交，并把线程参数接到队列等待与下游资源容量"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,685"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Java",{"href":"/blog/#tag=Java","children":"Java"}],["$","$L10","并发",{"href":"/blog/#tag=%E5%B9%B6%E5%8F%91","children":"并发"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-线程池管理的是执行资源和等待位置","text":"线程池管理的是执行资源和等待位置","level":2},{"id":"section-7个阻塞任务的接收排队与扩容过程","text":"7个阻塞任务的接收、排队与扩容过程","level":2},{"id":"section-无界队列下的任务积压与最大线程数","text":"无界队列下的任务积压与最大线程数","level":2},{"id":"section-拒绝策略与上游背压","text":"拒绝策略与上游背压","level":2},{"id":"section-根据任务耗时峰值与下游容量设置参数","text":"根据任务耗时、峰值与下游容量设置参数","level":2},{"id":"section-面试问答线程池参数的配置依据","text":"面试问答：线程池参数的配置依据","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/languages-concurrency-frameworks/","children":"编程语言、并发与框架"}],["$","span",null,{"children":[1," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s06-threadpool",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-threadpool/","aria-current":"page","children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压"}]}],["$","li","backend-agent-s06-python-async",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-python-async/","children":"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"}]}],["$","li","backend-agent-s06-shared-state",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-shared-state/","children":"语言与框架03｜Java共享状态：可见性、原子性与happens-before"}]}],["$","li","backend-agent-s06-spring-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-spring-transactions/","children":"语言与框架04｜Spring声明式事务：代理调用、传播行为与回滚范围"}]}],["$","li","backend-agent-s06-05-maps",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-05-maps/","children":"语言与框架05｜Java哈希映射：HashMap查找扩容与ConcurrentHashMap原子更新"}]}],["$","li","backend-agent-s06-06-fastapi",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-06-fastapi/","children":"语言与框架06｜FastAPI请求处理：路由、依赖、校验与异步执行"}]}],"$L12","$L13","$L14","$L15"]}]]}]]}],"$undefined","$L16","$undefined","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["语言与框架01｜Java线程池：任务接收、队列扩容与背压"]}],["$","p",null,{"className":"article-deck","children":"按JDK21 ThreadPoolExecutor的接收顺序推演7次提交，并把线程参数接到队列等待与下游资源容量"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,760"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Java",{"href":"/blog/#tag=Java","children":"Java"}],["$","$L11","并发",{"href":"/blog/#tag=%E5%B9%B6%E5%8F%91","children":"并发"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-线程池管理的是执行资源和等待位置","text":"线程池管理的是执行资源和等待位置","level":2},{"id":"section-7个阻塞任务的接收排队与扩容过程","text":"7个阻塞任务的接收、排队与扩容过程","level":2},{"id":"section-无界队列下的任务积压与最大线程数","text":"无界队列下的任务积压与最大线程数","level":2},{"id":"section-拒绝策略与上游背压","text":"拒绝策略与上游背压","level":2},{"id":"section-根据任务耗时峰值与下游容量设置参数","text":"根据任务耗时、峰值与下游容量设置参数","level":2},{"id":"section-面试问答线程池参数的配置依据","text":"面试问答：线程池参数的配置依据","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/languages-concurrency-frameworks/","children":"编程语言、并发与框架"}],["$","span",null,{"children":[1," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s06-threadpool",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-threadpool/","aria-current":"page","children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压"}]}],["$","li","backend-agent-s06-python-async",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-python-async/","children":"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"}]}],["$","li","backend-agent-s06-shared-state",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-shared-state/","children":"语言与框架03｜Java共享状态：可见性、原子性与happens-before"}]}],["$","li","backend-agent-s06-spring-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-spring-transactions/","children":"语言与框架04｜Spring声明式事务：代理调用、传播行为与回滚范围"}]}],["$","li","backend-agent-s06-05-maps",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-05-maps/","children":"语言与框架05｜Java哈希映射：HashMap查找扩容与ConcurrentHashMap原子更新"}]}],["$","li","backend-agent-s06-06-fastapi",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-06-fastapi/","children":"语言与框架06｜FastAPI请求处理：路由、依赖、校验与异步执行"}]}],"$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined",null,"$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c","$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s06-threadpool","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"按JDK21 ThreadPoolExecutor的接收顺序推演7次提交，并把线程参数接到队列等待与下游资源容量。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s06-threadpool/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"ujNik9gtf2OWvA9nvhsIm"}
-26:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-28:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-29:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s06-07-jvm",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-07-jvm/","children":"语言与框架07｜JVM内存排查：GC Roots、G1、Java堆与本地内存"}]}]
-13:["$","li","backend-agent-s06-08-spring",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-08-spring/","children":"语言与框架08｜Spring对象与请求处理：IoC、Bean生命周期及MVC"}]}]
-14:["$","li","backend-agent-s06-09-go",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-09-go/","children":"语言与框架09｜Go并发任务的协调：channel、取消、共享状态与资源回收"}]}]
-15:["$","li","backend-agent-s06-10-cpp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-10-cpp/","children":"语言与框架10｜C++资源与并发管理：RAII、所有权和异常路径"}]}]
-27:T1f08,<h2 id="section-线程池管理的是执行资源和等待位置">线程池管理的是执行资源和等待位置</h2>
-<p>线程池复用工作线程来执行任务，减少反复创建线程的开销，也提供控制并发资源的入口。任务进入系统以后，可能正在执行，也可能还在队列等待；两者都占据一定资源，但含义不同。</p>
-<p>前面的<a href="/blog/backend-agent-s05-io-scheduling/">进程、线程与I/O</a>解释了等待与执行的区别。线程池在此基础上决定：有新任务到达时，是创建线程、加入队列，还是拒绝接收。</p>
-<p>本文限定JDK21的<code>ThreadPoolExecutor</code>。其他执行器、虚拟线程或其他语言运行时有各自规则，不能把下面的顺序直接套用过去。</p>
-<span id="section-7个阻塞任务依次提交时会发生什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-7个阻塞任务的接收排队与扩容过程">7个阻塞任务的接收、排队与扩容过程</h2>
-<p>教学配置为<code>corePoolSize=2</code>、<code>maximumPoolSize=4</code>、队列容量2。假设线程池正常运行，任务按顺序提交且都保持阻塞，不会在推演中提前完成。</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"按JDK21 ThreadPoolExecutor的接收顺序推演7次提交，并把线程参数接到队列等待与下游资源容量。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s06-threadpool/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"MZK1n_8nIDUkrOvp35qJe"}
+28:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2a:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2b:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s06-07-jvm",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-07-jvm/","children":"语言与框架07｜JVM内存排查：GC Roots、G1、Java堆与本地内存"}]}]
+14:["$","li","backend-agent-s06-08-spring",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-08-spring/","children":"语言与框架08｜Spring对象与请求处理：IoC、Bean生命周期及MVC"}]}]
+15:["$","li","backend-agent-s06-09-go",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-09-go/","children":"语言与框架09｜Go并发任务的协调：channel、取消、共享状态与资源回收"}]}]
+16:["$","li","backend-agent-s06-10-cpp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-10-cpp/","children":"语言与框架10｜C++资源与并发管理：RAII、所有权和异常路径"}]}]
+29:T2f25,<h2 id="section-线程池管理的是执行资源和等待位置" data-desk-line="2">线程池管理的是执行资源和等待位置</h2>
+<p data-desk-line="4">Java 后端服务接收大量并发请求时，如果每次来一个任务都现场新建一条操作系统线程、处理完再销毁，线程创建与上下文切换的开销很快就会把机器拖慢；而且一旦请求突发，线程数无限涨上去也会迅速耗尽内存。因此工程里普遍用线程池来统一接收并调度任务。</p>
+<p data-desk-line="6"><strong>线程池</strong>的核心做法是复用一组固定或受控的工作线程来执行任务，减少反复创建线程的成本，同时提供控制并发规模的入口。不过新任务交到线程池手里之后，并不是立刻都能跑起来——它可能马上分配给工作线程执行，也可能暂时留在等待队列里排队。这两种状态都会占用系统资源，但在调度顺序、等待延迟和内存压力上的影响完全不同。</p>
+<p data-desk-line="8">前面的<a href="/blog/backend-agent-s05-io-scheduling/">进程、线程与I/O</a>解释了等待与执行的区别。线程池在此基础上决定：有新任务到达时，是创建线程、加入队列，还是拒绝接收。</p>
+<p data-desk-line="10">为了把接收与排队的条件说准，本文的讨论范围限定在 JDK21 的 <code>ThreadPoolExecutor</code>。像 ForkJoinPool、Java 虚拟线程，或者其他语言运行时的异步调度器都有各自的调度与排队规则，不能把下面这套顺序直接套用过去。</p>
+<span id="section-7个阻塞任务依次提交时会发生什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-7个阻塞任务的接收排队与扩容过程" data-desk-line="12">7个阻塞任务的接收、排队与扩容过程</h2>
+<p data-desk-line="14">下面用一个具体的推演例子看清任务到达后的走向：假设一个正在正常运行的线程池，把配置设为 <code>corePoolSize=2</code>（核心线程数）、<code>maximumPoolSize=4</code>（最大线程数），并且配合一个容量为 2 的有界等待队列。为了把每一步分支走完，这里假设先后提交进来的任务都会保持阻塞状态，在推演期间不会提前执行结束：</p>
 
 
 
@@ -79,44 +82,45 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>提交任务</th><th>此时的主要判断</th><th>结果</th></tr></thead><tbody><tr><td>T1</td><td>工作线程不足core</td><td>创建线程执行T1</td></tr><tr><td>T2</td><td>仍不足core</td><td>创建线程执行T2</td></tr><tr><td>T3</td><td>已达core，队列有空位</td><td>T3入队</td></tr><tr><td>T4</td><td>队列还有一个空位</td><td>T4入队</td></tr><tr><td>T5</td><td>队列已满，线程未到max</td><td>新建线程执行T5</td></tr><tr><td>T6</td><td>队列已满，仍未到max</td><td>新建线程执行T6</td></tr><tr><td>T7</td><td>队列与线程均已达到边界</td><td>触发拒绝处理</td></tr></tbody></table>
-<p><strong>常见顺序是先补足核心线程，再尝试入队，队列无法接收时才考虑扩到最大线程数。</strong> 真实实现还会检查关闭状态和并发变化，上表不能当作任意调度下的固定输出。<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.html" rel="noopener noreferrer">JDK21接收与排队规则</a></p>
-<p>这个例子还说明，T5可能在T3之前开始执行。<strong>队列内的FIFO顺序与整个线程池的任务启动顺序不同</strong>：T3仍在队列里，T5却可以交给新线程执行。</p>
-<span id="section-无界队列为什么让max看起来没有作用" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-无界队列下的任务积压与最大线程数">无界队列下的任务积压与最大线程数</h2>
-<p>把队列换成通常能够持续接收任务的无界队列后，核心线程忙碌时，新任务大多继续入队，而不是走“队列满后增加非核心线程”的分支。因此，仅增大maximumPoolSize可能没有改善积压。</p>
-<p><strong>排队任务同样占用内存</strong>，可能持有请求对象、正文、回调和其他引用；积压持续增长会增加等待时间与内存压力。如果调用方已经超时，而队列仍执行过期任务，还可能消耗无用的下游容量。</p>
-<p>有界队列把接收边界暴露出来，但队列满以后需要明确业务行为。返回繁忙、进入持久任务队列或采取业务允许的降级，都应与调用方契约一致；静默丢弃之后仍返回成功，会破坏结果语义。</p>
-<span id="section-背压怎样传回任务提交方" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-拒绝策略与上游背压">拒绝策略与上游背压</h2>
-<p><strong>背压</strong>让生产者感知消费者处理能力不足，从而限制继续提交的速度或数量。它可以表现为有限队列、提交等待、明确拒绝或上游并发限制。</p>
-<p><code>CallerRunsPolicy</code>在线程池尚未关闭时，让提交者自己执行被拒绝的任务，可以把处理成本传回提交线程。如果提交者是事件循环线程，执行长任务可能使其他请求一起停住。JDK21中，该策略在线程池已经关闭时会丢弃任务，因此需要另外处理关闭后的提交结果，不能向调用方继续报告已执行。<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.CallerRunsPolicy.html" rel="noopener noreferrer">拒绝策略的具体行为</a></p>
-<p>线程数也不是唯一限制。假设数据库只有20个可用连接，200个业务线程同时等待数据库，不会自动把数据库吞吐提高10倍。需要同时观察连接池等待、事务时间、外部配额、文件句柄和内存。</p>
-<span id="section-参数应当怎样从任务特点推出来" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据任务耗时峰值与下游容量设置参数">根据任务耗时、峰值与下游容量设置参数</h2>
-<p>CPU密集任务主要消耗计算资源，过多线程可能增加切换和竞争；I/O密集任务在等待期间可以容纳更多并发，但仍受下游容量约束。先测任务CPU时间、等待时间、到达率、峰值持续时间和长尾，再设定候选参数。</p>
-<p>队列用于吸收短期峰值，同时会延长排队。要根据可接受等待时间规定容量、超时与取消规则，并记录活跃线程、排队长度、排队时长、拒绝率和下游错误。平均值正常而p99持续恶化时，可能需要检查长任务占用和资源争用，而不是继续增大队列。</p>
-<p>上面的7任务表固定了“任务尚未完成”这个条件，用于解释接收顺序。选择实际参数时，还需要在目标环境观察任务完成速度、队列等待和拒绝情况。</p>
-<span id="section-面试问答线程池核心参数如何配置" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试问答线程池参数的配置依据">面试问答：线程池参数的配置依据</h2>
-<p><span id="q-FQ-doxcnaSx43fd3ZZld3qHTIFLTSd" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnaSx43fd3ZZld3qHTIFLTSd"></a></p>
-<blockquote>
+<table data-desk-line="16"><thead><tr><th>提交任务</th><th>此时的主要判断</th><th>结果</th></tr></thead><tbody><tr><td>T1</td><td>工作线程不足core</td><td>创建线程执行T1</td></tr><tr><td>T2</td><td>仍不足core</td><td>创建线程执行T2</td></tr><tr><td>T3</td><td>已达core，队列有空位</td><td>T3入队</td></tr><tr><td>T4</td><td>队列还有一个空位</td><td>T4入队</td></tr><tr><td>T5</td><td>队列已满，线程未到max</td><td>新建线程执行T5</td></tr><tr><td>T6</td><td>队列已满，仍未到max</td><td>新建线程执行T6</td></tr><tr><td>T7</td><td>队列与线程均已达到边界</td><td>触发拒绝处理</td></tr></tbody></table>
+<p data-desk-line="26"><strong>常见顺序是先补足核心线程，再尝试入队，队列无法接收时才考虑扩到最大线程数。</strong> 真实实现还会检查关闭状态和并发变化，上表不能当作任意调度下的固定输出。<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.html" rel="noopener noreferrer">JDK21接收与排队规则</a></p>
+<p data-desk-line="28">从这张表里还能看清一个常让人意外的结果：后来提交的 T5 完全可能在先提交的 T3 之前就开始执行。这是因为<strong>等待队列内部的先入先出（FIFO）顺序，并不等于整个线程池启动任务的先后顺序</strong>——T3 还在队列里老实排队的时候，队列已经没有空位了，于是新来的 T5 反而触发了扩容，直接交给了新创建的非核心线程去运行。</p>
+<span id="section-无界队列为什么让max看起来没有作用" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-无界队列下的任务积压与最大线程数" data-desk-line="30">无界队列下的任务积压与最大线程数</h2>
+<p data-desk-line="32">明白上面这个入队分支，就能解释线上排查里一个常见的失误：很多服务会给线程池配一个通常能够持续接收任务的无界队列；当核心线程全忙起来之后，新任务几乎都会直接排进队列里，基本走不到“队列已满、再去创建非核心线程”那条分支。因此在这种情况下，即便把配置文件里的 maximumPoolSize 调得很大，遇到任务积压时也往往起不到扩容效果，因为非核心线程根本没有机会被拉起来。</p>
+<p data-desk-line="34">更麻烦的是，无界队列看似“不会拒绝请求”，但<strong>排在队列里的任务同样实打实地占用内存</strong>：每个任务对象背后往往还挂着请求上下文、请求正文、回调函数以及其他对象引用。一旦消费速度长期跟不上提交速度，积压不断拉长，不仅响应等待时间水涨船高，堆内存压力也会持续累积；甚至上游调用方早就超时放弃了，线程池过了一会儿还是会把这些过期任务一个个取出来执行，白白消耗掉宝贵的下游数据库或接口容量。</p>
+<p data-desk-line="36">换成有界队列之后，系统相当于把能够承受的并发与排队边界明确摆了出来，但队列满载之后该怎么收尾，必须在业务上给出明确约定：不管是直接返回服务繁忙、转存进持久化任务队列，还是走业务允许的降级路径，都要和调用方的接口契约保持一致；千万不要在线程池静默丢掉任务之后，还给上游返回成功，那样会直接破坏请求结果的语义一致性。</p>
+<span id="section-背压怎样传回任务提交方" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-拒绝策略与上游背压" data-desk-line="38">拒绝策略与上游背压</h2>
+<p data-desk-line="40">既然有界队列在满载时必须做出回应，这就引出了并发系统里常说的<strong>背压（Backpressure）</strong>。它的作用，是让下游消费者在自己处理不过来时，把“容量已满”的信号传回给上游生产者，从而限制新任务继续提交的速度或数量，避免把系统内存彻底撑满。在实际系统里，背压可以表现为有界队列直接触发拒绝、提交方在入队前同步等待、显式返回繁忙错误，或者在更上游就收紧并发入口。</p>
+<p data-desk-line="42"><code>CallerRunsPolicy</code>在线程池尚未关闭时，让提交者自己执行被拒绝的任务，可以把处理成本传回提交线程。如果提交者是事件循环线程，执行长任务可能使其他请求一起停住。JDK21中，该策略在线程池已经关闭时会丢弃任务，因此需要另外处理关闭后的提交结果，不能向调用方继续报告已执行。<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.CallerRunsPolicy.html" rel="noopener noreferrer">拒绝策略的具体行为</a></p>
+<p data-desk-line="44">此外，调大线程数从来不是吞吐的唯一开关。举个直观的例子：如果后端数据库总共只有 20 个可用连接，哪怕把业务线程池扩到 200 个线程同时在那里等数据库响应，也不会把数据库吞吐自动抬高 10 倍，多出来的线程只会把时间耗在等待连接和线程切换上。因此评估处理能力时，必须把下游数据库连接池等待、单次事务耗时、外部接口配额、系统文件句柄和可用内存放在一起看。</p>
+<span id="section-参数应当怎样从任务特点推出来" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据任务耗时峰值与下游容量设置参数" data-desk-line="46">根据任务耗时、峰值与下游容量设置参数</h2>
+<p data-desk-line="48">明白了上面这些限制，再来看怎样设定线程池参数才算有依据。不同任务类型对线程数的需求差别很大：CPU 密集型任务主要消耗处理器计算资源，线程开得过多，反而会把时间花在频繁上下文切换和锁竞争上；I/O 密集型任务在等待网络或磁盘返回时会让出执行权，同一时间可以容纳更高的并发度，但上限依然受制于下游服务和连接池的承受能力。动手调参数之前，最好先实测清楚任务自身的 CPU 耗时、外部等待耗时、请求到达率、流量峰值持续时间以及长尾耗时分布，再结合这些指标给出候选配置。</p>
+<p data-desk-line="50">至于队列容量，它本来是用来吸收短时间突发流量的缓冲，但队列越长，尾部任务的排队延迟也越高。因此要按业务能接受的最大等待时间来定队列上限，并提前约定好排队超时与取消规则；运行期间也要持续监控活跃线程数、当前排队长度、实际排队耗时、任务拒绝率以及下游错误率。如果发现平均耗时看起来还正常，但 p99 长尾延迟却在持续恶化，问题往往出在个别长任务长期占着线程、或者存在资源争用，这时候应该先查长耗时和锁竞争，而不是盲目继续把队列改大。</p>
+<p data-desk-line="52">最后再提醒一句前提边界：前面那张 7 任务推演表之所以能把扩容和拒绝一步步全走完，是因为特意固定了“提交的任务一直阻塞且尚未完成”的条件，目的在于讲清源码里的分支判断顺序。真正到目标环境定参数时，任务是一边进一边完成退出的，因此最终配置还必须结合真实负载下的任务完成速率、队列等待变化以及拒绝率来反复校验。</p>
+<span id="section-面试问答线程池核心参数如何配置" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试问答线程池参数的配置依据" data-desk-line="54">面试问答：线程池参数的配置依据</h2>
+<p data-desk-line="56"><span id="q-FQ-doxcnaSx43fd3ZZld3qHTIFLTSd" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnaSx43fd3ZZld3qHTIFLTSd"></a></p>
+<blockquote data-desk-line="58">
 <p>线程池核心参数如何配置？</p>
 </blockquote>
-<p><strong>回答：</strong> 结合任务的CPU/I/O比例、到达率、峰值持续时间、允许排队时间和下游容量，设置核心线程、最大线程、队列容量、空闲回收及拒绝策略，再通过受控负载观察调整。不能只依赖CPU核数乘固定系数。</p>
-<p>ThreadPoolExecutor在工作线程少于core时优先创建线程，达到core后尝试排队，队列无法接收时再考虑扩到max。因此无界队列下增大max往往不能解决积压。有界队列可以限制内存与等待规模，但必须定义拒绝后的业务行为。</p>
-<p>CPU密集任务通常需要避免过多执行线程争用核心；I/O密集任务可以提高并发，不过数据库连接、外部API配额和内存仍是硬限制。keepAliveTime控制相应空闲线程的回收，核心线程超时需要单独配置。线程工厂、异常处理与关闭流程也会影响诊断和任务结果。</p>
-<p>例如core=2、max=4、队列容量2且任务都未完成时，前两项执行，第三、四项排队，第五、六项触发扩容，第七项被拒绝。这个时序应结合实际任务完成和并发提交情况验证。</p>
-<p><strong>延伸追问（自拟）：虚拟线程是否消除了容量问题？</strong> 它降低了某些线程管理成本，但数据库连接、内存、网络和外部服务仍有限。仍需对真正消耗的资源设置并发边界。</p>
-<p>原问ID：<code>FQ-doxcnaSx43fd3ZZld3qHTIFLTSd</code>。出处：<a href="https://www.nowcoder.com/discuss/922660519729696768" rel="noopener noreferrer">原始面经</a>。</p>16:["$","$L26",null,{"html":"$27","zoomImages":false}]
-17:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","span",null,{}],["$","$Lf",null,{"href":"/blog/backend-agent-s06-python-async/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-io-scheduling",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-io-scheduling/","data-reading-start":"true","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
-18:["$","$L28",null,{"contentId":"backend-agent-s06-threadpool"}]
-19:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1a:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
-25:true
+<p data-desk-line="60"><strong>回答：</strong> 结合任务的CPU/I/O比例、到达率、峰值持续时间、允许排队时间和下游容量，设置核心线程、最大线程、队列容量、空闲回收及拒绝策略，再通过受控负载观察调整。不能只依赖CPU核数乘固定系数。</p>
+<p data-desk-line="62">ThreadPoolExecutor在工作线程少于core时优先创建线程，达到core后尝试排队，队列无法接收时再考虑扩到max。因此无界队列下增大max往往不能解决积压。有界队列可以限制内存与等待规模，但必须定义拒绝后的业务行为。</p>
+<p data-desk-line="64">CPU密集任务通常需要避免过多执行线程争用核心；I/O密集任务可以提高并发，不过数据库连接、外部API配额和内存仍是硬限制。keepAliveTime控制相应空闲线程的回收，核心线程超时需要单独配置。线程工厂、异常处理与关闭流程也会影响诊断和任务结果。</p>
+<p data-desk-line="66">例如core=2、max=4、队列容量2且任务都未完成时，前两项执行，第三、四项排队，第五、六项触发扩容，第七项被拒绝。这个时序应结合实际任务完成和并发提交情况验证。</p>
+<p data-desk-line="68"><strong>延伸追问（自拟）：虚拟线程是否消除了容量问题？</strong> 它降低了某些线程管理成本，但数据库连接、内存、网络和外部服务仍有限。仍需对真正消耗的资源设置并发边界。</p>
+<p data-desk-line="70">原问ID：<code>FQ-doxcnaSx43fd3ZZld3qHTIFLTSd</code>。出处：<a href="https://www.nowcoder.com/discuss/922660519729696768" rel="noopener noreferrer">原始面经</a>。</p>17:["$","$L28",null,{"html":"$29","zoomImages":false}]
+18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","span",null,{}],["$","$L10",null,{"href":"/blog/backend-agent-s06-python-async/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-io-scheduling",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-io-scheduling/","data-reading-start":"true","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
+19:["$","$L2a",null,{"contentId":"backend-agent-s06-threadpool"}]
+1a:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1b:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1d:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1e:["$","$L2b",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+27:true
 7:300
-2a:null
+2c:null
 7:C
-24:0
+26:0
 9:"$undefined"
 5:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+25:"$undefined"
+1f:"$undefined"

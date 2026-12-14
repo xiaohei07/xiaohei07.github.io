@@ -1,41 +1,44 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-22:"ViewportBoundary"
-23:I[887,[],"$22"]
-24:"MetadataBoundary"
-25:I[887,[],"$24"]
-26:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+24:"ViewportBoundary"
+25:I[7884,[],"$24"]
+26:"MetadataBoundary"
+27:I[7884,[],"$26"]
+28:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page algorithm-reading","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#algorithms","children":["算法与数据结构",["$","span",null,{"children":13}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"链表（一）：节点引用、next连接与插入删除"}],["$","p",null,{"className":"article-deck","children":"用同一组节点区分变量移动与连接修改，理解单链表的遍历、插入、删除和哑节点"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-24","children":"2026-10-24"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-26","children":"2026-10-26"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,826"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","链表",{"href":"/blog/#tag=%E9%93%BE%E8%A1%A8","children":"链表"}],["$","$L10","数据结构",{"href":"/blog/#tag=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84","children":"数据结构"}],["$","$L10","算法",{"href":"/blog/#tag=%E7%AE%97%E6%B3%95","children":"算法"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-单链表的组成节点入口与结束位置","text":"一、单链表的节点、入口与结束位置","level":2},{"id":"section-变量赋值与next修改的区别","text":"二、变量赋值与next修改的区别","level":2},{"id":"section-移动变量只改变查找位置","text":"2.1 变量赋值与节点引用的移动","level":3},{"id":"section-修改next会改变节点之间的关系","text":"2.2 next属性修改与链表路径变化","level":3},{"id":"section-插入与删除先找到需要修改的前驱","text":"三、前驱定位与插入删除的实现","level":2},{"id":"section-在pre后插入节点先保存后面的连接","text":"3.1 前驱之后的节点插入与后继保留","level":3},{"id":"section-删除pre后面的节点让前驱直接接到后继","text":"3.2 前驱之后的节点删除与连续处理","level":3},{"id":"section-哑节点为头部操作补一个固定前驱","text":"四、哑节点的头部前驱与稳定入口","level":2},{"id":"section-单链表常见操作的复杂度","text":"五、单链表操作的时间与空间成本","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading algorithm-series-reading","aria-label":"算法系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/#category=algorithms","children":"算法与数据结构"}],["$","span",null,{"children":[10," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["算法学习系列",["$","span",null,{"children":"链表"}]]}],[["$","section","hash-table",{"className":"algorithm-topic-group","aria-label":"哈希表","children":[["$","h2",null,{"children":"哈希表"}],["$","ol",null,{"children":[["$","li","two-sum",{"children":["$","$Lf",null,{"href":"/blog/two-sum/","children":["哈希表（一）：两数之和的补数查询与下标记录",["$","small",null,{"children":"题解"}]]}]}],["$","li","hash-table-introduction",{"children":["$","$Lf",null,{"href":"/blog/hash-table-introduction/","children":["哈希表（二）：键值映射、冲突处理与Python字典",["$","small",null,{"children":"知识点"}]]}]}]]}]]}],["$","section","sliding-window",{"className":"algorithm-topic-group","aria-label":"滑动窗口","children":[["$","h2",null,{"children":"滑动窗口"}],["$","ol",null,{"children":[["$","li","longest-substring-without-repeating-characters",{"children":["$","$Lf",null,{"href":"/blog/longest-substring-without-repeating-characters/","children":["滑动窗口（一）：无重复字符的最长子串与边界维护","$L12"]}]}],"$L13"]}]]}],"$L14","$L15","$L16","$L17","$L18","$L19"]]}]]}],"$undefined",["$L1a"],false,"$L1b","$L1c","$L1d"]}],"$L1e"]}]]}],["$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page algorithm-reading","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#algorithms","children":["算法与数据结构",["$","span",null,{"children":13}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["链表（一）：节点引用、next连接与插入删除"]}],["$","p",null,{"className":"article-deck","children":"用同一组节点区分变量移动与连接修改，理解单链表的遍历、插入、删除和哑节点"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-24","children":"2026-10-24"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,205"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-26","children":"2026-10-26"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","链表",{"href":"/blog/#tag=%E9%93%BE%E8%A1%A8","children":"链表"}],["$","$L11","数据结构",{"href":"/blog/#tag=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84","children":"数据结构"}],["$","$L11","算法",{"href":"/blog/#tag=%E7%AE%97%E6%B3%95","children":"算法"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-单链表的组成节点入口与结束位置","text":"一、单链表的节点、入口与结束位置","level":2},{"id":"section-变量赋值与next修改的区别","text":"二、变量赋值与next修改的区别","level":2},{"id":"section-移动变量只改变查找位置","text":"2.1 变量赋值与节点引用的移动","level":3},{"id":"section-修改next会改变节点之间的关系","text":"2.2 next属性修改与链表路径变化","level":3},{"id":"section-插入与删除先找到需要修改的前驱","text":"三、前驱定位与插入删除的实现","level":2},{"id":"section-在pre后插入节点先保存后面的连接","text":"3.1 前驱之后的节点插入与后继保留","level":3},{"id":"section-删除pre后面的节点让前驱直接接到后继","text":"3.2 前驱之后的节点删除与连续处理","level":3},{"id":"section-哑节点为头部操作补一个固定前驱","text":"四、哑节点的头部前驱与稳定入口","level":2},{"id":"section-单链表常见操作的复杂度","text":"五、单链表操作的时间与空间成本","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading algorithm-series-reading","aria-label":"算法系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/#category=algorithms","children":"算法与数据结构"}],["$","span",null,{"children":[10," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["算法学习系列",["$","span",null,{"children":"链表"}]]}],[["$","section","hash-table",{"className":"algorithm-topic-group","aria-label":"哈希表","children":[["$","h2",null,{"children":"哈希表"}],["$","ol",null,{"children":[["$","li","two-sum",{"children":["$","$L10",null,{"href":"/blog/two-sum/","children":["哈希表（一）：两数之和的补数查询与下标记录",["$","small",null,{"children":"题解"}]]}]}],["$","li","hash-table-introduction",{"children":["$","$L10",null,{"href":"/blog/hash-table-introduction/","children":["哈希表（二）：键值映射、冲突处理与Python字典",["$","small",null,{"children":"知识点"}]]}]}]]}]]}],["$","section","sliding-window",{"className":"algorithm-topic-group","aria-label":"滑动窗口","children":[["$","h2",null,{"children":"滑动窗口"}],["$","ol",null,{"children":[["$","li","longest-substring-without-repeating-characters",{"children":["$","$L10",null,{"href":"/blog/longest-substring-without-repeating-characters/","children":["滑动窗口（一）：无重复字符的最长子串与边界维护","$L13"]}]}],"$L14"]}]]}],"$L15","$L16","$L17","$L18","$L19","$L1a"]]}]]}],"$undefined",null,["$L1b"],false,"$L1c","$L1d","$L1e"]}],"$L1f"]}]]}],["$L20","$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"linked-list-basics","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"链表（一）：节点引用、next连接与插入删除 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用同一组节点区分变量移动与连接修改，理解单链表的遍历、插入、删除和哑节点。"}],["$","link","2",{"rel":"canonical","href":"/blog/linked-list-basics/"}]]}]}],null]}],null]}],"p":"$@27","v":null,"s":"$7"}},"a":"$@28","u":"$@29","b":"ujNik9gtf2OWvA9nvhsIm"}
-2a:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-2c:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2d:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","small",null,{"children":"题解"}]
-13:["$","li","sliding-window-209-438",{"children":["$","$Lf",null,{"href":"/blog/sliding-window-209-438/","children":["滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词",["$","small",null,{"children":"题解"}]]}]}]
-14:["$","section","opposing-pointers",{"className":"algorithm-topic-group","aria-label":"相向双指针","children":[["$","h2",null,{"children":"相向双指针"}],["$","ol",null,{"children":[["$","li","two-pointers-42-167",{"children":["$","$Lf",null,{"href":"/blog/two-pointers-42-167/","children":["相向双指针（一）：接雨水的水位判定与两数之和II",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
-15:["$","section","difference-array",{"className":"algorithm-topic-group","aria-label":"差分数组","children":[["$","h2",null,{"children":"差分数组"}],["$","ol",null,{"children":[["$","li","difference-array",{"children":["$","$Lf",null,{"href":"/blog/difference-array/","children":["差分数组（一）：航班预订统计的区间更新与合并区间",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-16:["$","section","prefix-sum",{"className":"algorithm-topic-group","aria-label":"前缀和","children":[["$","h2",null,{"children":"前缀和"}],["$","ol",null,{"children":[["$","li","prefix-sum",{"children":["$","$Lf",null,{"href":"/blog/prefix-sum/","children":["前缀和（一）：区域和检索的区间查询与和为K的子数组",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-17:["$","section","in-place-hash",{"className":"algorithm-topic-group","aria-label":"原地哈希","children":[["$","h2",null,{"children":"原地哈希"}],["$","ol",null,{"children":[["$","li","in-place-hash",{"children":["$","$Lf",null,{"href":"/blog/in-place-hash/","children":["原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-18:["$","section","dummy-node",{"className":"algorithm-topic-group","aria-label":"哑节点","children":[["$","h2",null,{"children":"哑节点"}],["$","ol",null,{"children":[["$","li","dummy-node-linked-lists",{"children":["$","$Lf",null,{"href":"/blog/dummy-node-linked-lists/","children":["哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
-19:["$","section","linked-list",{"className":"algorithm-topic-group","aria-label":"链表","children":[["$","h2",null,{"children":"链表"}],["$","ol",null,{"children":[["$","li","linked-list-basics",{"children":["$","$Lf",null,{"href":"/blog/linked-list-basics/","aria-current":"page","children":["链表（一）：节点引用、next连接与插入删除",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-2b:T2658,<p>合并和删除链表节点，都需要先找到当前节点及其前驱，再修改相应的连接。理解代码时可以分别观察<strong>变量当前指向哪个节点</strong>，以及<strong>节点的next连接到了哪里</strong>。把这两个对象对应清楚以后，再看<a href="/blog/dummy-node-linked-lists/">哑节点与三道链表题的完整复盘</a>，指针移动就比较容易跟上了。</p>
-<h2 id="section-单链表的组成节点入口与结束位置">一、单链表的节点、入口与结束位置</h2>
-<p><strong>单链表由一组节点组成，每个节点保存数据，以及指向下一个节点的引用next。</strong>它的顺序由next连接决定，不要求节点在内存中连续存放。下面用一个简单的Python类表示节点：</p>
-<div class="code-block"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-python"><span class="hljs-comment"># 定义一个单链表节点</span>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"链表（一）：节点引用、next连接与插入删除 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用同一组节点区分变量移动与连接修改，理解单链表的遍历、插入、删除和哑节点。"}],["$","link","2",{"rel":"canonical","href":"/blog/linked-list-basics/"}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$7"}},"a":"$@2a","u":"$@2b","b":"MZK1n_8nIDUkrOvp35qJe"}
+2c:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2e:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2f:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","small",null,{"children":"题解"}]
+14:["$","li","sliding-window-209-438",{"children":["$","$L10",null,{"href":"/blog/sliding-window-209-438/","children":["滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词",["$","small",null,{"children":"题解"}]]}]}]
+15:["$","section","opposing-pointers",{"className":"algorithm-topic-group","aria-label":"相向双指针","children":[["$","h2",null,{"children":"相向双指针"}],["$","ol",null,{"children":[["$","li","two-pointers-42-167",{"children":["$","$L10",null,{"href":"/blog/two-pointers-42-167/","children":["相向双指针（一）：接雨水的水位判定与两数之和II",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
+16:["$","section","difference-array",{"className":"algorithm-topic-group","aria-label":"差分数组","children":[["$","h2",null,{"children":"差分数组"}],["$","ol",null,{"children":[["$","li","difference-array",{"children":["$","$L10",null,{"href":"/blog/difference-array/","children":["差分数组（一）：航班预订统计的区间更新与合并区间",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+17:["$","section","prefix-sum",{"className":"algorithm-topic-group","aria-label":"前缀和","children":[["$","h2",null,{"children":"前缀和"}],["$","ol",null,{"children":[["$","li","prefix-sum",{"children":["$","$L10",null,{"href":"/blog/prefix-sum/","children":["前缀和（一）：区域和检索的区间查询与和为K的子数组",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+18:["$","section","in-place-hash",{"className":"algorithm-topic-group","aria-label":"原地哈希","children":[["$","h2",null,{"children":"原地哈希"}],["$","ol",null,{"children":[["$","li","in-place-hash",{"children":["$","$L10",null,{"href":"/blog/in-place-hash/","children":["原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+19:["$","section","dummy-node",{"className":"algorithm-topic-group","aria-label":"哑节点","children":[["$","h2",null,{"children":"哑节点"}],["$","ol",null,{"children":[["$","li","dummy-node-linked-lists",{"children":["$","$L10",null,{"href":"/blog/dummy-node-linked-lists/","children":["哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
+1a:["$","section","linked-list",{"className":"algorithm-topic-group","aria-label":"链表","children":[["$","h2",null,{"children":"链表"}],["$","ol",null,{"children":[["$","li","linked-list-basics",{"children":["$","$L10",null,{"href":"/blog/linked-list-basics/","aria-current":"page","children":["链表（一）：节点引用、next连接与插入删除",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+2d:T2e69,<p data-desk-line="2">遍历单链表时，让一个变量指向下一个节点，原来的链表还在。删除节点时，同样是给一个引用赋值，为什么再从头遍历，就会少经过一个节点？</p>
+<p data-desk-line="4">这里要分开看<strong>变量当前指向哪个节点</strong>，以及<strong>节点的 next 指向哪里</strong>。沿着插入和删除的过程，把每次赋值前后的连接画出来，再看<a href="/blog/dummy-node-linked-lists/">哑节点与三道链表题的完整复盘</a>，就能更容易地判断哪些连接需要改，哪些变量只用往前走。</p>
+<h2 id="section-单链表的组成节点入口与结束位置" data-desk-line="6">一、单链表的节点、入口与结束位置</h2>
+<p data-desk-line="8"><strong>单链表由一组节点组成，每个节点保存自己的数据，以及指向下一个节点的引用next</strong>。和按连续下标存放元素的数组不同，单链表的先后顺序完全由next连接决定，节点在内存里不必紧挨着。在Python里，可以用下面这个节点类把这种结构表示出来：</p>
+<div class="code-block" data-desk-line="10"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="10"><code class="hljs language-python"><span class="hljs-comment"># 定义一个单链表节点</span>
 <span class="hljs-keyword">class</span> <span class="hljs-title class_">ListNode</span>:
     <span class="hljs-comment"># 创建节点时，可以同时指定数值和后继节点</span>
     <span class="hljs-keyword">def</span> <span class="hljs-title function_">__init__</span>(<span class="hljs-params">self, val=<span class="hljs-number">0</span>, <span class="hljs-built_in">next</span>=<span class="hljs-literal">None</span></span>):
@@ -44,13 +47,13 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
         <span class="hljs-comment"># next保存后继节点的引用；None表示没有后继</span>
         <span class="hljs-variable language_">self</span>.<span class="hljs-built_in">next</span> = <span class="hljs-built_in">next</span>
 </code></pre></div>
-<p><strong>val保存节点的数据，next保存后继节点的引用。</strong>读取val可以比较数值，读取next则可以继续访问下一个节点。假设有三个节点A1、A2、A3，数值分别是2、2、5，可以画成下面这样：</p>
-<figure class="explain-figure"><figcaption>节点值相同，也仍是两个不同对象</figcaption><div class="ll-figure-scroll" tabindex="0"><img src="/images/algorithms/dummy-node/basics.svg" alt="节点值相同，也仍是两个不同对象" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></figure>
-<p><strong>A1、A2是不同的节点，只是val恰好都为2。</strong>图中的ID用于区分对象，不是题目额外提供的字段。head保存首节点A1的引用，通过head.next找到A2，再通过A2.next找到A3；A3.next为None，表示链表到这里结束。</p>
-<p><strong>空链表用head=None表示</strong>。访问节点属性前，需要先确认变量指向一个实际节点，例如遍历时使用<code>while cur is not None</code>，到达None就结束。</p>
-<h2 id="section-变量赋值与next修改的区别">二、变量赋值与next修改的区别</h2>
-<h3 id="section-移动变量只改变查找位置">2.1 变量赋值与节点引用的移动</h3>
-<p>执行<code>cur=head</code>后，cur与head指向同一个A1，并没有复制节点。继续执行<code>cur=cur.next</code>，cur改为指向A2，head仍然指向A1，A1→A2这条连接也没有变化。</p>
+<p data-desk-line="21"><strong>val保存节点的数据，next保存后继节点的引用</strong>。读取val可以比较数值，读取next则可以继续访问下一个节点。假设有三个节点A1、A2、A3，数值分别是2、2、5，可以画成下面这样：</p>
+<figure class="explain-figure" data-desk-line="23"><figcaption>节点值相同，也仍是两个不同对象</figcaption><div class="ll-figure-scroll" tabindex="0"><img src="/images/algorithms/dummy-node/basics.svg" alt="节点值相同，也仍是两个不同对象" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div></figure>
+<p data-desk-line="25"><strong>A1、A2是不同的节点，只是val恰好都为2</strong>。图中的ID用于区分对象，不是题目额外提供的字段。head保存首节点A1的引用，通过head.next找到A2，再通过A2.next找到A3；A3.next为None，表示链表到这里结束。</p>
+<p data-desk-line="27"><strong>空链表用head=None表示</strong>。因为None本身只是一个结束标记、并没有val或next属性，所以在读取节点属性或继续向后走之前，必须先确认变量确实指向了一个实际节点——例如遍历时先判断<code>while cur is not None</code>，走到None就停下。</p>
+<h2 id="section-变量赋值与next修改的区别" data-desk-line="29">二、变量赋值与next修改的区别</h2>
+<h3 id="section-移动变量只改变查找位置" data-desk-line="31">2.1 变量赋值与节点引用的移动</h3>
+<p data-desk-line="33">执行<code>cur=head</code>后，cur与head指向同一个A1，并没有复制节点。继续执行<code>cur=cur.next</code>，cur改为指向A2，head仍然指向A1，A1→A2这条连接也没有变化。</p>
 
 
 
@@ -74,35 +77,36 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>操作完成后</th><th>head</th><th>cur</th><th>A1.next</th></tr></thead><tbody><tr><td>cur=head</td><td>A1</td><td>A1</td><td>A2</td></tr><tr><td>cur=cur.next</td><td>A1</td><td>A2</td><td>A2</td></tr></tbody></table>
-<p>这就是Python对象引用的常见行为：<strong>多个变量可以指向同一个对象，给变量重新赋值不会自动修改那个对象的内容。</strong>可以结合<a href="https://docs.python.org/3/tutorial/classes.html#objects-and-individuality" rel="noopener noreferrer">Python官方文档中的对象与别名</a>理解。</p>
-<p>因此，<code>pre=head</code>只让pre也指向头节点，并不能凭空让pre变成“头节点前面的节点”。<strong>变量名可以叫pre，但它是否真是前驱，要由实际连接位置判断。</strong></p>
-<h3 id="section-修改next会改变节点之间的关系">2.2 next属性修改与链表路径变化</h3>
-<p>如果执行<code>head.next=head.next.next</code>，左侧访问的是A1的next属性，右侧得到A3，结果是把A1.next由A2改为A3。沿head继续遍历时，就会从A1直接到A3。</p>
-<p>这时A2本身并没有被改成None，A2.next仍然指向A3。<strong>这次删除修改的是从head出发能够经过的路径。</strong>A2仍保存着自己的属性；如果其他变量还引用A2，通过这些变量仍可以读取它的val和next。</p>
-<p>因此，图中会保留A1、A2等节点ID，并标出每次被修改的next。即使两个节点保存相同数值，也可以顺着ID看清哪一个对象仍被保留、哪一条连接发生了变化。</p>
-<h2 id="section-插入与删除先找到需要修改的前驱">三、前驱定位与插入删除的实现</h2>
-<h3 id="section-在pre后插入节点先保存后面的连接">3.1 前驱之后的节点插入与后继保留</h3>
-<p>原来是<code>pre→cur</code>，现在要在两者之间插入node。可以按以下顺序连接：</p>
-<div class="code-block"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-python"><span class="hljs-comment"># 让新节点先接上原来的后继，保留后面的链表</span>
+<table data-desk-line="35"><thead><tr><th>操作完成后</th><th>head</th><th>cur</th><th>A1.next</th></tr></thead><tbody><tr><td>cur=head</td><td>A1</td><td>A1</td><td>A2</td></tr><tr><td>cur=cur.next</td><td>A1</td><td>A2</td><td>A2</td></tr></tbody></table>
+<p data-desk-line="40">这就是Python对象引用的常见行为：<strong>多个变量可以指向同一个对象，给变量重新赋值不会自动修改那个对象的内容</strong>。可以结合<a href="https://docs.python.org/3/tutorial/classes.html#objects-and-individuality" rel="noopener noreferrer">Python官方文档中的对象与别名</a>理解。</p>
+<p data-desk-line="42">因此，写下<code>pre=head</code>只是让pre也指向了头节点，并没有凭空在头节点前面造出一个节点；此时操作pre.next，实际上改的还是头节点自己的next。<strong>变量名可以叫pre，但它究竟是不是前驱，要看它在链表连接里实际站的位置</strong>。</p>
+<h3 id="section-修改next会改变节点之间的关系" data-desk-line="44">2.2 next属性修改与链表路径变化</h3>
+<p data-desk-line="46">再看带属性赋值的写法：如果执行<code>head.next=head.next.next</code>，等号左边改的是A1的next属性，右边取到的是A3，结果就把A1.next从原来的A2改成了A3。改完之后再从head往下遍历，路径就会从A1直接跳到A3。</p>
+<p data-desk-line="48">这时A2本身并没有被改成None，A2.next仍然指向A3。<strong>这次删除修改的是从head出发能够经过的路径</strong>。A2仍保存着自己的属性；如果其他变量还引用A2，通过这些变量仍可以读取它的val和next。</p>
+<p data-desk-line="50">因此，图中会保留A1、A2等节点ID，并标出每次被修改的next。即使两个节点保存相同数值，也可以顺着ID看清哪一个对象仍被保留、哪一条连接发生了变化。</p>
+<h2 id="section-插入与删除先找到需要修改的前驱" data-desk-line="52">三、前驱定位与插入删除的实现</h2>
+<h3 id="section-在pre后插入节点先保存后面的连接" data-desk-line="54">3.1 前驱之后的节点插入与后继保留</h3>
+<p data-desk-line="56">原来是<code>pre→cur</code>，现在要在两者之间插入node。可以按以下顺序连接：</p>
+<div class="code-block" data-desk-line="58"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="58"><code class="hljs language-python"><span class="hljs-comment"># 让新节点先接上原来的后继，保留后面的链表</span>
 node.<span class="hljs-built_in">next</span> = pre.<span class="hljs-built_in">next</span>
 <span class="hljs-comment"># 再让前驱接到新节点，形成pre→node→cur</span>
 pre.<span class="hljs-built_in">next</span> = node
 </code></pre></div>
-<p><strong>先保存原后继，再改前驱的next。</strong>如果先写<code>pre.next=node</code>，再写<code>node.next=pre.next</code>，第二行读到的已经是node自己，会把node.next接回自身。也可以先用另一个变量保存原后继，再调整写入顺序，关键是改写之后仍然能够找到尚未处理的节点。</p>
-<h3 id="section-删除pre后面的节点让前驱直接接到后继">3.2 前驱之后的节点删除与连续处理</h3>
-<p>若目标为cur，且已经确认<code>pre.next is cur</code>，删除可以写成：</p>
-<div class="code-block"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-python"><span class="hljs-comment"># 让前驱绕过cur，直接连接cur原来的后继</span>
+<p data-desk-line="65"><strong>插入时必须先保存原后继，再修改前驱的next</strong>。如果把顺序反过来，先写<code>pre.next=node</code>再写<code>node.next=pre.next</code>，第一行就已经把原来的后继覆盖掉了；第二行再去读前驱的next，拿到的已经是node自己，最后会把node的next接回自身、形成自环。</p>
+<p data-desk-line="67">除了上面直接先接node的写法，也可以先用另一个临时变量把原后继存下来，再调整赋值顺序；核心都是保证在改写连接以后，后面尚未处理的节点依然找得到。</p>
+<h3 id="section-删除pre后面的节点让前驱直接接到后继" data-desk-line="69">3.2 前驱之后的节点删除与连续处理</h3>
+<p data-desk-line="71">若目标为cur，且已经确认<code>pre.next is cur</code>，删除可以写成：</p>
+<div class="code-block" data-desk-line="73"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="73"><code class="hljs language-python"><span class="hljs-comment"># 让前驱绕过cur，直接连接cur原来的后继</span>
 pre.<span class="hljs-built_in">next</span> = cur.<span class="hljs-built_in">next</span>
 </code></pre></div>
-<p>删除后，pre仍然是下一处待检查位置的前驱。例如连续两个节点都需要删除，第一次绕过cur以后，应继续检查新的pre.next；如果直接把pre也向后移，可能跳过第二个待删节点。</p>
-<p><strong>已知前驱时，插入或删除只需固定次数的连接修改，是O(1)操作；如果需要先从head寻找前驱，查找最坏还要O(L)时间。</strong>因此，分析一次完整删除操作时，需要把<strong>定位前驱的成本和修改连接的成本</strong>分别计入，其中L表示链表长度。</p>
-<h2 id="section-哑节点为头部操作补一个固定前驱">四、哑节点的头部前驱与稳定入口</h2>
-<p>普通节点前面有pre，可以通过pre.next修改连接；头节点前面没有数据节点，删除或前插时就需要单独更新head。若这些特判反复出现，可以增加一个不计入结果的辅助节点dummy，让dummy.next指向原head。</p>
-<p><strong>哑节点（dummy node）为头部提供了固定前驱，使原头节点也能用普通的连接修改处理。</strong>它的val不参与题目的数据比较，返回时通常取dummy.next。链表为空时，dummy仍存在，但dummy.next为None。</p>
-<p>合并两条链表时，也可以让dummy起初指向None，用tail从dummy开始逐个接入已有节点。此时dummy负责保存结果入口，tail负责记录已选前缀的末端，两者的职责不同。</p>
-<p>哑节点统一了<strong>头部和普通位置通过前驱next修改连接</strong>的操作。遍历时继续根据实际输入处理空链表、结束位置和指针推进，就能把结构上的便利落实到完整代码中。具体推导、成环错误和n/n+1两种间距，见<a href="/blog/dummy-node-linked-lists/">哑节点（一）：三道链表题的复盘</a>。</p>
-<h2 id="section-单链表常见操作的复杂度">五、单链表操作的时间与空间成本</h2>
+<p data-desk-line="78">删除cur以后，pre在链表里依然紧挨着下一个待检查节点，所以它仍然是下一处位置的前驱。比如遇到连续两个节点都要删除时，第一次绕过当前节点后，接下来应该检查更新后的pre.next；如果这时跟着把pre往后挪一步，pre就会直接站到第二个待删节点自己身上，不仅会漏检它，也没法再通过前驱把它删掉。</p>
+<p data-desk-line="80"><strong>已知前驱时，插入或删除只需固定次数的连接修改，是O(1)操作；如果需要先从head寻找前驱，查找最坏还要O(L)时间</strong>。因此，分析一次完整删除操作时，需要把<strong>定位前驱的成本和修改连接的成本</strong>分别计入，其中L表示链表长度。</p>
+<h2 id="section-哑节点为头部操作补一个固定前驱" data-desk-line="82">四、哑节点的头部前驱与稳定入口</h2>
+<p data-desk-line="84">普通节点前面有pre，可以通过pre.next修改连接；头节点前面没有数据节点，删除或前插时就需要单独更新head。若这些特判反复出现，可以增加一个不计入结果的辅助节点dummy，让dummy.next指向原head。</p>
+<p data-desk-line="86"><strong>哑节点（dummy node）为头部提供了固定前驱，使原头节点也能用普通的连接修改处理</strong>。它的val不参与题目的数据比较，返回时通常取dummy.next。链表为空时，dummy仍存在，但dummy.next为None。</p>
+<p data-desk-line="88">除了挂在原有头节点前面，合并两条链表时还可以让dummy起初指向None，再另用tail从dummy出发逐个接入已有节点。这里需要两个变量各管一头：dummy始终停在起点保存结果入口，tail跟着已选前缀的末端往前走；如果只留一个变量边接边挪，就会在走到后面时丢掉最开始的入口。</p>
+<p data-desk-line="90">哑节点统一了<strong>头部和普通位置通过前驱next修改连接</strong>的操作。遍历时继续根据实际输入处理空链表、结束位置和指针推进，就能把结构上的便利落实到完整代码中。具体推导、成环错误和n/n+1两种间距，见<a href="/blog/dummy-node-linked-lists/">哑节点（一）：三道链表题的复盘</a>。</p>
+<h2 id="section-单链表常见操作的复杂度" data-desk-line="92">五、单链表操作的时间与空间成本</h2>
 
 
 
@@ -138,20 +142,21 @@ pre.<span class="hljs-built_in">next</span> = cur.<span class="hljs-built_in">ne
 
 
 
-<table><thead><tr><th>操作</th><th>时间</th><th>条件或原因</th></tr></thead><tbody><tr><td>读取已经持有的节点的val或next</td><td>O(1)</td><td>直接访问节点属性</td></tr><tr><td>从head定位第k个节点</td><td>O(k)，最坏O(L)</td><td>需要沿next逐个前进，不能直接按下标跳到该节点</td></tr><tr><td>遍历整条无环链表</td><td>O(L)</td><td>每个节点访问一次</td></tr><tr><td>在已知前驱后插入或删除一个节点</td><td>O(1)</td><td>只改固定数量的next连接</td></tr><tr><td>先查找目标，再修改连接</td><td>最坏O(L)</td><td>查找成本通常占主要部分</td></tr></tbody></table>
-<p>链表本身保存L个节点，需要O(L)存储空间；遍历时只增加cur等固定变量，<strong>遍历算法的辅助空间可以是O(1)</strong>。后者不包含已经给定的输入链表。用原节点重连与为每个结果新建节点，额外空间也不同，需要结合具体代码判断。</p>1a:["$","$L2a","0",{"html":"$2b"}]
-1b:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","two-sum",{"children":[["$","$Lf",null,{"href":"/blog/two-sum/","data-reading-start":"true","children":"哈希表（一）：两数之和的补数查询与下标记录"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","hash-table-introduction",{"children":[["$","$Lf",null,{"href":"/blog/hash-table-introduction/","data-reading-start":"true","children":"哈希表（二）：键值映射、冲突处理与Python字典"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","longest-substring-without-repeating-characters",{"children":[["$","$Lf",null,{"href":"/blog/longest-substring-without-repeating-characters/","data-reading-start":"true","children":"滑动窗口（一）：无重复字符的最长子串与边界维护"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","sliding-window-209-438",{"children":[["$","$Lf",null,{"href":"/blog/sliding-window-209-438/","data-reading-start":"true","children":"滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","two-pointers-42-167",{"children":[["$","$Lf",null,{"href":"/blog/two-pointers-42-167/","data-reading-start":"true","children":"相向双指针（一）：接雨水的水位判定与两数之和II"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","difference-array",{"children":[["$","$Lf",null,{"href":"/blog/difference-array/","data-reading-start":"true","children":"差分数组（一）：航班预订统计的区间更新与合并区间"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","prefix-sum",{"children":[["$","$Lf",null,{"href":"/blog/prefix-sum/","data-reading-start":"true","children":"前缀和（一）：区域和检索的区间查询与和为K的子数组"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","in-place-hash",{"children":[["$","$Lf",null,{"href":"/blog/in-place-hash/","data-reading-start":"true","children":"原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","dummy-node-linked-lists",{"children":[["$","$Lf",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"}],["$","span",null,{"children":"算法与数据结构"}]]}]]}]]}]]}]
-1c:["$","$L2c",null,{"contentId":"linked-list-basics"}]
-1d:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],["$","$Lf",null,{"href":"/blog/merge-sort/","children":"体验归并排序"}]]}]
-1e:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
-1f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-20:["$","$L2d",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
-29:true
+<table data-desk-line="94"><thead><tr><th>操作</th><th>时间</th><th>条件或原因</th></tr></thead><tbody><tr><td>读取已经持有的节点的val或next</td><td>O(1)</td><td>直接访问节点属性</td></tr><tr><td>从head定位第k个节点</td><td>O(k)，最坏O(L)</td><td>需要沿next逐个前进，不能直接按下标跳到该节点</td></tr><tr><td>遍历整条无环链表</td><td>O(L)</td><td>每个节点访问一次</td></tr><tr><td>在已知前驱后插入或删除一个节点</td><td>O(1)</td><td>只改固定数量的next连接</td></tr><tr><td>先查找目标，再修改连接</td><td>最坏O(L)</td><td>查找成本通常占主要部分</td></tr></tbody></table>
+<p data-desk-line="102">评估链表写法的空间开销时，也要把“输入本身”和“额外开销”拆开看：输入链表本身有L个节点，本来就占O(L)存储空间；遍历时如果只额外申请cur等固定几个引用变量，<strong>算法的辅助空间就是O(1)</strong>。至于重连原节点还是为结果逐个新建节点，前者只改连接、辅助空间仍保持常数，后者则会另外占用与节点数相当的新空间，读代码时需要分开判断。</p>1b:["$","$L2c","0",{"html":"$2d"}]
+1c:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","two-sum",{"children":[["$","$L10",null,{"href":"/blog/two-sum/","data-reading-start":"true","children":"哈希表（一）：两数之和的补数查询与下标记录"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","hash-table-introduction",{"children":[["$","$L10",null,{"href":"/blog/hash-table-introduction/","data-reading-start":"true","children":"哈希表（二）：键值映射、冲突处理与Python字典"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","longest-substring-without-repeating-characters",{"children":[["$","$L10",null,{"href":"/blog/longest-substring-without-repeating-characters/","data-reading-start":"true","children":"滑动窗口（一）：无重复字符的最长子串与边界维护"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","sliding-window-209-438",{"children":[["$","$L10",null,{"href":"/blog/sliding-window-209-438/","data-reading-start":"true","children":"滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","two-pointers-42-167",{"children":[["$","$L10",null,{"href":"/blog/two-pointers-42-167/","data-reading-start":"true","children":"相向双指针（一）：接雨水的水位判定与两数之和II"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","difference-array",{"children":[["$","$L10",null,{"href":"/blog/difference-array/","data-reading-start":"true","children":"差分数组（一）：航班预订统计的区间更新与合并区间"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","prefix-sum",{"children":[["$","$L10",null,{"href":"/blog/prefix-sum/","data-reading-start":"true","children":"前缀和（一）：区域和检索的区间查询与和为K的子数组"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","in-place-hash",{"children":[["$","$L10",null,{"href":"/blog/in-place-hash/","data-reading-start":"true","children":"原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","dummy-node-linked-lists",{"children":[["$","$L10",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"}],["$","span",null,{"children":"算法与数据结构"}]]}]]}]]}]]}]
+1d:["$","$L2e",null,{"contentId":"linked-list-basics"}]
+1e:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],["$","$L10",null,{"href":"/blog/merge-sort/","children":"体验归并排序"}]]}]
+1f:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+21:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+22:["$","$L2f",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@30"}]}]
+2b:true
 7:300
-2e:null
+30:null
 7:C
-28:0
+2a:0
 9:"$undefined"
 5:"$undefined"
-27:"$undefined"
-21:"$undefined"
+29:"$undefined"
+23:"$undefined"

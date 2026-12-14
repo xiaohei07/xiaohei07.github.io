@@ -1,40 +1,44 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}],["$","p",null,{"className":"article-deck","children":"逐步推演Cache Aside的正常与失败路径，解释删除、TTL、版本和失效事件各自能解决什么问题"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,737"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L10","缓存",{"href":"/blog/#tag=%E7%BC%93%E5%AD%98","children":"缓存"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-缓存命中和回源是两条读取路径","text":"缓存命中和回源是两条读取路径","level":2},{"id":"section-并发读取导致旧值重新写入缓存的过程","text":"并发读取导致旧值重新写入缓存的过程","level":2},{"id":"section-ttl失效重试与版本校验的作用范围","text":"TTL、失效重试与版本校验的作用范围","level":2},{"id":"section-缓存过期容量淘汰与回源保护","text":"缓存过期、容量淘汰与回源保护","level":2},{"id":"section-面试问答先更新mysql再删除缓存","text":"面试问答：先更新MySQL再删除缓存","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[3," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","aria-current":"page","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L12","$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"]}],["$","p",null,{"className":"article-deck","children":"逐步推演Cache Aside的正常与失败路径，解释删除、TTL、版本和失效事件各自能解决什么问题"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,743"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L11","缓存",{"href":"/blog/#tag=%E7%BC%93%E5%AD%98","children":"缓存"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-缓存命中和回源是两条读取路径","text":"缓存命中和回源是两条读取路径","level":2},{"id":"section-并发读取导致旧值重新写入缓存的过程","text":"并发读取导致旧值重新写入缓存的过程","level":2},{"id":"section-ttl失效重试与版本校验的作用范围","text":"TTL、失效重试与版本校验的作用范围","level":2},{"id":"section-缓存过期容量淘汰与回源保护","text":"缓存过期、容量淘汰与回源保护","level":2},{"id":"section-面试问答先更新mysql再删除缓存","text":"面试问答：先更新MySQL再删除缓存","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[3," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","aria-current":"page","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s07-cache-consistency","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"逐步推演Cache Aside的正常与失败路径，解释删除、TTL、版本和失效事件各自能解决什么问题。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-cache-consistency/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s07-07-explain",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
-13:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
-14:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
-15:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
-16:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
-28:T1e2a,<h2 id="section-缓存命中和回源是两条读取路径">缓存命中和回源是两条读取路径</h2>
-<p><strong>Cache Aside（旁路缓存）</strong>由应用自己管理缓存读取与数据加载。查询先看缓存；命中时返回缓存值，未命中时读取数据库，再把结果写进缓存。数据库是权威数据来源，缓存保存可再次取得的副本。<a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside" rel="noopener noreferrer">旁路缓存模式</a></p>
-<p>假设商品信息当前为v1，缓存也保存v1。应用把数据库更新为v2以后，还需要处理缓存中的旧副本。常见策略是提交数据库更新，再删除对应缓存，让后续未命中请求重新加载。</p>
-<p>这个顺序的作用，可以通过“先删除缓存”的时序来理解：若先删缓存，写库前又来了一个查询，查询会读到数据库中的v1并回填；随后写库变成v2，缓存却仍是v1。先写库再删缓存避开了这个典型窗口，但后面仍有其他竞态。</p>
-<span id="section-两步都成功缓存仍可能被旧请求写回" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-并发读取导致旧值重新写入缓存的过程">并发读取导致旧值重新写入缓存的过程</h2>
-<p>假设读取请求A在查到旧值后暂停，写入请求B完成更新与删除：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"逐步推演Cache Aside的正常与失败路径，解释删除、TTL、版本和失效事件各自能解决什么问题。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-cache-consistency/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s07-07-explain",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
+14:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
+15:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
+16:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
+17:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
+2a:T2da3,<h2 id="section-缓存命中和回源是两条读取路径" data-desk-line="2">缓存命中和回源是两条读取路径</h2>
+<p data-desk-line="4">商品详情页的访问量很大，同一件商品可能会被反复查询。把商品信息缓存起来，可以省去不少重复的数据库查询。可商品信息一旦有了变化，数据库里的记录和缓存里的副本也就需要一起考虑了。</p>
+<p data-desk-line="6">这里采用的是 <strong>Cache Aside（旁路缓存）</strong>。应用先查缓存，命中就直接返回。没查到时，再去读数据库，把查到的结果写回缓存。数据以数据库为准，缓存里的副本可以随时重新加载。具体流程可以参考 <a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/cache-aside" rel="noopener noreferrer">旁路缓存模式</a>。</p>
+<p data-desk-line="8">照这个思路，修改商品时先提交数据库事务，再删除旧缓存，下一次查询应该就能读到新值了。那为什么两步都成功了，过了一会儿，页面上又显示了修改前的内容？这就要看看更新前后有没有其他请求也在读这件商品。</p>
+<p data-desk-line="10">沿用商品更新的例子来看写操作：假设数据库里商品信息当前是 v1，缓存里也保存着 v1。应用把数据库更新成 v2 并提交之后，必须同时处理掉缓存里那份旧副本。常见做法是不直接把新值写进缓存，而是提交数据库更新之后直接删掉对应缓存，让后面来的查询未命中时再去数据库重新加载最新结果。</p>
+<p data-desk-line="12">为什么普遍先更新数据库再删除缓存，而不是反过来先删缓存再写库？把时序倒过来推演就明白了：如果先删掉了缓存，在写库还没提交的空当里又来了一笔查询，这笔查询发现缓存是空的，就会去数据库读出旧的 v1 并重新填回缓存；紧接着写库把数据改成了 v2，缓存里却留着刚填进去的 v1。相比之下，先写库再删缓存避开了这个常见的错位窗口，但它在高并发下依然存在另一种竞态，这正是开头“旧值重新出现”的根源。</p>
+<span id="section-两步都成功缓存仍可能被旧请求写回" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-并发读取导致旧值重新写入缓存的过程" data-desk-line="14">并发读取导致旧值重新写入缓存的过程</h2>
+<p data-desk-line="16">哪怕写操作老实按“先更新数据库、再删除缓存”执行，两笔读写请求并发交错时仍然可能把旧值写回去。假设读取请求 A 在从数据库查到旧值之后恰好暂停，而写入请求 B 在这期间完成了更新和删除：</p>
 
 
 
@@ -82,41 +86,46 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>时刻</th><th>请求A：读取并回填</th><th>请求B：更新并失效</th><th>数据库</th><th>缓存</th></tr></thead><tbody><tr><td>t0</td><td>查询缓存未命中</td><td></td><td>v1</td><td>空</td></tr><tr><td>t1</td><td>读取数据库，拿到v1</td><td></td><td>v1</td><td>空</td></tr><tr><td>t2</td><td>暂停</td><td>提交数据库更新</td><td>v2</td><td>空</td></tr><tr><td>t3</td><td>仍暂停</td><td>删除缓存成功</td><td>v2</td><td>空</td></tr><tr><td>t4</td><td>恢复，回填先前读到的v1</td><td></td><td>v2</td><td>v1</td></tr></tbody></table>
-<p><strong>A回填的是更新前已经读到的v1，因此即使B完成了更新和删除，缓存仍会再次出现旧值。</strong> 删除失败、读副本延迟和本地缓存没有失效，也可能让旧值继续可见。确定处理方案前，需要先明确<strong>业务允许数据陈旧多久，以及哪些读取必须取得权威结果</strong>。</p>
-<span id="section-ttl重试和版本校验分别补哪一个缺口" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ttl失效重试与版本校验的作用范围">TTL、失效重试与版本校验的作用范围</h2>
-<p><strong>TTL</strong>让某次缓存写入经过规定时间后失效，可以限制这份副本继续被使用的时间。但过期时间通常从写入计算，延迟很久的旧请求仍可能在之后重新写入；它不能直接保证“数据库更新后最多陈旧固定几秒”，除非还限制旧回填等行为。</p>
-<p><strong>删除重试用于补偿缓存失效操作的失败</strong>。持久化待处理事件可以避免进程一退出就忘记重试，但事件还可能延迟、重复或乱序。通过Outbox或CDC发出失效通知，可以改善可靠性；它们不会自动把数据库与所有缓存变成一个原子系统。</p>
-<p><strong>版本校验通过比较版本先后，阻止较旧数据覆盖较新数据</strong>，因此需要可靠的版本依据。如果缓存项已经删除，系统只比较“缓存里有没有更高版本”，A看到空缓存仍可能写回v1。需要保留足够可靠的版本水位或采用其他受控回填协议，并让相关写入路径共同遵守。</p>
-<p>延迟双删通过等待后再次删除，尝试覆盖旧读取回填的时间窗口。等待时间若短于某次极慢请求，旧值仍会在第二次删除后写入，所以固定等待时长本身不能证明所有竞态都被消除。</p>
-<p><strong>要求严格一致的读取，需要明确统一的协调或权威读取边界。</strong> 可以让关键读绕过缓存，或设计共同遵守的版本与同步协议，但要承担延迟、可用性和复杂度上的成本。只给写操作加锁，而让读回填绕过协议，并不足够。</p>
-<span id="section-过期与淘汰为什么不能混为一谈" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缓存过期容量淘汰与回源保护">缓存过期、容量淘汰与回源保护</h2>
-<p><strong>过期判断数据是否超过有效时间，淘汰决定缓存空间不足时移除哪些数据。</strong>一条数据可以尚未过期却因容量限制被淘汰，也可以最近刚访问过却已经超过业务有效期。</p>
-<p>Redis通过<code>maxmemory</code>与对应策略控制内存压力下的处理方式。某些策略会淘汰键，<code>noeviction</code>则会在相应写入需要增加内存时返回错误。复制或持久化相关缓冲等开销还可能不计入用于淘汰比较的数值，所以不能把<code>maxmemory</code>当作整个进程绝不超出的内存上限。<a href="https://redis.io/docs/latest/develop/reference/eviction/" rel="noopener noreferrer">Redis淘汰与内存边界</a></p>
-<p>缓存穿透通常指反复查询不存在或不应回源的数据，可结合输入校验、短期空值缓存和适用的过滤结构处理；热点失效导致大量请求同时回源，需要受控合并加载或限流；大量键同时失效或缓存整体故障，则要检查错峰、回源容量与降级。<strong>保护缓存的方案也不能绕过权限校验。</strong></p>
-<h2 id="section-面试问答先更新mysql再删除缓存">面试问答：先更新MySQL再删除缓存</h2>
-<p><span id="q-FQ-doxcnlbTn9zshwB5LO7ikWpbD0b" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnlbTn9zshwB5LO7ikWpbD0b"></a></p>
-<blockquote>
+<table data-desk-line="18"><thead><tr><th>时刻</th><th>请求A：读取并回填</th><th>请求B：更新并失效</th><th>数据库</th><th>缓存</th></tr></thead><tbody><tr><td>t0</td><td>查询缓存未命中</td><td></td><td>v1</td><td>空</td></tr><tr><td>t1</td><td>读取数据库，拿到v1</td><td></td><td>v1</td><td>空</td></tr><tr><td>t2</td><td>暂停</td><td>提交数据库更新</td><td>v2</td><td>空</td></tr><tr><td>t3</td><td>仍暂停</td><td>删除缓存成功</td><td>v2</td><td>空</td></tr><tr><td>t4</td><td>恢复，回填先前读到的v1</td><td></td><td>v2</td><td>v1</td></tr></tbody></table>
+<p data-desk-line="26">看清上面这张时间线就能找到症结：<strong>请求 A 往缓存里回填的，是它在更新发生之前就已经读出来的旧值 v1；所以哪怕请求 B 已经把数据库改成新值并且成功删掉了缓存，A 恢复执行后依然会把旧值重新写回缓存</strong>。</p>
+<p data-desk-line="28">除此之外，删除缓存本身失败、主从读副本存在同步延迟，或者应用内存里的本地缓存没有一起失效，也都可能让旧数据继续被读到。因此在挑技术方案前，先把业务约束定下来更有用：业务允许副本最多陈旧多久？哪些核心读取必须直接拿到权威结果？</p>
+<span id="section-ttl重试和版本校验分别补哪一个缺口" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ttl失效重试与版本校验的作用范围" data-desk-line="30">TTL、失效重试与版本校验的作用范围</h2>
+<p data-desk-line="32">先看最常用来控制有效期的 <strong>TTL（生存时间）</strong>：它能让某一次写进缓存的数据在经过规定时间后失效，从而限制这份副本最多能被继续使用多久。不过要留意它的计时起点——TTL 通常是从写入缓存那一刻才开始算的。如果一个响应很慢的旧查询在更新完成之后才把旧值回填进来，它依然会从回填时刻重新计算有效期。因此单靠设 TTL，并不能保证“数据库更新后最多陈旧固定几秒”，除非配合限制旧值回填。</p>
+<p data-desk-line="34"><strong>删除重试</strong>解决的是另一种失败：写库已经提交，但删除缓存那一步因为网络抖动或进程退出失败了。如果把待失效的键持久化成事件再做补偿重试，可以避免进程一退出就把重试任务漏掉；不过异步事件仍然可能遇到延迟、重复投递或到达乱序。</p>
+<p data-desk-line="36">利用 Outbox 表或 CDC（变更数据捕获）来发送失效通知，确实能提高缓存最终被删掉的可靠性，但它们并没有把数据库和所有缓存自动合并成一个原子事务系统，时间差窗口依然存在。</p>
+<p data-desk-line="38">既然旧查询回填会覆盖新状态，<strong>版本校验</strong>的思路就是给每次更新带上一个递增的版本号或逻辑水位，写缓存前先比较版本先后，阻止较旧的数据盖掉较新的数据。但这里有一个很容易忽略的漏洞：如果写操作选择“直接删掉缓存”，而系统回填时只检查“当前缓存里有没有更高版本”，那么请求 A 面对一个空缓存，比较不出更高版本，依然可能把手里那份旧的 v1 写回去。</p>
+<p data-desk-line="40">要想真正挡住旧回填，要么在缓存侧或协调层保留足够可靠的版本水位信息，要么采用其他受控回填协议，并且要求所有读取回填和写入路径都共同遵守同一套规则。</p>
+<p data-desk-line="42">还有一种常见做法叫延迟双删：先写库删一次缓存，等一小段时间后再删第二次，试图把慢查询回填旧值的时间窗口盖过去。但这种做法依赖等待时间必须长于旧查询的耗时；万一遇到一次耗时极长的慢请求，它在第二次删除完成之后才把旧值填回去，问题依然会出现。因此，固定等待一段时间只能降低概率，不能证明所有并发竞态都被消除。</p>
+<p data-desk-line="44">归根到底，<strong>对一致性要求极高的关键读取，需要明确统一的协调规则或直接划出权威读取边界</strong>。比如在金额扣减、库存校验这类关键路径上直接绕过缓存去读主库，或者让读回填和写失效共同遵守同一套版本与同步协议；当然，这也要相应承担更高的查询延迟、系统耦合和实现复杂度。如果只给写操作加了分布式锁，却放任读取和回填绕开这把锁各走各的，一致性依然守不住。</p>
+<span id="section-过期与淘汰为什么不能混为一谈" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缓存过期容量淘汰与回源保护" data-desk-line="46">缓存过期、容量淘汰与回源保护</h2>
+<p data-desk-line="48">除了更新一致性，缓存管理里还常把“过期”和“淘汰”混为一谈。<strong>过期判断的是数据是否超过了业务或 TTL 规定的有效时间，而淘汰决定的则是缓存内存不够用时该提前移走哪些键</strong>。这两件事互相独立：一条数据可能还没到过期时间，却因为内存满了被淘汰策略移走；反过来，一条数据也可能刚刚被频繁读过，实际上却已经超过了业务规定的有效期。</p>
+<p data-desk-line="50">Redis通过<code>maxmemory</code>与对应策略控制内存压力下的处理方式。某些策略会淘汰键，<code>noeviction</code>则会在相应写入需要增加内存时返回错误。复制或持久化相关缓冲等开销还可能不计入用于淘汰比较的数值，所以不能把<code>maxmemory</code>当作整个进程绝不超出的内存上限。<a href="https://redis.io/docs/latest/develop/reference/eviction/" rel="noopener noreferrer">Redis淘汰与内存边界</a></p>
+<p data-desk-line="52">回到高并发场景下常见的三类回源风险，各自应对的重点也不同：遇到反复查询根本不存在的数据（缓存穿透），可以结合前置参数校验、短期空值缓存以及布隆过滤器等过滤结构拦截；遇到单个热点键突然失效导致大量请求同时打回数据库，需要配合单飞合并加载或限流来缓冲；遇到大批键在同一时刻集体过期或缓存节点整体不可用，则要提前错峰打散过期时间，并备好回源限流与业务降级。</p>
+<p data-desk-line="54">无论采取哪种缓存防护措施，<strong>保护缓存和数据库的方案都不能绕开原本的业务权限校验</strong>。</p>
+<h2 id="section-面试问答先更新mysql再删除缓存" data-desk-line="56">面试问答：先更新MySQL再删除缓存</h2>
+<p data-desk-line="58"><span id="q-FQ-doxcnlbTn9zshwB5LO7ikWpbD0b" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnlbTn9zshwB5LO7ikWpbD0b"></a></p>
+<blockquote data-desk-line="60">
 <p>4.为什么先更新MySQL再删除缓存</p>
 </blockquote>
-<p><strong>回答：</strong> 在Cache Aside模式下，先提交数据库再删除缓存，可以避免“先删缓存后写库”期间，读取请求把尚未更新的数据库旧值重新填入缓存的典型窗口。但这种顺序通常仍是最终一致性方案，不能单独保证强一致。</p>
-<p>正常路径是读取命中缓存直接返回，未命中则读库回填；写入先提交数据库，再使缓存失效。仍存在两类问题：删除失败导致旧缓存保留，以及并发读取在更新前拿到旧值、更新和删除完成后才回填。后者即使写入的两步都成功也会发生。</p>
-<p>改进需要针对实际窗口设计。失效失败可用持久事件与重试；旧回填可考虑版本水位和受控加载；TTL限制某次副本的保留时间；关键一致性读取可以走权威数据源。Outbox、CDC和延迟双删各有延迟与故障假设，不能用一个名称替代完整时序分析。</p>
-<p><strong>延伸追问（自拟）：只加分布式锁是否足够？</strong> 如果锁只保护数据库更新，而读取与回填不遵守同一协议，旧值仍可能写入。还要考虑锁租约到期后旧持有者继续执行，以及所有缓存层是否纳入失效范围。</p>
-<p><strong>延伸追问（自拟）：缓存不可用时直接全部回源可以吗？</strong> 需要看数据库是否承担得住流量。若缓存承接了大部分读取，故障时无约束回源可能进一步压垮数据库，应配合限流、请求合并和业务允许的降级，而不是默认容量足够。</p>
-<p>原问ID：<code>FQ-doxcnlbTn9zshwB5LO7ikWpbD0b</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/92b8d99a909a4d83acd3f41e51d1741b" rel="noopener noreferrer">原始面经</a>。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-10-cache-protection",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-11-multilevel-cache",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","data-reading-start":"true","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-09-redis-encoding",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","data-reading-start":"true","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s07-cache-consistency"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="62"><strong>回答：</strong> 在Cache Aside模式下，先提交数据库再删除缓存，可以避免“先删缓存后写库”期间，读取请求把尚未更新的数据库旧值重新填入缓存的典型窗口。但这种顺序通常仍是最终一致性方案，不能单独保证强一致。</p>
+<p data-desk-line="64">正常路径是读取命中缓存直接返回，未命中则读库回填；写入先提交数据库，再使缓存失效。仍存在两类问题：删除失败导致旧缓存保留，以及并发读取在更新前拿到旧值、更新和删除完成后才回填。后者即使写入的两步都成功也会发生。</p>
+<p data-desk-line="66">改进需要针对实际窗口设计。失效失败可用持久事件与重试；旧回填可考虑版本水位和受控加载；TTL限制某次副本的保留时间；关键一致性读取可以走权威数据源。Outbox、CDC和延迟双删各有延迟与故障假设，不能用一个名称替代完整时序分析。</p>
+<p data-desk-line="68"><strong>延伸追问（自拟）：只加分布式锁是否足够？</strong> 如果锁只保护数据库更新，而读取与回填不遵守同一协议，旧值仍可能写入。还要考虑锁租约到期后旧持有者继续执行，以及所有缓存层是否纳入失效范围。</p>
+<p data-desk-line="70"><strong>延伸追问（自拟）：缓存不可用时直接全部回源可以吗？</strong> 需要看数据库是否承担得住流量。若缓存承接了大部分读取，故障时无约束回源可能进一步压垮数据库，应配合限流、请求合并和业务允许的降级，而不是默认容量足够。</p>
+<p data-desk-line="72">原问ID：<code>FQ-doxcnlbTn9zshwB5LO7ikWpbD0b</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/92b8d99a909a4d83acd3f41e51d1741b" rel="noopener noreferrer">原始面经</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"]}],["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-10-cache-protection",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-11-multilevel-cache",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","data-reading-start":"true","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-09-redis-encoding",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","data-reading-start":"true","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s07-cache-consistency"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

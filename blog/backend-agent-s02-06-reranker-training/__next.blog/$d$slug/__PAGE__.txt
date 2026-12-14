@@ -1,38 +1,41 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1d:"ViewportBoundary"
-1e:I[887,[],"$1d"]
-1f:"MetadataBoundary"
-20:I[887,[],"$1f"]
-21:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1f:"ViewportBoundary"
+20:I[7884,[],"$1f"]
+21:"MetadataBoundary"
+22:I[7884,[],"$21"]
+23:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}],["$","p",null,{"className":"article-deck","children":"解释交叉编码器、难负例与排序损失，并用小候选集区分召回不足和重排错误"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,698"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","RAG",{"href":"/blog/#tag=RAG","children":"RAG"}],["$","$L10","模型训练",{"href":"/blog/#tag=%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83","children":"模型训练"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-候选召回后的交叉编码器重排","text":"候选召回后的交叉编码器重排","level":2},{"id":"section-订单地址查询中的候选排序示例","text":"订单地址查询中的候选排序示例","level":2},{"id":"section-正例随机负例与难负例的准备","text":"正例、随机负例与难负例的准备","level":2},{"id":"section-正负例分数差与成对排序损失","text":"正负例分数差与成对排序损失","level":2},{"id":"section-topktoken预算与互补证据选择","text":"TopK、Token预算与互补证据选择","level":2},{"id":"section-固定候选集的排序指标与下游回答评价","text":"固定候选集的排序指标与下游回答评价","level":2},{"id":"section-面试追问重排特征与权重的确定","text":"面试追问：重排特征与权重的确定","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/context-memory-rag/","children":"上下文、记忆与RAG"}],["$","span",null,{"children":[6," / ",8," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s02-context-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-context-memory/","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}]}],["$","li","backend-agent-s02-rag-evidence",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-rag-evidence/","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}]}],["$","li","backend-agent-s02-retrieval",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-retrieval/","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}]}],["$","li","backend-agent-s02-knowledge-choice",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","children":"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"}]}],["$","li","backend-agent-s02-05-ingestion-incremental",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}]}],["$","li","backend-agent-s02-06-reranker-training",{"children":"$L12"}],"$L13","$L14"]}]]}]]}],"$undefined","$L15","$undefined","$L16","$L17","$L18"]}],"$L19"]}]]}],["$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"]}],["$","p",null,{"className":"article-deck","children":"解释交叉编码器、难负例与排序损失，并用小候选集区分召回不足和重排错误"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,732"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","RAG",{"href":"/blog/#tag=RAG","children":"RAG"}],["$","$L11","模型训练",{"href":"/blog/#tag=%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83","children":"模型训练"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-候选召回后的交叉编码器重排","text":"候选召回后的交叉编码器重排","level":2},{"id":"section-订单地址查询中的候选排序示例","text":"订单地址查询中的候选排序示例","level":2},{"id":"section-正例随机负例与难负例的准备","text":"正例、随机负例与难负例的准备","level":2},{"id":"section-正负例分数差与成对排序损失","text":"正负例分数差与成对排序损失","level":2},{"id":"section-topktoken预算与互补证据选择","text":"TopK、Token预算与互补证据选择","level":2},{"id":"section-固定候选集的排序指标与下游回答评价","text":"固定候选集的排序指标与下游回答评价","level":2},{"id":"section-面试追问重排特征与权重的确定","text":"面试追问：重排特征与权重的确定","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/context-memory-rag/","children":"上下文、记忆与RAG"}],["$","span",null,{"children":[6," / ",8," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s02-context-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-context-memory/","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}]}],["$","li","backend-agent-s02-rag-evidence",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-rag-evidence/","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}]}],["$","li","backend-agent-s02-retrieval",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-retrieval/","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}]}],["$","li","backend-agent-s02-knowledge-choice",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","children":"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"}]}],["$","li","backend-agent-s02-05-ingestion-incremental",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}]}],["$","li","backend-agent-s02-06-reranker-training",{"children":"$L13"}],"$L14","$L15"]}]]}]]}],"$undefined",null,"$L16","$undefined","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b","$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s02-06-reranker-training","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"解释交叉编码器、难负例与排序损失，并用小候选集区分召回不足和重排错误。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s02-06-reranker-training/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"ujNik9gtf2OWvA9nvhsIm"}
-25:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-27:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-28:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","aria-current":"page","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}]
-13:["$","li","backend-agent-s02-07-hyde-multihop-graph",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"}]}]
-14:["$","li","backend-agent-s02-08-memory-conflicts",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","children":"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"}]}]
-26:T219d,<span id="section-为什么召回以后还要再排一次" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-候选召回后的交叉编码器重排">候选召回后的交叉编码器重排</h2>
-<p><a href="/blog/backend-agent-s02-retrieval/">检索机制</a>介绍过，向量检索可以较快地从大量文档中找出候选。为了提高速度，常用双编码器分别计算问题向量和文档向量，文档向量能够提前保存。</p>
-<p><strong>Reranker（重排器）</strong>接收问题与已经召回的候选，进一步判断每个候选是否能回答当前问题。常见的<strong>交叉编码器（Cross-Encoder）</strong>把问题与文档一起输入模型，让两段文本在编码过程中交互，再输出相关性分数。<a href="https://www.sbert.net/examples/cross_encoder/training/rerankers/README.html" rel="noopener noreferrer">Sentence Transformers重排器说明</a></p>
-<p>联合编码通常需要对每个问题—候选组合重新计算，因此适合处理几十或几百个候选，不适合直接对海量文档逐一评分。具体候选数仍取决于输入长度、模型和延迟预算。</p>
-<span id="section-一次排序怎样改变结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-订单地址查询中的候选排序示例">订单地址查询中的候选排序示例</h2>
-<p>假设问题是“修改订单地址的截止时间是什么”，召回了三段材料：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"解释交叉编码器、难负例与排序损失，并用小候选集区分召回不足和重排错误。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s02-06-reranker-training/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"MZK1n_8nIDUkrOvp35qJe"}
+27:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+29:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2a:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","aria-current":"page","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}]
+14:["$","li","backend-agent-s02-07-hyde-multihop-graph",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"}]}]
+15:["$","li","backend-agent-s02-08-memory-conflicts",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","children":"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"}]}]
+28:T3190,<span id="section-为什么召回以后还要再排一次" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-候选召回后的交叉编码器重排" data-desk-line="2">候选召回后的交叉编码器重排</h2>
+<p data-desk-line="4">在<a href="/blog/backend-agent-s02-retrieval/">检索机制</a>里，双编码器可以提前计算文档向量，到查询时再找出一批和问题相近的候选。假如用户问的是某个部门的报销规则，检索结果里却同时有不同部门、不同年份的规定，这些段落看起来都相关，哪一段应该排在最前面？</p>
+<p data-desk-line="6">先检查真正适用的规定有没有进入候选集。没有找到它，就得回去查召回环节。已经找到了，位置却很靠后，才有必要进一步看排序。</p>
+<p data-desk-line="8"><strong>Reranker（重排器）</strong>接收问题与已经召回的候选，进一步判断每个候选是否能回答当前问题。常见的<strong>交叉编码器（Cross-Encoder）</strong>把问题与文档一起输入模型，让两段文本在编码过程中交互，再输出相关性分数。<a href="https://www.sbert.net/examples/cross_encoder/training/rerankers/README.html" rel="noopener noreferrer">Sentence Transformers重排器说明</a></p>
+<p data-desk-line="10">交叉编码器把查询和候选文档拼在一起做联合编码，让问题里的每个词都能和文档里的条件细节直接交互打分，判断自然更细；但也正因为每次都要针对一对具体组合临时算一遍，无法像双编码器那样把文档向量提前存好，所以它通常只适合处理召回后拿到的几十或几百个候选，不适合直接拿去对全库海量文档逐一打分。具体放多少候选进重排，还得看单段输入长度、模型大小和在线延迟预算。</p>
+<span id="section-一次排序怎样改变结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-订单地址查询中的候选排序示例" data-desk-line="12">订单地址查询中的候选排序示例</h2>
+<p data-desk-line="14">光看机制容易抽象，下面用一条具体的业务查询看清重排究竟在改什么。假设用户问：“修改订单地址的截止时间是什么”，前面的召回阶段返回了下面三段材料：</p>
 
 
 
@@ -58,48 +61,49 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>候选</th><th>内容要点</th><th align="right">初始位置</th></tr></thead><tbody><tr><td>A</td><td>如何修改个人默认地址</td><td align="right">1</td></tr><tr><td>B</td><td>订单发货前允许申请改地址</td><td align="right">3</td></tr><tr><td>C</td><td>地址包含省、市、区和门牌号</td><td align="right">2</td></tr></tbody></table>
-<p>A与问题都有“修改”和“地址”，但B才回答订单状态与截止条件。重排希望把B放到前面。</p>
-<p>如果B没有进入候选集，需要先修改召回环节，让它参与后续比较。<strong>召回决定候选里有没有答案，重排决定答案能否排到前面。</strong>评测时必须分别检查，否则会把召回漏失误判为重排模型能力不足。</p>
-<span id="section-训练样本中的正例和负例怎样准备" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-正例随机负例与难负例的准备">正例、随机负例与难负例的准备</h2>
-<p>一个样本可以是<code>(query, document, label)</code>，标签表示文档能否回答问题；也可以是<code>(query, positive, negative)</code>，让模型学习正例应该高于负例。</p>
-<p>随机负例可能太容易。查询订单地址时，用天气新闻作负例，模型只需区分主题；用“个人默认地址修改说明”作负例，才需要识别订单与账户设置的差异。这种与问题相似、却不满足目标条件的材料叫作<strong>难负例</strong>。</p>
-<p>难负例也容易误标。候选可能只是措辞不同，实际也能回答问题；如果误当负例，训练会压低正确结果。需要检查文档版本、适用条件与标注口径，允许一个问题有多个相关文档。</p>
-<p>训练与测试应按文档来源、问题簇或时间划分，避免同一段材料的轻微改写同时出现在两边。线上点击可以提供信号，但点击位置偏差和曝光偏差需要处理，例如没有被点击的结果可能只是排得靠后、没有被看到，使用点击标签前需要考虑这些影响。</p>
-<span id="section-排序损失怎样表达正例应该更靠前" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-正负例分数差与成对排序损失">正负例分数差与成对排序损失</h2>
-<p>一种简单的成对损失是：</p>
+<table data-desk-line="16"><thead><tr><th>候选</th><th>内容要点</th><th align="right">初始位置</th></tr></thead><tbody><tr><td>A</td><td>如何修改个人默认地址</td><td align="right">1</td></tr><tr><td>B</td><td>订单发货前允许申请改地址</td><td align="right">3</td></tr><tr><td>C</td><td>地址包含省、市、区和门牌号</td><td align="right">2</td></tr></tbody></table>
+<p data-desk-line="22">对照表里的内容就能看明白问题出在哪：候选 A 和原问题都带有“修改”和“地址”两个词，所以在初步召回里排在了最前；但真正回答“订单什么时候还能改地址”的其实是排在后面的 B（发货前允许申请）。重排器做的事，就是结合整句话的条件把 B 推到最前面。</p>
+<p data-desk-line="24">同时边界也很清楚：如果 B 根本没出现在这一轮召回的候选列表里，交叉编码器再精准也无从排序，这时候必须先回头修召回环节，让 B 有机会参与进来。<strong>召回决定候选池里有没有正确答案，重排决定已有候选里答案能不能排到前面。</strong> 做评测时必须把这两层拆开看，否则很容易把召回阶段漏掉的问题错算到重排模型头上。</p>
+<span id="section-训练样本中的正例和负例怎样准备" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-正例随机负例与难负例的准备" data-desk-line="26">正例、随机负例与难负例的准备</h2>
+<p data-desk-line="28">既然重排要靠训练来学会分辨真正切题的条件，训练样本通常有两种组织方式：一种是 <code>(query, document, label)</code>，用标签直接表示这段文档能不能回答该问题；另一种是 <code>(query, positive, negative)</code> 成对样本，让模型学习同一条问题下正例的得分应该高于负例。</p>
+<p data-desk-line="30">准备负例时不能只靠随机抽样。同样是查“修改订单地址的截止时间”，拿一篇天气新闻当负例对模型来说太容易了，它只需分清“电商订单”和“天气”两个完全不沾边的主题就能得分；只有拿像候选 A 那样讲“个人默认地址修改说明”的段落当负例，模型才会被迫学着区分“修改订单收货地址”和“修改账户默认地址”的细微条件差异。这种表面话题高度相似、实际上却不满足问题限制条件的材料，就是常说的<strong>难负例</strong>。</p>
+<p data-desk-line="32">不过挑难负例最容易踩的坑是<strong>假负例误标</strong>。有时召回出来排在前面的一段材料只是换了种说法，其实同样能回答原问题；如果误把它当成负例送去训练，模型反而会把正确的表达习惯压低。因此构筑难负例时，还要结合文档版本、适用条件和标注口径逐一复核，并允许同一个问题对应多条有效参考文档。</p>
+<p data-desk-line="34">切分训练集和测试集时也要格外小心：不能把所有样本随机打散一分了之，而应按文档来源、问题簇或者时间窗口来划分，防止同一段材料的轻微改写同时落进训练集和测试集造成指标虚高。另外，线上用户的点击日志虽然能提供反馈线索，但天然带有曝光偏差和点击位置偏差——比如某条排在靠后位置的正确结果没被点到，往往只是因为用户根本没往下翻到那里；在拿点击日志当训练标签前，必须先把这类偏差因素考虑进去。</p>
+<span id="section-排序损失怎样表达正例应该更靠前" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-正负例分数差与成对排序损失" data-desk-line="36">正负例分数差与成对排序损失</h2>
+<p data-desk-line="38">一种简单的成对损失是：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="script">L</mi><mo>=</mo><mi>log</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mn>1</mn><mo>+</mo><mi>exp</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mo>−</mo><mo stretchy="false">(</mo><msup><mi>s</mi><mo>+</mo></msup><mo>−</mo><msup><mi>s</mi><mo>−</mo></msup><mo stretchy="false">)</mo><mo fence="true">)</mo></mrow><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal L=\log\left(1+\exp\left(-(s^+-s^-)\right)\right)</annotation></semantics></math></span>
-<p>其中<code>s+</code>是正例分数，<code>s-</code>是负例分数。若正例2、负例0，损失约0.127；若分数反过来，损失约2.127。<strong>优化方向是增大正例与负例之间的分数差。</strong></p>
-<p>这个公式属于成对排序损失，用于比较一组正负候选的分数差。点式方法预测单个候选标签，成对方法比较候选对，列表式方法考虑一组候选的整体排序；选择应与标签形式和目标指标对应。<a href="https://www.sbert.net/docs/cross_encoder/loss_overview.html" rel="noopener noreferrer">Cross-Encoder损失类型</a></p>
-<p><strong>相关性得分首先用于比较候选顺序</strong>。不同模型的得分范围不同；即使经过sigmoid变为0到1之间的数，也需要检查校准情况，才能把它解释为某种事件的概率。手工加入时效性、权威性等特征时，应验证尺度与权重，不宜把几个原始分数直接相加。</p>
-<span id="section-topk怎样选怎样保留完整证据" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-topktoken预算与互补证据选择">TopK、Token预算与互补证据选择</h2>
-<p>TopK是按得分排序后保留前K项，但上下文预算通常按Token计算。三个超长片段可能比十个短片段更昂贵，也可能包含大量重复内容。</p>
-<p>可以先去重，再在预算内选择互补证据，保留原文位置、标题和必要相邻上下文。对于需要两条材料共同成立的问题，只保留得分最高的一条可能无法完成回答。阈值与K应在领域验证集上一起调整，观察正确性、引用完整性、延迟与费用。</p>
-<p>当最高候选分数仍然缺乏足够证据时，可以返回“没有找到足够依据”，或继续检索。拒答规则要结合实际分数分布与错误成本，并按所用模型、数据集和错误成本确定阈值。</p>
-<span id="section-如何评价重排带来的收益" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-固定候选集的排序指标与下游回答评价">固定候选集的排序指标与下游回答评价</h2>
-<p>固定同一批候选，比较重排前后的MRR、NDCG和关键证据覆盖率。MRR关注第一个相关结果的位置；若正确结果从第3位升到第1位，单条查询的倒数排名从1/3变成1。NDCG可以处理不同相关等级，计算细节见<a href="/blog/backend-agent-s11-ndcg-ranking/">NDCG与排序评价</a>。</p>
-<p>还要把重排后的证据交给同一个生成模型，检查最终答案是否更准确。排序指标改善后，还要检查<strong>必要反例与补充条件是否仍然进入上下文</strong>，这些信息也会影响最终回答。</p>
-<p>实际评测时，应记录样本来源、候选生成方式、评测切分与结果的不确定性，再比较质量改善和增加的计算成本。</p>
-<span id="section-面试追问排序权重从哪里来" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问重排特征与权重的确定">面试追问：重排特征与权重的确定</h2>
-<p><span id="q-FQ-doxcnqnYf0qID4NhIVrn3ihlQSf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnqnYf0qID4NhIVrn3ihlQSf"></a></p>
-<blockquote>
+<p data-desk-line="44">在这个成对损失公式里，<code>s+</code> 是正例的预测分数，<code>s-</code> 是负例的预测分数。假设正例得 2 分，负例得 0 分，代入公式得到的损失约为 0.127。把两个分数交换，损失就变成了约 2.127。<strong>对于同一对样本，正例的分数比负例高得越多，这一项损失就越小。</strong></p>
+<p data-desk-line="46">这个公式属于成对排序损失，用于比较一组正负候选的分数差。点式方法预测单个候选标签，成对方法比较候选对，列表式方法考虑一组候选的整体排序；选择应与标签形式和目标指标对应。<a href="https://www.sbert.net/docs/cross_encoder/loss_overview.html" rel="noopener noreferrer">Cross-Encoder损失类型</a></p>
+<p data-desk-line="48">那得分高能不能直接理解成回答正确的概率大？<strong>相关性得分首先用于排列候选之间的相对先后</strong>。不同重排模型的原始输出范围并不相同；即便经过 sigmoid 映射到了 0 到 1 之间，也不意味着可以直接当成“回答正确的概率”来用，必须先在验证集上检查分数的校准情况。同样，如果要在排序时手工叠加时效性、文档权威性等业务特征，也需要先对齐各自的数值尺度再验证权重，不能把几个不同量纲的原始分数直接相加。</p>
+<span id="section-topk怎样选怎样保留完整证据" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-topktoken预算与互补证据选择" data-desk-line="50">TopK、Token预算与互补证据选择</h2>
+<p data-desk-line="52">拿到排好序的候选后，工程上常说按 TopK 取前 K 项进上下文，可真正限制模型输入的往往是按 Token 算的上下文预算。三段超长的条款占用的 Token 可能比十段精炼摘要还多，而且前几条高分片段之间还可能包含大段重复内容。</p>
+<p data-desk-line="54">因此，与其死板截取固定个数的 TopK，不如先做一轮去重，再在 Token 预算内挑选彼此<strong>互补</strong>的证据，并把出处位置、章节标题以及必要的相邻上下文一起留下来。遇到需要两条条款相互配合才能推出结论的问题，只留下得分最高的那一条反而答不完整。至于过滤阈值和截断数量 K 到底设多少，应当放在领域验证集上联合调参，同时观察答案正确率、引用完整性、响应延迟和 Token 费用。</p>
+<p data-desk-line="56">如果连排在第一位的候选分数都很低、不足以支撑回答，系统就不应勉强作答，而是直接回复“没有找到足够依据”，或者触发补充检索。这套拒答门槛不能随意定一个通用数字，需要结合当前模型的实际得分分布，以及具体业务场景下答错一次的代价来共同划定。</p>
+<span id="section-如何评价重排带来的收益" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-固定候选集的排序指标与下游回答评价" data-desk-line="58">固定候选集的排序指标与下游回答评价</h2>
+<p data-desk-line="60">固定同一批候选，比较重排前后的MRR、NDCG和关键证据覆盖率。MRR关注第一个相关结果的位置；若正确结果从第3位升到第1位，单条查询的倒数排名从1/3变成1。NDCG可以处理不同相关等级，计算细节见<a href="/blog/backend-agent-s11-ndcg-ranking/">NDCG与排序评价</a>。</p>
+<p data-desk-line="62">光看 MRR 或 NDCG 这类纯排序指标改善还不够，最后一定要把重排筛选出来的证据送进同一个生成模型，验证最终回答的准确率是不是跟着变好了。同时还要回头核查：<strong>那些用于限制适用范围的必要反例和补充条件，在重排截断之后有没有被一起保留进上下文</strong>，因为漏掉一条除外条款就足以让生成结果出错。</p>
+<p data-desk-line="64">汇总正式评测报告时，应当把测试样本的来源、前端候选是如何召回的、数据切分方式以及多次评测间的波动一并记清楚，然后再拿重排带来的回答质量收益去对照多出来的计算耗时与算力开销。</p>
+<span id="section-面试追问排序权重从哪里来" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问重排特征与权重的确定" data-desk-line="66">面试追问：重排特征与权重的确定</h2>
+<p data-desk-line="68"><span id="q-FQ-doxcnqnYf0qID4NhIVrn3ihlQSf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnqnYf0qID4NhIVrn3ihlQSf"></a></p>
+<blockquote data-desk-line="70">
 <p>Rerank 通常如何实现？排序过程中的特征权重如何进行分配？</p>
 </blockquote>
-<p><strong>回答：</strong>常见实现是对召回候选使用交叉编码器进行联合评分，也可以用学习排序模型组合文本相关性、时效性等特征。神经重排器的组合关系主要通过训练学习；额外业务特征需要统一尺度并用验证集调参。先保证候选召回覆盖，再固定候选比较排序指标与下游答案效果，同时控制候选数量和输入长度带来的延迟。</p>
-<p><strong>自拟追问：重排后返回几个块最好？</strong>由证据完整性和上下文预算共同决定，需要在验证集上比较，不能脱离片段长度与任务类型给一个固定数字。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>15:["$","$L25",null,{"html":"$26","zoomImages":false}]
-16:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-retrieval",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-retrieval/","data-reading-start":"true","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s11-ndcg-ranking",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s11-ndcg-ranking/","data-reading-start":"true","children":"推荐系统02｜排序结果评价：NDCG算例与搜索打分基线"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-17:["$","$L27",null,{"contentId":"backend-agent-s02-06-reranker-training"}]
-18:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-19:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1b:["$","$L28",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
-24:true
+<p data-desk-line="72"><strong>回答：</strong> 工程上常见的做法，是用交叉编码器对召回出来的候选做查询—文档联合打分，或者用学习排序（LTR）模型把文本相关性、文档时效性、权威度等特征组合起来排序。其中神经重排器的交互特征主要由模型在训练阶段学出；额外引入业务规则特征时，必须先统一尺度再在验证集上调权重。落地时要先确保召回阶段没有把正确材料漏掉，再在固定候选集上对比 MRR/NDCG 等排序指标和下游最终问答效果，并控制送入重排的候选数量与片段长度以免拖慢延迟。</p>
+<p data-desk-line="74"><strong>自拟追问：重排后返回几个块最好？</strong> 没有脱离任务能通用的固定个数，它由当前问题需要多少证据才能说完整，以及模型剩下的上下文 Token 预算共同决定。实际应当结合文本块的平均长度和典型问题类型，在验证集上测试对比后再定。</p>
+<p data-desk-line="76">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>16:["$","$L27",null,{"html":"$28","zoomImages":false}]
+17:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"]}],["$","$L10",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-retrieval",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-retrieval/","data-reading-start":"true","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s11-ndcg-ranking",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s11-ndcg-ranking/","data-reading-start":"true","children":"推荐系统02｜排序结果评价：NDCG算例与搜索打分基线"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+18:["$","$L29",null,{"contentId":"backend-agent-s02-06-reranker-training"}]
+19:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1a:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1c:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+26:true
 7:300
-29:null
+2b:null
 7:C
-23:0
+25:0
 9:"$undefined"
 5:"$undefined"
-22:"$undefined"
-1c:"$undefined"
+24:"$undefined"
+1e:"$undefined"

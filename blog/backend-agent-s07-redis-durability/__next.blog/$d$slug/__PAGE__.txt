@@ -1,41 +1,45 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}],["$","p",null,{"className":"article-deck","children":"区分数据类型与内部编码，沿快照、日志和副本三条路径分析恢复依据，并说明响应成功、完成复制与持久化的不同含义"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,749"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L10","备份恢复",{"href":"/blog/#tag=%E5%A4%87%E4%BB%BD%E6%81%A2%E5%A4%8D","children":"备份恢复"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-根据数据操作选择redis类型","text":"根据数据操作选择Redis类型","level":2},{"id":"section-rdb保存某个时间点的数据集aof记录后续修改","text":"RDB保存某个时间点的数据集，AOF记录后续修改","level":2},{"id":"section-库存变化示例不同持久化进度下的恢复结果","text":"库存变化示例：不同持久化进度下的恢复结果","level":2},{"id":"section-异步复制wait确认与故障接管","text":"异步复制、WAIT确认与故障接管","level":2},{"id":"section-大键热点和持久化过程中的资源压力","text":"大键、热点和持久化过程中的资源压力","level":2},{"id":"section-面试问答redis持久化","text":"面试问答：Redis持久化","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[6," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","aria-current":"page","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L12","$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"]}],["$","p",null,{"className":"article-deck","children":"区分数据类型与内部编码，沿快照、日志和副本三条路径分析恢复依据，并说明响应成功、完成复制与持久化的不同含义"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,477"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L11","备份恢复",{"href":"/blog/#tag=%E5%A4%87%E4%BB%BD%E6%81%A2%E5%A4%8D","children":"备份恢复"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-根据数据操作选择redis类型","text":"根据数据操作选择Redis类型","level":2},{"id":"section-rdb保存某个时间点的数据集aof记录后续修改","text":"RDB保存某个时间点的数据集，AOF记录后续修改","level":2},{"id":"section-库存变化示例不同持久化进度下的恢复结果","text":"库存变化示例：不同持久化进度下的恢复结果","level":2},{"id":"section-异步复制wait确认与故障接管","text":"异步复制、WAIT确认与故障接管","level":2},{"id":"section-大键热点和持久化过程中的资源压力","text":"大键、热点和持久化过程中的资源压力","level":2},{"id":"section-面试问答redis持久化","text":"面试问答：Redis持久化","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[6," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","aria-current":"page","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s07-redis-durability","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分数据类型与内部编码，沿快照、日志和副本三条路径分析恢复依据，并说明响应成功、完成复制与持久化的不同含义。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-redis-durability/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s07-07-explain",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
-13:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
-14:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
-15:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
-16:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
-28:T1f91,<span id="section-选择数据类型时先看要对值执行什么操作" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据数据操作选择redis类型">根据数据操作选择Redis类型</h2>
-<p>Redis把数据组织为键及对应的值。值可以是字符串，也可以是Hash、List、Set、Sorted Set等结构。比如任务摘要可以保存为字符串，多个任务属性可以放进Hash；需要按时间或分数取一段成员时，可以考虑Sorted Set。</p>
-<p><strong>数据类型规定可执行的操作，内部编码负责怎样存储这些数据。</strong> 相同类型可能根据数据规模、元素大小和Redis版本使用不同编码，不能把“Hash类型”直接等同于某一种永远不变的底层结构。选择类型以后，还要检查命令复杂度、单个大键的处理成本及实际内存占用。<a href="https://redis.io/docs/latest/develop/data-types/" rel="noopener noreferrer">Redis数据类型</a></p>
-<p>例如“最新的10个任务”涉及排序，“任务ID是否存在”涉及成员查找，“各字段怎样局部更新”涉及字段访问。把所有数据序列化进一个大JSON虽然容易开始，但更新一个字段可能需要读取、解析再写回整个值，并且要另行处理并发覆盖。</p>
-<h2 id="section-rdb保存某个时间点的数据集aof记录后续修改">RDB保存某个时间点的数据集，AOF记录后续修改</h2>
-<p><strong>RDB</strong>保存数据集的时间点快照。加载时可以从快照重建状态，文件也便于按一定周期备份。<strong>仅依靠这份快照恢复时，只能恢复到快照记录的状态</strong>，之后的新修改需要其他恢复依据。</p>
-<p><strong>AOF（Append Only File）</strong>通过追加记录保存写操作相关信息，恢复时据此重建数据。一条记录需要依次经历<strong>追加到AOF缓冲、写入操作系统、完成fsync</strong>等阶段；具体配置决定何时将记录推进到持久存储。</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分数据类型与内部编码，沿快照、日志和副本三条路径分析恢复依据，并说明响应成功、完成复制与持久化的不同含义。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-redis-durability/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s07-07-explain",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
+14:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
+15:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
+16:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
+17:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
+2a:T2b77,<span id="section-选择数据类型时先看要对值执行什么操作" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据数据操作选择redis类型" data-desk-line="2">根据数据操作选择Redis类型</h2>
+<p data-desk-line="4">在系统里引入 Redis 之后，绕不开一个现实问题：如果服务进程意外重启或者节点突然断电，业务最多能接受丢失多少数据？回答这个问题，先得看清自己往 Redis 里存了什么样的数据，再看持久化快照、命令日志和主从复制分别能恢复到哪个时间点。</p>
+<p data-desk-line="6">Redis 按键和值来组织内存数据。值的结构除了普通的字符串之外，还可以选用 Hash、List、Set 或 Sorted Set 等类型。比如一份简单的任务摘要适合存成字符串，同一个任务下的多个属性字段适合放进 Hash，需要按时间或分值取排在前面的成员时则可以考虑 Sorted Set。</p>
+<p data-desk-line="8"><strong>数据类型规定可执行的操作，内部编码负责怎样存储这些数据。</strong> 相同类型可能根据数据规模、元素大小和Redis版本使用不同编码，不能把“Hash类型”直接等同于某一种永远不变的底层结构。选择类型以后，还要检查命令复杂度、单个大键的处理成本及实际内存占用。<a href="https://redis.io/docs/latest/develop/data-types/" rel="noopener noreferrer">Redis数据类型</a></p>
+<p data-desk-line="10">具体选型时，可以先对照业务自己的访问模式：比如查询“最新的 10 个任务”涉及按序取片段，检查“任务 ID 是否存在”涉及集合成员判定，修改任务状态则涉及局部字段更新。虽然把整份对象序列化成一段大 JSON 存成单个字符串写起来最省事，但每次只改其中一个字段，往往都得先把整段字符串读出来、解析修改再整份写回，不仅放大传输开销，并发修改时也更容易互相覆盖。</p>
+<h2 id="section-rdb保存某个时间点的数据集aof记录后续修改" data-desk-line="12">RDB保存某个时间点的数据集，AOF记录后续修改</h2>
+<p data-desk-line="14">既然内存数据掉电就会清零，要控制重启后的数据损失，Redis 提供了两套持久化机制：RDB 和 AOF。</p>
+<p data-desk-line="16"><strong>RDB</strong> 保存的是某一个时间点上的全量数据集快照。重启加载时可以直接从这份快照恢复状态，紧凑的单文件也方便按周期拷贝到外部做备份。不过它的边界也很清楚：<strong>如果只靠 RDB 快照来恢复，系统最多只能回到上一次生成快照那一刻的状态</strong>，在快照之后新写入的修改就需要依赖其他依据，否则就会在故障后失去。</p>
+<p data-desk-line="18">为了补上两次快照之间的时间窗口，就有了 <strong>AOF（Append Only File）</strong>：它把执行过的写操作按顺序追加记录下来，重启时重新回放这些记录来重建数据。一条写命令从发生到真正落盘，通常会经过<strong>追加到 AOF 缓冲区、写入操作系统内核缓冲、以及调用 fsync 刷入物理存储</strong>三个阶段。至于命令具体推进到哪一层，取决于下面配置的不同刷盘策略：</p>
 
 
 
@@ -57,10 +61,10 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>AOF刷盘策略</th><th>主要取舍</th></tr></thead><tbody><tr><td>always</td><td>更频繁地等待刷盘，可结合批处理；延迟与吞吐取决于负载和存储</td></tr><tr><td>everysec</td><td>通常按秒进行后台刷盘，在性能与可能丢失最近写入之间取舍</td></tr><tr><td>no</td><td>由操作系统决定刷盘时机，失去更明确的应用侧控制</td></tr></tbody></table>
-<p>“everysec”描述刷盘策略，不能承诺任何存储故障下都严格最多丢1秒。后台调度、阻塞和设备故障会影响实际边界。Redis7开始的多部分AOF组织方式也不同于旧版本单文件直觉，配置与恢复步骤应按实际版本核对。<a href="https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/" rel="noopener noreferrer">Redis持久化文档</a></p>
-<span id="section-用三个写入看恢复结果为何不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-库存变化示例不同持久化进度下的恢复结果">库存变化示例：不同持久化进度下的恢复结果</h2>
-<p>下面只作教学推演，假设每次持久化都真实成功：</p>
+<table data-desk-line="20"><thead><tr><th>AOF刷盘策略</th><th>主要取舍</th></tr></thead><tbody><tr><td>always</td><td>更频繁地等待刷盘，可结合批处理；延迟与吞吐取决于负载和存储</td></tr><tr><td>everysec</td><td>通常按秒进行后台刷盘，在性能与可能丢失最近写入之间取舍</td></tr><tr><td>no</td><td>由操作系统决定刷盘时机，失去更明确的应用侧控制</td></tr></tbody></table>
+<p data-desk-line="26">“everysec”描述刷盘策略，不能承诺任何存储故障下都严格最多丢1秒。后台调度、阻塞和设备故障会影响实际边界。Redis7开始的多部分AOF组织方式也不同于旧版本单文件直觉，配置与恢复步骤应按实际版本核对。<a href="https://redis.io/docs/latest/operate/oss_and_stack/management/persistence/" rel="noopener noreferrer">Redis持久化文档</a></p>
+<span id="section-用三个写入看恢复结果为何不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-库存变化示例不同持久化进度下的恢复结果" data-desk-line="28">库存变化示例：不同持久化进度下的恢复结果</h2>
+<p data-desk-line="30">下面借一个简化的库存扣减时间线来对比不同持久化进度的结果（这里仅作教学推演，先假设每一次标记成功的刷盘都确实写到了持久存储）：</p>
 
 
 
@@ -86,38 +90,41 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>时间</th><th>事件</th></tr></thead><tbody><tr><td>t0</td><td>RDB成功保存，库存为10</td></tr><tr><td>t1</td><td>扣减1，内存变成9；相应AOF已经fsync</td></tr><tr><td>t2</td><td>再扣减1，内存变成8；相应AOF仍未完成持久化</td></tr><tr><td>t3</td><td>发生断电，无法依赖易失缓存</td></tr></tbody></table>
-<p>若只能使用t0的快照，恢复依据是库存10。若有完整有效的AOF，至少已经持久化到t1，那么可以恢复到9；t2是否保留下来需要看实际保存状态，不能只凭Redis曾向客户端回复成功判断。</p>
-<p>如果业务数据库已经确认两笔扣减，而Redis恢复成9，就要按业务数据和变更记录重建缓存，不能让缓存值直接覆盖数据库。<strong>缓存恢复、业务账目恢复和消息补发分别需要自己的权威依据。</strong> 两套数据如何保持一致，见<a href="/blog/backend-agent-s07-cache-consistency/">缓存与数据库的更新时序</a>。</p>
-<span id="section-有副本为什么仍然要讨论数据丢失" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-异步复制wait确认与故障接管">异步复制、WAIT确认与故障接管</h2>
-<p>复制把主节点的变更传播给副本，能支持读扩展和故障接管。<strong>Redis默认采用异步复制</strong>：主节点已经回复成功的写入，副本可能还没有收到。此时主节点故障，提升一个落后的副本，就可能丢失最近确认过的写入。</p>
-<p><code>WAIT</code>可以等待此前写入得到指定数量副本的确认，减少某些故障下的风险；<strong>副本确认并不自动把Redis变成强一致系统，也不等于每份数据都已按预期持久化。</strong> 恢复结果仍受副本持久化、故障组合和接管选择影响。<a href="https://redis.io/docs/latest/operate/oss_and_stack/management/replication/" rel="noopener noreferrer">Redis复制与WAIT的边界</a></p>
-<p>持久化、复制、备份因此需要分别验收：能否重启恢复、丢失一个节点后能否继续服务、能否回到误操作前的数据，这三种故障不是同一件事。</p>
-<span id="section-大键热点与重建压力怎样接到持久化问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-大键热点和持久化过程中的资源压力">大键、热点和持久化过程中的资源压力</h2>
-<p>热点键承受大量访问，大键则在体积或成员数量上很大，两者可能重合，也可能完全不同。排查时需要分别看命令延迟、传输量、内存和访问分布。</p>
-<p>快照或AOF重写也会占用CPU、内存及磁盘资源。这些后台操作仍会与前台请求共享资源，应结合<strong>写入速率、写时复制导致的内存增长和磁盘延迟</strong>观察影响。恢复后若大量键同时缺失，回源也应限流并合并相同键的重建请求，避免下游数据库承受突发压力。副本数量与重建流量需要分别规划。</p>
-<h2 id="section-面试问答redis持久化">面试问答：Redis持久化</h2>
-<p><span id="q-FQ-doxcnDFKUXQ7GPk37ftYIPQCpTg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnDFKUXQ7GPk37ftYIPQCpTg"></a></p>
-<blockquote>
+<table data-desk-line="32"><thead><tr><th>时间</th><th>事件</th></tr></thead><tbody><tr><td>t0</td><td>RDB成功保存，库存为10</td></tr><tr><td>t1</td><td>扣减1，内存变成9；相应AOF已经fsync</td></tr><tr><td>t2</td><td>再扣减1，内存变成8；相应AOF仍未完成持久化</td></tr><tr><td>t3</td><td>发生断电，无法依赖易失缓存</td></tr></tbody></table>
+<p data-desk-line="39">对照上面这张时间线就能看出数据损失的差异：如果在崩溃后手里只有 t0 那份 RDB 快照，恢复出来的库存就只能退回到 10。如果同时有完整有效的 AOF 文件，由于 t1 的那次扣减已经完成了 fsync，重启后至少能恢复到 9；至于 t2 的那一次扣减能不能保住，还要看它在断电前实际有没有落到持久存储，不能光凭 Redis 当时向客户端返回过成功就认定它还在。</p>
+<p data-desk-line="41">如果业务数据库已经确认两笔扣减，而Redis恢复成9，就要按业务数据和变更记录重建缓存，不能让缓存值直接覆盖数据库。<strong>缓存恢复、业务账目恢复和消息补发分别需要自己的权威依据。</strong> 两套数据如何保持一致，见<a href="/blog/backend-agent-s07-cache-consistency/">缓存与数据库的更新时序</a>。</p>
+<span id="section-有副本为什么仍然要讨论数据丢失" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-异步复制wait确认与故障接管" data-desk-line="43">异步复制、WAIT确认与故障接管</h2>
+<p data-desk-line="45">单机磁盘持久化之外，生产环境往往还会配置主从复制，把主节点的数据变更同步给副本节点，以分担读流量或支持主节点故障后接管服务。但必须记住一条前提：<strong>Redis 默认采用的是异步复制</strong>——主节点向客户端回复写入成功时，这条变更可能还在发往副本的路上。</p>
+<p data-desk-line="47">如果主节点就在这个空当发生故障，而监控系统又把一个进度落后的副本提升成了新主节点，最近已经向客户端确认过的那几笔写入就可能失去。</p>
+<p data-desk-line="49"><code>WAIT</code>可以等待此前写入得到指定数量副本的确认，减少某些故障下的风险；<strong>副本确认并不自动把Redis变成强一致系统，也不等于每份数据都已按预期持久化。</strong> 恢复结果仍受副本持久化、故障组合和接管选择影响。<a href="https://redis.io/docs/latest/operate/oss_and_stack/management/replication/" rel="noopener noreferrer">Redis复制与WAIT的边界</a></p>
+<p data-desk-line="51">正因为持久化和异步复制各有限制，持久化、复制与外部备份三件事需要分开验收：单机断电重启后能不能恢复数据、坏掉一个节点后服务能不能继续接管、以及发生业务误操作后能不能退回到误改之前的数据——这三种故障对应的是不同的恢复目标，各自都需要独立验证，没法用其中一项代替另外两项。</p>
+<span id="section-大键热点与重建压力怎样接到持久化问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-大键热点和持久化过程中的资源压力" data-desk-line="53">大键、热点和持久化过程中的资源压力</h2>
+<p data-desk-line="55">在线上运行阶段，还要注意两类容易放大内存与延迟波动的键形态：热点键是短时间内承受极高访问频次的键，大键则是单个值体积特别大或者内部成员数量极多的键。两者有时会同时落在同一个键上，有时又彼此独立；排查时应当把命令执行耗时、网络传输量、内存占用和访问分布分开看。</p>
+<p data-desk-line="57">另外，触发 RDB 快照或 AOF 重写本身并非免费，它们依然会和前台业务请求争抢 CPU、内存和磁盘 I/O。后台做快照或重写期间，尤其需要结合<strong>写入速率、写时复制（Copy-on-Write）带来的额外内存增长以及磁盘写入延迟</strong>，去评估它对正常接口的影响。</p>
+<p data-desk-line="59">如果一次故障恢复后 Redis 里仍有大量键缺失，大量业务查询集中打回数据库同样风险很高；此时需要给回源限流并合并同一键的加载请求，防止下游数据库承受过大的突发回源压力，而副本数量和恢复回源带宽也要提前分开规划。</p>
+<h2 id="section-面试问答redis持久化" data-desk-line="61">面试问答：Redis持久化</h2>
+<p data-desk-line="63"><span id="q-FQ-doxcnDFKUXQ7GPk37ftYIPQCpTg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnDFKUXQ7GPk37ftYIPQCpTg"></a></p>
+<blockquote data-desk-line="65">
 <p>redis持久化</p>
 </blockquote>
-<p><strong>回答：</strong> Redis常见持久化方式为RDB快照与AOF记录。RDB保存某个时间点的数据集，恢复较直接，但两个快照之间的写入可能丢失；AOF保留写操作相关记录，恢复粒度受追加及fsync策略影响，需要考虑文件增长、重写和恢复耗时。实际可组合使用，并按所用Redis版本验证恢复规则。</p>
-<p>选择时先明确数据角色和可接受损失。如果Redis只是可重建缓存，重点可能是恢复速度、回源压力和内存容量；如果保存不能轻易丢失的状态，就必须验证持久化、复制和备份策略的共同边界。客户端收到成功响应，不自动证明写入已在所有故障场景下安全。</p>
-<p>例如RDB在库存10时生成，随后两次扣减中只有一次AOF记录持久化，断电后不同恢复依据可能得到10或9，不能凭内存故障前为8就承诺恢复到8。也要验证恢复结果与数据库、消息及业务操作ID如何对账。</p>
-<p><strong>延伸追问（自拟）：有副本就可以关闭持久化吗？</strong> 需要按故障模型判断。异步副本会落后，也可能与主节点同时失去内存数据。副本解决的是复制和接管能力，是否需要持久化与备份仍由可接受的数据损失和恢复目标决定。</p>
-<p>原问ID：<code>FQ-doxcnDFKUXQ7GPk37ftYIPQCpTg</code>。出处：<a href="https://www.nowcoder.com/discuss/506885957010915328" rel="noopener noreferrer">原始面经</a>。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-cache-consistency",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s07-redis-durability"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="67"><strong>回答：</strong> Redis常见持久化方式为RDB快照与AOF记录。RDB保存某个时间点的数据集，恢复较直接，但两个快照之间的写入可能丢失；AOF保留写操作相关记录，恢复粒度受追加及fsync策略影响，需要考虑文件增长、重写和恢复耗时。实际可组合使用，并按所用Redis版本验证恢复规则。</p>
+<p data-desk-line="69">选择时先明确数据角色和可接受损失。如果Redis只是可重建缓存，重点可能是恢复速度、回源压力和内存容量；如果保存不能轻易丢失的状态，就必须验证持久化、复制和备份策略的共同边界。客户端收到成功响应，不自动证明写入已在所有故障场景下安全。</p>
+<p data-desk-line="71">例如RDB在库存10时生成，随后两次扣减中只有一次AOF记录持久化，断电后不同恢复依据可能得到10或9，不能凭内存故障前为8就承诺恢复到8。也要验证恢复结果与数据库、消息及业务操作ID如何对账。</p>
+<p data-desk-line="73"><strong>延伸追问（自拟）：有副本就可以关闭持久化吗？</strong> 需要按故障模型判断。异步副本会落后，也可能与主节点同时失去内存数据。副本解决的是复制和接管能力，是否需要持久化与备份仍由可接受的数据损失和恢复目标决定。</p>
+<p data-desk-line="75">原问ID：<code>FQ-doxcnDFKUXQ7GPk37ftYIPQCpTg</code>。出处：<a href="https://www.nowcoder.com/discuss/506885957010915328" rel="noopener noreferrer">原始面经</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"]}],["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-cache-consistency",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s07-redis-durability"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

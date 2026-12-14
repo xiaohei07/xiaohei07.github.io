@@ -1,0 +1,97 @@
+2:"$Sreact.fragment"
+3:I[2457,[],""]
+4:I[6653,[],""]
+d:"static/chunks/7628-37e7d1a8f90a1806.js"
+e:"static/chunks/6226-8309c937cc21cee7.js"
+f:"static/chunks/app/projects/mental-health-evaluation/%5Bchapter%5D/page.reading-local-3ac049d896ffba18.js"
+10:I[5100,["7628","$d","6226","$e","2831","$f"],"TrailDisclosure"]
+11:I[1495,["7628","$d","6226","$e","2831","$f"],"default"]
+12:I[7717,["7628","$d","6226","$e","2831","$f"],"FilterLink"]
+13:I[6455,["7628","$d","6226","$e","2831","$f"],"ArticleToc"]
+14:"LocalIllustrations"
+15:I[8477,["7628","$d","6226","$e","2831","$f"],"$14"]
+16:I[3585,["7628","$d","6226","$e","2831","$f"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
+6:X
+6:C
+7:X
+17:T1537,<p data-desk-line="2">在青心护航里，做完心理自评后可以围绕报告继续提问。隔一段时间再打开历史报告，点一下“继续聊”，就能回到原来的聊天记录。要是同一段对话先后讨论过两份报告，这次提问该参考哪一份？</p>
+<p data-desk-line="4">这次遇到的情况是，用户先后完成了报告 A 和报告 B，两次都用到了会话 C。后来他从报告 A 点进来，页面上确实是原来的对话，后台给模型准备的却是报告 B。这里用 A、B 和 C 代指两份合成报告和一次会话。</p>
+<p data-desk-line="6">要定位这次错位，得顺着一次提问往回查。页面打开的是哪段聊天记录，取决于会话编号。服务端为这条新消息读取哪份报告，则取决于会话里的 <code>submission_id</code>，也就是当前关联的评估报告编号。</p>
+<p data-desk-line="8">修复时还要考虑切换报告那一刻正在生成的回复。比如，用户刚对 B 提了一个问题，又点开 A 继续聊。针对 B 的回复如果晚几秒才回来，还能写进这段会话吗？如果用户只是从 A 退出后又点开 A，正在生成的回复也要取消吗？</p>
+<h2 id="section-错位复现从-a-进入却读到了-b" data-desk-line="10">错位复现：从 A 进入，却读到了 B</h2>
+<p data-desk-line="12">首次从报告 A 开启会话时，<code>C.submission_id</code> 指向 A。后来用户又完成一次评估，在同一会话里讨论了新报告 B，这个字段也随之更新为 B。</p>
+<p data-desk-line="14">接下来，用户回到历史报告列表，从 A 点击“继续聊”。原来的接口找到了会话 C，直接返回了已有的聊天记录。<strong>复用会话的这个分支漏掉了一次更新，<code>C.submission_id</code> 仍然指向 B。</strong></p>
+<p data-desk-line="16">这个差异要到下一次提问时才会显现。模型生成回复之前，服务端会执行 <code>prepare</code>（准备上下文），根据 <code>C.submission_id</code> 读取评估快照。此时用户在页面上选的是 A，<code>prepare</code> 实际拿到的却是 B 的快照。</p>
+<h2 id="section-切换报告时怎样处理正在生成的回复" data-desk-line="18">切换报告时，怎样处理正在生成的回复</h2>
+<p data-desk-line="20">从 A 恢复会话时，需要把 <code>C.submission_id</code> 从 B 改成 A。现在再看前面提到的两种情况。关键的区别在于，正在执行的那次回复生成任务（<code>Run</code>）依据的报告有没有变。</p>
+<p data-desk-line="22">用户对 B 的提问已经发出，任务还在运行。此时切到 A，如果只改了 <code>submission_id</code>，原先的任务仍有机会把针对 B 的回复和记忆写进已经切回 A 的会话 C。</p>
+<p data-desk-line="24">反过来，会话 C 原先就关联着 A，用户退出后又从 A 点了一次“继续聊”。这一次关联没有变化，直接取消任务会打断原本应该继续生成的回复。</p>
+<p data-desk-line="26">服务端先在事务内根据已认证的用户或服务器会话确定请求身份。加锁后，读取报告时按归属筛选记录，确认请求方有权访问。随后在锁内比较当前关联的报告和目标报告。</p>
+<ul data-desk-line="28">
+<li><strong>从 B 切到 A</strong>。先让会话 C 中正在执行的任务失效，再把 <code>C.submission_id</code> 改为 A。这样，B 的迟到回复和记忆都无法提交，下一条消息会按 A 准备上下文。</li>
+<li><strong>再次打开 A</strong>。保留原有会话和任务，继续等待这条回复。重复点击也不会新建会话或重新计算报告。</li>
+</ul>
+<p data-desk-line="31">把这几种情况放在一起看，可以同时检查 <code>prepare</code> 读取的报告和原先任务的状态。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table data-desk-line="33"><thead><tr><th>进入方式</th><th>服务端处理</th><th><code>prepare</code> 读取</th><th>对会话和任务的影响</th></tr></thead><tbody><tr><td>修复前，从 B 回到 A</td><td>复用 C，未更新关联</td><td>报告 B</td><td>提问仍参考 B</td></tr><tr><td>修复后，从 B 回到 A</td><td>锁内核对归属，先让原任务失效，再关联 A</td><td>报告 A</td><td>B 的回复和记忆无法写入</td></tr><tr><td>修复后，重复打开 A</td><td>锁内核对归属，保留已有的关联</td><td>报告 A</td><td>任务继续，沿用会话和报告</td></tr><tr><td>未经授权的请求</td><td>身份或归属校验未通过</td><td>拒绝访问</td><td>无法读取记录或修改关联</td></tr></tbody></table>
+<h2 id="section-修复验证四项-sqlite-测试" data-desk-line="40">修复验证：四项 SQLite 测试</h2>
+<p data-desk-line="42">这次用隔离的 SQLite 数据库做了四项定向测试。<strong>修复前有两项失败，修复后四项全部通过。</strong> 从 A 恢复会话后，<code>prepare</code> 读到了 A 对应的历史快照。之前基于 B 发出的迟到回复和记忆都没能提交。重复打开 A 时，原有任务继续执行。换成其他用户发起请求，既读不到记录，也无法修改关联。</p>
+<p data-desk-line="44">其中的历史快照使用了兼容旧报告的 16 题测试输入。测试没有使用真实问卷，也没有调用外部模型服务，生产环境下的并发行为还需要另行验证。</p>c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page project-writing-detail","data-project-page":"qx-rebind","children":[["$","header",null,{"className":"article-heading","children":[["$","$L10",null,{"children":[["$","$L11",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L11",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L11",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L12",null,{"className":"trail-current","href":"/projects/","children":["Web 应用",["$","span",null,{"children":1}]]}],["$","$L11",null,{"className":"trail-parent","href":"/projects/mental-health-evaluation/","children":"青心护航"}]]}],["$","h1",null,{"tabIndex":-1,"children":["青心护航：旧报告续聊的错位与修复"]}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["系列第 ",3," 篇"]}],["$","span",null,{"children":["阅读约 ",4," 分钟"]}],["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-01/","data-reading-start":"true","children":"对照阅读第三篇旧稿 →"}]]}]]}],["$","$L13",null,{"headings":[{"id":"section-错位复现从-a-进入却读到了-b","text":"错位复现：从 A 进入，却读到了 B","level":2},{"id":"section-切换报告时怎样处理正在生成的回复","text":"切换报告时，怎样处理正在生成的回复","level":2},{"id":"section-修复验证四项-sqlite-测试","text":"修复验证：四项 SQLite 测试","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"青心护航系列文章","children":[["$","div",null,{"children":[["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"青心护航 · 项目总览"}],["$","span",null,{"children":["3 / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"青心护航系列目录"}],["$","ol",null,{"children":[["$","li","qx-snapshot",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-snapshot/","data-reading-start":"true","children":"问卷草稿与历史快照"}]}],["$","li","qx-run",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-run/","data-reading-start":"true","children":"一次对话回复的调度与取消"}]}],["$","li","qx-rebind",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-rebind/","data-reading-start":"true","aria-current":"page","children":"旧报告续聊的错位与修复"}]}],["$","li","qx-tools",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-tools/","data-reading-start":"true","children":"对话中的检索、方法卡与只读工具"}]}],["$","li","qx-groups",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-groups/","data-reading-start":"true","children":"用并查集整理历史记录"}]}]]}]]}]]}],["$","$L15",null,{"id":"qx-01","count":5}],["$","$L16",null,{"html":"$17"}],"$L18","$L19"]}],"$L1a"]}]]}],null,"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
+a:[["children",{"s":{"n":"chapter","t":"d","k":"qx-rebind","s":["qx-01"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":"mental-health-evaluation","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"projects","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"青心护航：旧报告续聊的错位与修复 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"07xiaohei 的学习笔记、医学影像研究记录与交互式技术实践。"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[7884,[],"OutletBoundary"]
+18:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-run/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"一次对话回复的调度与取消"}]]}],["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-tools/","data-reading-start":"true","children":[["$","small",null,{"children":"下一篇"}],["$","strong",null,{"children":"对话中的检索、方法卡与只读工具"}]]}]]}]
+19:["$","div",null,{"className":"related-note","children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"返回青心护航项目总览"}]}]
+1a:["$","$L13",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
+1b:["$","$L25",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+24:true
+7:300
+26:null
+7:C
+23:0
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+22:"$undefined"
+1c:"$undefined"

@@ -1,57 +1,60 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}],["$","p",null,{"className":"article-deck","children":"沿L1、L2和数据库的读取与更新时序，解释通知丢失、旧读晚到和过期预算，并区分本地淘汰与跨实例一致性"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,807"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L10","缓存",{"href":"/blog/#tag=%E7%BC%93%E5%AD%98","children":"缓存"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-l1本地缓存l2共享缓存与数据库的分工","text":"L1本地缓存、L2共享缓存与数据库的分工","level":2},{"id":"section-逐层读取与剩余有效期的传递","text":"逐层读取与剩余有效期的传递","level":2},{"id":"section-数据库更新后的l1失效通知与投递失败","text":"数据库更新后的L1失效通知与投递失败","level":2},{"id":"section-在途旧读取晚于失效通知返回的竞态","text":"在途旧读取晚于失效通知返回的竞态","level":2},{"id":"section-版本水位对失效和回填的约束","text":"版本水位对失效和回填的约束","level":2},{"id":"section-断线恢复与容量控制需要一起设计","text":"断线恢复与容量控制需要一起设计","level":2},{"id":"section-面试问答多级缓存一致性","text":"面试问答：多级缓存一致性","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[11," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L12","$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"]}],["$","p",null,{"className":"article-deck","children":"沿L1、L2和数据库的读取与更新时序，解释通知丢失、旧读晚到和过期预算，并区分本地淘汰与跨实例一致性"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,929"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L11","缓存",{"href":"/blog/#tag=%E7%BC%93%E5%AD%98","children":"缓存"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-l1本地缓存l2共享缓存与数据库的分工","text":"L1本地缓存、L2共享缓存与数据库的分工","level":2},{"id":"section-逐层读取与剩余有效期的传递","text":"逐层读取与剩余有效期的传递","level":2},{"id":"section-数据库更新后的l1失效通知与投递失败","text":"数据库更新后的L1失效通知与投递失败","level":2},{"id":"section-在途旧读取晚于失效通知返回的竞态","text":"在途旧读取晚于失效通知返回的竞态","level":2},{"id":"section-版本水位对失效和回填的约束","text":"版本水位对失效和回填的约束","level":2},{"id":"section-断线恢复与容量控制需要一起设计","text":"断线恢复与容量控制需要一起设计","level":2},{"id":"section-面试问答多级缓存一致性","text":"面试问答：多级缓存一致性","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[11," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s07-11-multilevel-cache","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"沿L1、L2和数据库的读取与更新时序，解释通知丢失、旧读晚到和过期预算，并区分本地淘汰与跨实例一致性。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-11-multilevel-cache/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s07-07-explain",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
-13:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
-14:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
-15:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
-16:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","aria-current":"page","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
-28:T2095,<span id="section-每一层缓存为什么存在" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-l1本地缓存l2共享缓存与数据库的分工">L1本地缓存、L2共享缓存与数据库的分工</h2>
-<p>一个常见结构是：应用进程内的<strong>L1本地缓存</strong>提供很短的访问路径；Redis作为<strong>L2共享缓存</strong>让多个应用实例复用数据；数据库保存权威状态。层数增加后，访问可以更快，但同一对象也会出现更多副本。</p>
-<p>本地缓存适合体积可控、读多写少、允许明确陈旧窗口的数据。持续变化的全局计数或高敏感权限信息，可能不适合直接缓存很久。是否缓存，先看访问收益和一致性要求，再决定层数。</p>
-<p>以报告元数据为例，键不能只写<code>report:7</code>而忽略租户；内容包含<code>value、version、expires_at</code>，方便明确它是哪一版以及还能使用多久。版本应来自可信更新顺序，不能让各个进程随意拿本地时间比较先后。</p>
-<span id="section-一次读取怎样逐层进行" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-逐层读取与剩余有效期的传递">逐层读取与剩余有效期的传递</h2>
-<p>命中L1且满足有效性条件时直接返回；L1未命中再查L2；L2也未命中才访问数据库，并按相应策略回填。不同层的TTL不是简单照抄同一个固定时长。</p>
-<p>假设L2记录只剩5秒有效期，应用把它放进L1却重新设置60秒，就可能在L2到期以后仍继续提供55秒旧数据。<strong>L1需要尊重数据剩余有效期和业务允许的陈旧预算</strong>，而不只是从“刚放入本地”重新计时。</p>
-<p>对热点，L1能减少网络访问；对冷键，每个实例都保存一份可能浪费内存。缓存条数也不等于字节数，大小差异明显时应考虑权重或容量估计。本地组件的淘汰规则仍需明确；例如Caffeine的最大数量与最大权重是不同配置。<a href="https://github.com/ben-manes/caffeine/wiki/Eviction" rel="noopener noreferrer">Caffeine淘汰与过期</a></p>
-<span id="section-数据库更新后怎样通知所有l1" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-数据库更新后的l1失效通知与投递失败">数据库更新后的L1失效通知与投递失败</h2>
-<p>假设数据库从v7更新成v8，写入方完成提交，再更新或失效L2，并通知各实例失效本地副本。这条正常路径依赖各实例及时接收通知，因此还需要处理<strong>通知丢失与连接中断</strong>。</p>
-<p>如果A收到通知、B断线没收到，A重新加载v8，B仍持有v7。普通Redis Pub/Sub是至多一次投递，订阅方断开或处理失败时，消息不会自动补发。<a href="https://redis.io/docs/latest/develop/pubsub/" rel="noopener noreferrer">Redis Pub/Sub投递语义</a></p>
-<p>可根据要求选择持久事件与消费位点、版本检查、有限TTL，或断线后清理受影响的L1。若要求写后立即全局读取最新值，就需要更强的读取协调或绕过相应缓存，不能用“发了广播”证明所有副本已经更新。</p>
-<span id="section-旧结果晚到为什么会覆盖已经失效的状态" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-在途旧读取晚于失效通知返回的竞态">在途旧读取晚于失效通知返回的竞态</h2>
-<p>另一个问题即使通知没有丢失也可能发生：</p>
-<ol>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"沿L1、L2和数据库的读取与更新时序，解释通知丢失、旧读晚到和过期预算，并区分本地淘汰与跨实例一致性。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-11-multilevel-cache/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s07-07-explain",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
+14:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
+15:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
+16:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
+17:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","aria-current":"page","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
+2a:T319b,<span id="section-每一层缓存为什么存在" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-l1本地缓存l2共享缓存与数据库的分工" data-desk-line="2">L1本地缓存、L2共享缓存与数据库的分工</h2>
+<p data-desk-line="4">在多实例部署的后端服务里，为了把热点接口的读取延迟再压低一些，服务常会在 Redis 之外再加一层进程内本地缓存。但层数变多之后，也会跟着出现一个典型不一致：同一条记录在数据库和 Redis 里都更新好了，请求打到实例 A 时能看见新版，打到实例 B 时却还在返回旧数据。</p>
+<p data-desk-line="6">把这三层各自能看到的状态拆开看，原因就清楚了：应用自己进程内存里的 <strong>L1 本地缓存</strong> 访问路径最短，不需要跨网络，但每个应用实例各存各的一份；Redis 作为 <strong>L2 共享缓存</strong>，让多个应用实例可以读到同一份集中副本；最底层的数据库则始终保存着权威状态。缓存每多加一层，读取路径越短，同一份业务对象在系统里同时存在的副本也就越多，各层看到的数据版本随时可能拉开差距。</p>
+<p data-desk-line="8">进程内本地缓存更适合单条体积可控、读多写少，并且业务允许存在明确陈旧窗口的数据。如果是每一秒都在持续变化的全局计数，或者对即时生效要求极高的敏感权限状态，就不适合在本地缓存里留太久。决定要不要缓存、缓存设几层之前，应当先核对访问收益和业务能容忍的一致性窗口。</p>
+<p data-desk-line="10">为了让后面各层之间能对齐各自持有的版本号，这里沿用一条贯穿全篇的例子——“报告元数据”。在缓存键的设计上，键名不能只图省事写成 <code>report:7</code> 而漏掉租户或权限维度；在缓存值里，除了业务内容本身，最好显式带着 <code>value、version、expires_at</code> 三个信息，方便读取方和本地缓存一眼认出“这份副本属于第几版、还能用到什么时候”。这里的版本号必须来自数据库或权威写入端的可信更新顺序，不能让各个应用实例各自拿本机系统时钟去比较先后。</p>
+<span id="section-一次读取怎样逐层进行" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-逐层读取与剩余有效期的传递" data-desk-line="12">逐层读取与剩余有效期的传递</h2>
+<p data-desk-line="14">有了带版本和过期时间的元数据之后，再来看正常路径下的逐层读取顺序：请求到达应用实例时，先查本机的 L1，只有命中且同时满足未过期等有效性条件时才直接返回；如果 L1 未命中，再去查共享的 L2；如果 L2 也未命中，才回源访问数据库拿到权威记录，再按配置策略逐层回填。但要注意，不同层级的过期时间绝不能图省事全部照抄同一个固定时长。</p>
+<p data-desk-line="16">举个时间错位的例子：假设这条报告元数据在 L2 里只剩下 5 秒就要过期了，某台实例回填进自己的 L1 时，却按配置重新给它设了 60 秒的新 TTL；这样一来，哪怕 L2 早就到期失效，这台实例仍会继续把手里这份旧副本再多输出 55 秒。因此，<strong>L1 设定的本地有效期必须尊重数据原本剩余的 TTL 以及业务允许的陈旧上限</strong>，不能每次都从“刚放进本地那一刻”重新从头计时。</p>
+<p data-desk-line="18">对热点，L1能减少网络访问；对冷键，每个实例都保存一份可能浪费内存。缓存条数也不等于字节数，大小差异明显时应考虑权重或容量估计。本地组件的淘汰规则仍需明确；例如Caffeine的最大数量与最大权重是不同配置。<a href="https://github.com/ben-manes/caffeine/wiki/Eviction" rel="noopener noreferrer">Caffeine淘汰与过期</a></p>
+<span id="section-数据库更新后怎样通知所有l1" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-数据库更新后的l1失效通知与投递失败" data-desk-line="20">数据库更新后的L1失效通知与投递失败</h2>
+<p data-desk-line="22">接下来看一次实际更新怎么传遍各层：假设数据库把报告元数据从 v7 更新成了 v8，写入方提交数据库更新后，接着更新或删除 L2 里的共享副本，再向各个应用实例发送通知，让它们清理各自内存里的本地副本。如果只看理想情况，三层很快就能重新对齐；但这条广播链路依赖所有实例都在线且及时收到消息，所以工程上必须同时考虑<strong>通知中途丢失和实例连接中断</strong>时的退路。</p>
+<p data-desk-line="24">如果A收到通知、B断线没收到，A重新加载v8，B仍持有v7。普通Redis Pub/Sub是至多一次投递，订阅方断开或处理失败时，消息不会自动补发。<a href="https://redis.io/docs/latest/develop/pubsub/" rel="noopener noreferrer">Redis Pub/Sub投递语义</a></p>
+<p data-desk-line="26">为了补上这类通知遗漏窗口，可以按业务能接受的一致性要求组合几种手段：改用带持久化和消费位点的消息流、读取或回填时校验版本号、给本地缓存配有限的短 TTL，或者在检测到订阅断线之后清理受影响的 L1 条目。如果业务明确要求“一旦写库提交，全集群随后每一次读取都必须立刻看到最新结果”，那就需要更强的读取协调机制，或者干脆对这类强一致请求绕过本地缓存，不能只靠“发过一条异步广播”就当作所有实例的副本都已刷新。</p>
+<span id="section-旧结果晚到为什么会覆盖已经失效的状态" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-在途旧读取晚于失效通知返回的竞态" data-desk-line="28">在途旧读取晚于失效通知返回的竞态</h2>
+<p data-desk-line="30">即便订阅连接始终健康、一条通知也没有漏掉，只要加上网络延迟和并发交错，另一类竞态依然会发生：</p>
+<ol data-desk-line="32">
 <li>A发起读取v7，响应暂时在路上。</li>
 <li>数据更新为v8，A先收到失效通知，删除L1。</li>
 <li>原来的v7响应后到，A又把v7放回L1。</li>
 </ol>
-<p>只执行删除没有记录“某个在途读取已经失效”，因此，晚到的旧结果会再次进入缓存。可以给加载过程记录代次或占位标记：发起时登记generation=3；收到失效时提高代次或移除标记；结果返回时仅在代次仍相同时写入。</p>
-<p>Redis客户端缓存文档专门讨论了数据连接与失效连接分离时的类似竞争，并提供加载中标记的处理思路。若采用CLIENT TRACKING，还要理解连接、重定向和版本支持条件，而不是只发一个开启命令就认为业务一致性自动完成。<a href="https://redis.io/docs/latest/develop/reference/client-side-caching/" rel="noopener noreferrer">客户端缓存竞争</a></p>
-<span id="section-用版本水位推演失效与回填" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-版本水位对失效和回填的约束">版本水位对失效和回填的约束</h2>
-<p>假设本地已知最低有效版本为8，后来收到v7的加载结果，就拒绝它；v8及以上还需结合业务状态与TTL判断。版本水位与缓存值不宜在删除时一起无条件丢掉，否则旧结果可能再次被接受。</p>
+<p data-desk-line="36">之所以发生这种“先收到删除通知、后把旧值写回来”的倒挂，是因为单纯调用一次删除并没有记录下“在删除之前发出去的在途读取已经过期”。为了防住晚到的旧响应，可以给加载过程配一个代次或加载中占位标记：实例 A 发起加载时先登记当前代次比如 generation=3；一旦收到失效通知，就把代次递增或者把正在加载标记删掉；等到远端响应终于回来时，只有核对发现本地代次依然没有变化才允许写回本地缓存。</p>
+<p data-desk-line="38">Redis客户端缓存文档专门讨论了数据连接与失效连接分离时的类似竞争，并提供加载中标记的处理思路。若采用CLIENT TRACKING，还要理解连接、重定向和版本支持条件，而不是只发一个开启命令就认为业务一致性自动完成。<a href="https://redis.io/docs/latest/develop/reference/client-side-caching/" rel="noopener noreferrer">客户端缓存竞争</a></p>
+<span id="section-用版本水位推演失效与回填" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-版本水位对失效和回填的约束" data-desk-line="40">版本水位对失效和回填的约束</h2>
+<p data-desk-line="42">顺着上面的报告例子再看“版本水位”怎么把关：假设本地已经记录下来，当前已知的最低有效版本是 8；如果这时候才收到一个晚到的 v7 加载结果，直接对照版本号拒绝回填即可；就算收到的是 v8 及以上版本，也还要再结合业务状态与剩余 TTL 一起判断是否接受。因此，收到失效通知时不要把记录着最低有效版本的水位线跟着旧缓存值一起无条件清掉，否则一旦水位线没了，迟到的旧结果又会失去拦截依据。</p>
 
 
 
@@ -87,33 +90,34 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>事件</th><th align="right">本地最低版本</th><th align="right">加载结果</th><th>动作</th></tr></thead><tbody><tr><td>更新通知v8到达</td><td align="right">8</td><td align="right">无</td><td>失效旧值</td></tr><tr><td>旧请求返回</td><td align="right">8</td><td align="right">7</td><td>拒绝回填</td></tr><tr><td>新请求返回</td><td align="right">8</td><td align="right">8</td><td>按TTL等条件接受</td></tr><tr><td>进程重启</td><td align="right">状态可能丢失</td><td align="right">未知</td><td>按恢复协议重新验证</td></tr></tbody></table>
-<p>版本解决的是顺序判断，不会自动可靠投递，也不会替数据库生成正确版本。业务删除还需要<strong>墓碑（用于记录对象已删除的状态标记）</strong>或等价状态，让接收方能够区分“已经删除”和“尚未加载”。</p>
-<h2 id="section-断线恢复与容量控制需要一起设计">断线恢复与容量控制需要一起设计</h2>
-<p>失效通道断开后，应把L1视为可能失去更新。按一致性要求清空、缩短可用期或暂停使用，重连后重新建立跟踪或恢复位点。Redis官方客户端缓存建议失效连接丢失时清理本地缓存，并监测连接健康。<a href="https://redis.io/docs/latest/develop/reference/client-side-caching/" rel="noopener noreferrer">断线处理</a></p>
-<p>恢复时所有实例同时清空L1，也可能把流量集中到L2甚至数据库。可以结合分批恢复、同键加载合并和下游限流，但不能为了减轻负载偷偷延长业务不可接受的陈旧时间。</p>
-<p>教学容量估算：每实例L1保存10000项、平均500字节，仅内容约5MB；10个实例重复保存约50MB。实际还要加入容器、键、对象头和淘汰结构。L2共享一份并不意味着L1这些副本不占资源，因此增加实例也会增加缓存总内存。</p>
-<h2 id="section-面试问答多级缓存一致性">面试问答：多级缓存一致性</h2>
-<p><span id="q-FQ-doxcnPbpmEqgqM0hNHnEwmuRREf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnPbpmEqgqM0hNHnEwmuRREf"></a></p>
-<blockquote>
+<table data-desk-line="44"><thead><tr><th>事件</th><th align="right">本地最低版本</th><th align="right">加载结果</th><th>动作</th></tr></thead><tbody><tr><td>更新通知v8到达</td><td align="right">8</td><td align="right">无</td><td>失效旧值</td></tr><tr><td>旧请求返回</td><td align="right">8</td><td align="right">7</td><td>拒绝回填</td></tr><tr><td>新请求返回</td><td align="right">8</td><td align="right">8</td><td>按TTL等条件接受</td></tr><tr><td>进程重启</td><td align="right">状态可能丢失</td><td align="right">未知</td><td>按恢复协议重新验证</td></tr></tbody></table>
+<p data-desk-line="51">不过也要看清版本水位能解决什么、不能解决什么：版本号解决的只是本地比较谁新谁旧的顺序判断，它既不会自动帮你把失效通知可靠送到每一台实例，也不会替数据库生成正确的版本号。此外，如果业务上发生了删除操作，只把缓存删空并不足够，还需要配合<strong>墓碑（用来记录“对象已被明确删除”的状态标记）</strong>或等价版本状态，让各层收到请求时能区分“数据确实已删”和“只是尚未加载”。</p>
+<h2 id="section-断线恢复与容量控制需要一起设计" data-desk-line="53">断线恢复与容量控制需要一起设计</h2>
+<p data-desk-line="55">失效通道断开后，应把L1视为可能失去更新。按一致性要求清空、缩短可用期或暂停使用，重连后重新建立跟踪或恢复位点。Redis官方客户端缓存建议失效连接丢失时清理本地缓存，并监测连接健康。<a href="https://redis.io/docs/latest/develop/reference/client-side-caching/" rel="noopener noreferrer">断线处理</a></p>
+<p data-desk-line="57">把“断线恢复”单独拿出来看还有一个连锁反应：一旦失效通道断开又重新连上，如果所有应用实例在同一秒一起清空 L1，大量热点请求就会瞬间集中打向共享的 L2 甚至穿透到数据库。应对这类恢复冲击，需要把分批恢复、同键加载合并（singleflight）和下游限流组合起来用，但绝对不能为了减轻恢复瞬间的回源压力，就擅自把本地缓存的陈旧时间拉长到业务无法接受的范围。</p>
+<p data-desk-line="59">最后算一笔多实例下的容量账：在教学估算里，假设每台实例的 L1 保存 10000 项数据、平均每项占 500 字节，光算数据内容大概就是 5MB；但如果服务部署了 10 个实例，每台各自存一份，合起来就会重复占掉约 50MB，而且实际运行还得把容器映射、键字符串、语言对象头和淘汰元数据一并算进去。共享缓存 L2 里只放了一份数据，并不代表各进程里的 L1 副本不占内存资源，因此水平扩容增加服务实例时，也会把整体本地缓存的内存开销一并放大。</p>
+<h2 id="section-面试问答多级缓存一致性" data-desk-line="61">面试问答：多级缓存一致性</h2>
+<p data-desk-line="63"><span id="q-FQ-doxcnPbpmEqgqM0hNHnEwmuRREf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnPbpmEqgqM0hNHnEwmuRREf"></a></p>
+<blockquote data-desk-line="65">
 <p>多级缓存一致性怎么保证？</p>
 </blockquote>
-<p><strong>回答：</strong> 先明确业务允许的陈旧窗口及权威来源，再为数据库、共享L2和进程L1设计更新、失效和恢复协议。读取逐层命中，L1尊重剩余有效期；更新提交后传播失效或版本，处理通知丢失、乱序、旧读回填和进程重启。</p>
-<p>例如v8通知先到、v7读取结果后到时，只有删除L1会让旧值重新写回，需要加载代次或版本水位拒绝它。普通Pub/Sub断线会丢消息，所以还要有TTL、断线清理、可靠位点或重新验证等机制。若要求严格写后读最新，应采用相应协调，不能把异步广播描述为无条件强一致。</p>
-<p><strong>延伸追问（自拟）：L1失效是不是只能查数据库？</strong> 通常先查有效L2，L2也缺失才回源。是否允许使用L2还取决于版本和有效性要求；同键并发回源要合并，恢复过程也要受容量约束。</p>
-<p>原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。以上时序用于推演多实例缓存的协作机制；实现时可按通知丢失、旧结果晚到和重连恢复分别验证。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-10-cache-protection",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-cache-consistency",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-09-redis-encoding",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","data-reading-start":"true","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s07-11-multilevel-cache"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="67"><strong>回答：</strong> 先明确业务允许的陈旧窗口及权威来源，再为数据库、共享L2和进程L1设计更新、失效和恢复协议。读取逐层命中，L1尊重剩余有效期；更新提交后传播失效或版本，处理通知丢失、乱序、旧读回填和进程重启。</p>
+<p data-desk-line="69">例如v8通知先到、v7读取结果后到时，只有删除L1会让旧值重新写回，需要加载代次或版本水位拒绝它。普通Pub/Sub断线会丢消息，所以还要有TTL、断线清理、可靠位点或重新验证等机制。若要求严格写后读最新，应采用相应协调，不能把异步广播描述为无条件强一致。</p>
+<p data-desk-line="71"><strong>延伸追问（自拟）：L1失效是不是只能查数据库？</strong> 通常先查有效L2，L2也缺失才回源。是否允许使用L2还取决于版本和有效性要求；同键并发回源要合并，恢复过程也要受容量约束。</p>
+<p data-desk-line="73">原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。以上时序用于推演多实例缓存的协作机制；实现时可按通知丢失、旧结果晚到和重连恢复分别验证。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-10-cache-protection",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-cache-consistency",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s07-09-redis-encoding",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","data-reading-start":"true","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s07-11-multilevel-cache"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

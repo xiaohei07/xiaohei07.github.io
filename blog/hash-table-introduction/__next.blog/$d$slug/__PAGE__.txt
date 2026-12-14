@@ -1,49 +1,55 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-24:"ViewportBoundary"
-25:I[887,[],"$24"]
-26:"MetadataBoundary"
-27:I[887,[],"$26"]
-28:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+26:"ViewportBoundary"
+27:I[7884,[],"$26"]
+28:"MetadataBoundary"
+29:I[7884,[],"$28"]
+2a:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page algorithm-reading","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#algorithms","children":["算法与数据结构",["$","span",null,{"children":13}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"哈希表（二）：键值映射、冲突处理与Python字典"}],["$","p",null,{"className":"article-deck","children":"通过两数之和理解哈希表的键值对应、冲突处理与查询成本，再用CPython字典的槽位和条目解释查找过程"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-21","children":"2026-10-21"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-26","children":"2026-10-26"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,815"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","数据结构",{"href":"/blog/#tag=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84","children":"数据结构"}],["$","$L10","哈希表",{"href":"/blog/#tag=%E5%93%88%E5%B8%8C%E8%A1%A8","children":"哈希表"}],["$","$L10","算法",{"href":"/blog/#tag=%E7%AE%97%E6%B3%95","children":"算法"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-哈希表的用途通过键找到关联的值","text":"一、哈希表的用途与键值对应关系","level":2},{"id":"section-键怎样变成查找位置哈希值槽位与冲突","text":"二、哈希值到槽位的映射与冲突处理","level":2},{"id":"section-indices与entries槽位怎样指向字典条目","text":"三、CPython字典的索引表与条目布局","level":2},{"id":"section-冲突与删除为什么查23要经过槽745","text":"3.1 冲突查找的探测过程与删除标记","level":3},{"id":"section-交互演示字典查找","text":"3.1.1 交互演示：槽位访问与键值读取","level":4},{"id":"section-平均o1的条件散列分布与扩容","text":"四、期望查询成本与扩容的均摊分析","level":2},{"id":"section-好的哈希函数不一定复杂","text":"4.1 哈希函数的稳定性、分布与计算成本","level":3},{"id":"section-python字典的常用操作与使用条件","text":"五、Python字典的常用操作与使用条件","level":2},{"id":"section-选择数据结构先明确需要怎样查找和修改","text":"六、按查询与修改需求选择数据结构","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading algorithm-series-reading","aria-label":"算法系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/#category=algorithms","children":"算法与数据结构"}],["$","span",null,{"children":[2," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["算法学习系列",["$","span",null,{"children":"哈希表"}]]}],[["$","section","hash-table",{"className":"algorithm-topic-group","aria-label":"哈希表","children":[["$","h2",null,{"children":"哈希表"}],["$","ol",null,{"children":[["$","li","two-sum",{"children":["$","$Lf",null,{"href":"/blog/two-sum/","children":["哈希表（一）：两数之和的补数查询与下标记录",["$","small",null,{"children":"题解"}]]}]}],["$","li","hash-table-introduction",{"children":["$","$Lf",null,{"href":"/blog/hash-table-introduction/","aria-current":"page","children":["哈希表（二）：键值映射、冲突处理与Python字典",["$","small",null,{"children":"知识点"}]]}]}]]}]]}],["$","section","sliding-window",{"className":"algorithm-topic-group","aria-label":"滑动窗口","children":[["$","h2",null,{"children":"滑动窗口"}],["$","ol",null,{"children":[["$","li","longest-substring-without-repeating-characters",{"children":"$L12"}],"$L13"]}]]}],"$L14","$L15","$L16","$L17","$L18","$L19"]]}]]}],"$undefined",["$L1a","$L1b","$L1c"],false,"$L1d","$L1e","$L1f"]}],"$L20"]}]]}],["$L21"],"$L22"]}],"p":"$@23","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page algorithm-reading","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#algorithms","children":["算法与数据结构",["$","span",null,{"children":13}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["哈希表（二）：键值映射、冲突处理与Python字典"]}],["$","p",null,{"className":"article-deck","children":"通过两数之和理解哈希表的键值对应、冲突处理与查询成本，再用CPython字典的槽位和条目解释查找过程"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-21","children":"2026-10-21"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,386"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",11," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-26","children":"2026-10-26"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","数据结构",{"href":"/blog/#tag=%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84","children":"数据结构"}],["$","$L11","哈希表",{"href":"/blog/#tag=%E5%93%88%E5%B8%8C%E8%A1%A8","children":"哈希表"}],["$","$L11","算法",{"href":"/blog/#tag=%E7%AE%97%E6%B3%95","children":"算法"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-哈希表的用途通过键找到关联的值","text":"一、哈希表的用途与键值对应关系","level":2},{"id":"section-键怎样变成查找位置哈希值槽位与冲突","text":"二、哈希值到槽位的映射与冲突处理","level":2},{"id":"section-indices与entries槽位怎样指向字典条目","text":"三、CPython字典的索引表与条目布局","level":2},{"id":"section-冲突与删除为什么查23要经过槽745","text":"3.1 冲突查找的探测过程与删除标记","level":3},{"id":"section-交互演示字典查找","text":"3.1.1 交互演示：槽位访问与键值读取","level":4},{"id":"section-平均o1的条件散列分布与扩容","text":"四、期望查询成本与扩容的均摊分析","level":2},{"id":"section-好的哈希函数不一定复杂","text":"4.1 哈希函数的稳定性、分布与计算成本","level":3},{"id":"section-python字典的常用操作与使用条件","text":"五、Python字典的常用操作与使用条件","level":2},{"id":"section-选择数据结构先明确需要怎样查找和修改","text":"六、按查询与修改需求选择数据结构","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading algorithm-series-reading","aria-label":"算法系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/#category=algorithms","children":"算法与数据结构"}],["$","span",null,{"children":[2," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["算法学习系列",["$","span",null,{"children":"哈希表"}]]}],[["$","section","hash-table",{"className":"algorithm-topic-group","aria-label":"哈希表","children":[["$","h2",null,{"children":"哈希表"}],["$","ol",null,{"children":[["$","li","two-sum",{"children":["$","$L10",null,{"href":"/blog/two-sum/","children":["哈希表（一）：两数之和的补数查询与下标记录",["$","small",null,{"children":"题解"}]]}]}],["$","li","hash-table-introduction",{"children":["$","$L10",null,{"href":"/blog/hash-table-introduction/","aria-current":"page","children":["哈希表（二）：键值映射、冲突处理与Python字典",["$","small",null,{"children":"知识点"}]]}]}]]}]]}],["$","section","sliding-window",{"className":"algorithm-topic-group","aria-label":"滑动窗口","children":[["$","h2",null,{"children":"滑动窗口"}],["$","ol",null,{"children":[["$","li","longest-substring-without-repeating-characters",{"children":"$L13"}],"$L14"]}]]}],"$L15","$L16","$L17","$L18","$L19","$L1a"]]}]]}],"$undefined",null,["$L1b","$L1c","$L1d"],false,"$L1e","$L1f","$L20"]}],"$L21"]}]]}],["$L22","$L23"],"$L24"]}],"p":"$@25","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"hash-table-introduction","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"哈希表（二）：键值映射、冲突处理与Python字典 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过两数之和理解哈希表的键值对应、冲突处理与查询成本，再用CPython字典的槽位和条目解释查找过程。"}],["$","link","2",{"rel":"canonical","href":"/blog/hash-table-introduction/"}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$7"}},"a":"$@2a","u":"$@2b","b":"ujNik9gtf2OWvA9nvhsIm"}
-2c:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-2e:"AlgorithmDemoLoader"
-2f:I[7223,["5587","$b","8612","$c","182","$d","5953","$e"],"$2e"]
-31:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-32:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/longest-substring-without-repeating-characters/","children":["滑动窗口（一）：无重复字符的最长子串与边界维护",["$","small",null,{"children":"题解"}]]}]
-13:["$","li","sliding-window-209-438",{"children":["$","$Lf",null,{"href":"/blog/sliding-window-209-438/","children":["滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词",["$","small",null,{"children":"题解"}]]}]}]
-14:["$","section","opposing-pointers",{"className":"algorithm-topic-group","aria-label":"相向双指针","children":[["$","h2",null,{"children":"相向双指针"}],["$","ol",null,{"children":[["$","li","two-pointers-42-167",{"children":["$","$Lf",null,{"href":"/blog/two-pointers-42-167/","children":["相向双指针（一）：接雨水的水位判定与两数之和II",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
-15:["$","section","difference-array",{"className":"algorithm-topic-group","aria-label":"差分数组","children":[["$","h2",null,{"children":"差分数组"}],["$","ol",null,{"children":[["$","li","difference-array",{"children":["$","$Lf",null,{"href":"/blog/difference-array/","children":["差分数组（一）：航班预订统计的区间更新与合并区间",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-16:["$","section","prefix-sum",{"className":"algorithm-topic-group","aria-label":"前缀和","children":[["$","h2",null,{"children":"前缀和"}],["$","ol",null,{"children":[["$","li","prefix-sum",{"children":["$","$Lf",null,{"href":"/blog/prefix-sum/","children":["前缀和（一）：区域和检索的区间查询与和为K的子数组",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-17:["$","section","in-place-hash",{"className":"algorithm-topic-group","aria-label":"原地哈希","children":[["$","h2",null,{"children":"原地哈希"}],["$","ol",null,{"children":[["$","li","in-place-hash",{"children":["$","$Lf",null,{"href":"/blog/in-place-hash/","children":["原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-18:["$","section","dummy-node",{"className":"algorithm-topic-group","aria-label":"哑节点","children":[["$","h2",null,{"children":"哑节点"}],["$","ol",null,{"children":[["$","li","dummy-node-linked-lists",{"children":["$","$Lf",null,{"href":"/blog/dummy-node-linked-lists/","children":["哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
-19:["$","section","linked-list",{"className":"algorithm-topic-group","aria-label":"链表","children":[["$","h2",null,{"children":"链表"}],["$","ol",null,{"children":[["$","li","linked-list-basics",{"children":["$","$Lf",null,{"href":"/blog/linked-list-basics/","children":["链表（一）：节点引用、next连接与插入删除",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
-2d:T24b9,<p>在<a href="/blog/two-sum/">两数之和</a>中，需要反复查找补数以及它的位置，因此用字典保存<code>seen[数值] = 原下标</code>。要理解这一步为什么能加速，先需要分清<strong>“已知下标访问数组”和“已知数值寻找位置”</strong>。</p>
-<h2 id="section-哈希表的用途通过键找到关联的值">一、哈希表的用途与键值对应关系</h2>
-<p>数组有了下标，就可以通过<code>nums[4]</code>直接读取第5个位置。底层按照<strong>起始地址＋下标×单元大小</strong>计算地址，通常可以按O(1)分析。可是，如果已知的只有“要找7”，普通数组并没有同时保存7的位置，仍需要逐个检查，或提前建立查询结构。</p>
-<p>字典保存的是<strong>键（key）→值（value）</strong>的对应关系。键用来查询，值保存需要取回的信息。在两数之和中，键是数组里的数，值是它的原下标；换成成绩表，键可以是学号，值可以是成绩。</p>
-<p><strong>哈希表是实现这种映射的一种数据结构。</strong>它借助哈希函数缩小查找范围，再核对键，找到对应的值。Python的字典在CPython（常见的Python解释器实现）中就采用了哈希表。</p>
-<h2 id="section-键怎样变成查找位置哈希值槽位与冲突">二、哈希值到槽位的映射与冲突处理</h2>
-<p>哈希函数会把键转换成一个整数，叫作<strong>哈希值</strong>。表的容量有限，还需要把这个整数映射到表内的位置，这个位置叫作<strong>槽位</strong>。例如一张8槽的小表，可以先按下面的规则确定查找起点：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L27",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L29",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"哈希表（二）：键值映射、冲突处理与Python字典 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过两数之和理解哈希表的键值对应、冲突处理与查询成本，再用CPython字典的槽位和条目解释查找过程。"}],["$","link","2",{"rel":"canonical","href":"/blog/hash-table-introduction/"}]]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$7"}},"a":"$@2c","u":"$@2d","b":"MZK1n_8nIDUkrOvp35qJe"}
+2e:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+30:"AlgorithmDemoLoader"
+31:I[4477,["7628","$b","6226","$c","6284","$d","5953","$e"],"$30"]
+33:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+34:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/longest-substring-without-repeating-characters/","children":["滑动窗口（一）：无重复字符的最长子串与边界维护",["$","small",null,{"children":"题解"}]]}]
+14:["$","li","sliding-window-209-438",{"children":["$","$L10",null,{"href":"/blog/sliding-window-209-438/","children":["滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词",["$","small",null,{"children":"题解"}]]}]}]
+15:["$","section","opposing-pointers",{"className":"algorithm-topic-group","aria-label":"相向双指针","children":[["$","h2",null,{"children":"相向双指针"}],["$","ol",null,{"children":[["$","li","two-pointers-42-167",{"children":["$","$L10",null,{"href":"/blog/two-pointers-42-167/","children":["相向双指针（一）：接雨水的水位判定与两数之和II",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
+16:["$","section","difference-array",{"className":"algorithm-topic-group","aria-label":"差分数组","children":[["$","h2",null,{"children":"差分数组"}],["$","ol",null,{"children":[["$","li","difference-array",{"children":["$","$L10",null,{"href":"/blog/difference-array/","children":["差分数组（一）：航班预订统计的区间更新与合并区间",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+17:["$","section","prefix-sum",{"className":"algorithm-topic-group","aria-label":"前缀和","children":[["$","h2",null,{"children":"前缀和"}],["$","ol",null,{"children":[["$","li","prefix-sum",{"children":["$","$L10",null,{"href":"/blog/prefix-sum/","children":["前缀和（一）：区域和检索的区间查询与和为K的子数组",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+18:["$","section","in-place-hash",{"className":"algorithm-topic-group","aria-label":"原地哈希","children":[["$","h2",null,{"children":"原地哈希"}],["$","ol",null,{"children":[["$","li","in-place-hash",{"children":["$","$L10",null,{"href":"/blog/in-place-hash/","children":["原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+19:["$","section","dummy-node",{"className":"algorithm-topic-group","aria-label":"哑节点","children":[["$","h2",null,{"children":"哑节点"}],["$","ol",null,{"children":[["$","li","dummy-node-linked-lists",{"children":["$","$L10",null,{"href":"/blog/dummy-node-linked-lists/","children":["哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点",["$","small",null,{"children":"题解"}]]}]}]]}]]}]
+1a:["$","section","linked-list",{"className":"algorithm-topic-group","aria-label":"链表","children":[["$","h2",null,{"children":"链表"}],["$","ol",null,{"children":[["$","li","linked-list-basics",{"children":["$","$L10",null,{"href":"/blog/linked-list-basics/","children":["链表（一）：节点引用、next连接与插入删除",["$","small",null,{"children":"知识点"}]]}]}]]}]]}]
+2f:T2d0b,<p data-desk-line="2">平时写数组查找时，只要知道位置下标就能直接读出元素；但更多时候，手头只有要找的数值本身。在<a href="/blog/two-sum/">两数之和</a>中，程序每轮已知的是补数的数值，想反查它出现在原数组里的哪个位置，于是用字典保存<code>seen[数值] = 原下标</code>。</p>
+<p data-desk-line="4">把数值放进字典就能很快取出位置，这背后靠的是哈希表。如果之前只把字典当成黑盒来用，遇到哈希冲突时怎样继续找、删掉一个键以后为什么后面的记录还能找到，以及 CPython 字典为什么要分成索引和条目两层，往往容易想不清楚。把<strong>按已知下标访问数组</strong>和<strong>按已知数值寻找位置</strong>这两件事先分清，就能顺着一个具体查找例子把这些问题看明白。</p>
+<h2 id="section-哈希表的用途通过键找到关联的值" data-desk-line="6">一、哈希表的用途与键值对应关系</h2>
+<p data-desk-line="8">数组有了下标，就可以通过<code>nums[4]</code>直接读取第 5 个位置。底层按照<strong>起始地址＋下标×单元大小</strong>算出内存位置，所以按已知下标取值通常可以按 O(1) 分析。</p>
+<p data-desk-line="10">可是反过来，如果手头只有“要找 7”这个数值，上面那条地址公式就无从下手：数组里并没有反过来保存 7 位于哪个下标，只能从头逐个检查，或者提前另建一套方便按值查找的结构。</p>
+<p data-desk-line="12">为了支持按值查询，字典保存的是<strong>键（key）→ 值（value）的对应关系</strong>。其中，键用来作为查询入口，值用来保存查到后需要取回的信息。对应到两数之和里，键就是数组里的数值，值就是它原本所在的下标；如果换成成绩表，键可以是学号，值就是对应的成绩。</p>
+<p data-desk-line="14"><strong>哈希表是实现这种键值映射的一种数据结构</strong>。它先借助哈希函数把键转换成表内的候选位置，大幅缩小查找范围，再到对应位置核对键是否一致，最后取出关联的值。Python 的字典在 CPython（常见的 Python 解释器实现）中就采用了哈希表。</p>
+<h2 id="section-键怎样变成查找位置哈希值槽位与冲突" data-desk-line="16">二、哈希值到槽位的映射与冲突处理</h2>
+<p data-desk-line="18">哈希函数会把输入的键转换成一个整数，叫作<strong>哈希值</strong>。不过哈希值的范围通常很大，而表本身的容量有限，不能直接拿它当下标，所以还需要把这个整数压缩映射到表内的有限位置，这个位置叫作<strong>槽位</strong>。例如一张 8 槽的小表，可以先按下面的规则确定查找起点：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>h</mi><mo>=</mo><mi mathvariant="normal">hash</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>k</mi><mi>e</mi><mi>y</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"></mspace><mi>s</mi><mo>=</mo><mi>h</mi><mtext> </mtext><mo lspace="0.22em" rspace="0.22em"><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">d</mi></mrow></mo><mtext> </mtext><mn>8</mn></mrow><annotation encoding="application/x-tex">h=\operatorname{hash}(key),\qquad s=h\bmod 8</annotation></semantics></math></span>
-<p><strong>哈希值由键计算得到，槽位号则由哈希值和表的容量共同确定。</strong>例如哈希值15放在8槽的表里，按取余规则会先访问槽7；容量改为16以后，同样的规则会得到槽15。因此，扩容时还需要重新安排条目的查找位置。</p>
-<p>假设7、15、23的哈希值分别等于自身，它们对8取余都得到7。<strong>不同的键选中了同一个初始槽位，这种情况叫作哈希冲突。</strong>要在这三个数中找到23，就需要继续按照冲突处理规则访问记录，并<strong>比较记录中的键与23是否相等</strong>。</p>
+<p data-desk-line="24"><strong>哈希值由键计算得到，槽位号则由哈希值和表的容量共同确定</strong>。例如哈希值 15 放在 8 槽的表里，按取余规则会先访问槽 7；如果把表扩容成 16 槽，同样的规则就会得到槽 15。</p>
+<p data-desk-line="26">因为容量一变，槽位号也会跟着改变，所以扩容时没法直接沿用旧槽位，需要重新安排条目的查找位置。</p>
+<p data-desk-line="28">假设 7、15、23 的哈希值分别等于它们自身，放进容量为 8 的表里，取余结果都是 7。<strong>这里发生的是初始槽位冲突。</strong> 原始哈希值各不相同，映射到表内的位置却一样。</p>
+<p data-desk-line="30">所以查找 23 时，算出槽位只确定了从哪里开始找。接下来还要沿着探测规则，<strong>比较记录中的键与 23 是否相等</strong>。</p>
 
 
 
@@ -61,12 +67,12 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>冲突处理方法</th><th>查找怎样继续</th></tr></thead><tbody><tr><td><strong>链地址法</strong></td><td>同一个桶保存多条记录，再在桶内比较键；桶可以由链表等结构实现</td></tr><tr><td><strong>开放寻址法</strong></td><td>按确定的探测规则，继续检查表内其他槽位；CPython字典采用这一类方法</td></tr></tbody></table>
-<p>槽位可以理解成表中一个个可以访问的位置。哈希计算给出查找的起点，冲突处理规则决定后续去哪里，键的比较则确认当前记录是不是要找的那一条。<strong>查找和插入使用相同的探测规则</strong>，才能再次找到存进去的键。两种方法的进一步说明可见<a href="https://opendatastructures.org/ods-python/5_1_ChainedHashTable_Hashin.html" rel="noopener noreferrer">链地址法</a>和<a href="https://opendatastructures.org/ods-python/5_2_LinearHashTable_Linear_.html" rel="noopener noreferrer">线性探测</a>。</p>
-<h2 id="section-indices与entries槽位怎样指向字典条目">三、CPython字典的索引表与条目布局</h2>
-<p>下面以<strong>CPython3.12.0的整数键合并表（combined table）</strong>为例。这种布局把存储分成两部分：<strong>indices保存条目下标，entries保存条目的哈希信息以及键和值</strong>。</p>
-<p>下面取数组<code>nums = [15, 8, 23, 9, 7]</code>，手动按7、15、23的顺序记录三个数的位置，得到<code>{7: 4, 15: 0, 23: 2}</code>。这里按7、15、23的顺序写入，方便将<strong>原数组位置、写入顺序和槽位位置</strong>放在同一个例子中比较。</p>
-<figure class="static-figure address-figure" aria-label="查询键7，定位槽7，读取条目下标0，再从条目0取出原数组下标4">
+<table data-desk-line="32"><thead><tr><th>冲突处理方法</th><th>查找怎样继续</th></tr></thead><tbody><tr><td><strong>链地址法</strong></td><td>同一个桶保存多条记录，再在桶内比较键；桶可以由链表等结构实现</td></tr><tr><td><strong>开放寻址法</strong></td><td>按确定的探测规则，继续检查表内其他槽位；CPython字典采用这一类方法</td></tr></tbody></table>
+<p data-desk-line="37">槽位可以理解成表中一个个可以访问的位置。哈希计算给出查找的起点，冲突处理规则决定后续去哪里，键的比较则确认当前记录是不是要找的那一条。<strong>查找和插入使用相同的探测规则</strong>，才能再次找到存进去的键。两种方法的进一步说明可见<a href="https://opendatastructures.org/ods-python/5_1_ChainedHashTable_Hashin.html" rel="noopener noreferrer">链地址法</a>和<a href="https://opendatastructures.org/ods-python/5_2_LinearHashTable_Linear_.html" rel="noopener noreferrer">线性探测</a>。</p>
+<h2 id="section-indices与entries槽位怎样指向字典条目" data-desk-line="39">三、CPython字典的索引表与条目布局</h2>
+<p data-desk-line="41">下面以 <strong>CPython 3.12.0 的整数键合并表</strong>（combined table）为例。这种布局把底层存储分成两部分：<strong>indices 保存条目下标，entries 保存条目的哈希信息以及键和值</strong>。这样拆开后，空槽位只需要占一个下标位置，不用为每个空槽都留出完整条目的空间。</p>
+<p data-desk-line="43">为了看清<strong>原数组位置、写入顺序和槽位位置</strong>三者怎样对应，下面取数组<code>nums = [15, 8, 23, 9, 7]</code>，手动按 7、15、23 的顺序把这三个数的位置写进字典，得到<code>{7: 4, 15: 0, 23: 2}</code>。之所以按 7、15、23 的顺序写入，是为了让它们恰好发生冲突，方便在同一个例子里比较查找过程。</p>
+<figure class="static-figure address-figure" aria-label="查询键7，定位槽7，读取条目下标0，再从条目0取出原数组下标4" data-desk-line="45">
 <figcaption><strong>查询key=7：槽位号7 → 条目下标0 → 原数组下标4</strong></figcaption>
 <div class="query-line"><span class="key-token">key = 7</span><span>hash(7) = 7</span><span>7 mod 8 = <b>7</b></span></div>
 <div class="address-label"><b>indices · 索引槽数组</b><span>槽里保存的是条目下标</span></div>
@@ -79,22 +85,23 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 <div class="original-array"><div><small>下标0</small><b>15</b></div><div><small>下标1</small><b>8</b></div><div><small>下标2</small><b>23</b></div><div><small>下标3</small><b>9</b></div><div class="value-focus"><small>下标4</small><b>7</b></div></div>
 <p class="figure-note">为简洁，条目图只展示key和value；这类整数键条目还保存哈希值。原数组下标是主动存入的value。</p>
 </figure>
-<p>查询7时，先算出槽位7，读到<code>indices[7] = 0</code>；再访问<code>entries[0]</code>，核对键为7，取出value为4。<strong>槽位号7用于访问indices，条目下标0用于访问entries，而原数组下标4是这条记录保存的value。</strong>沿着这条对应关系查到最后，才取回写入时提供的原下标4。</p>
-<p>从槽位到条目的过程，可以理解为<strong>把indices里保存的整数，当作entries的下标使用</strong>。两次按已知下标访问数组，不需要重新在entries中搜索。实际字段见<a href="https://github.com/python/cpython/blob/v3.12.0/Include/internal/pycore_dict.h" rel="noopener noreferrer">CPython条目结构</a>。</p>
-<h3 id="section-冲突与删除为什么查23要经过槽745">3.1 冲突查找的探测过程与删除标记</h3>
-<p>23的起点也是槽7，但那里对应的键是7；继续探测槽4，读到键15；再到槽5，才找到键23。这个例子采用CPython3.12的扰动探测规则，具体计算放在下方补充中。</p>
-<figure class="static-figure probe-figure" aria-label="查询23的探测顺序：槽7的键7不匹配，槽4的键15不匹配，槽5的键23匹配；删除15后仍继续查找">
+<p data-desk-line="59">查询 7 时，先算出槽位 7，读到<code>indices[7] = 0</code>；再访问<code>entries[0]</code>，核对键确实为 7 后，取出 value 为 4。<strong>槽位号 7 用于访问 indices，条目下标 0 用于访问 entries，而原数组下标 4 是这条记录保存的 value</strong>。沿着这两步定位查到最后，才取回写入时提供的原下标 4。</p>
+<p data-desk-line="61">从槽位到条目的过程，可以理解为<strong>把indices里保存的整数，当作entries的下标使用</strong>。两次按已知下标访问数组，不需要重新在entries中搜索。实际字段见<a href="https://github.com/python/cpython/blob/v3.12.0/Include/internal/pycore_dict.h" rel="noopener noreferrer">CPython条目结构</a>。</p>
+<h3 id="section-冲突与删除为什么查23要经过槽745" data-desk-line="63">3.1 冲突查找的探测过程与删除标记</h3>
+<p data-desk-line="65">23 的起点也是槽 7，但那里对应的键是 7、并不匹配；于是按探测规则继续访问槽 4，读到键 15；再到槽 5，才找到键 23。这个例子采用 CPython 3.12 的扰动探测规则，具体计算放在下方补充中。</p>
+<figure class="static-figure probe-figure" aria-label="查询23的探测顺序：槽7的键7不匹配，槽4的键15不匹配，槽5的键23匹配；删除15后仍继续查找" data-desk-line="67">
 <figcaption><strong>查询key=23时，沿探测规则寻找</strong></figcaption>
 <div class="probe-route"><div><b>槽7</b><span>key=7</span><small>不匹配</small></div><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M1 12h31M25 5l8 7-8 7"></path></svg><div><b>槽4</b><span>key=15</span><small>不匹配</small></div><svg viewBox="0 0 36 24" aria-hidden="true"><path d="M1 12h31M25 5l8 7-8 7"></path></svg><div class="probe-hit"><b>槽5</b><span>key=23</span><small>匹配，返回value=2</small></div></div>
 <p class="deletion-note"><b>删除15以后：</b>槽4变为DUMMY，意思是“这里删除过元素，继续探测”；仍会到槽5找到23。</p>
 </figure>
-<p>如果删除15，<strong>槽4会留下DUMMY标记，对应条目可以留下空洞</strong>。查询23经过槽4时，仍需继续到槽5。若把槽4直接当成从未使用的空槽<code>EMPTY</code>，查找就会提前停止，后面的23也就找不到了。</p>
-<p><strong>EMPTY表示可以结束查找，DUMMY表示需要继续。</strong>普通删除不会每次都把末尾条目搬过来填洞，重新建表时才可以整理有效条目并重建索引。<a href="https://github.com/python/cpython/blob/v3.12.0/Objects/dictobject.c" rel="noopener noreferrer">CPython字典源码</a>包含这些状态和查找步骤。</p>
-<h4 id="section-交互演示字典查找">3.1.1 交互演示：槽位访问与键值读取</h4>
-1a:["$","$L2c","0",{"html":"$2d"}]
-1b:["$","$L2f","1",{"id":"dict-index"}]
-30:T21fb,
-<details>
+<p data-desk-line="73">如果删除 15，<strong>槽 4 会留下 DUMMY 标记，对应条目可以留下空洞</strong>。查询 23 经过槽 4 时，需要跳过这个标记继续探测槽 5。</p>
+<p data-desk-line="75">为什么不能在删除时把槽 4 直接重置成从未使用的空槽<code>EMPTY</code>？因为如果那样做，查找遇到空槽就会提前停止，留在后面的 23 也就找不到了。</p>
+<p data-desk-line="77"><strong>EMPTY表示可以结束查找，DUMMY表示需要继续</strong>。普通删除不会每次都把末尾条目搬过来填洞，重新建表时才可以整理有效条目并重建索引。<a href="https://github.com/python/cpython/blob/v3.12.0/Objects/dictobject.c" rel="noopener noreferrer">CPython字典源码</a>包含这些状态和查找步骤。</p>
+<h4 id="section-交互演示字典查找" data-desk-line="79">3.1.1 交互演示：槽位访问与键值读取</h4>
+1b:["$","$L2e","0",{"html":"$2f"}]
+1c:["$","$L31","1",{"id":"dict-index"}]
+32:T254f,
+<details data-desk-line="83">
 <summary>CPython3.12的探测公式与7→4→5的计算</summary>
 <p>CPython3.12.0的槽位数是2的幂，令<code>mask = 容量 - 1</code>，初始槽位为<code>hash &#x26; mask</code>。<code>perturb</code>从转换为无符号整数的哈希值开始，每次继续探测时执行：</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-text">perturb >>= 5
@@ -105,18 +112,20 @@ s = (5 * s + perturb + 1) &#x26; mask
 s_2=(5\times4+1)\bmod8=5</annotation></semantics></math></span>
 <p>所以访问顺序是<strong>7→4→5</strong>。这只是选定小正整数和容量后的教学推演，实际解释器还有不同键类型与布局的处理，具体可看<a href="https://github.com/python/cpython/blob/v3.12.0/Objects/dictobject.c#L895-L938" rel="noopener noreferrer">查找源码</a>。</p>
 </details>
-<h2 id="section-平均o1的条件散列分布与扩容">四、期望查询成本与扩容的均摊分析</h2>
-<p>哈希表的一次查找包含<strong>计算哈希、访问槽位、比较键</strong>。<strong>平均O(1)描述的是工作量随表中元素数量增长的方式。</strong>在下述条件满足时，查询通常只需要检查有限几个位置；访问槽位和比较键仍然都要执行。</p>
-<p>以链地址法说明，设元素数量为<code>n</code>、桶数量为<code>m</code>，负载因子为：</p>
+<h2 id="section-平均o1的条件散列分布与扩容" data-desk-line="105">四、期望查询成本与扩容的均摊分析</h2>
+<p data-desk-line="107">查找一个键，可能要经过<strong>计算哈希、访问槽位、比较键</strong>好几个步骤。既然一次查询有时还得访问多个槽位，为什么又说查找的平均时间复杂度是 O(1)？这里看的是<strong>随着表中元素增多，一次查询的平均工作量怎样变化</strong>。要让这个平均值保持在常数范围内，还得看下面几个条件。</p>
+<p data-desk-line="109">以链地址法说明，设元素数量为<code>n</code>、桶数量为<code>m</code>，负载因子为：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>α</mi><mo>=</mo><mfrac><mi>n</mi><mi>m</mi></mfrac><mo separator="true">,</mo><mspace width="2em"></mspace><mi mathvariant="double-struck">E</mi><mo stretchy="false">[</mo><msub><mi>T</mi><mrow><mi>l</mi><mi>o</mi><mi>o</mi><mi>k</mi><mi>u</mi><mi>p</mi></mrow></msub><mo stretchy="false">]</mo><mo>=</mo><mi>O</mi><mo stretchy="false">(</mo><mn>1</mn><mo>+</mo><mi>α</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\alpha=\frac{n}{m},\qquad \mathbb{E}[T_{lookup}]=O(1+\alpha)</annotation></semantics></math></span>
-<p>在键分布较均匀、哈希和比较按常数成本计算的条件下，让桶数量随元素数量增长，把α控制在常数范围内，就能保持<strong>期望O(1)查找</strong>。开放寻址还需要保留足够空槽，具体成本取决于探测规则。</p>
-<p>表装得越来越满时，需要扩容并重新安排有效条目。一次扩容可能花O(n)时间；以容量翻倍为例，多次搬迁的总量是<code>1 + 2 + 4 + …</code>，仍与最终元素数量同阶，分摊到整个插入序列上就是<strong>O(1)均摊扩容成本</strong>。</p>
-<p><strong>“期望”对应散列分布，“均摊”对应一串操作的成本分担。</strong>两者结合，才得到常说的期望均摊O(1)插入。大量冲突可能让查找退化为O(n)，长字符串首次计算哈希也需要计入长度成本。</p>
-<h3 id="section-好的哈希函数不一定复杂">4.1 哈希函数的稳定性、分布与计算成本</h3>
-<p>判断哈希函数时，需要关注<strong>结果是否稳定、计算是否足够快、常见输入是否分布合理</strong>。相等的键必须有相同的哈希值，但哈希值相同不保证键相等。</p>
-<p>CPython中7、15、23这类小正整数的哈希值就是自身，连续整数也可以分散到不同槽位。<strong>哈希函数的选择要结合输入特点和槽位映射来看分布</strong>：常见的键应尽量分散到不同位置，同时计算哈希本身也要足够快。字符串等类型还采用进程级随机化，同一字符串在不同进程中得到的哈希值可能变化；需要跨进程保存编号时，应另选稳定的标识方式（<a href="https://docs.python.org/3.12/reference/datamodel.html#object.__hash__" rel="noopener noreferrer">Python哈希约定</a>）。</p>
-<h2 id="section-python字典的常用操作与使用条件">五、Python字典的常用操作与使用条件</h2>
-<div class="code-block"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-python"><span class="hljs-comment"># 数值 -> 原数组下标</span>
+<p data-desk-line="115">在键分布较均匀、哈希和比较按常数成本计算的条件下，只要让桶数量随元素数量一起增长，把 α 控制在常数范围内，每个桶里平均挂着的记录数就不会越积越多，从而保持<strong>期望 O(1) 查找</strong>。开放寻址还需要保留足够空槽来避免探测链拉长，具体成本取决于探测规则。</p>
+<p data-desk-line="117">表装得越来越满时，需要扩容并重新安排有效条目。一次扩容可能花 O(n) 时间；以容量翻倍为例，多次搬迁的总量是<code>1 + 2 + 4 + …</code>，这个等比求和仍与最终元素数量同阶，分摊到整个插入序列上就是 <strong>O(1) 均摊扩容成本</strong>。</p>
+<p data-desk-line="119">平时常说的期望均摊 O(1) 插入，其实是把两个前提合在了一起：<strong>“期望”对应散列分布，“均摊”对应一串操作的成本分担</strong>。</p>
+<p data-desk-line="121">反过来，如果大量键落进同一个槽位，查找可能退化为 O(n)；长字符串首次计算哈希也需要计入长度成本。</p>
+<h3 id="section-好的哈希函数不一定复杂" data-desk-line="123">4.1 哈希函数的稳定性、分布与计算成本</h3>
+<p data-desk-line="125">判断哈希函数时，需要关注<strong>结果是否稳定、计算是否足够快、常见输入是否分布合理</strong>。</p>
+<p data-desk-line="127">在正确性上，相等的键必须有相同的哈希值，否则存和查会落不到同一个位置；但哈希值相同不保证键相等，所以命中槽位后依然要比较键本身。</p>
+<p data-desk-line="129">CPython中7、15、23这类小正整数的哈希值就是自身，连续整数也可以分散到不同槽位。<strong>哈希函数的选择要结合输入特点和槽位映射来看分布</strong>：常见的键应尽量分散到不同位置，同时计算哈希本身也要足够快。字符串等类型还采用进程级随机化，同一字符串在不同进程中得到的哈希值可能变化；需要跨进程保存编号时，应另选稳定的标识方式（<a href="https://docs.python.org/3.12/reference/datamodel.html#object.__hash__" rel="noopener noreferrer">Python哈希约定</a>）。</p>
+<h2 id="section-python字典的常用操作与使用条件" data-desk-line="131">五、Python字典的常用操作与使用条件</h2>
+<div class="code-block" data-desk-line="133"><div class="code-toolbar"><span>python</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="133"><code class="hljs language-python"><span class="hljs-comment"># 数值 -> 原数组下标</span>
 positions = {<span class="hljs-number">7</span>: <span class="hljs-number">4</span>, <span class="hljs-number">15</span>: <span class="hljs-number">0</span>}
 <span class="hljs-comment"># True：检查键7是否存在</span>
 <span class="hljs-built_in">print</span>(<span class="hljs-number">7</span> <span class="hljs-keyword">in</span> positions)
@@ -129,9 +138,9 @@ positions[<span class="hljs-number">7</span>] = <span class="hljs-number">1</spa
 <span class="hljs-comment"># 删除键15及对应的值</span>
 <span class="hljs-keyword">del</span> positions[<span class="hljs-number">15</span>]
 </code></pre></div>
-<p><strong>键必须可哈希</strong>：哈希值在使用期间保持稳定，相等的键有相同哈希值。整数、字符串是常见键，列表不能直接作键；元组需要其中每个元素也可哈希（<a href="https://docs.python.org/3.12/glossary.html#term-hashable" rel="noopener noreferrer">可哈希的定义</a>）。</p>
-<p><strong><code>d[key]</code>在键不存在时会抛出KeyError</strong>，需要先用<code>key in d</code>判断，或用<code>d.get(key, 默认值)</code>。Python3.7起保证字典按插入顺序迭代：更新已有键不改变位置，删除后重新插入会排到末尾。<strong>插入顺序与键的大小顺序不同</strong>，有序范围查询仍需其他结构。<a href="https://docs.python.org/3.12/library/stdtypes.html#mapping-types-dict" rel="noopener noreferrer">字典文档</a>列出了完整操作。</p>
-<h2 id="section-选择数据结构先明确需要怎样查找和修改">六、按查询与修改需求选择数据结构</h2>
+<p data-desk-line="148"><strong>键必须可哈希</strong>：哈希值在使用期间保持稳定，相等的键有相同哈希值。整数、字符串是常见键，列表不能直接作键；元组需要其中每个元素也可哈希（<a href="https://docs.python.org/3.12/glossary.html#term-hashable" rel="noopener noreferrer">可哈希的定义</a>）。</p>
+<p data-desk-line="150"><strong><code>d[key]</code>在键不存在时会抛出KeyError</strong>，需要先用<code>key in d</code>判断，或用<code>d.get(key, 默认值)</code>。Python3.7起保证字典按插入顺序迭代：更新已有键不改变位置，删除后重新插入会排到末尾。<strong>插入顺序与键的大小顺序不同</strong>，有序范围查询仍需其他结构。<a href="https://docs.python.org/3.12/library/stdtypes.html#mapping-types-dict" rel="noopener noreferrer">字典文档</a>列出了完整操作。</p>
+<h2 id="section-选择数据结构先明确需要怎样查找和修改" data-desk-line="152">六、按查询与修改需求选择数据结构</h2>
 
 
 
@@ -157,21 +166,22 @@ positions[<span class="hljs-number">7</span>] = <span class="hljs-number">1</spa
 
 
 
-<table><thead><tr><th>需要完成的操作</th><th>可以考虑的结构</th></tr></thead><tbody><tr><td><strong>按确定的键查询、计数或记录位置</strong></td><td>哈希表；两数之和属于“数值→位置”</td></tr><tr><td>按键大小查询范围、寻找前驱后继</td><td>排序数组或平衡搜索树</td></tr><tr><td>已知节点及必要链接，频繁移动或删除节点</td><td>链表；LRU缓存可结合字典定位与双向链表调整顺序</td></tr><tr><td>已知连续下标，读取或遍历数据</td><td>数组</td></tr></tbody></table>
-<p>两数之和适合用字典，是因为每一步都需要<strong>精确查询补数，并取出已经保存的原下标</strong>。把这两个需求写清楚，再回看<a href="/blog/two-sum/#section-完整代码先查询补数再写入当前元素">先查询、后写入的代码</a>，记录的含义和更新顺序就比较容易对应起来了。</p>
-<p>需要统计数量时，字典里的值也可以保存次数：<a href="/blog/sliding-window-209-438/">字母异位词窗口</a>按字符保存频次，<a href="/blog/prefix-sum/">和为K的子数组</a>按旧前缀和保存频次。键、值的含义变了，查询和更新仍然要与当前处理范围对应起来。</p>1c:["$","$L2c","2",{"html":"$30"}]
-1d:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/two-sum/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"哈希表（一）：两数之和的补数查询与下标记录"]}],["$","$Lf",null,{"href":"/blog/longest-substring-without-repeating-characters/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"滑动窗口（一）：无重复字符的最长子串与边界维护"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","two-sum",{"children":[["$","$Lf",null,{"href":"/blog/two-sum/","data-reading-start":"true","children":"哈希表（一）：两数之和的补数查询与下标记录"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","longest-substring-without-repeating-characters",{"children":[["$","$Lf",null,{"href":"/blog/longest-substring-without-repeating-characters/","data-reading-start":"true","children":"滑动窗口（一）：无重复字符的最长子串与边界维护"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","sliding-window-209-438",{"children":[["$","$Lf",null,{"href":"/blog/sliding-window-209-438/","data-reading-start":"true","children":"滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","two-pointers-42-167",{"children":[["$","$Lf",null,{"href":"/blog/two-pointers-42-167/","data-reading-start":"true","children":"相向双指针（一）：接雨水的水位判定与两数之和II"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","difference-array",{"children":[["$","$Lf",null,{"href":"/blog/difference-array/","data-reading-start":"true","children":"差分数组（一）：航班预订统计的区间更新与合并区间"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","prefix-sum",{"children":[["$","$Lf",null,{"href":"/blog/prefix-sum/","data-reading-start":"true","children":"前缀和（一）：区域和检索的区间查询与和为K的子数组"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","in-place-hash",{"children":[["$","$Lf",null,{"href":"/blog/in-place-hash/","data-reading-start":"true","children":"原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","dummy-node-linked-lists",{"children":[["$","$Lf",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","linked-list-basics",{"children":[["$","$Lf",null,{"href":"/blog/linked-list-basics/","data-reading-start":"true","children":"链表（一）：节点引用、next连接与插入删除"}],["$","span",null,{"children":"算法与数据结构"}]]}]]}]]}]]}]
-1e:["$","$L31",null,{"contentId":"hash-table-introduction"}]
-1f:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],["$","$Lf",null,{"href":"/blog/merge-sort/","children":"体验归并排序"}]]}]
-20:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
-21:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-22:["$","$L32",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-2b:true
+<table data-desk-line="154"><thead><tr><th>需要完成的操作</th><th>可以考虑的结构</th></tr></thead><tbody><tr><td><strong>按确定的键查询、计数或记录位置</strong></td><td>哈希表；两数之和属于“数值→位置”</td></tr><tr><td>按键大小查询范围、寻找前驱后继</td><td>排序数组或平衡搜索树</td></tr><tr><td>已知节点及必要链接，频繁移动或删除节点</td><td>链表；LRU缓存可结合字典定位与双向链表调整顺序</td></tr><tr><td>已知连续下标，读取或遍历数据</td><td>数组</td></tr></tbody></table>
+<p data-desk-line="161">两数之和适合用字典，是因为每一步都需要<strong>精确查询补数，并取出已经保存的原下标</strong>。把这两个需求写清楚，再回看<a href="/blog/two-sum/#section-完整代码先查询补数再写入当前元素">先查询、后写入的代码</a>，记录的含义和更新顺序就比较容易对应起来了。</p>
+<p data-desk-line="163">需要统计数量时，字典里的值也可以保存次数：<a href="/blog/sliding-window-209-438/">字母异位词窗口</a>按字符保存频次，<a href="/blog/prefix-sum/">和为K的子数组</a>按旧前缀和保存频次。键、值的含义变了，查询和更新仍然要与当前处理范围对应起来。</p>1d:["$","$L2e","2",{"html":"$32"}]
+1e:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/two-sum/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"哈希表（一）：两数之和的补数查询与下标记录"]}],["$","$L10",null,{"href":"/blog/longest-substring-without-repeating-characters/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"滑动窗口（一）：无重复字符的最长子串与边界维护"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","two-sum",{"children":[["$","$L10",null,{"href":"/blog/two-sum/","data-reading-start":"true","children":"哈希表（一）：两数之和的补数查询与下标记录"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","longest-substring-without-repeating-characters",{"children":[["$","$L10",null,{"href":"/blog/longest-substring-without-repeating-characters/","data-reading-start":"true","children":"滑动窗口（一）：无重复字符的最长子串与边界维护"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","sliding-window-209-438",{"children":[["$","$L10",null,{"href":"/blog/sliding-window-209-438/","data-reading-start":"true","children":"滑动窗口（二）：长度最小的子数组与找到字符串中所有字母异位词"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","two-pointers-42-167",{"children":[["$","$L10",null,{"href":"/blog/two-pointers-42-167/","data-reading-start":"true","children":"相向双指针（一）：接雨水的水位判定与两数之和II"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","difference-array",{"children":[["$","$L10",null,{"href":"/blog/difference-array/","data-reading-start":"true","children":"差分数组（一）：航班预订统计的区间更新与合并区间"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","prefix-sum",{"children":[["$","$L10",null,{"href":"/blog/prefix-sum/","data-reading-start":"true","children":"前缀和（一）：区域和检索的区间查询与和为K的子数组"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","in-place-hash",{"children":[["$","$L10",null,{"href":"/blog/in-place-hash/","data-reading-start":"true","children":"原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","dummy-node-linked-lists",{"children":[["$","$L10",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","linked-list-basics",{"children":[["$","$L10",null,{"href":"/blog/linked-list-basics/","data-reading-start":"true","children":"链表（一）：节点引用、next连接与插入删除"}],["$","span",null,{"children":"算法与数据结构"}]]}]]}]]}]]}]
+1f:["$","$L33",null,{"contentId":"hash-table-introduction"}]
+20:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],["$","$L10",null,{"href":"/blog/merge-sort/","children":"体验归并排序"}]]}]
+21:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
+22:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+23:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+24:["$","$L34",null,{"children":["$","$2a",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+2d:true
 7:300
-33:null
+35:null
 7:C
-2a:0
+2c:0
 9:"$undefined"
 5:"$undefined"
-29:"$undefined"
-23:"$undefined"
+2b:"$undefined"
+25:"$undefined"

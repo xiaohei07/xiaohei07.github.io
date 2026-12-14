@@ -1,44 +1,45 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T2f44,<span id="问题说明" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-问题说明">问题说明</h3>
-<p>在使用hexo部署博客时，使用了<a href="https://hexo.fluid-dev.com/" rel="noopener noreferrer">fluid主题</a>，该主题可以使用<a href="https://github.com/tscanlin/tocbot" rel="noopener noreferrer">tocbot</a>在右侧生成一个跳转的目录，如下：</p>
-<p><img src="https://s21.ax1x.com/2024/07/16/pkIezKH.png" alt="image-20240716091527332" width="383" height="286" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
-<p>为了使用更强的markdown渲染器，选择将hexo默认markdown渲染器的hexo-renderer-marked卸载，转而安装 <a href="https://github.com/hexojs/hexo-renderer-markdown-it" rel="noopener noreferrer">hexo-renderer-markdown-it</a>，该渲染器支持在<code>&#x3C;hi></code>标签上<strong>自动生成标题锚点，并自动生成标题id</strong>，该标题id即可用于tocbot自动扫描，并为右侧的目录生成跳转链接，保证右侧目录的正确跳转</p>
-<p>但为了在文章正文中插入目录（一般是开头），需要其他的插件的支持，考虑到<a href="https://github.com/medfreeman/markdown-it-toc-and-anchor" rel="noopener noreferrer">markdown-it-toc-and-anchor</a>现在已不再维护，其使用的markdown-it版本太低，故添加插件<a href="https://github.com/bubkoo/hexo-toc" rel="noopener noreferrer"><strong>hexo-toc</strong></a>用于<strong>生成标题锚点和文章目录</strong>（标题锚点请在hexo-renderer-markdown-it和hexo-toc中二选一），该插件只需要在markdown文章中任意位置添加<code>&#x3C;!-- toc --></code>即可生成目录</p>
-<p>但是，同时使用二者导致了一个特殊的bug，<strong>即右侧的tocbot目录的跳转只能回到文章页面的顶部，无法正确跳转到标题位置</strong>，通过浏览器的F12检查得知了其原因：</p>
-<img src="https://s21.ax1x.com/2024/07/16/pkIm1iV.png" alt="image-20240716092938088" width="982" height="116" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-<p><img src="https://s21.ax1x.com/2024/07/16/pkImwIx.png" alt="image-20240716092903108" width="536" height="84" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
-<p>这里可以看到，&#x3C;h3>目录并未像预期的那样生成id，而是添加了一个<code>&#x3C;span></code>标签，并在其中生成了标题id，这使得tocbot的扫描结果变成了如下的情况：</p>
-<p><img src="https://s21.ax1x.com/2024/07/16/pkImGzF.png" alt="image-20240716093158727" width="1009" height="349" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
-<p>通过<strong>标题跳转的超链接标签&#x3C;a title>中的href=“#”可知，tocbot生成的标题超链接只能回滚到页面顶部，无法跳转到指定的目录标题位置，而这正是因为标题id位于&#x3C;span>标签，无法被tocbot获得所导致的</strong>，此时，只能通过tocbot中的标题锚点，即“¶”完成正确跳转</p>
-<p><span id="correct_html" class="legacy-anchor" aria-hidden="true"></span><span id="user-content-correct_html"> </span><strong>如果需要tocbot正常工作，标题处的html结构和tocbot的html结构应如下</strong>：</p>
-<img src="https://s21.ax1x.com/2024/07/16/pkImDJK.png" alt="image-20240716094617125" width="528" height="112" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-<p><img src="https://s21.ax1x.com/2024/07/16/pkIm6Qe.png" alt="image-20240716094654457" width="951" height="259" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
-<p>观察可知，<strong>在&#x3C;h3>标签中生成了标题的id，而不是在一个span标签中，进而tocbot在扫描后可以在自动目录中正确生成对应的href链接，指向该标题id，此时的点击应能正确跳转</strong></p>
-<span id="问题解决" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-问题解决">问题解决</h3>
-<p>在本人尝试了多种方法后，最终在github的issue区<a href="https://github.com/YenYuHsuan/hexo-theme-beantech/issues/11" rel="noopener noreferrer">Content's link show 'undefine' · Issue #11 · YenYuHsuan/hexo-theme-beantech (github.com)</a>中，看到了 <a href="https://github.com/fawks96" rel="noopener noreferrer">fawks96</a> 这位大佬的回复，并以此解决了问题：</p>
-<p><img src="https://s21.ax1x.com/2024/07/16/pkImNL9.png" alt="image-20240716094108934" width="973" height="919" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
-<p>这里的代码位于博客目录下的<code>node_modules\hexo-toc\lib\filter.js</code>文件内，打开后如下：</p>
-<p><img src="https://s21.ax1x.com/2024/07/16/pkImdd1.png" alt="image-20240716094343221" width="981" height="629" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
-<p>代码说明如下</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>// 为$title元素设置一个id属性，属性值为变量id的值。
+14:T33a0,<span id="问题说明" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-问题说明" data-desk-line="2">问题说明</h3>
+<p data-desk-line="4">在使用hexo部署博客时，使用了<a href="https://hexo.fluid-dev.com/" rel="noopener noreferrer">fluid主题</a>，该主题可以使用<a href="https://github.com/tscanlin/tocbot" rel="noopener noreferrer">tocbot</a>在右侧生成一个跳转的目录，如下：</p>
+<p data-desk-line="6"><img src="/images/desk-archive/02-pkIezKH.png" alt="image-20240716091527332" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
+<p data-desk-line="8">为了使用更强的markdown渲染器，选择将hexo默认markdown渲染器的hexo-renderer-marked卸载，转而安装 <a href="https://github.com/hexojs/hexo-renderer-markdown-it" rel="noopener noreferrer">hexo-renderer-markdown-it</a>，该渲染器支持在<code>&#x3C;hi></code>标签上<strong>自动生成标题锚点，并自动生成标题id</strong>，该标题id即可用于tocbot自动扫描，并为右侧的目录生成跳转链接，保证右侧目录的正确跳转</p>
+<p data-desk-line="10">但为了在文章正文中插入目录（一般是开头），需要其他的插件的支持，考虑到<a href="https://github.com/medfreeman/markdown-it-toc-and-anchor" rel="noopener noreferrer">markdown-it-toc-and-anchor</a>现在已不再维护，其使用的markdown-it版本太低，故添加插件<a href="https://github.com/bubkoo/hexo-toc" rel="noopener noreferrer"><strong>hexo-toc</strong></a>用于<strong>生成标题锚点和文章目录</strong>（标题锚点请在hexo-renderer-markdown-it和hexo-toc中二选一），该插件只需要在markdown文章中任意位置添加<code>&#x3C;!-- toc --></code>即可生成目录</p>
+<p data-desk-line="12">当时在旧版 Hexo 博客加 Fluid 主题环境下，原本希望一边靠 markdown-it 渲染正文，一边靠 hexo-toc 生成文首目录；结果同时开启之后，页面上出现了异常：<strong>点击右侧 tocbot 目录，页面只会直接跳回顶部，无法定位到对应标题位置</strong>。按 F12 打开浏览器开发者工具检查 DOM 结构，就能看到问题出在哪：</p>
+<img src="/images/desk-archive/09-pkIm1iV.png" alt="image-20240716092938088" data-desk-line="14" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<p data-desk-line="16"><img src="/images/desk-archive/03-pkImwIx.png" alt="image-20240716092903108" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
+<p data-desk-line="18">可以看到，这里的 &#x3C;h3> 标签本身完全没有挂上 id 属性，插件反倒在里面包了一层 <code>&#x3C;span></code>，把标题 id 放到了这个内层标签上；于是 tocbot 按标题元素扫描时就变成了下面这样：</p>
+<p data-desk-line="20"><img src="/images/desk-archive/04-pkImGzF.png" alt="image-20240716093158727" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
+<p data-desk-line="22">从目录超链接标签&#x3C;a title>中的href=“#”可以看出，<strong>tocbot因扫描不到标题自身的id，生成的目录链接全都指向“#”（即跳回页面顶部），而真正的标题id躲在内部的&#x3C;span>标签里导致无法被tocbot识别</strong>；此时只能点标题旁的“¶”锚点才能正确跳转。</p>
+<p data-desk-line="24"><span id="correct_html" class="legacy-anchor" aria-hidden="true"></span><span id="user-content-correct_html"> </span><strong>如果需要tocbot正常工作，标题处的html结构和tocbot的html结构应如下</strong>：</p>
+<img src="/images/desk-archive/10-pkImDJK.png" alt="image-20240716094617125" data-desk-line="26" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<p data-desk-line="28"><img src="/images/desk-archive/05-pkIm6Qe.png" alt="image-20240716094654457" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
+<p data-desk-line="30">对照这两处 HTML，关键在于 <strong>tocbot 扫描的是标题元素本身</strong>。在当时的配置下，只要 &#x3C;h3> 自己带有正确的 id，目录就能生成对应的 href。标题里有没有 span，并不直接决定跳转能否成功。</p>
+<span id="问题解决" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-问题解决" data-desk-line="32">问题解决</h3>
+<p data-desk-line="34">在本人尝试了多种方法后，最终在github的issue区<a href="https://github.com/YenYuHsuan/hexo-theme-beantech/issues/11" rel="noopener noreferrer">Content's link show 'undefine' · Issue #11 · YenYuHsuan/hexo-theme-beantech (github.com)</a>中，看到了 <a href="https://github.com/fawks96" rel="noopener noreferrer">fawks96</a> 这位大佬的回复，并以此解决了问题：</p>
+<p data-desk-line="36"><img src="/images/desk-archive/06-pkImNL9.png" alt="image-20240716094108934" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
+<p data-desk-line="38">按照 issue 里指向的位置，当时安装版本的处理逻辑位于博客目录下的 <code>node_modules\hexo-toc\lib\filter.js</code> 文件内，打开后能看到负责改写标题结构的几行代码：</p>
+<p data-desk-line="40"><img src="/images/desk-archive/07-pkImdd1.png" alt="image-20240716094343221" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
+<p data-desk-line="42">代码说明如下</p>
+<div class="code-block" data-desk-line="44"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="44"><code>// 为$title元素设置一个id属性，属性值为变量id的值。
 $title.attr('id', id);
 
 // 移除标题元素$title下的所有直接子元素中的&#x3C;a>标签，即：如果标题元素$title的子元素中包含&#x3C;a>标签，这些&#x3C;a>标签会被从html结构中移除
@@ -48,12 +49,13 @@ $title.html( '&#x3C;span id="' + id + '">' + $title.html() + '&#x3C;/span>' );
 // 移除标题元素$title上的id属性
 $title.removeAttr('id');
 </code></pre></div>
-<p>从这里可以看出，<strong>hexo-toc在更新后直接移除了标题中的id和子元素中的超链接，改为添加&#x3C;span>标签，这里没有考虑其他插件的工作过程和效果，因此最终导致了问题的发生</strong></p>
-<p>解决方法也很简单，直接修改源码(回滚版本)，即可：</p>
-<p><img src="https://s21.ax1x.com/2024/07/16/pkIMYfx.png" alt="image-20240716100825645" width="781" height="185" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
-<p>重新部署，可以看到其效果如<a href="/blog/hexo-tocbot-anchor-conflict/#correct_html">上面的正确结构</a>所示，且所有跳转均恢复正常</p>
-<p>最后，附上我个人Blog中的<code>_config.yml</code>的<code>hexo-renderer-markdown-it</code>和<code>hexo-toc</code>配置：</p>
-<div class="code-block"><div class="code-toolbar"><span>yml</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-yml"><span class="hljs-comment"># hexo-toc config—— by &#x3C;!-- toc --> to insert toc</span>
+<p data-desk-line="56">从这里可以看出，<strong>hexo-toc在更新后直接移除了标题中的id和子元素中的超链接，改为添加&#x3C;span>标签，这里没有考虑其他插件的工作过程和效果，因此最终导致了问题的发生</strong></p>
+<p data-desk-line="58">按 issue 里的做法，我修改了本地插件源码，让标题保留自己的 id。直接改依赖包有个问题，重装依赖后，改过的文件可能被覆盖。锁定版本只能固定安装的包，想保留手动修改，还需要保存补丁，并在安装后应用它。</p>
+<p data-desk-line="60">当时改完的代码如下。</p>
+<p data-desk-line="62"><img src="/images/desk-archive/08-pkIMYfx.png" alt="image-20240716100825645" loading="lazy" decoding="async" referrerpolicy="no-referrer"></p>
+<p data-desk-line="64">重新部署，可以看到其效果如<a href="/blog/hexo-tocbot-anchor-conflict/#correct_html">上面的正确结构</a>所示，且所有跳转均恢复正常</p>
+<p data-desk-line="66">最后附上当时这套 Hexo 博客在站点根目录 <code>_config.yml</code> 中的 <code>hexo-renderer-markdown-it</code> 与 <code>hexo-toc</code> 配置作为对照（注意这里把 markdown 锚点里的 permalink 设为 false，把标题旁的链接交给 toc 插件生成）：</p>
+<div class="code-block" data-desk-line="68"><div class="code-toolbar"><span>yml</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="68"><code class="hljs language-yml"><span class="hljs-comment"># hexo-toc config—— by &#x3C;!-- toc --> to insert toc</span>
 <span class="hljs-attr">toc:</span>
   <span class="hljs-attr">maxdepth:</span> <span class="hljs-number">6</span>
   <span class="hljs-attr">class:</span> <span class="hljs-string">toc</span>
@@ -101,8 +103,8 @@ $title.removeAttr('id');
     <span class="hljs-attr">case:</span> <span class="hljs-number">0</span>
     <span class="hljs-attr">separator:</span> <span class="hljs-string">'-'</span>
 </code></pre></div>
-<p>如果同样使用fluid主题的话，注意主题配置文件<code>_config.yml</code>的<code>anchorjs</code>需要关闭：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>  # 为文章内容中的标题添加锚图标，此处需要关系
+<p data-desk-line="118">这套配置里还关闭了 Fluid 主题 <code>_config.yml</code> 中的 <code>anchorjs</code>，避免主题再给标题添加一个锚点图标。</p>
+<div class="code-block" data-desk-line="120"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="120"><code>  # 为文章内容中的标题添加锚图标，此处需要关系
   # Add an anchor icon to the title on the post page
   anchorjs:
     enable: false
@@ -113,25 +115,27 @@ $title.removeAttr('id');
     visible: always
     # Options: § | # | ❡
     icon: "❡"
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#bugs","children":["Bug解决",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"bug解决——hexo插件冲突导致tocbot生成目录跳转异常"}],["$","p",null,{"className":"article-deck","children":"记录 Hexo 目录跳转回页首的问题，沿 DOM 和插件源码排查标题 ID，并保留解法来源"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2024-07-16","children":"2024-07-16"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,261"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","个人博客",{"href":"/blog/#tag=%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2","children":"个人博客"}],["$","$L10","问题排查",{"href":"/blog/#tag=%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5","children":"问题排查"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-问题说明","text":"问题说明","level":3},{"id":"section-问题解决","text":"问题解决","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#bugs","children":["Bug解决",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["bug解决——hexo插件冲突导致tocbot生成目录跳转异常"]}],["$","p",null,{"className":"article-deck","children":"记录 Hexo 目录跳转回页首的问题，沿 DOM 和插件源码排查标题 ID，并保留解法来源"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2024-07-16","children":"2024-07-16"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,456"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","个人博客",{"href":"/blog/#tag=%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2","children":"个人博客"}],["$","$L11","问题排查",{"href":"/blog/#tag=%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5","children":"问题排查"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-问题说明","text":"问题说明","level":3},{"id":"section-问题解决","text":"问题解决","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"hexo-tocbot-anchor-conflict","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"bug解决——hexo插件冲突导致tocbot生成目录跳转异常 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"记录 Hexo 目录跳转回页首的问题，沿 DOM 和插件源码排查标题 ID，并保留解法来源。"}],["$","link","2",{"rel":"canonical","href":"/blog/hexo-tocbot-anchor-conflict/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/projects/personal-site/web-testing-observability/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"Web工程验证：测试层次、性能指标与请求排查"]}],["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python标准库——os模块常用方法"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-10-linux-diagnostics",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","data-reading-start":"true","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}],["$","span",null,{"children":"部署与运维"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"hexo-tocbot-anchor-conflict"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"bug解决——hexo插件冲突导致tocbot生成目录跳转异常 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"记录 Hexo 目录跳转回页首的问题，沿 DOM 和插件源码排查标题 ID，并保留解法来源。"}],["$","link","2",{"rel":"canonical","href":"/blog/hexo-tocbot-anchor-conflict/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/projects/personal-site/web-testing-observability/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"Web工程验证：测试层次、性能指标与请求排查"]}],["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python标准库——os模块常用方法"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-10-linux-diagnostics",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","data-reading-start":"true","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}],["$","span",null,{"children":"部署与运维"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"hexo-tocbot-anchor-conflict"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

@@ -1,35 +1,36 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T3b0c,<span id="四函数式编程" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四函数式编程">（四）函数式编程</h3>
-<p>Python是面向对象的程序设计语言，也是面向过程的程序语言,同时也支持函数式编程。</p>
-<p>Pyhon标准库functools 提供了若干关于函数的函数，提供了Haskell和Standard ML中的函数式程序设计工具。</p>
-<p>Python中的函数与其他数据类型处于平等地位，因此函数可以赋值给变量，可以作为参数传入其他函数，存储在其他数据结构中，或者作为函数的返回值。</p>
-<span id="1-作为对象的函数" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-作为对象的函数">1. 作为对象的函数：</h4>
-<p>函数在Python中是作为对象存在的，故函数对象可以赋值给变量，然后调用该变量。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def printself():
+14:T4b0b,<span id="四函数式编程" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四函数式编程" data-desk-line="2">（四）函数式编程</h3>
+<p data-desk-line="4">平时写程序时常见的是把数字、列表这些数据传给函数处理；但如果想把“一段计算规则”本身也当作值来传递、存放或者返回——比如按需切换不同的处理动作——就要用到函数式编程的思路。Python支持面向对象和面向过程，同时也支持函数式编程。</p>
+<p data-desk-line="6">Python标准库functools提供了若干操作函数的工具，涵盖了Haskell和Standard ML等语言中常见的函数式程序设计能力。</p>
+<p data-desk-line="8">Python中的函数与其他数据类型处于平等地位（一等对象），因此函数可以赋值给变量，作为参数传入其他函数，存入数据结构中，或者作为函数的返回值——这也是高阶函数与装饰器的基础。</p>
+<span id="1-作为对象的函数" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-作为对象的函数" data-desk-line="10">1. 作为对象的函数：</h4>
+<p data-desk-line="12">因为函数在Python中也是一个对象，写下函数名而不加括号时，拿到的就是这个函数对象本身——它可以像数字或字符串那样赋给另一个变量名，之后在这个新名字后面加上括号就能照常调用。</p>
+<div class="code-block" data-desk-line="14"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="14"><code>def printself():
     print("123321")
 copyfun = printself
 copyfun()
 </code></pre></div>
-<p>数据结构内的函数：函数作为对象，也可以存储数据结构内部。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def fun1():
+<p data-desk-line="21">数据结构内的函数：函数作为对象，也可以存储在列表、字典等数据结构内部。</p>
+<div class="code-block" data-desk-line="23"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="23"><code>def fun1():
     print("fun1")
 def fun2():
     print("fun2")
@@ -40,8 +41,8 @@ map_fun[2]()
 #运行结果：
 # fun2
 </code></pre></div>
-<p>函数作为参数和返回值：函数可以作为其他函数的参数和返回值，接受函数作为输入或返回函数的函数叫做高阶函数。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def fun_use(fun,list_use):
+<p data-desk-line="36">函数作为参数和返回值：函数可以作为其他函数的参数和返回值，接受函数作为输入或返回函数的函数叫做高阶函数。</p>
+<div class="code-block" data-desk-line="38"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="38"><code>def fun_use(fun,list_use):
     return fun(list_use)
 print(fun_use(max,[1,2,3,4,5,6,3.4,7.2]))
 # 运行结果:
@@ -66,60 +67,60 @@ print(fun_use(2,1))
 # 3
 # 1
 </code></pre></div>
-<p>函数名实际上也是变量，可以让函数名指向其他对象，但是这样会导致原有的函数无法使用。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def add(a,b):
+<p data-desk-line="65">也正因为函数名本质上只是指向函数对象的变量名，如果像下面这样把函数名重新绑定成另一个普通值（比如整数），原本的函数对象就不再能通过这个名字调用了（一旦调用就会报错）：</p>
+<div class="code-block" data-desk-line="67"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="67"><code>def add(a,b):
     return a+b
 add =10
 print(add)
 #运行结果：
 # 10
 </code></pre></div>
-<p>嵌套函数、Lambda表达式也是函数式编程的一部分，详见之前的博客，下面介绍更进一步的内容。</p>
-<span id="2-map-filter-和-reduce" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-mapfilter-和-reduce">2. Map、Filter 和 Reduce:</h4>
-<span id="1-map函数" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1-map函数">(1) map函数：</h5>
-<p>map 函数的功能是对可迭代对象中的每个元素都调用指定的函数，并返回一个map对象的iterator迭代器（可以转化为list对象）。</p>
-<p>语法格式：<em><strong>map(function, iterable)</strong></em></p>
-<p>function参数表示传入的函数，可以是内置函数、自定义函数或者 lambda 匿名函数，iterable表示可迭代对象，可以是列表、元组等，允许一到多个。</p>
-<p>一般用于对某个集合对象的全部值执行某个特定操作。</p>
-<p>map() 函数由 C 语言实现，执行效率高。</p>
-<p>例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_use = [1,2,3,4,5,6,7,8,9]
+<p data-desk-line="76">嵌套函数、Lambda表达式也是函数式编程的一部分，详见之前的博客，下面介绍更进一步的内容。</p>
+<span id="2-map-filter-和-reduce" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-mapfilter-和-reduce" data-desk-line="78">2. Map、Filter 和 Reduce:</h4>
+<span id="1-map函数" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1-map函数" data-desk-line="80">(1) map函数：</h5>
+<p data-desk-line="82">map 函数会把指定函数依次作用到可迭代对象的每个元素上，并返回一个 map 对象的 iterator 迭代器（需要一次性查看全部结果时，可以转化为 list 对象）。</p>
+<p data-desk-line="84">语法格式：<em><strong>map(function, iterable)</strong></em></p>
+<p data-desk-line="86">function参数表示传入的函数，可以是内置函数、自定义函数或者 lambda 匿名函数；iterable表示可迭代对象（如列表、元组等），允许传入一到多个（传多个时，每次从各对象各取一项，并在最短的对象耗尽时停止）。</p>
+<p data-desk-line="88">一般用于对某个集合对象的全部值执行某个特定操作。</p>
+<p data-desk-line="90">map() 函数由 C 语言实现，执行效率高。</p>
+<p data-desk-line="92">例子如下：</p>
+<div class="code-block" data-desk-line="94"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="94"><code>list_use = [1,2,3,4,5,6,7,8,9]
 list_new = list(map(lambda x:x*2, list_use))
 print(list_new)
 # 运行结果：
 # [2, 4, 6, 8, 10, 12, 14, 16, 18]
 </code></pre></div>
-<span id="2-fiter函数" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2-fiter函数">(2) fiter函数：</h5>
-<p>filter函数的功能是对传入的可迭代对象中的每个元素，都进行函数判断，并返回True或者False，最后将返回 True 的元素组成一个新的可遍历的集合对象，返回其迭代器。</p>
-<p>语法格式：<em><strong>filter(function, iterable)</strong></em></p>
-<p>function参数表示传入的函数，可以是内置函数、自定义函数或者 lambda 匿名函数，iterable表示可迭代对象，可以是列表、元组等，允许一到多个。</p>
-<p>一般用于筛除可迭代对象的不想要的项。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_use = [1,2,3,4,5,6,7,8,9]
+<span id="2-fiter函数" class="legacy-anchor" aria-hidden="true"></span><span id="section-2-fiter函数" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2-filter函数" data-desk-line="102">(2) filter函数：</h5>
+<p data-desk-line="104"><code>filter()</code>（筛选）在 Python 3 中返回迭代器，按需取出让判断函数返回真值的元素。把判断函数设为 <code>None</code> 时，直接根据元素自身的真值筛选。</p>
+<p data-desk-line="106">语法格式：<em><strong>filter(function, iterable)</strong></em></p>
+<p data-desk-line="108">function参数表示传入的判断函数（可以是内置函数、自定义函数或lambda匿名函数），iterable表示要筛选的单个可迭代对象（如列表、元组等）。</p>
+<p data-desk-line="110">一般用于筛除可迭代对象的不想要的项。</p>
+<div class="code-block" data-desk-line="112"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="112"><code>list_use = [1,2,3,4,5,6,7,8,9]
 list_new = list(filter(lambda x:x%2==0, list_use))
 print(list_new)
 # 运行结果：
 # [2, 4, 6, 8]
 </code></pre></div>
-<span id="3redeuce函数" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3redeuce函数">（3）redeuce函数：</h5>
-<p>reduce() 函数通常用来对一个集合做一些累积操作。</p>
-<p>语法格式：<em><strong>reduce(function, iterable)</strong></em></p>
-<p>function规定必须传入一个包含 2 个参数的函数；iterable 表示可迭代对象，可以是列表、元组等，允许一到多个。</p>
-<p>reduce() 函数在Python 3.x 中已经从内置函数中被移除，在functools模块使用 ，需要导入functools模块。</p>
-<p>reduce 函数一般用于总结或者概述数据集。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>import functools
+<span id="3redeuce函数" class="legacy-anchor" aria-hidden="true"></span><span id="section-3redeuce函数" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3reduce函数" data-desk-line="120">（3）reduce函数：</h5>
+<p data-desk-line="122"><code>functools.reduce()</code>（归约）用一个二元函数把可迭代对象的元素依次合并为一个结果。</p>
+<p data-desk-line="124">语法格式：<em><strong>reduce(function, iterable)</strong></em></p>
+<p data-desk-line="126">function规定必须传入一个包含2个参数的函数；iterable表示要进行累积计算的单个可迭代对象（如列表、元组等）。</p>
+<p data-desk-line="128">reduce() 函数在Python 3.x 中已经从内置函数中被移除，在functools模块使用 ，需要导入functools模块。</p>
+<p data-desk-line="130">reduce 函数一般用于总结或者概述数据集。</p>
+<div class="code-block" data-desk-line="132"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="132"><code>import functools
 list_use = [3,4,5,6,7]
 list_new = functools.reduce(lambda x,y:x+y, list_use)
 print(list_new)
 # 运行结果：
 # 25
 </code></pre></div>
-<span id="3-函数装饰器" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-函数装饰器">3. 函数装饰器：</h4>
-<span id="1闭包" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1闭包">（1）闭包：</h5>
-<p>是指在函数中嵌套其他函数时引用外部函数变量，即在一个内部函数中，对外部作用域的变量进行引用，内部函数即为闭包。</p>
-<p>一般情况下，内部函数是外部函数的返回值。</p>
-<p>闭包无法修改外部函数的局部变量。</p>
-<p>举例：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def add_two(a):
+<span id="3-函数装饰器" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-函数装饰器" data-desk-line="141">3. 函数装饰器：</h4>
+<span id="1闭包" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1闭包" data-desk-line="143">（1）闭包：</h5>
+<p data-desk-line="145">有时希望一个函数能“带着配置或状态”被留下来多次调用（比如先固定一个基数，后面再反复传第二个数去相加），又不想把配置写死在全局变量里——这就用到了闭包：内层嵌套函数引用了外层函数的局部变量，外层函数把内层函数返回出去后，外层函数虽然执行结束了，这些被记住的局部变量依然可以在后续调用内层函数时继续读取。</p>
+<p data-desk-line="147">一般情况下，内部函数是外部函数的返回值。</p>
+<p data-desk-line="149">闭包默认无法直接重新绑定修改外层函数的局部变量（如需修改，需像前文那样使用nonlocal声明）。</p>
+<p data-desk-line="151">举例：</p>
+<div class="code-block" data-desk-line="153"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="153"><code>def add_two(a):
     def add_new(b):
         return a+b
     return add_new
@@ -127,29 +128,27 @@ print(add_two(2)(3))
 # 运行结果：
 # 5
 </code></pre></div>
-<span id="2装饰器" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2装饰器">（2）装饰器：</h5>
-<p>是闭包的一个应用，能够使得代码更简短。</p>
-<p>装饰器是用于拓展原函数功能的一种函数，不需要修改原函数的内容和调用。</p>
-<p>装饰器常用于授权、日志等行为。</p>
-<p>语法格式：</p>
-<p><strong>def 装饰器函数名(唯一形参):</strong></p>
-<p>​	<strong>函数体</strong></p>
-<p><strong>@装饰器函数名</strong></p>
-<p><strong>def 被装饰的函数名(形参列表):</strong></p>
-<p>​	<strong>函数体</strong></p>
-<p>使用时直接调用被装饰的函数名即可。</p>
-<p>装饰器函数的形参需要一个函数作为参数传入，同时需要在内部代码块执行该函数，以保证被装饰函数的正确执行。</p>
-<p>传参时和带参数时需要装饰器函数嵌套函数，后面进行介绍。</p>
-<p>Python内置了3种函数装饰器，分别是＠staticmethod、＠classmethod 和@property，我们也可以自己定义函数装饰器。</p>
-<p><strong>装饰器完成的内容：</strong></p>
-<ul>
+<span id="2装饰器" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2装饰器" data-desk-line="163">（2）装饰器：</h5>
+<p data-desk-line="165">当你想给好几个已有函数统一加上“执行前后打日志”“检查登录权限”之类的通用步骤时，逐个改写每个函数的源码不仅繁琐还容易漏。装饰器正是闭包的一个典型应用——它用来在不修改原函数内部代码和原有调用方式的前提下，为函数外包一层额外行为。</p>
+<p data-desk-line="167">从实现形式上看，装饰器本身也是一个接收函数对象并通常返回新可调用对象的函数，从而把拓展逻辑加到原函数外部。</p>
+<p data-desk-line="169">装饰器常用于授权、日志等行为。</p>
+<p data-desk-line="171">语法格式：</p>
+<p data-desk-line="173"><strong>def 装饰器函数名(唯一形参):</strong></p>
+<p data-desk-line="175">​	<strong>函数体</strong></p>
+<p data-desk-line="177"><strong>@装饰器函数名</strong></p>
+<p data-desk-line="179"><strong>def 被装饰的函数名(形参列表):</strong></p>
+<p data-desk-line="181">​	<strong>函数体</strong></p>
+<p data-desk-line="183">如果装饰器返回了可调用对象，就可以继续通过原来的函数名调用它。装饰器接收函数对象，什么时候执行原函数，取决于装饰器的写法。后面会看到用内层函数把这一步推迟到调用时的例子。</p>
+<p data-desk-line="185">Python内置了3种常用的类方法/属性装饰器，分别是@staticmethod、@classmethod和@property，我们也可以自己定义函数装饰器。</p>
+<p data-desk-line="187"><strong>装饰器完成的内容：</strong></p>
+<ul data-desk-line="189">
 <li>将被装饰的函数作为参数传给装饰器函数（后面->前面）。</li>
-<li>将被装饰的函数的返回值替换成装饰器函数的返回值（前面->后面）。</li>
+<li>把原来的函数名重新绑定到装饰器的返回值。</li>
 </ul>
-<p>实际上，就是把装饰器函数的功能按一定逻辑顺序加入到被装饰的函数当中，使得原函数不需要修改。</p>
-<p>因此，不用@函数也可以完成装饰器的功能，只是相对而言阅读比较困难。</p>
-<p>例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def use_decorator_fun(used_for_decorator_fun):
+<p data-desk-line="192">实际上，就是把装饰器函数的功能按一定逻辑顺序加入到被装饰的函数当中，使得原函数不需要修改。</p>
+<p data-desk-line="194">因此，不用@语法糖也可以完成装饰器的绑定，只是可读性相对差一些；注意下面这组最初示例没有嵌套内层包装函数，因此定义时就执行完了原函数并返回了布尔值result。</p>
+<p data-desk-line="196">例子如下：</p>
+<div class="code-block" data-desk-line="198"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="198"><code>def use_decorator_fun(used_for_decorator_fun):
     print("添加新功能的位置，在被装饰的函数执行之前执行")
     used_for_decorator_fun()
     print("添加新功能的位置，在被装饰的函数执行之后执行")
@@ -161,7 +160,7 @@ def used_for_decorator_fun():
         print(i,end=',')
     print("\n执行完毕")
 
-result = used_for_decorator_fun
+result = used_for_decorator_fun  # 这里取到装饰器返回的 True，不再调用函数
 if result:
     print("执行成功")
 # 运行结果：
@@ -173,8 +172,8 @@ if result:
 # 执行成功
 
 </code></pre></div>
-<p>如果不用@，可以是以下形式来表示：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def use_decorator_fun(used_for_decorator_fun):
+<p data-desk-line="224">如果不用@，可以是以下形式来表示：</p>
+<div class="code-block" data-desk-line="226"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="226"><code>def use_decorator_fun(used_for_decorator_fun):
     print("添加新功能的位置，在被装饰的函数执行之前执行")
     used_for_decorator_fun()
     print("添加新功能的位置，在被装饰的函数执行之后执行")
@@ -184,8 +183,8 @@ def used_for_decorator_fun():
     for i in range(1,11,2):
         print(i,end=',')
     print("\n执行完毕")
-used_for_decorator_fun =use_decorator_fun(used_for_decorator_fun)
-result = used_for_decorator_fun
+used_for_decorator_fun = use_decorator_fun(used_for_decorator_fun)
+result = used_for_decorator_fun  # 原函数名已经绑定到布尔值 True
 if result:
     print("执行成功")
 # 运行结果：
@@ -196,13 +195,13 @@ if result:
 # 添加新功能的位置，在被装饰的函数执行之后执行
 # 执行成功
 </code></pre></div>
-<p>可以看到，@use_decorator_fun只是换成了used_for_decorator_fun =use_decorator_fun(used_for_decorator_fun)，不过此句的位置换到了两个函数定义之后。</p>
-<p>这就是装饰器的实质。</p>
-<span id="3装饰器传参" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3装饰器传参">（3）装饰器传参：</h5>
-<p>被装饰的函数带有参数时，需要对装饰器函数进行处理，以便前者为后者传递参数。</p>
-<p>此时，需要为装饰器函数增加一个嵌套函数，嵌套的内部函数带有形参列表，如果其接收参数数量确定可以直接指定好形参列表数量，但多数时候参数数量是不固定的，此时使用前文已讲述的过的两个参数*args和**kwargs来完成接收任意数量参数的要求。</p>
-<p>例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def fun_use_add(fun_use):
+<p data-desk-line="250">可以看到，@use_decorator_fun只是换成了used_for_decorator_fun =use_decorator_fun(used_for_decorator_fun)，不过此句的位置换到了两个函数定义之后。</p>
+<p data-desk-line="252">这里要留意，装饰器在定义阶段就调用了原函数，返回的是 <code>True</code>，此时再写 <code>used_for_decorator_fun()</code> 就会抛出 <code>TypeError</code>。通常希望装饰后的函数还能多次调用，就需要让装饰器返回一个可调用对象。</p>
+<span id="3装饰器传参" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3装饰器传参" data-desk-line="254">（3）装饰器传参：</h5>
+<p data-desk-line="256">被装饰的函数带有参数时，需要对装饰器函数进行处理，以便前者为后者传递参数。</p>
+<p data-desk-line="258">给装饰器再加一层函数时，内层函数也需要接收参数。形参固定时可以直接写出来。如果还不知道被装饰函数会收到哪些实参，可以用前面介绍过的 <code>*args</code> 和 <code>**kwargs</code> 接收，再转交给它。</p>
+<p data-desk-line="260">例子如下：</p>
+<div class="code-block" data-desk-line="262"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="262"><code>def fun_use_add(fun_use):
     def fun_use_add_fact(a):
         print("添加新功能的位置，在被装饰的函数执行之前执行")
         fun_use(a)
@@ -226,8 +225,8 @@ if result:
 # 添加新功能的位置，在被装饰的函数执行之后执行
 # 执行成功
 </code></pre></div>
-<p>此时完成了一个参数的传递，如果参数不固定，可以改为：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def fun_use_add(fun_use):
+<p data-desk-line="288">上面这种写法固定写死了单个形参，如果被装饰函数的参数个数和类型并不固定，就可以改用通用可变参数：</p>
+<div class="code-block" data-desk-line="290"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="290"><code>def fun_use_add(fun_use):
     def fun_use_add_fact(*args,**kwargs):
         print("添加新功能的位置，在被装饰的函数执行之前执行")
         fun_use(*args,**kwargs)
@@ -251,12 +250,12 @@ if result:
 # 添加新功能的位置，在被装饰的函数执行之后执行
 # 执行成功
 </code></pre></div>
-<span id="4带参数的装饰器" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-4带参数的装饰器">（4）带参数的装饰器：</h5>
-<p>装饰器除了接收原函数任意类型和数量的参数，还可以接收自己定义的参数。</p>
-<p>此时，需要在装饰器函数外部额外嵌套一层函数，该层负责接收自己定义的参数，内部代码块的对应return也要添加。</p>
-<p>同时，在@处需要在函数名后增加要传入的实参，注意，此处必须传入对应参数。</p>
-<p>例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def fun_use_parameter(a,b):
+<span id="4带参数的装饰器" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-4带参数的装饰器" data-desk-line="316">（4）带参数的装饰器：</h5>
+<p data-desk-line="318">有时连装饰器本身也需要按场景配置（比如控制重复执行几次或传入日志编号），这就需要让装饰器先接收自己的配置参数，再去接收被装饰的原函数。</p>
+<p data-desk-line="320">写法上要在原有两层装饰器外面再包一层工厂函数：最外层先接收装饰器配置参数并return中间层的装饰器，中间层再接收原函数并返回最内层的包装函数。</p>
+<p data-desk-line="322">同时，在@处需要在函数名后增加要传入的实参，注意，此处必须传入对应参数。</p>
+<p data-desk-line="324">例子如下：</p>
+<div class="code-block" data-desk-line="326"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="326"><code>def fun_use_parameter(a,b):
     def fun_use_add(fun_use):
         def fun_use_add_fact(*args,**kwargs):
             print("添加新功能的位置，在被装饰的函数执行之前执行")
@@ -288,25 +287,27 @@ if result:
 # 执行完毕
 # 添加新功能的位置，在被装饰的函数执行之后执行
 # 执行成功
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python进阶——函数(三)"}],["$","p",null,{"className":"article-deck","children":"从函数对象出发，介绍映射、筛选和归约，再通过闭包说明装饰器与参数传递"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-07-12","children":"2023-07-12"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,646"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-四函数式编程","text":"（四）函数式编程","level":3},{"id":"section-1-作为对象的函数","text":"1. 作为对象的函数：","level":4},{"id":"section-2-mapfilter-和-reduce","text":"2. Map、Filter 和 Reduce:","level":4},{"id":"section-1-map函数","text":"(1) map函数：","level":5},{"id":"section-2-fiter函数","text":"(2) fiter函数：","level":5},{"id":"section-3redeuce函数","text":"（3）redeuce函数：","level":5},{"id":"section-3-函数装饰器","text":"3. 函数装饰器：","level":4},{"id":"section-1闭包","text":"（1）闭包：","level":5},{"id":"section-2装饰器","text":"（2）装饰器：","level":5},{"id":"section-3装饰器传参","text":"（3）装饰器传参：","level":5},{"id":"section-4带参数的装饰器","text":"（4）带参数的装饰器：","level":5}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python进阶——函数(三)"]}],["$","p",null,{"className":"article-deck","children":"从函数对象出发，介绍映射、筛选和归约，再通过闭包说明装饰器与参数传递"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-07-12","children":"2023-07-12"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,220"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",11," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-四函数式编程","text":"（四）函数式编程","level":3},{"id":"section-1-作为对象的函数","text":"1. 作为对象的函数：","level":4},{"id":"section-2-mapfilter-和-reduce","text":"2. Map、Filter 和 Reduce:","level":4},{"id":"section-1-map函数","text":"(1) map函数：","level":5},{"id":"section-2-filter函数","text":"(2) filter函数：","level":5},{"id":"section-3reduce函数","text":"（3）reduce函数：","level":5},{"id":"section-3-函数装饰器","text":"3. 函数装饰器：","level":4},{"id":"section-1闭包","text":"（1）闭包：","level":5},{"id":"section-2装饰器","text":"（2）装饰器：","level":5},{"id":"section-3装饰器传参","text":"（3）装饰器传参：","level":5},{"id":"section-4带参数的装饰器","text":"（4）带参数的装饰器：","level":5}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-functions-3","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python进阶——函数(三) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从函数对象出发，介绍映射、筛选和归约，再通过闭包说明装饰器与参数传递。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-functions-3/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-slices/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python进阶——高级特性(一)切片"]}],["$","$Lf",null,{"href":"/blog/python-conditionals/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——条件判断"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-functions-3"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python进阶——函数(三) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从函数对象出发，介绍映射、筛选和归约，再通过闭包说明装饰器与参数传递。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-functions-3/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-slices/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python进阶——高级特性(一)切片"]}],["$","$L10",null,{"href":"/blog/python-conditionals/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——条件判断"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-functions-3"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

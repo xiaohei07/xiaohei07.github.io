@@ -1,39 +1,42 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1e:"ViewportBoundary"
-1f:I[887,[],"$1e"]
-20:"MetadataBoundary"
-21:I[887,[],"$20"]
-22:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+20:"ViewportBoundary"
+21:I[7884,[],"$20"]
+22:"MetadataBoundary"
+23:I[7884,[],"$22"]
+24:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"}],["$","p",null,{"className":"article-deck","children":"从一次响应丢失解释服务端进度确认，设计可重试的分片上传与完成校验"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,830"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","HTTP",{"href":"/blog/#tag=HTTP","children":"HTTP"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-分片上传的恢复单位与服务端进度","text":"分片上传的恢复单位与服务端进度","level":2},{"id":"section-按分片编号上传和按连续偏移上传","text":"按分片编号上传和按连续偏移上传","level":2},{"id":"section-分片确认丢失后的状态查询与重试","text":"分片确认丢失后的状态查询与重试","level":2},{"id":"section-分片校验文件完整性与上传权限","text":"分片校验、文件完整性与上传权限","level":2},{"id":"section-小型服务器的缓冲磁盘与任务配额","text":"小型服务器的缓冲、磁盘与任务配额","level":2},{"id":"section-十字节文件的断点恢复与重试示例","text":"十字节文件的断点恢复与重试示例","level":2},{"id":"section-面试追问弱网上传器的任务与恢复流程","text":"面试追问：弱网上传器的任务与恢复流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/distributed-services/","children":"分布式系统与服务设计"}],["$","span",null,{"children":[9," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s08-outbox-delivery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}]}],["$","li","backend-agent-s08-consensus-leases",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-consensus-leases/","children":"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"}]}],["$","li","backend-agent-s08-rate-limits",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-rate-limits/","children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"}]}],["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}]}],["$","li","backend-agent-s08-05-queue-backlog-order",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-05-queue-backlog-order/","children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"}]}],["$","li","backend-agent-s08-06-sharding-migration",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","children":"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"}]}],"$L12","$L13","$L14","$L15"]}]]}]]}],"$undefined","$L16","$undefined","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"]}],["$","p",null,{"className":"article-deck","children":"从一次响应丢失解释服务端进度确认，设计可重试的分片上传与完成校验"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,953"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","HTTP",{"href":"/blog/#tag=HTTP","children":"HTTP"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-分片上传的恢复单位与服务端进度","text":"分片上传的恢复单位与服务端进度","level":2},{"id":"section-按分片编号上传和按连续偏移上传","text":"按分片编号上传和按连续偏移上传","level":2},{"id":"section-分片确认丢失后的状态查询与重试","text":"分片确认丢失后的状态查询与重试","level":2},{"id":"section-分片校验文件完整性与上传权限","text":"分片校验、文件完整性与上传权限","level":2},{"id":"section-小型服务器的缓冲磁盘与任务配额","text":"小型服务器的缓冲、磁盘与任务配额","level":2},{"id":"section-十字节文件的断点恢复与重试示例","text":"十字节文件的断点恢复与重试示例","level":2},{"id":"section-面试追问弱网上传器的任务与恢复流程","text":"面试追问：弱网上传器的任务与恢复流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/distributed-services/","children":"分布式系统与服务设计"}],["$","span",null,{"children":[9," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s08-outbox-delivery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}]}],["$","li","backend-agent-s08-consensus-leases",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-consensus-leases/","children":"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"}]}],["$","li","backend-agent-s08-rate-limits",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-rate-limits/","children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"}]}],["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}]}],["$","li","backend-agent-s08-05-queue-backlog-order",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-05-queue-backlog-order/","children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"}]}],["$","li","backend-agent-s08-06-sharding-migration",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","children":"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"}]}],"$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined",null,"$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c","$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s08-09-resumable-upload","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从一次响应丢失解释服务端进度确认，设计可重试的分片上传与完成校验。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s08-09-resumable-upload/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"ujNik9gtf2OWvA9nvhsIm"}
-26:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-28:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-29:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s08-07-circuit-breaker",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-07-circuit-breaker/","children":"分布式系统07｜熔断、超时与隔离：下游变慢时的请求和资源控制"}]}]
-13:["$","li","backend-agent-s08-08-jwt-csrf",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","children":"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"}]}]
-14:["$","li","backend-agent-s08-09-resumable-upload",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-09-resumable-upload/","aria-current":"page","children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"}]}]
-15:["$","li","backend-agent-s08-10-api-compatibility",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","children":"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"}]}]
-27:T20b8,<span id="section-一个大文件为什么需要拆成多个可恢复步骤" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分片上传的恢复单位与服务端进度">分片上传的恢复单位与服务端进度</h2>
-<p>上传一个1GiB视频，如果网络在最后几秒断开，整份重新上传会浪费已经传输的数据。分片上传把文件拆成较小的片段，失败后只重传缺失部分。</p>
-<p><strong>断点续传的依据应是服务端已经确认保存的进度。</strong>浏览器显示“已发送80%”，只表示客户端传输过程中的某个状态，不一定表示服务端已经将相应字节可靠保存。响应丢失时，客户端甚至无法直接区分“没收到”与“已经保存但确认没回来”。</p>
-<p>因此需要先创建一个上传任务，拿到<code>upload_id</code>，并约定文件大小、分片方式、拥有者、过期时间和完成条件。后续操作都围绕这个任务进行。</p>
-<h2 id="section-按分片编号上传和按连续偏移上传">按分片编号上传和按连续偏移上传</h2>
-<p>两种常见方式可以这样区分：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从一次响应丢失解释服务端进度确认，设计可重试的分片上传与完成校验。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s08-09-resumable-upload/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"MZK1n_8nIDUkrOvp35qJe"}
+28:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2a:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2b:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s08-07-circuit-breaker",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-07-circuit-breaker/","children":"分布式系统07｜熔断、超时与隔离：下游变慢时的请求和资源控制"}]}]
+14:["$","li","backend-agent-s08-08-jwt-csrf",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","children":"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"}]}]
+15:["$","li","backend-agent-s08-09-resumable-upload",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-09-resumable-upload/","aria-current":"page","children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"}]}]
+16:["$","li","backend-agent-s08-10-api-compatibility",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","children":"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"}]}]
+29:T31c3,<span id="section-一个大文件为什么需要拆成多个可恢复步骤" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分片上传的恢复单位与服务端进度" data-desk-line="2">分片上传的恢复单位与服务端进度</h2>
+<p data-desk-line="4">设想一个弱网传输场景：客户端正准备上传一个 1GiB 大小的视频，如果在临近结束的最后几秒突然断网，把整份文件从头再传一遍，前面已经发出去的数据就全浪费了。为了避免在一次中断后推翻重来，工程里一般会把大文件拆成大小可控的较小片段依次上传，网络恢复后只需补传还没有保存成功的部分。</p>
+<p data-desk-line="6">连接突然中断之后，恢复传输最容易出错的地方在于“两边记住的进度不一致”。比如浏览器界面上显示“已发送 80%”，这只代表客户端本地已经把这些字节送进了发送缓冲，并不表示服务端已经将对应数据完整写入持久存储；尤其在响应消息中途遗失时，客户端根本分辨不清服务端是“没收到这一片”，还是“已经保存好了，只是确认响应没传回来”。</p>
+<p data-desk-line="8">因此，<strong>断点续传能信赖的依据，只能是服务端已经明确确认保存下来的进度</strong>。客户端自己记录的发送比例只能用来展示本地进展，恢复续传前必须先向服务端核对已落盘状态。</p>
+<p data-desk-line="10">为了把每次重连后的查询和补传都对上同一个上下文，正式传数据之前需要先创建一个上传任务，由服务端生成并返回唯一的 <code>upload_id</code>。同时双方要在这个任务记录里把文件总大小、分片方式、所属拥有者、任务过期时间以及最终完成条件先约定下来，后面所有的分片写入和断点核对都围绕这一个任务展开。</p>
+<h2 id="section-按分片编号上传和按连续偏移上传" data-desk-line="12">按分片编号上传和按连续偏移上传</h2>
+<p data-desk-line="14">两种常见方式可以这样区分：</p>
 
 
 
@@ -57,48 +60,52 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>方式</th><th>服务端记录</th><th>恢复时查询</th><th>并行条件</th></tr></thead><tbody><tr><td>分片编号</td><td>哪些编号已保存及其校验值</td><td>已完成编号列表</td><td>可以独立上传不同片</td></tr><tr><td>连续偏移</td><td>已连续保存到哪个字节</td><td>当前offset</td><td>通常按顺序追加</td></tr></tbody></table>
-<p>例如1GiB按8MiB切分，共128片。编号从0开始时，第3片对应字节区间<code>[3×8MiB, 4×8MiB)</code>。最后一片的长度可能小于标准分片长度，必须用实际文件总长度计算。</p>
-<p>对象存储的Multipart Upload通常允许独立上传分片，再提交分片列表完成对象；重新上传同一编号等操作的行为应遵循相应服务的协议。<a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html" rel="noopener noreferrer">S3分片上传概览</a></p>
-<p>tus核心协议采用连续偏移方式。客户端先查询服务端offset，再带着这个offset继续上传；偏移不匹配时服务端返回409，防止在错误位置追加数据。要实现并行，需要使用支持的扩展或其他分片协议，不能直接把多个追加请求同时发出去。<a href="https://tus.io/protocols/resumable-upload" rel="noopener noreferrer">tus恢复上传协议</a></p>
-<span id="section-一次确认丢失应该怎样处理" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分片确认丢失后的状态查询与重试">分片确认丢失后的状态查询与重试</h2>
-<p>假设服务端已经保存第5片，但返回响应时连接断开。</p>
-<p>客户端重连后查询<code>upload_id</code>的分片状态。如果第5片已经存在，且长度和校验值对应同一内容，就跳过它；如果不存在，就重新上传。若同一编号出现不同内容，应拒绝冲突或按明确的覆盖协议处理，不能在不知情的情况下把两个不同文件拼起来。</p>
-<p><strong>重试使用相同的任务ID、片号和内容标识。</strong>每次失败都新建上传任务，会留下重复的临时文件，也无法准确恢复原任务。</p>
-<p>上传完成以后还有一次确认问题：服务端已经合并对象，但客户端没收到完成响应。完成接口也应具有可查询、可重复确认的结果。状态可以区分为<code>uploading → verifying → complete</code>，另有<code>expired/failed</code>等终态；同一任务不能因为重复提交而触发两次转码或两次扣费。</p>
-<span id="section-分片成功与完整文件成功怎样校验" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分片校验文件完整性与上传权限">分片校验、文件完整性与上传权限</h2>
-<p>分片层面检查任务归属、片号范围、长度和校验值。文件层面检查全部片段是否齐全、顺序是否正确、总长度是否匹配，并按照约定验证完整对象。</p>
-<p><strong>ETag不应被一律当成完整文件的MD5。</strong>尤其是分片上传或特定加密方式下，应使用服务明确提供的校验接口与算法。客户端提交的校验值也不是可信身份凭据，服务端仍需计算或验证收到的内容。</p>
-<p>文件名、扩展名和Content-Type都是需要检查的输入，不能直接作为执行或信任依据。服务端分配存储名称，限制大小与类型，把未检查内容放在隔离位置；需要解析或转码时，也要限制CPU、内存、时间和解压后大小。<a href="https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html" rel="noopener noreferrer">OWASP文件上传防护</a></p>
-<p>所谓“秒传”同样涉及授权：知道某个文件摘要，并不代表有权获得别人上传的文件。存在性检查不能泄露私有文件，也不能绕过所有权验证。</p>
-<span id="section-小型服务器怎样限制资源" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-小型服务器的缓冲磁盘与任务配额">小型服务器的缓冲、磁盘与任务配额</h2>
-<p>若分片8MiB、并发数2，仅客户端两个完整分片缓冲就可能占约16MiB；服务端若还各复制一份，会继续增加内存。更合适的实现是<strong>按小块流式读取和写入，让缓冲大小与整个文件大小分离</strong>。</p>
-<p>还要查看反向代理是否把请求体缓存在内存或临时磁盘，应用框架是否先读完整请求。即使业务代码使用流式写入，前面的代理缓冲仍可能占满磁盘。</p>
-<p>以1GiB上传为例，如果同时保留分片和完整合并文件，单任务磁盘占用可能短时接近2GiB，还没算转码输出。对象存储直接上传可以让业务服务器主要处理授权和元数据，但签名URL必须限制目标对象、权限、有效期和允许的大小范围。</p>
-<p>上面的1GiB文件用于资源估算。临时文件需要任务级配额和过期清理；清理流程应跳过仍有有效租约或正在完成校验的任务，避免与上传发生竞态。</p>
-<span id="section-用几十字节模拟断点与重试" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-十字节文件的断点恢复与重试示例">十字节文件的断点恢复与重试示例</h2>
-<p>机制验证不需要真实视频。可以将<code>abcdefghij</code>按4字节分为<code>abcd</code>、<code>efgh</code>、<code>ij</code>，模拟第二片响应丢失：服务端已有片号1，恢复查询后不重复追加；补齐最后一片，按编号组合后结果仍为原来的10字节。</p>
-<p>再测试少一片、同号不同内容、长度错误、过期任务、其他用户查询、完成接口重复调用。这个小模型能检查状态与组合逻辑；真实网络断开、代理限制和存储持久性仍需小规模集成测试。</p>
-<span id="section-面试追问弱网上传器怎样设计" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问弱网上传器的任务与恢复流程">面试追问：弱网上传器的任务与恢复流程</h2>
-<p><span id="q-FQ-doxcng6h1vfrffKqLt3SZrmDGih" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcng6h1vfrffKqLt3SZrmDGih"></a></p>
-<blockquote>
+<table data-desk-line="16"><thead><tr><th>方式</th><th>服务端记录</th><th>恢复时查询</th><th>并行条件</th></tr></thead><tbody><tr><td>分片编号</td><td>哪些编号已保存及其校验值</td><td>已完成编号列表</td><td>可以独立上传不同片</td></tr><tr><td>连续偏移</td><td>已连续保存到哪个字节</td><td>当前offset</td><td>通常按顺序追加</td></tr></tbody></table>
+<p data-desk-line="21">用这组数字把切片区间算一遍：把 1GiB 文件按每片 8MiB 切分，总共会分成 128 片。如果片号从 0 开始计起，那么编号为 3 的分片在原文件里对应的字节区间就是 <code>[3×8MiB, 4×8MiB)</code>。还要留意最后一片：文件总大小不一定刚好整除标准分片尺寸，因此末尾那一片的长度可能小于常规分片，计算区间终点时必须以实际文件总长度为上限。</p>
+<p data-desk-line="23">对象存储的Multipart Upload通常允许独立上传分片，再提交分片列表完成对象；重新上传同一编号等操作的行为应遵循相应服务的协议。<a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/mpuoverview.html" rel="noopener noreferrer">S3分片上传概览</a></p>
+<p data-desk-line="25">tus核心协议采用连续偏移方式。客户端先查询服务端offset，再带着这个offset继续上传；偏移不匹配时服务端返回409，防止在错误位置追加数据。要实现并行，需要使用支持的扩展或其他分片协议，不能直接把多个追加请求同时发出去。<a href="https://tus.io/protocols/resumable-upload" rel="noopener noreferrer">tus恢复上传协议</a></p>
+<span id="section-一次确认丢失应该怎样处理" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分片确认丢失后的状态查询与重试" data-desk-line="27">分片确认丢失后的状态查询与重试</h2>
+<p data-desk-line="29">假设上传途中出现了下面这种中断情况：服务端其实已经把第 5 片数据写好了，但在向客户端回传确认响应的那一刻连接断开了。</p>
+<p data-desk-line="31">客户端重新连上之后，第一步是拿着原来的 <code>upload_id</code> 去查询服务端当前保留的分片状态。如果服务端返回第 5 片已经保存妥当，并且长度和内容校验值都与本地这一片一致，客户端就可以直接跳过，继续传下一片；如果查询发现服务端并没有这一片，就原样重传。</p>
+<p data-desk-line="33">若查询或重传时发现同一个分片编号先后收到了校验值不同的两份内容，服务端应当拒绝这种冲突写入，或者按事先约定好的覆盖协议处理，绝不能在未察觉的情况下把两份不同文件拼成同一个目标对象。</p>
+<p data-desk-line="35">这也说明了恢复时做好幂等对齐的前提：<strong>分片重试必须沿用同一个任务 ID、相同的片号以及对应的内容校验标识</strong>。如果一遇到失败就重新创建一个新任务再传，不仅会在服务端留下大量没人认领的残留临时文件，也没法把前面已经传完的分片继续接上。</p>
+<p data-desk-line="37">即使所有分片都到齐了，最后发起合并完成请求时同样可能出现响应在网络中遗失的情况：服务端其实已经把对象合并好了，客户端却因超时没收到成功回执。因此，最终的完成接口也必须支持可查询的幂等确认，例如把任务状态明确拆成 <code>uploading → verifying → complete</code>，外加 <code>expired/failed</code> 等终止状态。</p>
+<p data-desk-line="39">只要客户端拿同一个任务 ID 重复调用完成确认，服务端看到已经进入校验或完成阶段，就只返回当前状态或已有结果，不能因为接口被重调就触发两次后台转码或两次计费。</p>
+<span id="section-分片成功与完整文件成功怎样校验" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分片校验文件完整性与上传权限" data-desk-line="41">分片校验、文件完整性与上传权限</h2>
+<p data-desk-line="43">所有分片都传齐准备合并时，校验需要分两层把关：在分片层面，每收到一片都要核对任务归属权限、片号是否越界、分片长度以及单片校验值；到了合并文件的最终层面，还要再次检查全部片段是否齐全、顺序有没有错、累加总长度是否等于创建任务时声明的文件大小，再按约定的方式校验完整对象。</p>
+<p data-desk-line="45">合并分片后，怎样核对收到的文件是否完整？先看对象存储提供了哪种校验算法和接口。<strong>ETag 不能一概当作完整文件的 MD5 摘要</strong>，尤其是在分片上传或使用某些服务端加密方式时。</p>
+<p data-desk-line="47">客户端提交的校验值可以用来比对。服务端仍需对实际收到的内容进行计算或验证，身份和上传权限也要另外校验。</p>
+<p data-desk-line="49">文件名、扩展名和Content-Type都是需要检查的输入，不能直接作为执行或信任依据。服务端分配存储名称，限制大小与类型，把未检查内容放在隔离位置；需要解析或转码时，也要限制CPU、内存、时间和解压后大小。<a href="https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html" rel="noopener noreferrer">OWASP文件上传防护</a></p>
+<p data-desk-line="51">如果业务还支持基于文件摘要的“秒传”，同样要把授权检查补齐：客户端报出某份文件摘要能匹配到服务端已有对象，并不意味着这个用户就有权读取或引用别人上传过的文件。文件存在性检查必须配合用户与租户归属校验，避免通过探测摘要把其他人的私有文件暴露出去。</p>
+<span id="section-小型服务器怎样限制资源" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-小型服务器的缓冲磁盘与任务配额" data-desk-line="53">小型服务器的缓冲、磁盘与任务配额</h2>
+<p data-desk-line="55">除了网络重传，服务器内存和临时磁盘也容易在并发上传时被迅速占满。比如设定每片 8MiB、并发上传数设为 2，仅客户端正在处理的两个完整分片缓冲就要占约 16MiB；服务端如果接收请求体时也照样整片读进内存甚至再拷贝一份，内存压力会成倍往上涨。更稳妥的做法是<strong>按小块流式读取和写入，让进程的内存缓冲开销和单个分片乃至整份文件的体积解耦</strong>。</p>
+<p data-desk-line="57">这里还得检查反向代理和 Web 框架。代理会不会先把请求体缓存在内存或临时目录里？框架是边接收边交给处理函数，还是等到请求体收完再调用它？即使业务代码按数据流写文件，代理提前缓存整个请求体，也可能占满临时磁盘。</p>
+<p data-desk-line="59">磁盘账也要算清楚：沿用前面 1GiB 视频的估算，如果服务端先把所有分片暂存在本地磁盘，合并生成完整文件时又还没删掉旧分片，单个任务在峰值瞬间就可能占掉接近 2GiB 磁盘空间，这还没有算后续转码生成的输出文件。若改成客户端直传对象存储，业务服务器就能只负责鉴权和记录元数据，但下发给客户端的签名 URL 必须严格限定目标对象键、操作权限、有效时间以及允许上传的大小范围。</p>
+<p data-desk-line="61">需要说明，上面用 1GiB 文件做的推演只作资源估算参考。在服务端真实落地时，还必须为每个任务设定临时存储配额和过期自动清理；同时清理任务在扫描删除前，应当跳过那些仍持有有效租约或者正处于最终校验状态中的任务，避免一边在合并文件、一边把临时分片删掉。</p>
+<span id="section-用几十字节模拟断点与重试" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-十字节文件的断点恢复与重试示例" data-desk-line="63">十字节文件的断点恢复与重试示例</h2>
+<p data-desk-line="65">验证断点恢复和幂等拼装时，完全不需要找一个真实大视频来传。可以把只有短短一段的 <code>abcdefghij</code> 按每片 4 字节切成 <code>abcd</code>、<code>efgh</code> 和 <code>ij</code> 三片，手工模拟“第二片响应在网络中丢失”的情形：先确认服务端其实已经保存了片号 1，客户端重连查完进度后跳过这一片不重复追加，最后补传末尾一片并按编号拼装，核对结果依然还原成最初的 10 字节。</p>
+<p data-desk-line="67">用这个十字节模型，还可以顺便把几类异常分支测全：比如故意漏传一片、同一片号传不同内容、分片长度与声明不符、对已过期任务续传、用另一个用户查询进度，以及重复调用完成接口。这个轻量测试能把状态流转与文件拼接逻辑核对扎实；至于真实弱网断开、反向代理缓冲限制与存储持久性，仍需在接近生产的环境下通过小规模集成测试来验证。</p>
+<span id="section-面试追问弱网上传器怎样设计" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问弱网上传器的任务与恢复流程" data-desk-line="69">面试追问：弱网上传器的任务与恢复流程</h2>
+<p data-desk-line="71"><span id="q-FQ-doxcng6h1vfrffKqLt3SZrmDGih" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcng6h1vfrffKqLt3SZrmDGih"></a></p>
+<blockquote data-desk-line="73">
 <p>用户在弱网环境下想上传一个 G 的视频，如何设计这个上传器？</p>
 </blockquote>
-<p><strong>回答：</strong>创建带所有权和有效期的上传任务，按服务支持的分片或偏移协议上传，限制并发并采用可取消的重试。恢复时以服务端进度为准，避免响应丢失后重复追加。完成前校验分片、总大小与完整性，完成操作可幂等查询，后台再进入转码等流程。客户端展示已确认进度，服务端限制缓冲、临时磁盘、任务总量和清理期限。</p>
-<p><strong>自拟追问：增加分片并发一定更快吗？</strong>弱网可能受总带宽、丢包和设备资源限制，过多并发还会增加重传与缓冲。应从较低并发开始，根据实际网络反馈调整，并保留全局资源上限。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>16:["$","$L26",null,{"html":"$27","zoomImages":false}]
-17:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-streaming",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-streaming/","data-reading-start":"true","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s05-08-http-quic",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-08-http-quic/","data-reading-start":"true","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","web-http-browser",{"children":[["$","$Lf",null,{"href":"/projects/personal-site/web-http-browser/","data-reading-start":"true","children":"Web基础：浏览器请求、HTTP响应与HTTPS传输"}],["$","span",null,{"children":"部署与运维"}]]}]]}]]}]]}]
-18:["$","$L28",null,{"contentId":"backend-agent-s08-09-resumable-upload"}]
-19:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1a:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
-25:true
+<p data-desk-line="75"><strong>回答：</strong>创建带所有权和有效期的上传任务，按服务支持的分片或偏移协议上传，限制并发并采用可取消的重试。恢复时以服务端进度为准，避免响应丢失后重复追加。完成前校验分片、总大小与完整性，完成操作可幂等查询，后台再进入转码等流程。客户端展示已确认进度，服务端限制缓冲、临时磁盘、任务总量和清理期限。</p>
+<p data-desk-line="77"><strong>自拟追问：增加分片并发一定更快吗？</strong>弱网可能受总带宽、丢包和设备资源限制，过多并发还会增加重传与缓冲。应从较低并发开始，根据实际网络反馈调整，并保留全局资源上限。</p>
+<p data-desk-line="79">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>17:["$","$L28",null,{"html":"$29","zoomImages":false}]
+18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"]}],["$","$L10",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-streaming",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-streaming/","data-reading-start":"true","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s05-08-http-quic",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-08-http-quic/","data-reading-start":"true","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","web-http-browser",{"children":[["$","$L10",null,{"href":"/projects/personal-site/web-http-browser/","data-reading-start":"true","children":"Web基础：浏览器请求、HTTP响应与HTTPS传输"}],["$","span",null,{"children":"部署与运维"}]]}]]}]]}]]}]
+19:["$","$L2a",null,{"contentId":"backend-agent-s08-09-resumable-upload"}]
+1a:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1b:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1d:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1e:["$","$L2b",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+27:true
 7:300
-2a:null
+2c:null
 7:C
-24:0
+26:0
 9:"$undefined"
 5:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+25:"$undefined"
+1f:"$undefined"

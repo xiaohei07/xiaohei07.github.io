@@ -1,46 +1,48 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-d:"static/chunks/5587-bf231f55b3fd3ee7.js"
-e:"static/chunks/8612-b99ba8072dd9edd6.js"
-f:"static/chunks/182-3013bbb685a41e87.js"
-10:"static/chunks/app/projects/%5Bproject%5D/%5Bpage%5D/page.project-writing-aa53fa2ba92f4505.js"
-11:I[3498,["5587","$d","8612","$e","182","$f","4067","$10"],"default"]
-12:I[6279,["5587","$d","8612","$e","182","$f","4067","$10"],"FilterLink"]
-13:I[5128,["5587","$d","8612","$e","182","$f","4067","$10"],"ArticleToc"]
-1e:"ViewportBoundary"
-1f:I[887,[],"$1e"]
-20:"MetadataBoundary"
-21:I[887,[],"$20"]
-22:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+d:"static/chunks/7628-37e7d1a8f90a1806.js"
+e:"static/chunks/6226-8309c937cc21cee7.js"
+f:"static/chunks/6284-d96320dc5f08f567.js"
+10:"static/chunks/app/projects/%5Bproject%5D/%5Bpage%5D/page.project-writing-7af6573136684846.js"
+11:I[5100,["7628","$d","6226","$e","6284","$f","4067","$10"],"TrailDisclosure"]
+12:I[1495,["7628","$d","6226","$e","6284","$f","4067","$10"],"default"]
+13:I[7717,["7628","$d","6226","$e","6284","$f","4067","$10"],"FilterLink"]
+14:I[6455,["7628","$d","6226","$e","6284","$f","4067","$10"],"ArticleToc"]
+20:"ViewportBoundary"
+21:I[7884,[],"$20"]
+22:"MetadataBoundary"
+23:I[7884,[],"$22"]
+24:"$Sreact.suspense"
 6:X
 6:C
 7:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page showcase-detail","data-project-page":"deepseek-export-plus-page-integration","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$L11",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L11",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L11",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L12",null,{"className":"trail-current","href":"/projects/","children":["浏览器扩展",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"扩展入口的布局适配与交互修复"}],["$","p",null,{"className":"article-deck","children":"从输入框高度变化、工具栏定位和预览按钮裁切出发，说明布局测量、观察器及可见可点击检查。"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["1,204"," 字"]}],["$","span",null,{"children":["阅读约 ",4," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span","CSS",{"children":"CSS"}],["$","span","DOM",{"children":"DOM"}],["$","span","问题排查",{"children":"问题排查"}]]}],false]}],["$","$L13",null,{"headings":[{"id":"section-一独立容器与入口定位","text":"一、独立容器与入口定位","level":2},{"id":"section-11-可用位置的计算","text":"1.1 可用位置的计算","level":3},{"id":"section-二页面变化与目标识别","text":"二、页面变化与目标识别","level":2},{"id":"section-三导出窗口底部按钮裁切的修复","text":"三、导出窗口底部按钮裁切的修复","level":2},{"id":"section-四回归检查与维护范围","text":"四、回归检查与维护范围","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[false,["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"项目内阅读","children":[["$","div",null,{"children":[["$","$L11",null,{"href":"/projects/deepseek-export-plus/series/","data-reading-start":"true","children":"系列文章与阅读路线"}],["$","$L11",null,{"href":"/projects/deepseek-export-plus/","data-reading-start":"true","children":"项目总览"}],["$","span",null,{"children":[10," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"本项目全部文章"}],[["$","section","architecture",{"children":[["$","strong",null,{"children":"整体架构"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-architecture",{"value":1,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/architecture/","data-reading-start":"true","children":"DeepSeek Export Plus的整体架构与导出流程"}]}]]}]]}],["$","section","modules",{"children":[["$","strong",null,{"children":"模块构建"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-extract-conversation",{"value":2,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/extract-conversation/","data-reading-start":"true","children":"长对话提取与有序消息组织"}]}],["$","li","deepseek-export-plus-format-output",{"value":3,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/format-output/","data-reading-start":"true","children":"对话内容的多格式转换"}]}],["$","li","deepseek-export-plus-attachments",{"value":4,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/attachments/","data-reading-start":"true","children":"附件下载、资源复用与文件链接"}]}],["$","li","deepseek-export-plus-task-lifecycle",{"value":5,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/task-lifecycle/","data-reading-start":"true","children":"导出任务的取消、授权与状态清理"}]}]]}]]}],["$","section","knowledge",{"children":[["$","strong",null,{"children":"关键知识"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-extension-runtime",{"value":6,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/extension-runtime/","data-reading-start":"true","children":"内容脚本、网页环境与后台的协作机制"}]}],["$","li","deepseek-export-plus-document-formats",{"value":7,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/document-formats/","data-reading-start":"true","children":"字符编码、XML与DOCX文档结构"}]}],"$L14"]}]]}],"$L15"]]}]]}],"$L16","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page showcase-detail","data-project-page":"deepseek-export-plus-page-integration","children":[["$","header",null,{"className":"article-heading","children":[["$","$L11",null,{"children":[["$","$L12",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L12",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L12",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L13",null,{"className":"trail-current","href":"/projects/","children":["浏览器扩展",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["扩展入口的布局适配与交互修复"]}],["$","p",null,{"className":"article-deck","children":"从输入框高度变化、工具栏定位和预览按钮裁切出发，说明布局测量、观察器及可见可点击检查。"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["1,830"," 字"]}],["$","span",null,{"children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span","CSS",{"children":"CSS"}],["$","span","DOM",{"children":"DOM"}],["$","span","问题排查",{"children":"问题排查"}]]}],false]}],["$","$L14",null,{"headings":[{"id":"section-一独立容器与入口定位","text":"一、独立容器与入口定位","level":2},{"id":"section-11-可用位置的计算","text":"1.1 可用位置的计算","level":3},{"id":"section-二页面变化与目标识别","text":"二、页面变化与目标识别","level":2},{"id":"section-三导出窗口底部按钮裁切的修复","text":"三、导出窗口底部按钮裁切的修复","level":2},{"id":"section-四回归检查与维护范围","text":"四、回归检查与维护范围","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[false,["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"项目内阅读","children":[["$","div",null,{"children":[["$","$L12",null,{"href":"/projects/deepseek-export-plus/series/","data-reading-start":"true","children":"系列文章与阅读路线"}],["$","$L12",null,{"href":"/projects/deepseek-export-plus/","data-reading-start":"true","children":"项目总览"}],["$","span",null,{"children":[10," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"本项目文章目录"}],[["$","section","architecture",{"children":[["$","strong",null,{"children":"整体架构"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-architecture",{"value":1,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/architecture/","data-reading-start":"true","children":"DeepSeek Export Plus的整体架构与导出流程"}]}]]}]]}],["$","section","modules",{"children":[["$","strong",null,{"children":"模块构建"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-extract-conversation",{"value":2,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/extract-conversation/","data-reading-start":"true","children":"长对话提取与有序消息组织"}]}],["$","li","deepseek-export-plus-format-output",{"value":3,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/format-output/","data-reading-start":"true","children":"对话内容的多格式转换"}]}],["$","li","deepseek-export-plus-attachments",{"value":4,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/attachments/","data-reading-start":"true","children":"附件下载、资源复用与文件链接"}]}],["$","li","deepseek-export-plus-task-lifecycle",{"value":5,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/task-lifecycle/","data-reading-start":"true","children":"导出任务的取消、授权与状态清理"}]}]]}]]}],["$","section","knowledge",{"children":[["$","strong",null,{"children":"关键知识"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-extension-runtime",{"value":6,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/extension-runtime/","data-reading-start":"true","children":"内容脚本、网页环境与后台的协作机制"}]}],["$","li","deepseek-export-plus-document-formats",{"value":7,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/document-formats/","data-reading-start":"true","children":"字符编码、XML与DOCX文档结构"}]}],"$L15"]}]]}],"$L16"]]}]]}],"$L17","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c","$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
 a:[["children",{"s":{"n":"page","t":"d","k":"page-integration","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":{"n":"project","t":"d","k":"deepseek-export-plus","s":["mental-health-evaluation"]},"h":196704,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"projects","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"扩展入口的布局适配与交互修复 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从输入框高度变化、工具栏定位和预览按钮裁切出发，说明布局测量、观察器及可见可点击检查。"}],["$","link","2",{"rel":"canonical","href":"/projects/deepseek-export-plus/page-integration/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"ujNik9gtf2OWvA9nvhsIm"}
-26:"ProjectLegacyAnchors"
-27:I[1103,["5587","$d","8612","$e","182","$f","4067","$10"],"$26"]
-28:I[4711,["5587","$d","8612","$e","182","$f","4067","$10"],"ArticleBody"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","li","deepseek-export-plus-rendering-pagination",{"value":8,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/rendering-pagination/","data-reading-start":"true","children":"从网页排版到长图：字体、画布和分页"}]}]
-15:["$","section","improvements",{"children":[["$","strong",null,{"children":"问题与优化"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-word-png",{"value":9,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/word-png/","data-reading-start":"true","children":"Word与PNG导出故障的分层修复"}]}],["$","li","deepseek-export-plus-page-integration",{"value":10,"children":["$","$L11",null,{"href":"/projects/deepseek-export-plus/page-integration/","data-reading-start":"true","aria-current":"page","children":"扩展入口的布局适配与交互修复"}]}]]}]]}]
-16:["$","$L27",null,{"mappings":[]}]
-29:T150d,<p>导出入口需要与DeepSeek原有的输入、上传和发送控件一起使用。窗口大小、页面内容和原生弹窗变化时，扩展既要找到合适位置，也要保持原网页的操作体验。</p>
-<p>这一部分经历过三个问题：<strong>新增按钮撑高输入框、定位到了弹窗中的输入框、导出窗口底部的PDF按钮被裁切</strong>。它们分别涉及布局参与、目标选择和可见范围，下面按实际修复过程展开。</p>
-<span id="section-一从插进输入框改为独立定位" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-一独立容器与入口定位">一、独立容器与入口定位</h2>
-<p>把导出按钮追加到输入框父容器，是早期采用的直接方式。但宿主容器可能使用Flex或Grid布局，新增元素会参与空间分配，造成换行或新增轨道。</p>
-<p>历史Grid复现中，原本162px高的输入框被撑到了206px。调整后，工具栏放在<code>body</code>下的独立容器中，再根据原生控件的矩形计算位置。在同一复现条件下，输入框保持了162px。</p>
-<p>这项修改把<strong>入口的视觉定位</strong>与<strong>原输入框的内部布局</strong>分开。工具栏可以对齐输入框附近的位置，而原有控件继续按自己的布局规则分配空间。</p>
-<h3 id="section-11-可用位置的计算">1.1 可用位置的计算</h3>
-<p>假设底部可用范围是100—900，左侧按钮占120—340，右侧控件占780—880，预留间距为12，则中间可用范围为352—768。工具栏宽164时，其左边界可以位于352—604之间。</p>
-<p>理想居中位置为500减去半个工具栏宽度82，得到418。418落在允许范围内，因此可以使用。如果窗口缩窄，中间空间不足，就改用侧边入口；没有合适输入框时，使用页面左侧的回退位置。</p>
-<p>固定定位和<code>getBoundingClientRect()</code>都使用视口坐标时，计算直接基于这套坐标进行，避免混入页面滚动量造成偏移。</p>
-<span id="section-二页面变化时重新定位弹窗输入框不能成为错误目标" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-二页面变化与目标识别">二、页面变化与目标识别</h2>
-<p>页面可能因输入、滚动、窗口调整或路由切换而变化。本项目结合了几类观察方式：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"扩展入口的布局适配与交互修复 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从输入框高度变化、工具栏定位和预览按钮裁切出发，说明布局测量、观察器及可见可点击检查。"}],["$","link","2",{"rel":"canonical","href":"/projects/deepseek-export-plus/page-integration/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"MZK1n_8nIDUkrOvp35qJe"}
+28:"ProjectLegacyAnchors"
+29:I[5898,["7628","$d","6226","$e","6284","$f","4067","$10"],"$28"]
+2a:I[3585,["7628","$d","6226","$e","6284","$f","4067","$10"],"ArticleBody"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+15:["$","li","deepseek-export-plus-rendering-pagination",{"value":8,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/rendering-pagination/","data-reading-start":"true","children":"从网页排版到长图：字体、画布和分页"}]}]
+16:["$","section","improvements",{"children":[["$","strong",null,{"children":"问题与优化"}],["$","ol",null,{"children":[["$","li","deepseek-export-plus-word-png",{"value":9,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/word-png/","data-reading-start":"true","children":"Word与PNG导出故障的分层修复"}]}],["$","li","deepseek-export-plus-page-integration",{"value":10,"children":["$","$L12",null,{"href":"/projects/deepseek-export-plus/page-integration/","data-reading-start":"true","aria-current":"page","children":"扩展入口的布局适配与交互修复"}]}]]}]]}]
+17:["$","$L29",null,{"mappings":[]}]
+2b:T1eb1,<p data-desk-line="2">浏览器扩展要在 DeepSeek 网页里放一个导出入口，它和原网页里的输入框、上传按钮、发送按钮贴得很近。每当浏览器窗口大小调整、对话内容增减或者页面弹出原生弹窗时，扩展既要让入口停在顺手的位置，又不能干扰原网页自己的输入和发送体验。</p>
+<p data-desk-line="4">在适配宿主网页的过程中，这一块集中暴露过三个具体故障：<strong>新增按钮把原输入框撑高、扩展入口错定位到了弹窗里的输入框、导出窗口底部的 PDF 按钮被裁切</strong>。它们分别涉及宿主布局参与、目标元素选择和弹窗可见范围，下面按实际定位和修复过程依次展开。</p>
+<span id="section-一从插进输入框改为独立定位" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-一独立容器与入口定位" data-desk-line="6">一、独立容器与入口定位</h2>
+<p data-desk-line="8">先看第一个故障：早期最直接的做法，是把导出按钮直接追加进原输入框所在的父容器里。问题出在宿主容器往往采用 CSS Flex 或 Grid 布局：只要容器里多出一个子节点，这个新元素就会跟着参与宿主容器的空间分配，触发换行或者多挤出一条网格轨道。</p>
+<p data-desk-line="10">在历史 Grid 布局的复现记录里，原本 162px 高的输入框就是这样被撑高到了 206px。调整方案把扩展工具栏移到了 <code>body</code> 下的独立容器中，再去读取原生控件的矩形坐标来计算对齐位置。在同一组复现条件下重新测量，输入框的高度保持在了 162px。</p>
+<p data-desk-line="12">这项改动核心是把<strong>扩展入口的视觉定位</strong>和<strong>原输入框的内部布局</strong>拆开：工具栏虽然视觉上紧靠输入框附近显示，但不再插手原输入框父容器的空间计算，原生控件继续按网页原本的布局规则排列。</p>
+<h3 id="section-11-可用位置的计算" data-desk-line="14">1.1 可用位置的计算</h3>
+<p data-desk-line="16">脱离原容器之后，入口位置就靠坐标算出来。举个具体计算例子：假设页面底部可用的横向范围是 100—900，左侧原生按钮占去 120—340，右侧发送等控件占去 780—880，两边各预留 12 的间距，中间留给扩展工具栏的可用区间就是 352—768。当工具栏自身宽度为 164 时，它左边界可以合法落下的范围就是 352—604。</p>
+<p data-desk-line="18">按底部区域中点 500 减去工具栏半宽 82，算出的理想居中左边界是 418。由于 418 恰好落在允许范围之内，工具栏就能居中摆在中间；如果浏览器窗口缩窄导致中间空间放不下，入口就改用侧边入口；如果当前页面找不到合适的输入框，再使用页面左侧的固定回退位置。</p>
+<p data-desk-line="20">计算坐标时还需要注意坐标系一致：独立容器采用固定定位（fixed），而 <code>getBoundingClientRect()</code> 返回的也是视口坐标，两者统一用视口坐标系来算，就能避免不小心混入页面滚动高度导致定位偏移。</p>
+<span id="section-二页面变化时重新定位弹窗输入框不能成为错误目标" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-二页面变化与目标识别" data-desk-line="22">二、页面变化与目标识别</h2>
+<p data-desk-line="24">把入口放稳之后，还得跟着页面变化动态刷新位置。平时打字撑高输入框、滚动消息、缩放窗口或者切换对话路由，都会改变原生控件的坐标，因此项目同时组合了几类监听与检查机制：</p>
 
 
 
@@ -66,29 +68,30 @@ a:[["children",{"s":{"n":"page","t":"d","k":"page-integration","s":[]},"h":65632
 
 
 
-<table><thead><tr><th>机制</th><th>负责观察的变化</th></tr></thead><tbody><tr><td>ResizeObserver</td><td>元素尺寸变化</td></tr><tr><td>MutationObserver</td><td>DOM结构或属性变化</td></tr><tr><td>滚动、输入等事件</td><td>用户操作引起的位置和内容变化</td></tr><tr><td>兜底检测</td><td>补充检查其他需要更新位置的情况</td></tr></tbody></table>
-<p>当通知密集到达时，入口模块会取消尚未执行的定位帧，再通过<strong><code>requestAnimationFrame</code>安排下一次定位</strong>，合并同一帧前的重复工作。清理实例时，则断开观察器、移除监听并停止兜底检查。</p>
-<p>目标识别还需要考虑原生弹窗。分享或设置弹窗中也可能出现输入框，单纯选择页面上的第一个<code>textarea</code>，就可能让入口跟着弹窗移动。修复后会排除这些候选，在原生弹窗打开时隐藏扩展入口，关闭后再恢复。</p>
-<span id="section-三元素存在看得见和点得到是三项检查" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-三导出窗口底部按钮裁切的修复">三、导出窗口底部按钮裁切的修复</h2>
-<p>PDF按钮曾经已经存在于DOM中，但超出了弹窗外层的可见范围。历史复现中，外层有850px高度上限，内层只按90vh限制；在1280×1200窗口下，内层底部到了1106px，外层底部却是1025px，导致底部操作栏被裁切。</p>
-<p>修复统一了<strong>内外层高度约束</strong>，让中间内容区域滚动，同时保留标题、状态和操作区。这样，内容较多时可以滚动查看，底部按钮也能继续操作。</p>
-<p>验证时依次检查<strong>元素是否存在、是否在可见范围、点击是否命中目标</strong>。除了查看截图和按钮矩形，还通过<code>elementFromPoint()</code>检查按钮中心对应的元素，并实际点击打开预览。透明遮罩可能在视觉上不明显，但会改变鼠标命中的对象。</p>
-<span id="section-四调整以后应该比较什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-四回归检查与维护范围">四、回归检查与维护范围</h2>
-<p>调整入口前后，可以记录原生输入、上传和发送控件的位置与尺寸，再比较是否发生了变化。随后打开原生弹窗、调整窗口宽高和缩放，检查入口位置及导出窗口底部按钮。</p>
-<p><strong>截图用于观察排版，命中检查和实际点击用于确认操作。</strong>两类检查结合起来，才能同时关注扩展入口和原网页控件的使用情况。</p>
-<p>已有回归覆盖了明确的布局与弹窗组合，网页改版后仍需要重新核对。响应式布局的基础见<a href="/projects/personal-site/css-responsive-images/">CSS布局与图片呈现</a>，本项目在此基础上增加了宿主控件定位、目标排除以及观察器清理等处理。</p>17:["$","$L28",null,{"html":"$29","zoomImages":true}]
-18:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L11",null,{"href":"/projects/deepseek-export-plus/word-png/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"Word与PNG导出故障的分层修复"}]]}],false]}]
-19:["$","div",null,{"className":"related-note","children":[["$","$L11",null,{"href":"/projects/","children":"返回全部项目"}],["$","$L11",null,{"href":"/projects/deepseek-export-plus/series/","data-reading-start":"true","children":"返回系列目录"}],["$","$L11",null,{"href":"/projects/deepseek-export-plus/","data-reading-start":"true","children":"项目总览"}]]}]
-1a:["$","$L13",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1c:["$","$L2a",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-25:true
+<table data-desk-line="26"><thead><tr><th>机制</th><th>负责观察的变化</th></tr></thead><tbody><tr><td>ResizeObserver</td><td>元素尺寸变化</td></tr><tr><td>MutationObserver</td><td>DOM结构或属性变化</td></tr><tr><td>滚动、输入等事件</td><td>用户操作引起的位置和内容变化</td></tr><tr><td>兜底检测</td><td>补充检查其他需要更新位置的情况</td></tr></tbody></table>
+<p data-desk-line="33">当页面变化通知连续不断到来时，为了避免一帧之内重复重算位置，入口模块会先取消还没来得及执行的定位帧，再调用 <code>requestAnimationFrame</code> 来<strong>安排下一次定位</strong>，把同一帧前的多次位置更新合并成一次。等到清理实例时，再断开所有观察器、移除事件监听并停止周期性补充检查。</p>
+<p data-desk-line="35">接着看第二个故障：目标元素识别遇到原生弹窗。DeepSeek 的分享弹窗或设置弹窗里也可能带着输入框，如果定位逻辑图省事、直接抓取页面上找到的第一个 <code>textarea</code>，扩展入口就会在弹窗打开时错跑到弹窗输入框旁边。修复逻辑把原生弹窗里的输入控件排除在外：只要检测到原生弹窗打开就先隐藏扩展入口，等弹窗关闭后再恢复显示。</p>
+<span id="section-三元素存在看得见和点得到是三项检查" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-三导出窗口底部按钮裁切的修复" data-desk-line="37">三、导出窗口底部按钮裁切的修复</h2>
+<p data-desk-line="39">第三个故障发生在点击导出按钮打开的弹窗自身：PDF 按钮明明已经在 DOM 里渲染出来了，却落在了弹窗外层的可见范围之外。在当时的历史复现里，弹窗外层设了 850px 的高度上限，而内层却按视口比例设为 90vh；换算到 1280×1200 的窗口尺寸下，内层底部一直延伸到了 1106px，外层底部却在 1025px 截断，直接把底部的操作按钮栏裁掉了。</p>
+<p data-desk-line="41">修复方式是<strong>统一内外层的高度约束</strong>，把顶部的标题、中间的状态提示和底部的操作按钮栏固定下来，只让中间的内容选项区域独立滚动。这样既能保证内容较多时通过滚动查看全部轮次和格式，也能确保底部的导出与 PDF 按钮始终留在可见范围内。</p>
+<p data-desk-line="43">验证时有三个问题要分别回答。<strong>元素有没有生成？它在不在可见范围内？点击能不能命中目标？</strong> 前两项可以对照 DOM、截图和按钮的位置。最后一项还要用 <code>elementFromPoint()</code> 检查按钮中心处最上层的元素，再实际点击，确认能够打开打印预览。比如，有透明遮罩挡住按钮时，光看截图很难发现问题。</p>
+<span id="section-四调整以后应该比较什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-四回归检查与维护范围" data-desk-line="45">四、回归检查与维护范围</h2>
+<p data-desk-line="47">把这几处适配收拢成日常维护的回归检查步骤也很清晰：改动入口前后，先记录原生输入、上传和发送控件的位置与尺寸作对照，确认没有被挤动；再依次打开原生弹窗、调整窗口宽高和缩放比例，检查扩展入口的显隐位置以及导出窗口底部按钮是不是依然正常可点。</p>
+<p data-desk-line="49">整套验证可以归结为两类证据互相配合：<strong>截图用来观察整体排版与对齐，坐标命中检查和实际点击用来确认功能真正可点</strong>。两手合起来看，既顾到了扩展自己的导出入口，也保护了原网页控件原本的操作体验。</p>
+<p data-desk-line="51">已有回归覆盖了明确的布局与弹窗组合，网页改版后仍需要重新核对。响应式布局的基础见<a href="/projects/personal-site/css-responsive-images/">CSS布局与图片呈现</a>，本项目在此基础上增加了宿主控件定位、目标排除以及观察器清理等处理。</p>18:["$","$L2a",null,{"html":"$2b","zoomImages":true}]
+19:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L12",null,{"href":"/projects/deepseek-export-plus/word-png/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"Word与PNG导出故障的分层修复"}]]}],false]}]
+1a:["$","div",null,{"className":"related-note","children":[["$","$L12",null,{"href":"/projects/","children":"返回全部项目"}],["$","$L12",null,{"href":"/projects/deepseek-export-plus/series/","data-reading-start":"true","children":"返回系列目录"}],["$","$L12",null,{"href":"/projects/deepseek-export-plus/","data-reading-start":"true","children":"项目总览"}]]}]
+1b:["$","$L14",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1d:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","$L2c",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+27:true
 7:300
-2b:null
+2d:null
 7:C
-24:0
+26:0
 b:"$undefined"
 9:"$undefined"
 5:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+25:"$undefined"
+1f:"$undefined"

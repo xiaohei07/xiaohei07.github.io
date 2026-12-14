@@ -1,82 +1,85 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1c:"ViewportBoundary"
-1d:I[887,[],"$1c"]
-1e:"MetadataBoundary"
-1f:I[887,[],"$1e"]
-20:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1e:"ViewportBoundary"
+1f:I[7884,[],"$1e"]
+20:"MetadataBoundary"
+21:I[7884,[],"$20"]
+22:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接"}],["$","p",null,{"className":"article-deck","children":"从旅行查询任务解释Agent Card、Message、Task和Artifact，区分通信协议与业务完成条件"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,612"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L10","A2A",{"href":"/blog/#tag=A2A","children":"A2A"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-跨agent委派的任务输入与通信约定","text":"跨Agent委派的任务输入与通信约定","level":2},{"id":"section-agent-cardmessagetask与artifact的用途","text":"Agent Card、Message、Task与Artifact的用途","level":2},{"id":"section-contextid上下文关联与taskid任务身份","text":"contextId上下文关联与taskId任务身份","level":2},{"id":"section-流式更新状态轮询与推送回调","text":"流式更新、状态轮询与推送回调","level":2},{"id":"section-子任务的数据范围身份认证与操作授权","text":"子任务的数据范围、身份认证与操作授权","level":2},{"id":"section-并行子任务的依赖版本与结果合并","text":"并行子任务的依赖版本与结果合并","level":2},{"id":"section-面试追问a2a的任务协作范围与mcp分工","text":"面试追问：A2A的任务协作范围与MCP分工","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/agent-tools-collaboration/","children":"工具协议与Agent协作"}],["$","span",null,{"children":[5," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s03-tools-mcp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-tools-mcp/","children":"工具与协作01｜外部工具调用：Function Calling、MCP与业务授权"}]}],["$","li","backend-agent-s03-multi-agent",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-multi-agent/","children":"工具与协作02｜多Agent协作：任务依赖、共享状态与结果验收"}]}],["$","li","backend-agent-s03-coding-evidence",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-coding-evidence/","children":"工具与协作03｜Coding Agent交付：代码定位、有限补丁与验证证据"}]}],["$","li","backend-agent-s03-04-mcp-lifecycle",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-04-mcp-lifecycle/","children":"工具与协作04｜MCP连接与工具发现：初始化、分页列举与调用生命周期"}]}],["$","li","backend-agent-s03-05-a2a-tasks",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-05-a2a-tasks/","aria-current":"page","children":"工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接"}]}],"$L12","$L13"]}]]}]]}],"$undefined","$L14","$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接"]}],["$","p",null,{"className":"article-deck","children":"从旅行查询任务解释Agent Card、Message、Task和Artifact，区分通信协议与业务完成条件"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,633"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L11","A2A",{"href":"/blog/#tag=A2A","children":"A2A"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-跨agent委派的任务输入与通信约定","text":"跨Agent委派的任务输入与通信约定","level":2},{"id":"section-agent-cardmessagetask与artifact的用途","text":"Agent Card、Message、Task与Artifact的用途","level":2},{"id":"section-contextid上下文关联与taskid任务身份","text":"contextId上下文关联与taskId任务身份","level":2},{"id":"section-流式更新状态轮询与推送回调","text":"流式更新、状态轮询与推送回调","level":2},{"id":"section-子任务的数据范围身份认证与操作授权","text":"子任务的数据范围、身份认证与操作授权","level":2},{"id":"section-并行子任务的依赖版本与结果合并","text":"并行子任务的依赖版本与结果合并","level":2},{"id":"section-面试追问a2a的任务协作范围与mcp分工","text":"面试追问：A2A的任务协作范围与MCP分工","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/agent-tools-collaboration/","children":"工具协议与Agent协作"}],["$","span",null,{"children":[5," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s03-tools-mcp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-tools-mcp/","children":"工具与协作01｜外部工具调用：Function Calling、MCP与业务授权"}]}],["$","li","backend-agent-s03-multi-agent",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-multi-agent/","children":"工具与协作02｜多Agent协作：任务依赖、共享状态与结果验收"}]}],["$","li","backend-agent-s03-coding-evidence",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-coding-evidence/","children":"工具与协作03｜Coding Agent交付：代码定位、有限补丁与验证证据"}]}],["$","li","backend-agent-s03-04-mcp-lifecycle",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-04-mcp-lifecycle/","children":"工具与协作04｜MCP连接与工具发现：初始化、分页列举与调用生命周期"}]}],["$","li","backend-agent-s03-05-a2a-tasks",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-05-a2a-tasks/","aria-current":"page","children":"工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接"}]}],"$L13","$L14"]}]]}]]}],"$undefined",null,"$L15","$undefined","$L16","$L17","$L18"]}],"$L19"]}]]}],["$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s03-05-a2a-tasks","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从旅行查询任务解释Agent Card、Message、Task和Artifact，区分通信协议与业务完成条件。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s03-05-a2a-tasks/"}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$7"}},"a":"$@22","u":"$@23","b":"ujNik9gtf2OWvA9nvhsIm"}
-24:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-26:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-27:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s03-06-ssrf-boundaries",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","children":"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"}]}]
-13:["$","li","backend-agent-s03-07-sandbox-hooks-computer-use",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-07-sandbox-hooks-computer-use/","children":"工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use"}]}]
-25:T1e1c,<span id="section-把一个任务交给另一个agent需要交代什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-跨agent委派的任务输入与通信约定">跨Agent委派的任务输入与通信约定</h2>
-<p>假设主Agent正在整理旅行方案，需要另一个Agent查询交通选项。除了“查一下车票”，还应提供出发地、目的地、日期、允许的预算和返回格式，并明确这里只查询，不购买。</p>
-<p><strong>A2A（Agent2Agent）</strong>是一种Agent之间交换消息、任务状态与产物的协议。它帮助不同实现之间表达“能做什么、任务进行到哪里、需要什么输入、返回了什么结果”，不要求对方公开内部提示词或全部工具实现。<a href="https://a2a-protocol.org/latest/specification/" rel="noopener noreferrer">A2A协议</a></p>
-<p>A2A提供通信约定，业务上能否信任某个Agent、是否允许委派、是否有权访问目标数据，需要由宿主与服务单独确定。本文按官方规范中的概念说明；不同协议版本的字段和状态枚举可能不同，接入时应固定版本。</p>
-<span id="section-agent-cardmessagetask和artifact分别是什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-agent-cardmessagetask与artifact的用途">Agent Card、Message、Task与Artifact的用途</h2>
-<p><strong>Agent Card</strong>描述Agent身份、服务入口、能力和认证等信息，用于发现与选择。卡片提供能力声明，调用前还需要核对来源、服务地址和实际能力是否满足任务要求。</p>
-<p><strong>Message</strong>承载一次交流内容，例如任务请求或补充条件。简单请求可能直接返回Message；需要跟踪的长任务则可以返回<strong>Task</strong>，带任务ID和状态。<strong>Artifact</strong>表示任务产物，例如交通选项表、报告文件或结构化结果。</p>
-<p>可以把一次教学交互记为：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-text">主Agent发送：查询周五A城到B城的交通方案
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从旅行查询任务解释Agent Card、Message、Task和Artifact，区分通信协议与业务完成条件。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s03-05-a2a-tasks/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"MZK1n_8nIDUkrOvp35qJe"}
+26:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+28:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+29:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s03-06-ssrf-boundaries",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","children":"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"}]}]
+14:["$","li","backend-agent-s03-07-sandbox-hooks-computer-use",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-07-sandbox-hooks-computer-use/","children":"工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use"}]}]
+27:T2de5,<span id="section-把一个任务交给另一个agent需要交代什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-跨agent委派的任务输入与通信约定" data-desk-line="2">跨Agent委派的任务输入与通信约定</h2>
+<p data-desk-line="4">假设主 Agent 正在整理一份旅行方案，交通信息由另一个 Agent 查询。用户想知道预算内有哪些车次，暂时没有决定要买哪张票。委派时就要写清楚出发地、目的地、日期、预算和需要返回的字段，还要明确<strong>这次只查车次，不购买车票</strong>。</p>
+<p data-desk-line="6"><strong>A2A（Agent2Agent）</strong>是一种Agent之间交换消息、任务状态与产物的协议。它帮助不同实现之间表达“能做什么、任务进行到哪里、需要什么输入、返回了什么结果”，不要求对方公开内部提示词或全部工具实现。<a href="https://a2a-protocol.org/latest/specification/" rel="noopener noreferrer">A2A协议</a></p>
+<p data-desk-line="8">A2A 负责把这些跨 Agent 的交互结构统一起来，至于业务上能不能信任某个远端 Agent、允不允许把某项工作委派给它，以及它有没有权限读取用户数据，仍然需要由宿主和各自服务独立判定。下面按官方规范中的核心概念说明协作流程；实际接入时应留意不同协议版本在字段名称和状态枚举上的差异，并固定所用版本。</p>
+<span id="section-agent-cardmessagetask和artifact分别是什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-agent-cardmessagetask与artifact的用途" data-desk-line="10">Agent Card、Message、Task与Artifact的用途</h2>
+<p data-desk-line="12">协作的第一步是先知道有哪些远端 Agent 可以配合以及它们能办什么事。<strong>Agent Card</strong> 用来对外声明某个 Agent 的身份、服务端点、能力列表和认证方式，供调用方做发现与选择。但要记住，能力卡片本质上是服务方自己的能力声明；真正发起调用前，调用方仍需核实卡片来源可不可信、服务地址对不对，以及实际能提供的能力是不是真能满足当前任务。</p>
+<p data-desk-line="14">选好协作对象后，交互过程中会用到三种主要对象：<strong>Message</strong> 用来承载单次沟通内容，比如发出初始任务请求或者回复补充条件；对于很快就能结束的简单请求，远端可以直接返回一个 Message；而面对需要持续跟踪进展的长任务，远端则会返回带任务 ID 和当前状态的 <strong>Task</strong>；至于任务执行完成后产出的交通方案表、报告文件或结构化数据，则封装在 <strong>Artifact（产物）</strong>里交回给调用方。</p>
+<p data-desk-line="16">可以把一次教学交互记为：</p>
+<div class="code-block" data-desk-line="18"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="18"><code class="hljs language-text">主Agent发送：查询周五A城到B城的交通方案
 远端返回：任务T7，缺少具体日期
 主Agent补充：2026-11-06，仍只查询
 远端更新：处理中
 远端完成：产物R2，含方案、查询时间和数据来源
 </code></pre></div>
-<p>这个例子中，<strong>补充日期与任务T7关联，产物R2也归属于T7</strong>。有了这些关联，主Agent就可以把用户补充的信息、远端执行状态和最终结果对应起来。</p>
-<span id="section-contextid和taskid怎样区分" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-contextid上下文关联与taskid任务身份">contextId上下文关联与taskId任务身份</h2>
-<p><code>contextId</code>用于组织相关交互，<code>taskId</code>标识具体工作单元。一个上下文可以包含多个任务，例如交通查询、住宿查询和最终行程整理。</p>
-<p>官方生命周期说明区分等待输入与终态。任务需要补充信息时，可以继续同一任务；已经完成、取消、拒绝或失败的任务不会直接重新启动，后续修改应创建关联的新任务。<a href="https://a2a-protocol.org/latest/topics/life-of-a-task/" rel="noopener noreferrer">A2A任务生命周期</a></p>
-<p><strong>等待输入表示任务缺少后续执行条件，已受理表示远端接收了任务，完成状态才表示任务产物已经形成</strong>。主Agent据此决定补充输入、继续等待或验收结果。</p>
-<span id="section-流式更新轮询和回调怎样选择" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-流式更新状态轮询与推送回调">流式更新、状态轮询与推送回调</h2>
-<p>短任务可以直接等待响应；较长任务可以通过流式事件观察进展，也可以按协议查询状态。支持推送回调时，回调地址与认证需要单独配置。</p>
-<p>流断开后，远端任务可能仍在执行，客户端应先使用任务ID查询最终状态，再决定后续操作。回调或状态事件也可能重复、迟到，处理端需要按任务版本或事件标识去重，并避免旧事件把终态改回处理中。</p>
-<p>取消通常是请求远端停止工作，需要检查最终是否接受取消。已经发生的外部写入未必能撤销，取消交通查询和取消已出票订单的业务含义也不同。</p>
-<span id="section-委派出去以后权限是否一起传过去" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-子任务的数据范围身份认证与操作授权">子任务的数据范围、身份认证与操作授权</h2>
-<p>远端Agent需要通过自己的认证与授权机制取得访问权限。委派时应按子任务范围，<strong>仅传递所需数据并授予必要能力</strong>。</p>
-<p>旅行查询只需要路线与日期时，不应把整个用户历史、支付凭证和无关文件全部传过去。产物也应检查来源与访问范围：远端返回一个URL，主Agent不能未经验证就带着本地凭证访问它。</p>
-<p>如果任务涉及购买，需要保留用户授权的具体对象和条件。一个Agent写“用户已同意”只是消息内容，不能自动替代可信授权记录。协议中的任务关联标识也不能作为权限证明。</p>
-<span id="section-多任务协作怎样避免重复与相互覆盖" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-并行子任务的依赖版本与结果合并">并行子任务的依赖版本与结果合并</h2>
-<p>交通与住宿查询可以在输入独立时并行，最终行程整理则等待必要结果。每个任务返回结构化状态、证据和未解决问题，主Agent负责检查时间和预算是否一致。</p>
-<p>如果交通结果更新了到达时间，住宿任务可能需要重算入住安排。应记录依赖版本，例如“住宿建议基于交通产物R2”；不要让旧版本结果在后到达时覆盖新方案。</p>
-<p>可以用三个本地模拟任务验证：一个直接完成、一个等待输入、一个超时后仍在远端完成。检查主Agent是否正确继续、查询和合并。本地状态处理确认后，再连接目标协议版本的服务，检查实际消息与状态转换。</p>
-<span id="section-面试追问a2a解决哪类协作问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问a2a的任务协作范围与mcp分工">面试追问：A2A的任务协作范围与MCP分工</h2>
-<p><span id="q-FQ-doxcnycH0W43hKbFmeDRMNDKJ3d" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnycH0W43hKbFmeDRMNDKJ3d"></a></p>
-<blockquote>
+<p data-desk-line="26">远端收到请求后，发现还缺少日期。主 Agent 取得用户补充的信息，再次发送消息时，要指明它对应的是哪个任务。这里，<strong>补充的日期与任务 T7 关联，最终返回的产物 R2 也归属于 T7</strong>。如果同时在查几段行程，就可以按这个关系把每份结果放回对应的行程里。</p>
+<span id="section-contextid和taskid怎样区分" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-contextid上下文关联与taskid任务身份" data-desk-line="28">contextId上下文关联与taskId任务身份</h2>
+<p data-desk-line="30">随着同一趟旅行拆分出多项子任务，还要区分两个层次的标识：<code>contextId</code> 用来把属于同一次会话或业务目标的一组相关交互串起来（例如交通查询、住宿查询和最终行程汇总都归在同一个上下文下），而 <code>taskId</code> 则用来精确标识其中每一个独立执行的工作单元。</p>
+<p data-desk-line="32">官方生命周期说明区分等待输入与终态。任务需要补充信息时，可以继续同一任务；已经完成、取消、拒绝或失败的任务不会直接重新启动，后续修改应创建关联的新任务。<a href="https://a2a-protocol.org/latest/topics/life-of-a-task/" rel="noopener noreferrer">A2A任务生命周期</a></p>
+<p data-desk-line="34">对照任务生命周期来看，不同阶段代表的业务含义截然不同：<strong>“已受理”只说明远端接收并登记了这个任务，还没形成结果；“正在执行”代表远端正在处理或等待上游，此时不能提前拿半成品去下游使用；“等待输入”表示缺少必要前置条件、需要调用方继续补充；只有真正进入“完成”状态，才代表目标产物已经产出，主 Agent 可以开始做结果验收。</strong> 已经进入完成、取消、拒绝或失败等终态的任务不会原路重启，后续需要修改时应当创建关联的新任务。</p>
+<span id="section-流式更新轮询和回调怎样选择" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-流式更新状态轮询与推送回调" data-desk-line="36">流式更新、状态轮询与推送回调</h2>
+<p data-desk-line="38">了解状态之后，主 Agent 还需要选择跟踪任务进展的方式。耗时很短的任务可以直接同步等待返回；运行较久的任务则既可以通过流式事件持续观察进展，也可以按协议定期查询状态；如果双方配置了推送回调，则必须对回调接收地址和通知认证做好单独校验。</p>
+<p data-desk-line="40">网络流式连接中途断开时，并不意味着远端任务已经停止，它可能还在继续跑。客户端重连后应当先拿任务 ID 查询当前真实状态，再决定继续等待还是补做处理。另外，回调通知或状态事件在网络环境里有可能重复送达甚至迟到，接收方必须按任务版本或事件标识做去重，防止一条迟到的旧事件把已经完成的终态改回“处理中”。</p>
+<p data-desk-line="42">至于中途想要终止任务，发送取消请求只是向远端提出停止工作的要求，仍然需要核查远端最终有没有接受取消。更关键的是，已经发生过的外部副作用未必能够撤销——取消一次只读的交通查询和取消一张已经出票的订单，在业务影响和后续补偿上完全是两回事。</p>
+<span id="section-委派出去以后权限是否一起传过去" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-子任务的数据范围身份认证与操作授权" data-desk-line="44">子任务的数据范围、身份认证与操作授权</h2>
+<p data-desk-line="46">跨越系统边界委派任务时，权限隔离同样不能放松。远端 Agent 必须通过自己的身份认证与权限机制去获取所需访问权；主 Agent 在发出委派请求时也要严格按子任务范围行事，<strong>只把完成该子任务必需的数据和最小必要权限交出去</strong>。</p>
+<p data-desk-line="48">回到旅行查询的例子：既然交通查询只需要出发地、目的地和日期，就不应当把用户的全部聊天历史、支付凭证以及无关本地文件一并传给远端 Agent。反过来，验收远端返回的产物时也要核对来源与安全边界——假如产物里带回一个外部 URL，主 Agent 绝不能未经校验就带着本地认证凭证直接去访问它。</p>
+<p data-desk-line="50">一旦协作范围触及购买、下单这类带外部写入的操作，系统必须保留用户授权的具体对象与限制条件。另一个 Agent 在回复文本里写一句“用户已同意”，只算作一段普通消息内容，不能替代可信的用户授权记录；同样，协议里的任务关联标识只管关联上下文，也绝不能当成权限证明来放行操作。</p>
+<span id="section-多任务协作怎样避免重复与相互覆盖" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-并行子任务的依赖版本与结果合并" data-desk-line="52">并行子任务的依赖版本与结果合并</h2>
+<p data-desk-line="54">在并行协作下，交通查询与住宿查询只要输入互不依赖，完全可以同时发给两个远端 Agent 去查；等到两边的阶段产物都交回来后，再由负责整合的流程把最终行程拼在一起。为了让整合可控，每个子任务返回时应当带齐结构化状态、支撑依据和遗留未决问题，由主 Agent 集中核对到达时间、入住时间与总预算之间有没有矛盾。</p>
+<p data-desk-line="56">遇到上游结果变动时，下游依赖的关联产物也要跟着刷新版本。比如交通查询更新了新的到达时间，住宿安排就不能还停留在旧时间前提下，而需要基于新前提重算。记录产物时应当写清依赖关系（例如“住宿建议基于交通产物 R2 生成”），避免先发出去、较晚才到达的旧版本结果反过来把新方案盖掉。</p>
+<p data-desk-line="58">正式接入远端 A2A 服务前，可以先用三个本地模拟任务把状态流转测一遍：一个模拟直接完成并返回产物，一个模拟进入等待输入再由主 Agent 补充条件，最后一个模拟流式连接超时后远端依然继续完成，重点核对主 Agent 能不能正确补发、查询和合并结果。确认本地状态管理无误后，再去对接固定协议版本的真实服务，核对实际消息格式与状态切换。</p>
+<span id="section-面试追问a2a解决哪类协作问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问a2a的任务协作范围与mcp分工" data-desk-line="60">面试追问：A2A的任务协作范围与MCP分工</h2>
+<p data-desk-line="62"><span id="q-FQ-doxcnycH0W43hKbFmeDRMNDKJ3d" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnycH0W43hKbFmeDRMNDKJ3d"></a></p>
+<blockquote data-desk-line="64">
 <p>Agent 间通信协议：你了解 A2A（Agent-to-Agent 协作与通信协议）吗？</p>
 </blockquote>
-<p><strong>回答：</strong>A2A约定Agent之间的能力发现、消息交换、任务状态与产物表达，适合需要独立执行和持续跟踪的跨Agent协作。调用方可以发现服务能力、提交任务、补充输入并获取结果，而不必知道远端内部的模型与工具。实现中仍需处理身份、授权、任务去重、取消和产物验收。</p>
-<p><strong>自拟追问：与MCP有什么区别？</strong>MCP主要规范宿主与工具、资源等能力服务的交互；A2A围绕另一个Agent承担的任务及其生命周期组织协作。实际系统可以同时使用，远端Agent内部也可能通过MCP调用工具，但不应仅凭名字判断功能边界。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>14:["$","$L24",null,{"html":"$25","zoomImages":false}]
-15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s03-04-mcp-lifecycle/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"工具与协作04｜MCP连接与工具发现：初始化、分页列举与调用生命周期"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-04-langgraph-replay",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-05-intent-routing",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","data-reading-start":"true","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-loop",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-16:["$","$L26",null,{"contentId":"backend-agent-s03-05-a2a-tasks"}]
-17:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-18:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1a:["$","$L27",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
-23:true
+<p data-desk-line="66"><strong>回答：</strong> A2A 协议主要约定 Agent 之间的能力发现、消息交换、任务状态流转以及产物结构化表达，适合需要异步执行、持续跟踪和状态交接的跨 Agent 协作场景。调用方能够发现远端服务能力、提交任务、在需要时补充输入并验收最终结果，而不需要知道对方内部用了什么模型或工具。不过协议本身不包办业务安全，落地时仍然要自己处理身份认证、操作授权、事件去重、任务取消以及产物验收。</p>
+<p data-desk-line="68"><strong>自拟追问：与 MCP 有什么区别？</strong> MCP 主要规范宿主应用与外部工具、资源这类能力服务之间的调用协议；A2A 则是围绕“另一个独立 Agent 承担的任务及其完整生命周期”来组织协作。实际系统里两者经常配合出现——比如主 Agent 通过 A2A 把子任务交给远端 Agent，而远端 Agent 在执行时内部又通过 MCP 去调用具体工具。判断选型时要看实际需不需要独立任务生命周期与状态交接，不能只凭协议名字划边界。</p>
+<p data-desk-line="70">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>15:["$","$L26",null,{"html":"$27","zoomImages":false}]
+16:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s03-04-mcp-lifecycle/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"工具与协作04｜MCP连接与工具发现：初始化、分页列举与调用生命周期"]}],["$","$L10",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-04-langgraph-replay",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-05-intent-routing",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","data-reading-start":"true","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-loop",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+17:["$","$L28",null,{"contentId":"backend-agent-s03-05-a2a-tasks"}]
+18:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+19:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1b:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+25:true
 7:300
-28:null
+2a:null
 7:C
-22:0
+24:0
 9:"$undefined"
 5:"$undefined"
-21:"$undefined"
-1b:"$undefined"
+23:"$undefined"
+1d:"$undefined"

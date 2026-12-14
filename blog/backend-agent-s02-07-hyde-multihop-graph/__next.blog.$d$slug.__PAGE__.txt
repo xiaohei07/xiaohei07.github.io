@@ -1,88 +1,92 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1c:"ViewportBoundary"
-1d:I[887,[],"$1c"]
-1e:"MetadataBoundary"
-1f:I[887,[],"$1e"]
-20:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1e:"ViewportBoundary"
+1f:I[7884,[],"$1e"]
+20:"MetadataBoundary"
+21:I[7884,[],"$20"]
+22:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"}],["$","p",null,{"className":"article-deck","children":"区分查询表达、证据依赖和全局归纳三类问题，说明不同检索增强方法的作用与代价"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,704"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","RAG",{"href":"/blog/#tag=RAG","children":"RAG"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-查询表达证据依赖与全局汇总三类检索需求","text":"查询表达、证据依赖与全局汇总三类检索需求","level":2},{"id":"section-hyde通过假想文档扩展检索表示","text":"HyDE通过假想文档扩展检索表示","level":2},{"id":"section-多跳检索中前后证据的依赖关系","text":"多跳检索中前后证据的依赖关系","level":2},{"id":"section-图节点关系边与跨文档证据关联","text":"图节点、关系边与跨文档证据关联","level":2},{"id":"section-图检索的适用问题与建图维护成本","text":"图检索的适用问题与建图维护成本","level":2},{"id":"section-按检索需求组织小样本对照","text":"按检索需求组织小样本对照","level":2},{"id":"section-面试追问hyde的召回作用与多跳检索设计","text":"面试追问：HyDE的召回作用与多跳检索设计","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/context-memory-rag/","children":"上下文、记忆与RAG"}],["$","span",null,{"children":[7," / ",8," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s02-context-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-context-memory/","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}]}],["$","li","backend-agent-s02-rag-evidence",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-rag-evidence/","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}]}],["$","li","backend-agent-s02-retrieval",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-retrieval/","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}]}],["$","li","backend-agent-s02-knowledge-choice",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","children":"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"}]}],["$","li","backend-agent-s02-05-ingestion-incremental",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}]}],["$","li","backend-agent-s02-06-reranker-training",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}]}],"$L12","$L13"]}]]}]]}],"$undefined","$L14","$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"]}],["$","p",null,{"className":"article-deck","children":"区分查询表达、证据依赖和全局归纳三类问题，说明不同检索增强方法的作用与代价"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,748"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","RAG",{"href":"/blog/#tag=RAG","children":"RAG"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-查询表达证据依赖与全局汇总三类检索需求","text":"查询表达、证据依赖与全局汇总三类检索需求","level":2},{"id":"section-hyde通过假想文档扩展检索表示","text":"HyDE通过假想文档扩展检索表示","level":2},{"id":"section-多跳检索中前后证据的依赖关系","text":"多跳检索中前后证据的依赖关系","level":2},{"id":"section-图节点关系边与跨文档证据关联","text":"图节点、关系边与跨文档证据关联","level":2},{"id":"section-图检索的适用问题与建图维护成本","text":"图检索的适用问题与建图维护成本","level":2},{"id":"section-按检索需求组织小样本对照","text":"按检索需求组织小样本对照","level":2},{"id":"section-面试追问hyde的召回作用与多跳检索设计","text":"面试追问：HyDE的召回作用与多跳检索设计","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/context-memory-rag/","children":"上下文、记忆与RAG"}],["$","span",null,{"children":[7," / ",8," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s02-context-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-context-memory/","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}]}],["$","li","backend-agent-s02-rag-evidence",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-rag-evidence/","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}]}],["$","li","backend-agent-s02-retrieval",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-retrieval/","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}]}],["$","li","backend-agent-s02-knowledge-choice",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","children":"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"}]}],["$","li","backend-agent-s02-05-ingestion-incremental",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}]}],["$","li","backend-agent-s02-06-reranker-training",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}]}],"$L13","$L14"]}]]}]]}],"$undefined",null,"$L15","$undefined","$L16","$L17","$L18"]}],"$L19"]}]]}],["$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s02-07-hyde-multihop-graph","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分查询表达、证据依赖和全局归纳三类问题，说明不同检索增强方法的作用与代价。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s02-07-hyde-multihop-graph/"}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$7"}},"a":"$@22","u":"$@23","b":"ujNik9gtf2OWvA9nvhsIm"}
-24:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-26:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-27:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s02-07-hyde-multihop-graph",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","aria-current":"page","children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"}]}]
-13:["$","li","backend-agent-s02-08-memory-conflicts",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","children":"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"}]}]
-25:T1fb9,<span id="section-复杂问题不一定需要同一种检索方法" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-查询表达证据依赖与全局汇总三类检索需求">查询表达、证据依赖与全局汇总三类检索需求</h2>
-<p>“这个接口为什么偶尔查不到刚写入的数据”可能缺少专业术语；“产品A使用的数据库，其默认隔离级别是什么”需要先找到数据库名称；“这一批故障记录有哪些共同原因”则需要观察整个资料集合。</p>
-<p>这三种问题分别涉及<strong>查询表达不足、证据之间有依赖、以及全局信息汇总</strong>。先明确缺口，再决定是否改写问题、分步检索或建立图结构，也便于观察每一种方法具体补上了哪类信息。</p>
-<span id="section-hyde怎样用假想文档帮助检索" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-hyde通过假想文档扩展检索表示">HyDE通过假想文档扩展检索表示</h2>
-<p><strong>HyDE（Hypothetical Document Embeddings，假想文档嵌入）</strong>先让LLM根据问题生成一段可能回答这个问题的文本，再将这段文本编码为向量，用它检索真实资料。<a href="https://arxiv.org/abs/2212.10496" rel="noopener noreferrer">HyDE论文</a></p>
-<p>例如原问题只有“刚写进去怎么又看不到”，生成的假想说明可能包含“读写分离”“复制延迟”“事务快照”等词语和语义。相比很短的口语问题，这段文本更接近知识库中技术说明的表达，可能帮助找到相关材料。</p>
-<p><strong>假想文档用于构造检索线索，最终引用来自检索到的真实资料。</strong>如果它擅自假定系统使用MySQL主从架构，就可能把检索带偏。可以同时保留原问题检索结果，与HyDE通道合并，再根据真实资料重排；当原问题本身已足够明确时，也未必需要增加这次生成。</p>
-<p>评价时应固定语料与候选预算，比较原始查询、普通改写和HyDE的证据覆盖率、延迟与最终答案正确性。生成文本是否更长只是输入变化，最终仍要看它是否找到了更适用的证据。</p>
-<span id="section-多跳检索怎样沿证据逐步推进" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多跳检索中前后证据的依赖关系">多跳检索中前后证据的依赖关系</h2>
-<p>假设资料只有两段：</p>
-<ul>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分查询表达、证据依赖和全局归纳三类问题，说明不同检索增强方法的作用与代价。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s02-07-hyde-multihop-graph/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"MZK1n_8nIDUkrOvp35qJe"}
+26:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+28:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+29:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s02-07-hyde-multihop-graph",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","aria-current":"page","children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"}]}]
+14:["$","li","backend-agent-s02-08-memory-conflicts",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","children":"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"}]}]
+27:T3006,<span id="section-复杂问题不一定需要同一种检索方法" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-查询表达证据依赖与全局汇总三类检索需求" data-desk-line="2">查询表达、证据依赖与全局汇总三类检索需求</h2>
+<p data-desk-line="4">“这个接口为什么偶尔查不到刚写入的数据？”如果技术文档把这种现象归在“读写分离”和“复制延迟”下面，用户可能要试好几个关键词才能找到它。要是换一个问题，问“产品 A 使用的数据库，默认隔离级别是什么”，就算关键词完全匹配，答案也可能分散在产品说明和数据库文档里。</p>
+<p data-desk-line="6">再看“这批故障记录有哪些共同原因”。这一次，我们关心的是整批记录中的共性。只拿到措辞最相近的几份报告，很容易把某一类故障当成全部。</p>
+<p data-desk-line="8">把这三类需求拆开就能看清瓶颈所在：<strong>提问表达缺少对应术语、推理依赖前后多份证据、以及需要跨全库做全局汇总</strong>，它们对应三种不同的检索增强手段——HyDE 通过假想文档补齐术语语义，多跳检索顺着上一跳确认的事实逐跳补齐证据，GraphRAG 则借助实体关系图把局部关联串起来，再配合社区摘要回答跨文档归纳问题。不过增强流程会增加调用和建库成本：<strong>如果普通全文或向量检索就能直接命中单一参数，没必要叠加这些环节；即便启用了增强检索，最后答给用户的每一条依据也必须能够回溯到真实原文。</strong></p>
+<span id="section-hyde怎样用假想文档帮助检索" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-hyde通过假想文档扩展检索表示" data-desk-line="10">HyDE通过假想文档扩展检索表示</h2>
+<p data-desk-line="12"><strong>HyDE（Hypothetical Document Embeddings，假想文档嵌入）</strong>先让LLM根据问题生成一段可能回答这个问题的文本，再将这段文本编码为向量，用它检索真实资料。<a href="https://arxiv.org/abs/2212.10496" rel="noopener noreferrer">HyDE论文</a></p>
+<p data-desk-line="14">先看术语错位的问题。假如原问题只有短短一句“刚写进去怎么又看不到”，HyDE 先让模型生成一段假想的故障排查说明，里面往往会自然带出“读写分离”“复制延迟”“事务快照”等技术词和上下文语义。相比口语化的短问句，这段假想文本的表达习惯更贴近技术文档，因此编码成向量后更有机会贴近真正的参考材料。</p>
+<p data-desk-line="16">但使用 HyDE 有一条底线绝对不能越过：<strong>假想文档只用来构造检索线索，最终引用的内容只能来自真正检索到的原始资料，绝不能把假想文本直接当成事实去回答。</strong> 举个反例：万一模型在假想说明里擅自猜系统用了“MySQL 主从架构”，而真实环境跑的是其他存储，生成的检索向量反而会把搜索方向带偏。稳妥的做法是把原始提问通道和 HyDE 通道各自取回的候选合并起来，再对照真实文档做重排；如果原问题本身术语已经很明确，也不用多走这一步生成。</p>
+<p data-desk-line="18">评估 HyDE 到底有没有带来收益时，必须固定同一份语料库和候选数量预算，把原始查询、普通查询改写和 HyDE 的证据覆盖率、响应延迟与最终回答准确度放在一起对比。假想文档字数变长只是改变了检索输入，好不好用最终还得看它有没有帮系统找到更切题的真实证据。</p>
+<span id="section-多跳检索怎样沿证据逐步推进" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多跳检索中前后证据的依赖关系" data-desk-line="20">多跳检索中前后证据的依赖关系</h2>
+<p data-desk-line="22">假设资料只有两段：</p>
+<ul data-desk-line="24">
 <li>D1：教学项目Atlas使用PostgreSQL。</li>
 <li>D2：PostgreSQL的某项事务行为说明及其适用配置。</li>
 </ul>
-<p>用户问Atlas的事务行为时，可以先检索D1确定数据库，再检索D2寻找对应说明。<strong>第二跳的问题使用第一跳已经找到的事实，而不是模型自行猜出的名称。</strong></p>
-<p>这里还要检查D1是否描述当前项目版本，D2是否与实际配置一致。项目可能修改数据库默认配置，所以默认行为和项目实际行为需要分别核对。因此完整回答可能需要第三条项目配置证据，或者明确说明只能确定默认行为。</p>
-<p>每一跳都应保留查询、证据ID、提取出的事实与未解决问题。停止条件可以是所需事实已齐全、连续检索没有新增证据、达到跳数或费用预算。没有停止条件的循环容易反复检索相似片段。</p>
-<span id="section-图结构怎样表达跨文档关系" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图节点关系边与跨文档证据关联">图节点、关系边与跨文档证据关联</h2>
-<p>图由<strong>实体节点</strong>与<strong>关系边</strong>组成。例如：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-text">项目Atlas ──使用──> 数据库PostgreSQL
+<p data-desk-line="27">再看证据前后依赖的问题。当用户询问 Atlas 的事务行为时，单靠“Atlas”去搜技术文档很容易漏掉真正的说明，因为 PostgreSQL 的特性文档里根本不会提这个业务项目名。正确的两跳过程是：先通过第一跳检索 D1，确认 Atlas 用的是 PostgreSQL；再带着“PostgreSQL”去检索第二跳文档 D2，拿到对应的事务行为说明。<strong>第二跳检索使用的条件必须来自第一跳已经查到的事实，而不能靠模型自己猜一个数据库名称。</strong></p>
+<p data-desk-line="29">读到这里还得看问题问的是什么。D1 中列出的数据库是否对应当前运行的产品版本？D2 介绍的是数据库默认行为，项目部署时有没有调整这个默认值？如果要判断实际运行时的隔离级别，就需要再查项目配置。暂时拿不到配置时，结论只能写到默认行为为止。</p>
+<p data-desk-line="31">为了防止多跳检索在库里一直打转，每一跳都应当记下当前发出的查询、命中的证据 ID、已经提取出的事实以及尚未解决的条件。当所需事实已经集齐、连续几跳都没有找到新证据，或者达到最大跳数与费用预算时，流程就应当停下来，避免没有停止条件的循环反复抓回同一批相似片段。</p>
+<span id="section-图结构怎样表达跨文档关系" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图节点关系边与跨文档证据关联" data-desk-line="33">图节点、关系边与跨文档证据关联</h2>
+<p data-desk-line="35">遇到跨越多篇文档的复杂关联时，除了按文本一跳一跳地搜，还可以提前把局部实体和关系抽出来建图。图结构由<strong>实体节点</strong>和<strong>关系边</strong>构成，比如下面这组部署与配置关联：</p>
+<div class="code-block" data-desk-line="37"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="37"><code class="hljs language-text">项目Atlas ──使用──> 数据库PostgreSQL
 项目Atlas ──部署于──> 环境Test
 配置记录R4 ──适用于──> 环境Test
 </code></pre></div>
-<p>图检索可以沿“使用”“适用于”等关系查找关联材料，但每条关系仍应保留来源与有效时间。实体同名、关系方向提错、旧配置未删除，都会让图上的路径看起来合理却不符合事实。</p>
-<p>广义的图增强检索包含多种实现。Microsoft GraphRAG论文中的一条主要路线，是从文本抽取实体关系，再对关系紧密的社区生成摘要，用这些摘要回答跨整个语料的主题归纳问题。这条路线的重点是实体关系抽取、社区摘要和全局问题回答的配合。<a href="https://arxiv.org/html/2404.16130v2" rel="noopener noreferrer">GraphRAG论文</a></p>
-<span id="section-哪些问题值得承担建图成本" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图检索的适用问题与建图维护成本">图检索的适用问题与建图维护成本</h2>
-<p>如果常问跨文档实体关系、组织关联和全局主题，图结构与社区摘要可能提供帮助。如果只需要查询一个明确接口参数，全文或向量检索往往更直接。</p>
-<p>建图需要解析、实体归一、关系抽取和摘要生成。资料更新后，受影响的节点、边与社区摘要也要更新；摘要里合并了多篇文档的内容，权限控制也不能只检查最后展示的文件。</p>
-<p><strong>检索更复杂以后，应继续保留可回溯到原文的证据链。</strong>社区摘要可以用于导航与归纳，但重要结论最好能够回到具体出处核对。图中需要分别标明关系的含义；如果要形成因果结论，还需要支持因果关系的证据。</p>
-<span id="section-小样本怎样区分方法是否有用" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-按检索需求组织小样本对照">按检索需求组织小样本对照</h2>
-<p>可以准备三类题：术语缺失题、必须组合两条证据的题、跨全库归纳题。对每类记录必要证据及容易混淆的干扰资料，分别检查是否找齐、是否错误连接，以及有没有把假想文档当成来源。</p>
-<p>一个多跳测试还应包含第一跳无结果的情况。此时正确行为是继续用其他可解释线索检索，或说明信息缺失；不能补造第一跳事实后继续给出完整答案。</p>
-<p>可以先用这些小样本检查数据依赖和停止条件，再到目标知识库中比较证据覆盖率、延迟与回答质量。</p>
-<span id="section-面试追问hyde为什么可能帮助模糊查询" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问hyde的召回作用与多跳检索设计">面试追问：HyDE的召回作用与多跳检索设计</h2>
-<p><span id="q-FQ-doxcneTBJMa6FHwQxUe3ZAmmlqe" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcneTBJMa6FHwQxUe3ZAmmlqe"></a></p>
-<blockquote>
+<p data-desk-line="43">从项目 Atlas 出发，沿着“部署于”找到 Test 环境，再查哪些配置“适用于”这个环境，就能把几份文档里的条件联系起来。每条关系还要保留出处和有效时间。如果把同名实体认成同一个对象，或者旧配置下线后仍保留原来的关系，找到的路径就可能对应另一套环境。</p>
+<p data-desk-line="45">广义的图增强检索包含多种实现。Microsoft GraphRAG论文中的一条主要路线，是从文本抽取实体关系，再对关系紧密的社区生成摘要，用这些摘要回答跨整个语料的主题归纳问题。这条路线的重点是实体关系抽取、社区摘要和全局问题回答的配合。<a href="https://arxiv.org/html/2404.16130v2" rel="noopener noreferrer">GraphRAG论文</a></p>
+<span id="section-哪些问题值得承担建图成本" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图检索的适用问题与建图维护成本" data-desk-line="47">图检索的适用问题与建图维护成本</h2>
+<p data-desk-line="49">明确适用边界之后再看选型：如果日常提问大量涉及跨文档实体关联、组织从属以及跨全库的主题归纳，引入图结构和社区摘要就能帮上忙；反之，如果绝大多数问题只是查某个明确的接口参数或单条制度，直接用全文检索或向量检索通常更快也更好维护。</p>
+<p data-desk-line="51">因为建图带来的后续维护成本并不低：前期需要文档解析、实体消歧归一、关系抽取和社区摘要生成；后续只要底稿更新，受波及的节点、关系边以及上层社区摘要都得跟着更新。还要特别留意权限问题——由于社区摘要常常把多篇文档的信息汇总到同一段文字里，权限检查不能只核对最后展示出来的文件列表，必须从源头资料就做好隔离。</p>
+<p data-desk-line="53"><strong>检索到的结论还要能追溯到原始资料。</strong> 社区摘要适合用来把握全局脉络、辅助导航和做主题归纳，但关键的数据和业务结论最好都能回查到具体原文出处。另外，图里要把不同关系的准确含义标清楚；如果想得出某种“因果结论”，不能只靠图上两个节点连在一起就下判断，还必须有支持因果关系的原文依据。</p>
+<span id="section-小样本怎样区分方法是否有用" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-按检索需求组织小样本对照" data-desk-line="55">按检索需求组织小样本对照</h2>
+<p data-desk-line="57">上线前验证这套组合能力时，可以按需求特意准备三类对照样本：术语缺失题、必须拼合两条证据才能回答的多跳题，以及需要通览全库的主题归纳题。对每一类样本预先标好必需证据以及容易误导模型的干扰资料，逐条检查系统有没有找齐证据、有没有把无关节点错连到一起，以及有没有把 HyDE 生成的假想文本错当成了参考来源。</p>
+<p data-desk-line="59">设计多跳测试用例时，还应当专门加入第一跳就查不到结果的情况。面对第一跳空结果，正确做法是换用其他可解释线索继续检索，或者如实报告当前信息缺失，绝不能由模型把第一跳缺失的事实补猜出来再往下编出完整答案。</p>
+<p data-desk-line="61">先用这些可控的小样本把前后数据依赖和循环停止条件测顺，再放到真实的目标知识库里对比证据覆盖率、检索延迟与最终回答质量。</p>
+<span id="section-面试追问hyde为什么可能帮助模糊查询" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问hyde的召回作用与多跳检索设计" data-desk-line="63">面试追问：HyDE的召回作用与多跳检索设计</h2>
+<p data-desk-line="65"><span id="q-FQ-doxcneTBJMa6FHwQxUe3ZAmmlqe" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcneTBJMa6FHwQxUe3ZAmmlqe"></a></p>
+<blockquote data-desk-line="67">
 <p>HyDE 在 query 模糊时是如何提升召回效果的？</p>
 </blockquote>
-<p><strong>回答：</strong>它先生成一段与问题相关的假想文档，再编码这段文档进行检索，使短而模糊的问题获得更接近目标文档的语义表达。收益来自检索表示的变化，假想内容本身不能作为事实。生成偏题也可能伤害召回，所以应与原始查询基线比较，必要时合并通道并用真实文档校验。</p>
-<p><span id="q-FQ-doxcnybL4iVIZrvQKxenw8nluhf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnybL4iVIZrvQKxenw8nluhf"></a></p>
-<blockquote>
+<p data-desk-line="69"><strong>回答：</strong> HyDE 会先让模型针对模糊短问题生成一段可能回答它的假想文档，再把这段文档编成向量去检索真实知识库，从而把原本缺少专业术语、语义单薄的短问句拉近到正式技术文档的表达分布，改善语义召回。它的收益来自检索侧表示的扩展，假想内容本身不能当成事实依据。由于生成内容也可能猜偏并把检索带歪，实践上需要和原始查询基线对照评估，常见做法是把原查询结果和 HyDE 结果合并后再依靠真实文档做校验与重排。</p>
+<p data-desk-line="71"><span id="q-FQ-doxcnybL4iVIZrvQKxenw8nluhf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnybL4iVIZrvQKxenw8nluhf"></a></p>
+<blockquote data-desk-line="73">
 <p>对于多跳推理或复杂的逻辑查询（需要多次 RAG），现有 RAG 架构该如何优化？</p>
 </blockquote>
-<p><strong>回答：</strong>把问题拆成有依赖的事实需求，先检索能确定下一跳查询的证据，再逐步补齐。每跳保存出处、版本与未解决条件，设置停止和预算限制；必要时使用实体关系图帮助跨文档关联。最终核对整条证据链，不能把缺失事实由模型猜测填满。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>14:["$","$L24",null,{"html":"$25","zoomImages":false}]
-15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-05-ingestion-incremental",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","data-reading-start":"true","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s02-06-reranker-training",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","data-reading-start":"true","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s02-context-memory",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-context-memory/","data-reading-start":"true","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-16:["$","$L26",null,{"contentId":"backend-agent-s02-07-hyde-multihop-graph"}]
-17:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-18:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1a:["$","$L27",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
-23:true
+<p data-desk-line="75"><strong>回答：</strong> 针对多跳或复杂逻辑查询，核心是把问题拆成带有先后依赖的事实需求，先检索能够确定下一跳查询条件的基础证据，再带着查到的真实事实逐跳补齐后续依据。每一跳都要留存检索出处、文档版本和尚未解决的问题，同时配合跳数上限、无新证据停止以及预算控制防止死转；面对跨文档实体关联较多时，可以引入实体关系图辅助定位路径，遇到全库归纳问题可结合社区摘要。最终输出前必须整链核对真实出处，不能用模型猜测把缺失的那一环补上。</p>
+<p data-desk-line="77">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>15:["$","$L26",null,{"html":"$27","zoomImages":false}]
+16:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"]}],["$","$L10",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-05-ingestion-incremental",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","data-reading-start":"true","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s02-06-reranker-training",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","data-reading-start":"true","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s02-context-memory",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-context-memory/","data-reading-start":"true","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+17:["$","$L28",null,{"contentId":"backend-agent-s02-07-hyde-multihop-graph"}]
+18:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+19:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1b:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+25:true
 7:300
-28:null
+2a:null
 7:C
-22:0
+24:0
 9:"$undefined"
 5:"$undefined"
-21:"$undefined"
-1b:"$undefined"
+23:"$undefined"
+1d:"$undefined"

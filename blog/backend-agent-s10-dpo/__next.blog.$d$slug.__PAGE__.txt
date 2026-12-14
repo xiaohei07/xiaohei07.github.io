@@ -1,53 +1,56 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}],["$","p",null,{"className":"article-deck","children":"从同一提示的胜负回答解释DPO，展开参考策略、奖励重参数化和可计算损失，并说明离线偏好数据的限制"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,410"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","强化学习",{"href":"/blog/#tag=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0","children":"强化学习"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-偏好样本中的提示胜出回答与比较对象","text":"偏好样本中的提示、胜出回答与比较对象","level":2},{"id":"section-从受约束的奖励目标到相对概率","text":"从受约束的奖励目标到相对概率","level":2},{"id":"section-dpo损失的逐项计算与数值示例","text":"DPO损失的逐项计算与数值示例","level":2},{"id":"section-dpo与ppo的样本来源和更新数据流","text":"DPO与PPO的样本来源和更新数据流","level":2},{"id":"section-面试问答dpo与ppo的关系","text":"面试问答：DPO与PPO的关系","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/reinforcement-learning/","children":"强化学习与偏好优化"}],["$","span",null,{"children":[2," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s10-returns-ppo",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-returns-ppo/","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}]}],["$","li","backend-agent-s10-dpo",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-dpo/","aria-current":"page","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}]}],["$","li","backend-agent-s10-grpo-agent",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-grpo-agent/","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}]}],["$","li","backend-agent-s10-04-policy-gradient",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}]}],["$","li","backend-agent-s10-07-async-rollout-frameworks",{"children":"$L12"}]]}]]}]]}],"$undefined","$L13","$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"]}],["$","p",null,{"className":"article-deck","children":"从同一提示的胜负回答解释DPO，展开参考策略、奖励重参数化和可计算损失，并说明离线偏好数据的限制"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,164"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","强化学习",{"href":"/blog/#tag=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0","children":"强化学习"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-偏好样本中的提示胜出回答与比较对象","text":"偏好样本中的提示、胜出回答与比较对象","level":2},{"id":"section-从受约束的奖励目标到相对概率","text":"从受约束的奖励目标到相对概率","level":2},{"id":"section-dpo损失的逐项计算与数值示例","text":"DPO损失的逐项计算与数值示例","level":2},{"id":"section-dpo与ppo的样本来源和更新数据流","text":"DPO与PPO的样本来源和更新数据流","level":2},{"id":"section-面试问答dpo与ppo的关系","text":"面试问答：DPO与PPO的关系","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/reinforcement-learning/","children":"强化学习与偏好优化"}],["$","span",null,{"children":[2," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s10-returns-ppo",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-returns-ppo/","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}]}],["$","li","backend-agent-s10-dpo",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-dpo/","aria-current":"page","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}]}],["$","li","backend-agent-s10-grpo-agent",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-grpo-agent/","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}]}],["$","li","backend-agent-s10-04-policy-gradient",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}]}],["$","li","backend-agent-s10-07-async-rollout-frameworks",{"children":"$L13"}]]}]]}]]}],"$undefined",null,"$L14","$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s10-dpo","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从同一提示的胜负回答解释DPO，展开参考策略、奖励重参数化和可计算损失，并说明离线偏好数据的限制。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s10-dpo/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-25:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-26:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","children":"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"}]
-24:T2cfe,<span id="section-一条偏好样本提供了什么信息" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-偏好样本中的提示胜出回答与比较对象">偏好样本中的提示、胜出回答与比较对象</h2>
-<p>假设同一问题有两个回答：y_w满足题目条件，y_l遗漏了条件，标注选择y_w更好。<strong>偏好对</strong>保存提示x、被偏好的回答y_w与另一个回答y_l，它表达的是<strong>两份回答之间的相对偏好</strong>，胜出的回答仍可能存在错误。</p>
-<p>SFT常直接增加示范回答的概率；<strong>DPO（Direct Preference Optimization，直接偏好优化）</strong>同时使用胜负关系，并参照固定的参考策略π_ref，训练当前策略π_θ。</p>
-<h2 id="section-从受约束的奖励目标到相对概率">从受约束的奖励目标到相对概率</h2>
-<p>DPO原论文从带KL正则项的奖励优化目标出发。先固定一个提示x，考虑：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从同一提示的胜负回答解释DPO，展开参考策略、奖励重参数化和可计算损失，并说明离线偏好数据的限制。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s10-dpo/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+27:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+28:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","children":"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"}]
+26:T38c5,<span id="section-一条偏好样本提供了什么信息" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-偏好样本中的提示胜出回答与比较对象" data-desk-line="2">偏好样本中的提示、胜出回答与比较对象</h2>
+<p data-desk-line="4">做偏好对齐时，手头常常拿不到每个回答的绝对分数，拥有的主要是成对比较哪一个更好的标注。假设针对同一个问题 x，模型生成了两份回答：y_w 满足了题目的所有条件，y_l 遗漏了其中一项约束，于是标注选出 y_w 更好。一条<strong>偏好对</strong>保存了提示、被偏好的回答 y_w 与另一个回答 y_l，它表达的是<strong>两份回答之间的相对偏好</strong>，即便胜出的一方仍可能存在错误。</p>
+<p data-desk-line="6">顺着这组对比往下推，自然会关心几个关键问题：DPO 怎样从带 KL 正则的奖励目标里消去难算的归一化项 Z(x)，用策略的 log 概率差直接算出可微损失？在同样做偏好对齐时，原始离线 DPO 又和 PPO 在样本来源、评价信号与质量风险上有什么区别？</p>
+<p data-desk-line="8">常规的 SFT 微调通常只是直接拉高标准示范回答的生成概率；而 <strong>DPO（Direct Preference Optimization，直接偏好优化）</strong>不仅同时利用胜负两边的相对关系，还会参照一个参数固定的参考策略 π_ref，共同约束并训练当前策略 π_θ。</p>
+<h2 id="section-从受约束的奖励目标到相对概率" data-desk-line="10">从受约束的奖励目标到相对概率</h2>
+<p data-desk-line="12">如果一味追逐奖励分而不管偏离幅度，模型的语言生成很容易偏离原本分布，因此 DPO 原论文先从带 KL 正则项的奖励优化目标出发。先固定一个提示 x，可以考虑下面这个目标：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><munder><mrow><mi>max</mi><mo>⁡</mo></mrow><mi>π</mi></munder><mtext> </mtext><msub><mi mathvariant="double-struck">E</mi><mrow><mi>y</mi><mo>∼</mo><mi>π</mi><mo stretchy="false">(</mo><mo>⋅</mo><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo></mrow></msub><mo stretchy="false">[</mo><mi>r</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>−</mo><mi>β</mi><msub><mi>D</mi><mrow><mi mathvariant="normal">K</mi><mi mathvariant="normal">L</mi></mrow></msub><mo stretchy="false">(</mo><mi>π</mi><mo stretchy="false">(</mo><mo>⋅</mo><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∥</mi><msub><mi>π</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi></mrow></msub><mo stretchy="false">(</mo><mo>⋅</mo><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\max_\pi\ \mathbb E_{y\sim\pi(\cdot|x)}[r(x,y)]
 -\beta D_{\mathrm{KL}}(\pi(\cdot|x)\Vert\pi_{\mathrm{ref}}(\cdot|x))</annotation></semantics></math></span>
-<p>在论文设定下，最优策略与奖励满足：</p>
+<p data-desk-line="19">在论文设定下，最优策略与奖励满足：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msup><mi>π</mi><mo>∗</mo></msup><mo stretchy="false">(</mo><mi>y</mi><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><msub><mi>π</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi></mrow></msub><mo stretchy="false">(</mo><mi>y</mi><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo><msup><mi>e</mi><mrow><mi>r</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mi>β</mi></mrow></msup></mrow><mrow><mi>Z</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\pi^*(y|x)=\frac{\pi_{\mathrm{ref}}(y|x)e^{r(x,y)/\beta}}{Z(x)}</annotation></semantics></math></span>
-<p>其中Z(x)用于归一化，β>0控制该目标中偏离参考策略的代价。取对数并移项：</p>
+<p data-desk-line="25">其中分母项 Z(x) 用于对全部可能输出的概率做归一化，超参数 β>0 控制在这个目标中偏离参考策略的代价。直接计算分母需要遍历整个输出空间，于是先把等式两边取对数并移项，反解出奖励函数的表达形式：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>r</mi><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo stretchy="false">)</mo><mo>=</mo><mi>β</mi><mi>log</mi><mo>⁡</mo><mfrac><mrow><msup><mi>π</mi><mo>∗</mo></msup><mo stretchy="false">(</mo><mi>y</mi><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo></mrow><mrow><msub><mi>π</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi></mrow></msub><mo stretchy="false">(</mo><mi>y</mi><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>+</mo><mi>β</mi><mi>log</mi><mo>⁡</mo><mi>Z</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">r(x,y)=\beta\log\frac{\pi^*(y|x)}{\pi_{\mathrm{ref}}(y|x)}
 +\beta\log Z(x)</annotation></semantics></math></span>
-<p>偏好概率采用Bradley–Terry形式，即<code>P(y_w≻y_l|x)=σ(r_w−r_l)</code>。<strong>同一提示下两份回答相减，Z(x)相关项会抵消</strong>，因此可以用策略相对概率来表示偏好。这一步依赖论文的奖励优化和偏好模型设定，不代表任意人类判断都严格服从该模型。<a href="https://arxiv.org/pdf/2305.18290" rel="noopener noreferrer">DPO论文第3、4节</a></p>
-<span id="section-实际损失怎样逐项计算" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dpo损失的逐项计算与数值示例">DPO损失的逐项计算与数值示例</h2>
-<p>把最优策略替换为待训练策略后，DPO损失为：</p>
+<p data-desk-line="32">偏好概率采用Bradley–Terry形式，即<code>P(y_w≻y_l|x)=σ(r_w−r_l)</code>。<strong>同一提示下两份回答相减，Z(x)相关项会抵消</strong>，因此可以用策略相对概率来表示偏好。这一步依赖论文的奖励优化和偏好模型设定，不代表任意人类判断都严格服从该模型。<a href="https://arxiv.org/pdf/2305.18290" rel="noopener noreferrer">DPO论文第3、4节</a></p>
+<span id="section-实际损失怎样逐项计算" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dpo损失的逐项计算与数值示例" data-desk-line="34">DPO损失的逐项计算与数值示例</h2>
+<p data-desk-line="36">借助同一提示下两份回答相减消去归一化项之后，只需把理论上的最优策略替换成待训练的当前策略，就能直接得到可计算的 DPO 损失：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="script">L</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">P</mi><mi mathvariant="normal">O</mi></mrow></msub><mo>=</mo><mo>−</mo><msub><mi mathvariant="double-struck">E</mi><mrow><mo stretchy="false">(</mo><mi>x</mi><mo separator="true">,</mo><msub><mi>y</mi><mi>w</mi></msub><mo separator="true">,</mo><msub><mi>y</mi><mi>l</mi></msub><mo stretchy="false">)</mo><mo>∼</mo><mi>D</mi></mrow></msub><mi>log</mi><mo>⁡</mo><mi>σ</mi><mrow><mo fence="true">(</mo><mi>β</mi><mrow><mo fence="true">[</mo><mi>log</mi><mo>⁡</mo><mfrac><mrow><msub><mi>π</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>y</mi><mi>w</mi></msub><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo></mrow><mrow><msub><mi>π</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>y</mi><mi>w</mi></msub><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo></mrow></mfrac><mo>−</mo><mi>log</mi><mo>⁡</mo><mfrac><mrow><msub><mi>π</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>y</mi><mi>l</mi></msub><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo></mrow><mrow><msub><mi>π</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">f</mi></mrow></msub><mo stretchy="false">(</mo><msub><mi>y</mi><mi>l</mi></msub><mi mathvariant="normal">∣</mi><mi>x</mi><mo stretchy="false">)</mo></mrow></mfrac><mo fence="true">]</mo></mrow><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal L_{\mathrm{DPO}}=
 -\mathbb E_{(x,y_w,y_l)\sim D}\log\sigma\left(
 \beta\left[
 \log\frac{\pi_\theta(y_w|x)}{\pi_{\mathrm{ref}}(y_w|x)}
 -\log\frac{\pi_\theta(y_l|x)}{\pi_{\mathrm{ref}}(y_l|x)}
 \right]\right)</annotation></semantics></math></span>
-<p>D为固定偏好数据集，<code>σ(z)=1/(1+e^{-z})</code>。当前策略参与梯度，参考策略及样本标签不参与更新。整段回答的log概率通常是其有效输出Token的条件log概率之和，需要排除padding并明确提示部分的mask。</p>
-<p>用一组教学log概率计算：</p>
+<p data-desk-line="47">式子里的 D 代表固定的偏好数据集，激活函数定义为<code>σ(z)=1/(1+e^{-z})</code>。反向传播时，只有当前策略参与梯度更新，参考策略及样本标签都保持不动。在实际代码里，整段回答的 log 概率通常是其有效输出 Token 的条件 log 概率之和，计算时需要注意排除 padding 占位符，并明确把提示词部分 mask 掉。</p>
+<p data-desk-line="49">用一组教学log概率计算：</p>
 
 
 
@@ -71,10 +74,10 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>回答</th><th align="right">当前策略log概率</th><th align="right">参考策略log概率</th><th align="right">相对变化</th></tr></thead><tbody><tr><td>y_w</td><td align="right">−2</td><td align="right">−3</td><td align="right">+1</td></tr><tr><td>y_l</td><td align="right">−4</td><td align="right">−4</td><td align="right">0</td></tr></tbody></table>
-<p>取β=1，括号内为1，损失为<code>−logσ(1)≈0.3133</code>。若当前策略与参考策略在两份回答上都没有相对变化，括号内为0，损失为<code>ln2≈0.6931</code>。若偏好方向相反，括号内为−1，损失约1.3133。</p>
-<p>这个例子显示，损失关注的是<strong>两份回答相对于参考策略的概率变化之差</strong>。比较时需要同时考虑当前概率与参考概率。也不能据此承诺每次梯度更新后胜出回答的绝对概率一定上升，参数共享和归一化会共同影响其他输出。</p>
-<span id="section-dpo与ppo的数据流有什么不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dpo与ppo的样本来源和更新数据流">DPO与PPO的样本来源和更新数据流</h2>
+<table data-desk-line="51"><thead><tr><th>回答</th><th align="right">当前策略log概率</th><th align="right">参考策略log概率</th><th align="right">相对变化</th></tr></thead><tbody><tr><td>y_w</td><td align="right">−2</td><td align="right">−3</td><td align="right">+1</td></tr><tr><td>y_l</td><td align="right">−4</td><td align="right">−4</td><td align="right">0</td></tr></tbody></table>
+<p data-desk-line="56">套用上表里的简化数值走一遍损失计算：取超参数 β=1，把胜出和落败两边的相对变化相减，括号内结果为 1，代入损失公式得到<code>−logσ(1)≈0.3133</code>。如果当前策略与参考策略在两份回答上都没有拉出相对变化，括号内为 0，损失停在<code>ln2≈0.6931</code>；一旦学反了偏好方向使括号内变为 −1，损失就会升到约 1.3133。</p>
+<p data-desk-line="58">这三组算例直观反映出，损失真正驱动的是<strong>两份回答各自相对于参考策略的概率变化之差</strong>。因此在分析训练行为时，需要同时对照当前概率与参考概率。另外，也不能据此假定每次梯度更新后胜出回答的绝对概率就一定会上升，因为模型内部的参数共享与词表归一化，还会同时牵动其他候选输出一起变化。</p>
+<span id="section-dpo与ppo的数据流有什么不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dpo与ppo的样本来源和更新数据流" data-desk-line="60">DPO与PPO的样本来源和更新数据流</h2>
 
 
 
@@ -105,31 +108,32 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>环节</th><th>常见RLHF PPO流程</th><th>原始离线DPO流程</th></tr></thead><tbody><tr><td>当前训练样本</td><td>策略采样轨迹，再评分</td><td>已标注的偏好对</td></tr><tr><td>评价信号</td><td>奖励模型或可验证环境奖励</td><td>数据中的胜负关系</td></tr><tr><td>更新依据</td><td>优势、概率比及相关约束</td><td>当前与参考策略的成对log概率</td></tr><tr><td>价值估计</td><td>Actor–Critic实现常用Critic</td><td>该目标不需要单独Critic</td></tr></tbody></table>
-<p>原始离线DPO训练步骤不要求每个batch都执行在线rollout，但偏好数据的生成仍可能使用模型采样。后来的在线或混合变体要另行说明，不能用同一个名称抹平数据来源差异。</p>
-<p>DPO的学习效果仍依赖偏好数据质量。<strong>两份回答都错、标签反转、长度偏好或分布偏离</strong>，都会改变模型学到的行为。即使损失持续下降，也需要用独立任务评测事实正确性和实际效果，不能用偏好训练损失替代验收。</p>
-<h2 id="section-面试问答dpo与ppo的关系">面试问答：DPO与PPO的关系</h2>
-<p><span id="q-FQ-doxcn0PKZ8AEEXqjyrCks2ulkch" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcn0PKZ8AEEXqjyrCks2ulkch"></a></p>
-<blockquote>
+<table data-desk-line="62"><thead><tr><th>环节</th><th>常见RLHF PPO流程</th><th>原始离线DPO流程</th></tr></thead><tbody><tr><td>当前训练样本</td><td>策略采样轨迹，再评分</td><td>已标注的偏好对</td></tr><tr><td>评价信号</td><td>奖励模型或可验证环境奖励</td><td>数据中的胜负关系</td></tr><tr><td>更新依据</td><td>优势、概率比及相关约束</td><td>当前与参考策略的成对log概率</td></tr><tr><td>价值估计</td><td>Actor–Critic实现常用Critic</td><td>该目标不需要单独Critic</td></tr></tbody></table>
+<p data-desk-line="69">把上面对照表里的执行流程展开来看，原始离线 DPO 在训练步骤上不要求每个 batch 都执行在线 rollout，直接读入已有偏好对即可更新，但需要分清偏好回答在数据准备阶段依然可能来自模型采样。至于后来出现的在线或混合变体，各自的数据采集方式要另行说明，不能只用同一个简称就把数据来源的差异抹平。</p>
+<p data-desk-line="71">省去了单独的奖励打分和在线采样环节，并不代表训练就能脱离数据约束。DPO 的实际效果高度依赖偏好数据质量：<strong>两份回答本身都错、标签不小心反转、数据里藏着偏向长回答的长度偏好，或者候选回答已经与当前模型分布偏离较远</strong>，都会直接改变模型学到的行为。因此即便训练损失持续下降，依然要用独立任务集检验事实正确性与真实效果，不能拿偏好训练损失替代最终验收。</p>
+<h2 id="section-面试问答dpo与ppo的关系" data-desk-line="73">面试问答：DPO与PPO的关系</h2>
+<p data-desk-line="75"><span id="q-FQ-doxcn0PKZ8AEEXqjyrCks2ulkch" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcn0PKZ8AEEXqjyrCks2ulkch"></a></p>
+<blockquote data-desk-line="77">
 <p>DPO 和 PPO 是什么关系？它们有什么区别？</p>
 </blockquote>
-<p><strong>回答：</strong> 二者都可用于语言模型对齐，但PPO是一类策略优化方法，常见RLHF实现通过策略采样、奖励评价和优势估计来更新；DPO从特定KL正则奖励目标及偏好模型推导出直接作用于策略的分类损失，原始离线流程使用固定偏好对，不需要单独训练Critic或在每次更新时在线采样。</p>
-<p>DPO比较胜出与失败回答相对于参考策略的log概率差；PPO使用当前策略相对于采样旧策略的概率比和优势。DPO中的参考策略不能直接等同于PPO概率比分母中的旧策略，后者标记样本采样分布。</p>
-<p>选择取决于信号来源和任务。如果已有高质量偏好对，可以先验证DPO；如果任务需要与环境交互并依据可验证结果持续学习，在线策略优化有相应用途，但成本和稳定性需要单独管理。不能仅凭是否有Critic判断算法，也不能断言一种方法普遍优于另一种。</p>
-<p><strong>延伸追问（自拟）：DPO只保留胜出回答做SFT可以吗？</strong> 可以作为基线，但会丢掉成对比较及参考策略约束形成的目标信息，已经不等于原始DPO。应在同样数据和评测条件下比较。</p>
-<p>原问ID：<code>FQ-doxcn0PKZ8AEEXqjyrCks2ulkch</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/08c77582e2684108860965cd500e227b" rel="noopener noreferrer">原始面经</a>。</p>13:["$","$L23",null,{"html":"$24","zoomImages":false}]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-returns-ppo/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s10-04-policy-gradient",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","data-reading-start":"true","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","data-reading-start":"true","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","data-reading-start":"true","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-15:["$","$L25",null,{"contentId":"backend-agent-s10-dpo"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L26",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
-22:true
+<p data-desk-line="79"><strong>回答：</strong>两者都可用于语言模型对齐，但在方法定位与数据流上并不相同：PPO 是一类通用的策略优化方法，在常见 RLHF 实现里需要经历策略采样、奖励模型或环境评价，以及优势估计等多个阶段再来更新参数；DPO 则从带 KL 正则的特定奖励目标与偏好模型出发，推导出直接作用于策略的二分类风格损失，原始离线流程使用固定偏好对，不需要单独训练 Critic 或在每次更新时在线采样。</p>
+<p data-desk-line="81">两者的概率比对基准也不同：DPO 比较的是胜出回答与失败回答各自相对于参考策略的 log 概率差；PPO 计算的则是当前策略相对于采样旧策略的概率比，并结合优势函数更新。因此，DPO 里的参考策略不能直接等同于 PPO 概率比分母中的旧策略，后者标记的只是这批训练样本最初的采样分布。</p>
+<p data-desk-line="83">工程上选哪一条路线，主要取决于可用的反馈信号与任务形态。如果手头已经有了高质量的成对偏好数据，可以先用 DPO 验证基线；如果任务需要模型不断与外部环境交互，并依据可验证的运行结果持续学习，在线策略优化就有相应的用武之地，只是算力成本与训练稳定性需要单独管控。评价和选型时，既不能仅凭有没有 Critic 来判断算法，也不能脱离数据前提断言其中一种方法普遍优于另一种。</p>
+<p data-desk-line="85"><strong>延伸追问（自拟）：DPO只保留胜出回答做SFT可以吗？</strong>可以作为对照基线，但只保留胜出样本会丢失成对比较信号以及参考策略约束一起构成的目标信息，优化效果已经不再等于原始 DPO。真要对比差异，应在完全相同的数据来源与评测条件下实测比较。</p>
+<p data-desk-line="87">原问ID：<code>FQ-doxcn0PKZ8AEEXqjyrCks2ulkch</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/08c77582e2684108860965cd500e227b" rel="noopener noreferrer">原始面经</a>。</p>14:["$","$L25",null,{"html":"$26","zoomImages":false}]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-returns-ppo/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"]}],["$","$L10",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s10-04-policy-gradient",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","data-reading-start":"true","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","data-reading-start":"true","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","data-reading-start":"true","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+16:["$","$L27",null,{"contentId":"backend-agent-s10-dpo"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L28",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
+24:true
 7:300
-27:null
+29:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

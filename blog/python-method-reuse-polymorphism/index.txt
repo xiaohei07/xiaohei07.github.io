@@ -1,40 +1,42 @@
 1:"$Sreact.fragment"
-4:I[9630,[],""]
-5:I[1380,[],""]
-a:I[887,[],"OutletBoundary"]
+4:I[2457,[],""]
+5:I[6653,[],""]
+a:I[7884,[],"OutletBoundary"]
 b:"$Sreact.suspense"
 d:"ViewportBoundary"
-e:I[887,[],"$d"]
+e:I[7884,[],"$d"]
 10:"MetadataBoundary"
-11:I[887,[],"$10"]
-13:I[5718,[],"default",1]
+11:I[7884,[],"$10"]
+13:I[4651,[],"default",1]
 :HL["/_next/static/css/ed72070de5f1647a.css","style"]
-:HL["/_next/static/css/1d6e18c6254f9adc.css","style"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
+:HL["/_next/static/css/0289c9cfeb5c44a7.css","style"]
+:HL["/_next/static/css/11034df48273f9f5.css","style"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
 6:X
-8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
 7:[["children",{"s":{"n":"slug","t":"d","k":"python-method-reuse-polymorphism","s":["cpp-casts","merge-sort","series"]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q8"}]]
 3:[["children",{"s":"blog","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","blog","python-method-reuse-polymorphism",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ed72070de5f1647a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/1d6e18c6254f9adc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ujNik9gtf2OWvA9nvhsIm"}
-15:"static/chunks/5587-bf231f55b3fd3ee7.js"
-16:"static/chunks/8612-b99ba8072dd9edd6.js"
-17:"static/chunks/182-3013bbb685a41e87.js"
-18:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-19:I[6279,["5587","$15","8612","$16","182","$17","5953","$18"],"FilterLink"]
-1a:I[5128,["5587","$15","8612","$16","182","$17","5953","$18"],"ArticleToc"]
-1c:I[4711,["5587","$15","8612","$16","182","$17","5953","$18"],"ArticleBody"]
+0:{"P":null,"c":["","blog","python-method-reuse-polymorphism",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ed72070de5f1647a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/0289c9cfeb5c44a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/11034df48273f9f5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"MZK1n_8nIDUkrOvp35qJe"}
+15:"static/chunks/7628-37e7d1a8f90a1806.js"
+16:"static/chunks/6226-8309c937cc21cee7.js"
+17:"static/chunks/6284-d96320dc5f08f567.js"
+18:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+19:I[7717,["7628","$15","6226","$16","6284","$17","5953","$18"],"FilterLink"]
+1a:I[6455,["7628","$15","6226","$16","6284","$17","5953","$18"],"ArticleToc"]
+1c:I[3585,["7628","$15","6226","$16","6284","$17","5953","$18"],"ArticleBody"]
 6:C
-1d:T1cd8,<span id="五方法重写" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五方法重写">（五）方法重写</h3>
-<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念">1. 概念</h4>
-<p>继承是对基类的完全继承，但是很多时候基类的方法并不能完全适用于派生类，此时需要对派生类继承的方法进行重写(override)。</p>
-<p>方法重写是在派生类中定义一个和基类的同名方法，方法内部的代码块被重新实现，重写后的运行只会运行重写完成的方法，而不会调用基类的同名方法。</p>
-<span id="2-分类" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-分类">2. 分类：</h4>
-<p>方法重写包括覆盖和扩展两种方法。</p>
-<span id="1覆盖基类方法" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1覆盖基类方法">（1）覆盖基类方法：</h5>
-<p>当基类的方法实现与派生类的方法实现完全不同时，可以通过覆盖直接重新编写。</p>
-<p>重写实际上就相当于派生类正常实现方法，只是该方法会导致继承而来的方法不再能够被调用。</p>
-<p>简单的例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class father:
+1d:T244e,<span id="五方法重写" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五方法重写" data-desk-line="2">（五）方法重写</h3>
+<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念" data-desk-line="4">1. 概念</h4>
+<p data-desk-line="6">写好一个基类之后，派生类通常可以直接沿用它的方法；但实际业务里，子类往往需要一套不同的计算方式，或者要在父类流程前后多加几步处理。直接修改基类会影响所有其他子类，此时就在派生类中做方法重写（override）。</p>
+<p data-desk-line="8">方法重写指的是在派生类中定义一个与基类同名的方法来覆盖或调整原有逻辑；通过派生类实例调用该方法时，Python 沿继承链先找到派生类自己的实现并执行，不会自动触发基类的原方法。</p>
+<span id="2-分类" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-分类" data-desk-line="10">2. 分类：</h4>
+<p data-desk-line="12">方法重写通常分为<strong>完全覆盖</strong>和<strong>在基类基础上扩展</strong>两种写法。</p>
+<span id="1覆盖基类方法" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1覆盖基类方法" data-desk-line="14">（1）覆盖基类方法：</h5>
+<p data-desk-line="16">当父类原有逻辑在子类里完全用不上时，直接用同名方法把它替换掉即可。</p>
+<p data-desk-line="18">完全覆盖就是在派生类中直接按新逻辑重写同名方法，通过派生类对象调用时只会执行新实现，不再触发继承来的基类原方法。</p>
+<p data-desk-line="20">简单的例子如下：</p>
+<div class="code-block" data-desk-line="22"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="22"><code>class father:
     def fun(self):
         print("father")
 class son(father):
@@ -46,13 +48,13 @@ s.fun()
 # son
 
 </code></pre></div>
-<p>对于__init__方法，派生类在不重写的情况下自动继承（继承顺序按上一篇博客决定），重写后也会发生覆盖，所以要注意此时的调用会无法访问基类__init__方法定义的属性。</p>
-<span id="2扩展" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2扩展">（2）扩展：</h5>
-<p>当派生类除了自身功能外，还需要基类的方法提供的功能，也就是派生类的方法实现包含基类的方法实现，可以通过扩展完成重写。</p>
-<p>扩展实际上就是覆盖，但是扩展在重写时使用super().基类方法完成调用基类方法，以此方式使基类方法成为了派生类方法的一部分。</p>
-<p>也可以使用父类名.方法(self)完成调用基类方法，但不推荐使用。</p>
-<p>简单的例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class father:
+<p data-desk-line="36">__init__ 同样遵循这一规律：派生类没有定义 __init__ 时，实例化会沿继承顺序调用第一个找到的基类初始化方法；一旦在派生类里重写了 __init__ 却忘记显式调用基类的 __init__，基类初始化过程就会跳过，里面设置的实例属性也就不会挂载到当前实例上。</p>
+<span id="2扩展" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2扩展" data-desk-line="38">（2）扩展：</h5>
+<p data-desk-line="40">如果派生类既要保留基类方法原有功能，又想在其基础上补充新行为，就可以采用扩展的方式来重写。</p>
+<p data-desk-line="42">扩展写法也是在派生类中定义同名方法，但在内部通过 super().基类方法() 主动调一次基类实现，再补充派生类自己的新逻辑。</p>
+<p data-desk-line="44">虽然也可以硬写“父类名.方法(self)”来调父类，但在多继承里容易导致公共父类重复执行、改继承树时也要跟着改名字，通常优先用 super()。</p>
+<p data-desk-line="46">简单的例子如下：</p>
+<div class="code-block" data-desk-line="48"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="48"><code>class father:
     def fun(self):
         print("father")
 class son(father):
@@ -73,23 +75,23 @@ s2.fun()
 # father
 # son2
 </code></pre></div>
-<span id="六多态" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-六多态">（六）多态</h3>
-<h4 id="section-1-概念-1">1. 概念：</h4>
-<p>多态包括多态和多态性。</p>
-<p>多态是指一类事物具有多种形态，可以用单个类型的实体来表示不同场景中的不同类型——其对应的表现为不同的对象调用同一个接口，表示出了不同的状态。</p>
-<p>多态性是指不同功能的函数可以使用相同的函数名，也就是用一个函数名调用不同功能的函数。</p>
-<p>最直接的表现就是定义一个函数传入对象，通过方法名调用对象的某个方法，这样就可以根据不同对象调用不同方法了。</p>
-<p>多态是在继承的基础上讨论的，多态必须发生在基类和派生类之间；多态要求必须发生方法重写——当然，即使对象所属的类之间没有继承关系也可以使用多态（不过多数时候这样的行为没有意义）。</p>
-<p>多态只关心对象的实例方法是否同名，不关心对象所属类型。</p>
-<p>多态实质就是：<strong>一个接口，多种实现</strong>。</p>
-<span id="2-优点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-优点">2. 优点：</h4>
-<ul>
+<span id="六多态" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-六多态" data-desk-line="71">（六）多态</h3>
+<h4 id="section-1-概念-1" data-desk-line="73">1. 概念：</h4>
+<p data-desk-line="75">多态包括多态和多态性。</p>
+<p data-desk-line="77">当调用方需要把不同类型的小动物或不同模块的对象放进同一个函数里处理，却不想写一长串 if/isinstance 分支判断类型时，就需要用到多态。多态指同一接口面对不同对象会表现出不同的具体行为——调用代码只管按统一接口调用，具体执行哪段逻辑由传入对象本身决定。</p>
+<p data-desk-line="79">体现在语法使用上，就是不同类可以为各自的功能取相同的方法名，外部只需用同一个接口名发起调用，就能触发不同对象各自的实现。</p>
+<p data-desk-line="81">最常见的做法是编写一个接收对象参数的通用函数（如下文的 funwho），函数内部只负责调用 obj.who()，传入哪类对象就自然执行哪一类的 who 方法。</p>
+<p data-desk-line="83">即使两个类没有继承关系，只要它们提供的方法与调用方要求的参数、返回结果和行为相符，也可以用同一段代码处理。后面讲鸭子类型时还会回到这个例子。</p>
+<p data-desk-line="85">在Python的调用视角下，多态更关心对象有没有实现同名方法，而不强制要求它们属于同一个继承体系。</p>
+<p data-desk-line="87">多态实质就是：<strong>一个接口，多种实现</strong>。</p>
+<span id="2-优点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-优点" data-desk-line="89">2. 优点：</h4>
+<ul data-desk-line="91">
 <li>增加了程序的灵活性，增加了代码外部调用的灵活度，使其的通用性比较强。</li>
 <li>增加了程序的可扩展性，可以为已有接口建立新的实现。</li>
 <li>多态是调用的技巧，不会影响类的内部设计。</li>
 </ul>
-<span id="3-应用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-应用">3. 应用：</h4>
-<ul>
+<span id="3-应用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-应用" data-desk-line="95">3. 应用：</h4>
+<ul data-desk-line="97">
 <li>
 <p>对象所属的类之间没有继承关系，可以使用多态：</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class dog:
@@ -101,8 +103,8 @@ class cat:
 class bird:
     def who(self):
         print("I am bird")
-def funwho(object):
-    object.who()
+def funwho(obj):
+    obj.who()
 d=dog()
 c=cat()
 b=bird()
@@ -114,9 +116,11 @@ funwho(b)
 # I am cat
 # I am bird
 </code></pre></div>
-<p>用funwho函数调用传入对象的who方法，通过不同对象表现出了不同结果。</p>
-<p>扩展时不需要修改已有的内容，只需要定义新类和新方法，然后直接调用即可，便于扩展。</p>
 </li>
+</ul>
+<p data-desk-line="123">dog、cat、bird 之间没有任何继承关系，但都实现了 who 方法；把它们依次传给 funwho 时，同一个 obj.who() 调用就会分别输出各自对应的结果。</p>
+<p data-desk-line="125">以后再加一种类型，只要它的 who 方法能按 funwho 里的调用方式工作，就可以把实例传给原来的函数。</p>
+<ul data-desk-line="127">
 <li>
 <p>有继承关系，可以使用，应用更广泛：</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class animal:
@@ -134,8 +138,8 @@ class bird(animal):
     def who(self):
         super().who()
         print("I am bird")
-def funwho(object):
-    object.who()
+def funwho(obj):
+    obj.who()
 a=animal()
 d=dog()
 c=cat()
@@ -155,16 +159,16 @@ funwho(b)
 </code></pre></div>
 </li>
 </ul>
-<span id="4-鸭子类型" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-鸭子类型">4. 鸭子类型：</h4>
-<p>实际上，python的多态并不是显式支持的，其多态更像是python强大功能的体现之一，python对于动态类型的使用更多的是鸭子类型（Duck Typing）。</p>
-<p>鸭子类型是程序设计中动态类型的一种风格，在这种风格中，一个对象的有效语义，不是由继承自特定类或者实现特定接口决定，而是由当前方法和属性的集合决定。</p>
-<p>鸭子类型实际上可以由James Whitcomb Riley的鸭子测试来表述：</p>
-<p>“当看到一只鸟走起来像鸭子、游泳起来像鸭子、叫起来也像鸭子，那么这只鸟就可以被称为鸭子。”</p>
-<p>鸭子类型中，关注的不是对象类型本身，而是对象的用法。</p>
-<p>鸭子类型的表现形式就是上面所谓“多态”的表现形式，函数不会检查对象的类型，而是只关注其是否有相关的方法，有的话即可正确调用。</p>
-<p>比起多态，鸭子类型更符合Python的"一切接对象"的设计理念。</p>9:["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":["$L14",["$","h1",null,{"tabIndex":-1,"children":"python进阶——类(三)方法重写、多态"}],["$","p",null,{"className":"article-deck","children":"通过覆盖和扩展基类方法的示例，介绍方法重写、多态调用与鸭子类型"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-07-23","children":"2023-07-23"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,410"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L19","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L19","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L1a",null,{"headings":[{"id":"section-五方法重写","text":"（五）方法重写","level":3},{"id":"section-1-概念","text":"1. 概念","level":4},{"id":"section-2-分类","text":"2. 分类：","level":4},{"id":"section-1覆盖基类方法","text":"（1）覆盖基类方法：","level":5},{"id":"section-2扩展","text":"（2）扩展：","level":5},{"id":"section-六多态","text":"（六）多态","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-优点","text":"2. 优点：","level":4},{"id":"section-3-应用","text":"3. 应用：","level":4},{"id":"section-4-鸭子类型","text":"4. 鸭子类型：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":["$L1b","$undefined",["$","$L1c",null,{"html":"$1d","zoomImages":false}],"$undefined","$L1e","$L1f","$L20"]}],"$L21"]}]]}]
-22:I[2708,["5587","$15","8612","$16","182","$17","5953","$18"],"FeedbackForm"]
-23:I[3498,["5587","$15","8612","$16","182","$17","5953","$18"],"default"]
+<span id="4-鸭子类型" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-鸭子类型" data-desk-line="165">4. 鸭子类型：</h4>
+<p data-desk-line="167">准确来说，Python 的动态类型机制不要求先声明显式接口或继承同一个父类才允许统一调用，它的多态习惯更贴近<strong>鸭子类型（Duck Typing）</strong>。</p>
+<p data-desk-line="169">作为动态类型语言常见的一种风格，鸭子类型衡量一个对象能不能被某段代码使用，看的是它当前是否具备所需的方法和属性集合，不靠继承自特定类或实现固定接口来背书。</p>
+<p data-desk-line="171">鸭子类型实际上可以由James Whitcomb Riley的鸭子测试来表述：</p>
+<p data-desk-line="173">“当看到一只鸟走起来像鸭子、游泳起来像鸭子、叫起来也像鸭子，那么这只鸟就可以被称为鸭子。”</p>
+<p data-desk-line="175">换句话说，鸭子类型看重的是“这个对象能做什么”，很少提前检查“它属于哪一个类”。</p>
+<p data-desk-line="177">还可以反过来想，假如对象恰好也有一个同名方法，但必须多传一个参数，原来的调用还能正常执行吗？找不到相应属性时，通常会抛出 AttributeError。调用参数不匹配时，还可能遇到 TypeError。即使能调用，也得看返回结果和行为是否符合这段代码的预期。</p>
+<p data-desk-line="179">相比严格约束继承关系的多态写法，鸭子类型更符合Python“一切皆对象”的设计理念。</p>9:["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":["$L14",["$","h1",null,{"tabIndex":-1,"children":["python进阶——类(三)方法重写、多态"]}],["$","p",null,{"className":"article-deck","children":"通过覆盖和扩展基类方法的示例，介绍方法重写、多态调用与鸭子类型"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-07-23","children":"2023-07-23"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,683"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L19","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L19","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L1a",null,{"headings":[{"id":"section-五方法重写","text":"（五）方法重写","level":3},{"id":"section-1-概念","text":"1. 概念","level":4},{"id":"section-2-分类","text":"2. 分类：","level":4},{"id":"section-1覆盖基类方法","text":"（1）覆盖基类方法：","level":5},{"id":"section-2扩展","text":"（2）扩展：","level":5},{"id":"section-六多态","text":"（六）多态","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-优点","text":"2. 优点：","level":4},{"id":"section-3-应用","text":"3. 应用：","level":4},{"id":"section-4-鸭子类型","text":"4. 鸭子类型：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":["$L1b","$undefined",null,["$","$L1c",null,{"html":"$1d","zoomImages":false}],"$undefined","$L1e","$L1f","$L20"]}],"$L21"]}]]}]
+22:I[950,["7628","$15","6226","$16","6284","$17","5953","$18"],"FeedbackForm"]
+23:I[1495,["7628","$15","6226","$16","6284","$17","5953","$18"],"default"]
 1f:["$","$L22",null,{"contentId":"python-method-reuse-polymorphism"}]
 20:["$","div",null,{"className":"related-note","children":[["$","$L23",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
 21:["$","$L1a",null,{"headings":["$9:props:children:1:props:headings:0","$9:props:children:1:props:headings:1","$9:props:children:1:props:headings:2","$9:props:children:1:props:headings:3","$9:props:children:1:props:headings:4","$9:props:children:1:props:headings:5","$9:props:children:1:props:headings:6","$9:props:children:1:props:headings:7","$9:props:children:1:props:headings:8","$9:props:children:1:props:headings:9"]}]
@@ -174,14 +178,16 @@ f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","cont
 c:null
 12:[["$","title","0",{"children":"python进阶——类(三)方法重写、多态 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过覆盖和扩展基类方法的示例，介绍方法重写、多态调用与鸭子类型。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-method-reuse-polymorphism/"}]]
 24:Tb2c,(()=>{const d={"wallpaper":"banner","layout":"list","cardStyle":"soft","textSize":"normal","hero":true,"carousel":false,"waves":false,"fade":true,"motion":true,"typewriter":true,"progress":true,"petals":false,"dim":28,"blur":0,"cardOpacity":78,"colorMode":"section","customColor":"#32846b","sectionColors":{},"customTheme":"","sectionThemes":{}},enums={"wallpaper":["banner","fullscreen","overlay","none"],"layout":["list","grid"],"cardStyle":["soft","flat"],"textSize":["normal","large"],"colorMode":["section","custom"]},bools=["hero","carousel","waves","fade","motion","typewriter","progress","petals"];let p={};try{p=JSON.parse(localStorage.getItem('07xiaohei-display-v1')||'{}')||{}}catch{}for(const k in enums){const v=enums[k].includes(p[k])?p[k]:d[k];document.documentElement.setAttribute('data-'+k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase()),v)}for(const k of bools)document.documentElement.setAttribute('data-'+k,String(typeof p[k]==='boolean'?p[k]:d[k]));const color=(function(a,b){let c=b.startsWith("/credits")?"about":b.split("/")[1],d=["home","blog","research","projects","about"].includes(c)?c:"home",e=(a.sectionColors&&"object"==typeof a.sectionColors&&!Array.isArray(a.sectionColors)?a.sectionColors:{})[d],f="string"==typeof e&&/^#[\da-f]{6}$/i.test(e)?e.toLowerCase():void 0,g="string"==typeof a.customColor&&/^#[\da-f]{6}$/i.test(a.customColor)?a.customColor.toLowerCase():"#32846b",h=a.sectionThemes&&"object"==typeof a.sectionThemes&&!Array.isArray(a.sectionThemes)?a.sectionThemes:{},i="custom"===a.colorMode?a.customTheme:h[d],j="string"==typeof i&&["home","blog","research","projects","about"].includes(i)?i:void 0;return{section:d,color:"custom"===a.colorMode?g:f??g,customized:"custom"===a.colorMode?!j:!!f,theme:j??d}})(p,location.pathname);document.documentElement.setAttribute('data-custom-palette',String(color.customized));document.documentElement.setAttribute('data-palette-section',color.theme);const palette=(function(a){let b=/^#[\da-f]{6}$/i.test(a)?a:"#32846b",c=[1,3,5].map(a=>Number.parseInt(b.slice(a,a+2),16)),d={};for(let[a,[b,e]]of Object.entries({"light-page":[248,.09],"light-surface":[255,.025],"light-surface-soft":[252,.05],"light-surface-raised":[246,.08],"light-ink":[0,.15],"light-muted":[0,.32],"light-line":[213,.12],"light-accent":[0,.4],"light-accent-strong":[0,.3],"light-accent-soft":[248,.1],"light-on-accent":[255,0],"dark-page":[16,.025],"dark-surface":[26,.045],"dark-surface-soft":[22,.04],"dark-surface-raised":[33,.06],"dark-ink":[255,.12],"dark-muted":[255,.34],"dark-line":[72,.1],"dark-accent":[255,.35],"dark-accent-strong":[255,.22],"dark-accent-soft":[24,.1],"dark-on-accent":[0,.1]}))d[`--palette-${a}`]=`#${c.map(a=>Math.round(b*(1-e)+a*e).toString(16).padStart(2,"0")).join("")}`;return d})(color.color);for(const k in palette)document.documentElement.style.setProperty(k,palette[k])})()2:["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$24"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(()=>{let m=\"system\";try{const s=localStorage.getItem(\"07xiaohei-theme\");if(s===\"light\"||s===\"dark\"||s===\"system\")m=s}catch{}const d=m===\"dark\"||(m===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches);document.documentElement.dataset.theme=d?\"dark\":\"light\";document.documentElement.dataset.themeMode=m;document.documentElement.style.colorScheme=d?\"dark\":\"light\"})()"}}],"$L25"]}],"$L26"]}]
-27:"static/chunks/7107-a5162dd25c1ffcb2.js"
-28:"static/chunks/app/layout-60d9bfd13e51c573.js"
-29:I[5376,["5587","$15","7107","$27","7177","$28"],"DisplayProvider"]
+27:"static/chunks/7012-ae7805bdb1dba052.js"
+28:"static/chunks/app/layout-a0cc6f4ad629b1ad.js"
+29:I[3118,["7628","$15","7012","$27","7177","$28"],"DisplayProvider"]
 2a:"NavigationFeedback"
-2b:I[2842,["5587","$15","7107","$27","7177","$28"],"$2a"]
-2c:I[4085,["5587","$15","7107","$27","7177","$28"],"SiteHeader"]
-2d:I[5803,["5587","$15","7107","$27","7177","$28"],"SiteFrame"]
-2e:I[164,["5587","$15","7107","$27","7177","$28"],"ProfileSidebar"]
+2b:I[6308,["7628","$15","7012","$27","7177","$28"],"$2a"]
+2c:I[6829,["7628","$15","7012","$27","7177","$28"],"SiteHeader"]
+2d:I[114,["7628","$15","7012","$27","7177","$28"],"SiteFrame"]
+2e:I[4658,["7628","$15","7012","$27","7177","$28"],"ProfileSidebar"]
+2f:I[769,["7628","$15","7012","$27","7177","$28"],"DeskFigures"]
 25:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.dataset.section=location.pathname.startsWith('/credits')?'about':location.pathname.split('/')[1]||'home'"}}]
-26:["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"跳到正文"}],["$","$L29",null,{"children":[["$","$L2b",null,{}],["$","$L2c",null,{"tags":["编程语言知识点","Python","C++"],"categoryIds":["foundations","frontend","backend","agent","computing","ai","deployment","algorithms","bugs"],"seriesProject":{"title":"个人主页与博客建设","href":"/projects/personal-site/"}}],["$","$L2d",null,{"sidebar":["$","$L2e",null,{"categoryIds":"$26:props:children:1:props:children:1:props:categoryIds"}],"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell standard-page","children":[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"page-kicker","children":"404"}],["$","h1",null,{"children":"这页暂时找不到。"}],["$","p",null,{"children":"链接可能已更新，部分旧笔记仍在整理。"}]]}],["$","$L23",null,{"className":"button button-primary","href":"/blog/","children":"浏览现有笔记"}],["$","$L23",null,{"className":"text-link not-found-home","href":"/","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer shell","children":[["$","p",null,{"children":["07xiaohei ",["$","span",null,{"children":"学习笔记与技术实践"}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L23",null,{"href":"/about/","children":"关于这个站点"}],["$","$L23",null,{"href":"/credits/","children":"插画来源与设计参考"}]]}]]}]]}]]}]
-14:["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$L23",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L23",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L23",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L19",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}]
+26:["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"跳到正文"}],["$","$L29",null,{"children":[["$","$L2b",null,{}],["$","$L2c",null,{"tags":["编程语言知识点","Python","C++"],"categoryIds":["foundations","frontend","backend","agent","computing","ai","deployment","algorithms","bugs"],"projectItems":[{"href":"/projects/deepseek-export-plus/","label":"DeepSeek Export Plus"},{"href":"/projects/shicheng/","label":"拾程"},{"href":"/projects/personal-site/","label":"个人主页与博客建设"},{"href":"/projects/mental-health-evaluation/","label":"青心护航"}]}],["$","$L2d",null,{"sidebar":["$","$L2e",null,{"categoryIds":"$26:props:children:1:props:children:1:props:categoryIds"}],"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell standard-page","children":[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"page-kicker","children":"404"}],["$","h1",null,{"children":"这页暂时找不到。"}],["$","p",null,{"children":"链接可能已更新，部分旧笔记仍在整理。"}]]}],["$","$L23",null,{"className":"button button-primary","href":"/blog/","children":"浏览现有笔记"}],["$","$L23",null,{"className":"text-link not-found-home","href":"/","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L2f",null,{}],["$","footer",null,{"className":"site-footer shell","children":[["$","p",null,{"children":["07xiaohei ",["$","span",null,{"children":"学习笔记与技术实践"}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L23",null,{"href":"/about/","children":"关于这个站点"}],["$","$L23",null,{"href":"/credits/","children":"插画来源与设计参考"}]]}]]}]]}]]}]
+30:I[5100,["7628","$15","6226","$16","6284","$17","5953","$18"],"TrailDisclosure"]
+14:["$","$L30",null,{"children":[["$","$L23",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L23",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L23",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L19",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}]

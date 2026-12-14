@@ -1,38 +1,41 @@
 1:"$Sreact.fragment"
-4:I[9630,[],""]
-5:I[1380,[],""]
-a:I[887,[],"OutletBoundary"]
+4:I[2457,[],""]
+5:I[6653,[],""]
+a:I[7884,[],"OutletBoundary"]
 b:"$Sreact.suspense"
 d:"ViewportBoundary"
-e:I[887,[],"$d"]
+e:I[7884,[],"$d"]
 10:"MetadataBoundary"
-11:I[887,[],"$10"]
-13:I[5718,[],"default",1]
+11:I[7884,[],"$10"]
+13:I[4651,[],"default",1]
 :HL["/_next/static/css/ed72070de5f1647a.css","style"]
-:HL["/_next/static/css/1d6e18c6254f9adc.css","style"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
+:HL["/_next/static/css/0289c9cfeb5c44a7.css","style"]
+:HL["/_next/static/css/11034df48273f9f5.css","style"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
 6:X
-8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
 7:[["children",{"s":{"n":"slug","t":"d","k":"python-iteration-iterators","s":["cpp-casts","merge-sort","series"]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q8"}]]
 3:[["children",{"s":"blog","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","blog","python-iteration-iterators",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ed72070de5f1647a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/1d6e18c6254f9adc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ujNik9gtf2OWvA9nvhsIm"}
-15:"static/chunks/5587-bf231f55b3fd3ee7.js"
-16:"static/chunks/8612-b99ba8072dd9edd6.js"
-17:"static/chunks/182-3013bbb685a41e87.js"
-18:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-19:I[6279,["5587","$15","8612","$16","182","$17","5953","$18"],"FilterLink"]
-1a:I[5128,["5587","$15","8612","$16","182","$17","5953","$18"],"ArticleToc"]
-1c:I[4711,["5587","$15","8612","$16","182","$17","5953","$18"],"ArticleBody"]
+0:{"P":null,"c":["","blog","python-iteration-iterators",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ed72070de5f1647a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/0289c9cfeb5c44a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/11034df48273f9f5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"MZK1n_8nIDUkrOvp35qJe"}
+15:"static/chunks/7628-37e7d1a8f90a1806.js"
+16:"static/chunks/6226-8309c937cc21cee7.js"
+17:"static/chunks/6284-d96320dc5f08f567.js"
+18:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+19:I[7717,["7628","$15","6226","$16","6284","$17","5953","$18"],"FilterLink"]
+1a:I[6455,["7628","$15","6226","$16","6284","$17","5953","$18"],"ArticleToc"]
+1c:I[3585,["7628","$15","6226","$16","6284","$17","5953","$18"],"ArticleBody"]
 6:C
-1d:T3f31,<span id="三迭代" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三迭代">（三）迭代</h3>
-<span id="1-概述" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概述">1. 概述：</h4>
-<p>迭代是重复运行某个代码块的能力，在此处，特指使用for...in循环遍历某个可迭代对象的行为。</p>
-<p>和其他使用下标完成迭代的语言不通，Python使用for...in循环完成迭代，这样做的好处是一些可以迭代的对象在没有下标的情况下也能够完成迭代——无论可迭代对象是否有序均可以完成迭代操作。</p>
-<p>注意，迭代是取出元素本身而不是元素的索引。</p>
-<span id="2-实例" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-实例">2. 实例：</h4>
-<p>因为迭代本质上是用for循环的完成的，for循环的详细语法和内容请参考<a href="/blog/python-loops/">python基础——循环</a>，这里只举例说明Python中可迭代对象的循环。</p>
-<span id="1list迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1list迭代">（1）list迭代：</h5>
-<ul>
+1d:T4932,<span id="三迭代" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三迭代" data-desk-line="2">（三）迭代</h3>
+<span id="1-概述" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概述" data-desk-line="4">1. 概述：</h4>
+<p data-desk-line="6">列表可以按下标依次取出元素。换成集合，没有位置下标，为什么同样能写 for...in？再比如文件，明明没有事先把所有行读进列表，也能一行一行地处理。</p>
+<p data-desk-line="8">这里把<strong>依次取出一个个值并处理的过程</strong>叫作迭代。for 循环是 Python 中常见的迭代方式。要弄清它怎样拿到下一个值，先分清可迭代对象和迭代器。</p>
+<p data-desk-line="10">和其他依赖下标来遍历的语言不同，Python直接通过for...in逐个提取元素，因此无论可迭代对象有没有连续数字下标、元素本身是否有序，都可以直接拿来迭代。</p>
+<p data-desk-line="12">需要留意的是，for...in迭代默认直接取出的是<strong>元素本身</strong>；如果同时需要位置编号，就要用到下面的计数工具。</p>
+<span id="2-实例" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-实例" data-desk-line="14">2. 实例：</h4>
+<p data-desk-line="16">最常用的迭代方式是 for 循环，for循环的详细语法和内容请参考<a href="/blog/python-loops/">python基础——循环</a>，这里只举例说明Python中可迭代对象的循环。</p>
+<span id="1list迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1list迭代" data-desk-line="18">（1）list迭代：</h5>
+<ul data-desk-line="20">
 <li>
 <p>基本迭代：</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_use = [0,1,2,3,4,5,6]
@@ -45,12 +48,14 @@ for i in list_use:
 <li>
 <p>enumerate()函数迭代：</p>
 <p>在迭代时，有时需要拿到索引，这时需要使用enumerate()函数。</p>
-<p>enumerate()函数用于将一个可迭代对象组合为一个索引序列，同时列出其元素和元素下标。</p>
-<p>语法格式：<em><strong>enumerate(sequence, [start=0])</strong></em></p>
-<p>sequence是迭代对象，start是下标起始位置的索引值，默认第一个元素开始，返回一个enumerate对象（本质上是列表+元组）。</p>
-<p>enumerate()函数可以用于其他类型，后面会举例。</p>
-<p>例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_use = ['a','b','c','d','e','f']
+</li>
+</ul>
+<p data-desk-line="34">enumerate()函数会把一个可迭代对象包装成带计数序号的遍历流，每次迭代同时交出当前序号和对应元素。</p>
+<p data-desk-line="36">语法格式：<em><strong>enumerate(sequence, [start=0])</strong></em></p>
+<p data-desk-line="38"><code>sequence</code> 可以是任意可迭代对象，<code>start</code> 是计数的起始值，默认为 0。<code>enumerate()</code> 返回一个迭代器，遍历时依次得到 <code>(计数值, 元素)</code> 元组。</p>
+<p data-desk-line="40">enumerate()函数不仅能用于列表，对元组、字符串等其他可迭代对象也一样适用，下面很快会看到对应例子。</p>
+<p data-desk-line="42">例子如下：</p>
+<div class="code-block" data-desk-line="44"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="44"><code>list_use = ['a','b','c','d','e','f']
 for i in enumerate(list_use):
     print(i)
 for i,j in enumerate(list_use):
@@ -77,15 +82,15 @@ for i in enumerate(list_use):
 # 4,e
 # 5,f
 </code></pre></div>
-</li>
-<li>
-<p>多个可迭代对象合并迭代：</p>
-<p>此处需要使用zip()函数合并可迭代对象。</p>
-<p>zip() 函数用于将可迭代的对象作为参数，将对象中对应的元素打包成一个个元组，然后返回由这些元组组成的列表对象。</p>
-<p>返回的列表需要增加list()进行强制类型转化，其长度以最短的一个可迭代对象为准。</p>
-<p>语法格式：<em><strong>zip([iterable, ...])</strong></em>，iterable是可迭代对象。</p>
-<p>例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_score=[100,80,90,95,85]
+<ul data-desk-line="73">
+<li>多个可迭代对象合并迭代：</li>
+</ul>
+<p data-desk-line="75">当手头有两份按位置一一对应的序列（比如分数列表和姓名列表）需要并排遍历时，不用手动写下标去分别取，直接用zip()函数把它们合并配对即可：</p>
+<p data-desk-line="77"><code>zip()</code> 返回一个迭代器。每次迭代从各个输入中依次取出一个元素，组成一个元组。</p>
+<p data-desk-line="79">默认情况下，只要最短的输入用尽，迭代就结束。需要把结果保存为列表时，可以写成 <code>list(zip(a, b))</code>。</p>
+<p data-desk-line="81">语法格式：<em><strong>zip([iterable, ...])</strong></em>，iterable是可迭代对象。</p>
+<p data-desk-line="83">例子如下：</p>
+<div class="code-block" data-desk-line="85"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="85"><code>list_score=[100,80,90,95,85]
 list_name=["jacklove","rookie","xiaotian","wayward","Mark"]
 for i in zip(list_score,list_name):
     print(i)
@@ -103,10 +108,8 @@ for i,j in zip(list_score,list_name):
 # 95,wayward
 # 85,Mark
 </code></pre></div>
-</li>
-</ul>
-<span id="2tuple迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2tuple迭代">（2）tuple迭代：</h5>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>tuple_use = (0,1,2,3,4,5,6)
+<span id="2tuple迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2tuple迭代" data-desk-line="105">（2）tuple迭代：</h5>
+<div class="code-block" data-desk-line="107"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="107"><code>tuple_use = (0,1,2,3,4,5,6)
 for i in tuple_use:
     print(i,end=" ")
 # 运行结果：
@@ -139,8 +142,8 @@ for i in enumerate(tuple_use):
 # # 4,e
 # # 5,f
 </code></pre></div>
-<span id="3字符串迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3字符串迭代">（3）字符串迭代：</h5>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>str_use = "0123456"
+<span id="3字符串迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3字符串迭代" data-desk-line="142">（3）字符串迭代：</h5>
+<div class="code-block" data-desk-line="144"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="144"><code>str_use = "0123456"
 for i in str_use:
     print(i,end=" ")
 # 运行结果：
@@ -173,10 +176,10 @@ for i in enumerate(str_use):
 # 4,e
 # 5,f
 </code></pre></div>
-<span id="4dict迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-4dict迭代">（4）dict迭代：</h5>
-<p>dict的迭代可以是对key迭代，对value迭代，或者两者一起迭代，这些都被视为可迭代对象。</p>
-<p>迭代key是默认迭代，也可以指定迭代dict的keys：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>dirc_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
+<span id="4dict迭代" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-4dict迭代" data-desk-line="179">（4）dict迭代：</h5>
+<p data-desk-line="181">dict的迭代既可以只遍历key、只遍历value，也可以把键值对一起遍历，字典本身以及这些视图方法返回的都是可迭代对象。</p>
+<p data-desk-line="183">直接遍历dict默认迭代的就是key，也可以显式指定遍历dict的keys：</p>
+<div class="code-block" data-desk-line="185"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="185"><code>dirc_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
 for i in dirc_use:
     print(i,end=" ")
 print()
@@ -186,59 +189,58 @@ for i in dirc_use.keys():
 # 1 2 3 4 5
 # 1 2 3 4 5
 </code></pre></div>
-<p>迭代values需要指定dirc的values：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>dirc_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
+<p data-desk-line="197">迭代values需要指定dict的values：</p>
+<div class="code-block" data-desk-line="199"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="199"><code>dirc_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
 for i in dirc_use.values():
     print(i,end=" ")
 # 运行结果：
 # a b c d e 
 </code></pre></div>
-<p>迭代两者需要指定dirc的items完成迭代：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>dirc_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
+<p data-desk-line="207">迭代键值对两者需要指定dict的items完成迭代：</p>
+<div class="code-block" data-desk-line="209"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="209"><code>dirc_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
 for i in dirc_use.items():
     print(i,end=" ")
 # 运行结果：
 # (1, 'a') (2, 'b') (3, 'c') (4, 'd') (5, 'e') 
 </code></pre></div>
-<span id="四迭代器" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四迭代器">（四）迭代器</h3>
-<span id="1-容器" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-容器">1. 容器</h4>
-<span id="1概述" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1概述">（1）概述：</h5>
-<p>容器是一种把多个元素组织在一起的数据结构，容器中的元素可以逐个迭代获取。</p>
-<p>容器的最大特性是能够判断一个元素是否在这个容器内，一般使用in和not in来判断元素是否包含在容器中。</p>
-<p>常用的list、tuple、dict、set、string都属于容器对象。</p>
-<span id="2底层逻辑" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2底层逻辑">（2）底层逻辑：</h5>
-<p>容器能够使用in或not in判断是因为其实现了__contiains__方法，自定义容器时必须实现该方法（此处不详细阐述），所以，判断是否为容器，主要是判断其是否实现了__contiains__方法。</p>
-<span id="2-可迭代对象iterable" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-可迭代对象iterable">2. 可迭代对象iterable：</h4>
-<p>可迭代对象的逻辑和容器类似，需要根据其是否实现了__iter__方法来判断是否是可迭代对象。</p>
-<p>即使__iter__方法没有具体实现，也符合对可迭代对象的定义，只是不能真的被迭代。</p>
-<p>在表现上，所有可以用for循环遍历的对象都是可迭代对象，这样的对象能够迭代出容器的所有数据。</p>
-<p>可迭代对象用__iter__方法能够返回一个迭代器，这个迭代器指向了可迭代对象的某个元素，更多的迭代器信息后文回继续介绍。</p>
-<p>可迭代对象赋予了容器获得其中每一个元素的能力，但要注意有些容器并不是可迭代的。</p>
-<span id="3-迭代器iterator" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-迭代器iterator">3. 迭代器iterator：</h4>
-<p>当了解了容器和可迭代对象之后，就可以进一步了解迭代器了。</p>
-<span id="1概念" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1概念">（1）概念：</h5>
-<p>迭代器的定义：一个对象同时实现了__iter__和__next__方法，该对象为迭代器。实现的这两个方法也被称为迭代器协议。</p>
-<p>从中可以看出，<strong>迭代器一定是可迭代对象</strong>，因为其已经实现了__iter__方法。</p>
-<p>如果只实现了一个方法，不足以作为迭代器使用。</p>
-<span id="2特征" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2特征">（2）特征：</h5>
-<p>迭代器是一个带状态的对象，可以通过iter方法从可迭代对象处获得，通过next方法不断迭代，从而遍历所有元素，一旦没有可迭代元素，抛出StopIteration异常。</p>
-<p>迭代器是从可迭代对象的第一个元素开始访问的，因此每次iter方法返回的迭代器指向元素都是唯一确定的，由于迭代器的next方法是返回下一个元素，因此迭代器只能往前不会后退，也因此迭代器是不能重复使用的，如果需要从头开始遍历，需要利用iter方法获得一个新的迭代器。</p>
-<p>但是要注意，对于文件之类的可迭代对象，即使多次调用iter方法，实际上返回的每一个迭代器对应的文件指针所指向的<strong>内存地址是相同的</strong>，因为iter方法实际返回的正是可迭起对象本身，这是为了打开文件避免文件指针的跳转，同时保证每次打开只需要一次遍历获得文件内容，不需要多次遍历，除非多次打开。</p>
-<p>for循环迭代的核心逻辑就是用iter方式获得可迭代对象的迭代器，反复使用next方法，直到捕获到Stopiteration异常，退出循环。</p>
-<p>另外，通常使用的tuple、list、set等内置数据结构都是可迭代对象，而不是迭代器，迭代器是利用另外一个类实现的，也就是说，这些内置数据结构自身实现了iter方法，由另一个类实现了两个方法，从而将自身的<strong>迭代细节</strong>交给了另一个类实现。</p>
-<span id="3为什么要用迭代器而不是直接通过可迭代对象遍历" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3为什么要用迭代器而不是直接通过可迭代对象遍历">（3）为什么要用迭代器而不是直接通过可迭代对象遍历：</h5>
-<p>迭代器能够延迟计算，节省内存空间，完成更广义的存储。</p>
-<p>构建迭代器时不是把所有元素一次性加载到内存，而是通过延迟计算的方式返回元素，也就是只会在需要的时候计算下一个元素并返回，不使用时不会存储，这样将会使得使用的存储空间差距巨大，甚至完成一些不可能的存储工作。比如利用迭代器可以完成逻辑上的全部自然数存储，在需要时迭代到需要的数据使用next方法获得，用有限的空间完成了无限的存储（当然无限只是理论上的）。</p>
-<span id="4isinstance方法" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-4isinstance方法">（4）isinstance方法：</h5>
-<p>使用isinstance()可以快速判断一个对象是否为迭代器或者可迭代对象。</p>
-<p>语法格式：<em><strong>isinstance(object, classinfo)</strong></em></p>
-<p>object是对象，classinfo是基本类型/直接类名/间接类名或者它们组成的元素。</p>
-<p>如果对象类型和classinfo对应类型相同返回True，否则返回False。</p>
-<p>使用该方法需要导入模块collections.abc</p>
-<span id="5实例" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-5实例">（5）实例：</h5>
-<p>首先判断一下各种基本类型是否是迭代器或者可迭代对象：</p>
-<p>迭代器和可迭代对象需要导入模块collections.abc</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from collections.abc import *
+<span id="四迭代器" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四迭代器" data-desk-line="217">（四）迭代器</h3>
+<span id="1-容器" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-容器" data-desk-line="219">1. 容器</h4>
+<span id="1概述" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1概述" data-desk-line="221">（1）概述：</h5>
+<p data-desk-line="223">容器是一种把多个元素组织在一起的数据结构，容器中的元素可以逐个迭代获取。</p>
+<p data-desk-line="225">容器的最大特性是能够判断一个元素是否在这个容器内，一般使用in和not in来判断元素是否包含在容器中。</p>
+<p data-desk-line="227">常用的list、tuple、dict、set、string都属于容器对象。</p>
+<span id="2底层逻辑" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2底层逻辑" data-desk-line="229">（2）底层逻辑：</h5>
+<p data-desk-line="231">容器能够使用in或not in判断是因为其实现了__contains__方法，自定义容器时必须实现该方法（此处不详细阐述），所以，判断是否为容器，主要是判断其是否实现了__contains__方法。</p>
+<span id="2-可迭代对象iterable" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-可迭代对象iterable" data-desk-line="233">2. 可迭代对象iterable：</h4>
+<p data-desk-line="235">可迭代对象的逻辑和容器类似，需要根据其是否实现了__iter__方法来判断是否是可迭代对象。</p>
+<p data-desk-line="237">不过协议检查只看类上有没有定义__iter__方法；即使该方法还没有返回有效的迭代器，结构上仍算可迭代对象，只是实际放进循环迭代时会报错。</p>
+<p data-desk-line="239">能通过 iter 取得迭代器的对象称为<strong>可迭代对象</strong>。它可以是已经存好数据的容器，也可以在遍历过程中才计算下一项。</p>
+<p data-desk-line="241">可迭代对象调用__iter__方法后会返回一个负责按顺序取值的迭代器对象，两者具体的分工就在下面展开：</p>
+<p data-desk-line="243">可迭代对象赋予了容器获得其中每一个元素的能力，但要注意有些容器并不是可迭代的。</p>
+<span id="3-迭代器iterator" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-迭代器iterator" data-desk-line="245">3. 迭代器iterator：</h4>
+<p data-desk-line="247">分清了“能不能用成员检查的容器”和“能被遍历的可迭代对象”，接下来看真正负责按步取值的迭代器：</p>
+<span id="1概念" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1概念" data-desk-line="249">（1）概念：</h5>
+<p data-desk-line="251">迭代器的定义：一个对象同时实现了__iter__和__next__方法，该对象为迭代器。实现的这两个方法也被称为迭代器协议。</p>
+<p data-desk-line="253">从中可以看出，<strong>迭代器一定是可迭代对象</strong>，因为其已经实现了__iter__方法。</p>
+<p data-desk-line="255">如果只实现了一个方法，不足以作为迭代器使用。</p>
+<span id="2特征" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2特征" data-desk-line="257">（2）特征：</h5>
+<p data-desk-line="259">迭代器是一个自带当前进度状态的对象：通过iter方法从可迭代对象处获取，再反复用next方法依次往后取元素；一旦内部元素全部取完、没有下一项可取，就会抛出StopIteration异常来标志遍历终止。</p>
+<p data-desk-line="261">从列表出发，每次调用 iter 通常会得到一个新的迭代器，可以从头开始。对迭代器本身调用 iter，返回的却是它自己，已经读过的位置不会重置。<strong>next 会沿着当前进度取下一项。</strong> 如果迭代器已经耗尽，要从头再来，得看原来的数据来源能否重新提供一个迭代器。</p>
+<p data-desk-line="263">对文件对象重复调用 <code>iter()</code>，拿到的是同一个对象，读取位置不会自动重置。如果文件支持定位，可以用 <code>f.seek(0)</code> 回到开头，也可以重新打开文件。</p>
+<p data-desk-line="265">for循环迭代的核心逻辑就是先通过iter方法获得可迭代对象的迭代器，再反复使用next方法取值，直到捕获到StopIteration异常时退出循环。</p>
+<p data-desk-line="267">另外，常用的tuple、list、set等内置数据结构都是可迭代对象，而不是迭代器本身——它们自身只实现iter方法，由另外一个类来实现完整的迭代器协议，从而把自身的<strong>迭代细节</strong>交给独立的迭代器对象管理。</p>
+<span id="3为什么要用迭代器而不是直接通过可迭代对象遍历" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3为什么要用迭代器而不是直接通过可迭代对象遍历" data-desk-line="269">（3）为什么要用迭代器而不是直接通过可迭代对象遍历：</h5>
+<p data-desk-line="271">迭代器能够延迟计算，节省内存空间，完成更广义的存储。</p>
+<p data-desk-line="273">迭代器允许按需提供下一个元素。比如生成器可以边计算边返回值，不必一次保存整个序列。已有列表的迭代器则按需读取列表中的元素，原列表占用的内存仍然存在。</p>
+<span id="4isinstance方法" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-4isinstance方法" data-desk-line="275">（4）isinstance方法：</h5>
+<p data-desk-line="277">使用isinstance()可以快速判断一个对象是否为迭代器或者可迭代对象。</p>
+<p data-desk-line="279">语法格式：<em><strong>isinstance(object, classinfo)</strong></em></p>
+<p data-desk-line="281">object是对象，classinfo是基本类型/直接类名/间接类名或者它们组成的元组。</p>
+<p data-desk-line="283"><code>isinstance()</code> 也会识别子类实例。它是内置函数，下面用到的 <code>Iterable</code> 和 <code>Iterator</code> 才需要从 <code>collections.abc</code> 导入。要实际判断对象能否迭代，可以尝试 <code>iter(obj)</code>，因为只实现了序列下标访问的对象也可能支持迭代。</p>
+<span id="5实例" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-5实例" data-desk-line="285">（5）实例：</h5>
+<p data-desk-line="287">首先判断一下各种基本类型是否是迭代器或者可迭代对象：</p>
+<p data-desk-line="289">下面的Iterable和Iterator需要导入模块collections.abc：</p>
+<div class="code-block" data-desk-line="291"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="291"><code>from collections.abc import *
 print(isinstance(1, Iterable))
 #False
 print(isinstance(2.3, Iterable))
@@ -269,9 +271,9 @@ print(isinstance(dirc_judge, Iterable))
 print(isinstance(dirc_judge, Iterator))
 #False
 </code></pre></div>
-<p>可以看到，字符串、元组、集合、字典和列表都是可迭代对象不是迭代器。</p>
-<p>下面开始简单使用迭代器：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_use = [1,2,3,4,5]
+<p data-desk-line="324">从上面输出结果可以看到，字符串、元组、集合、字典和列表都属于可迭代对象，它们自身都不是迭代器（需要通过函数转换才能得到对应的迭代器，如下面演示）。</p>
+<p data-desk-line="326">下面开始简单使用迭代器：</p>
+<div class="code-block" data-desk-line="328"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="328"><code>list_use = [1,2,3,4,5]
 iter_use1 = list_use.__iter__()
 iter_use2 = iter(list_use)
 print(id(iter_use1))
@@ -283,13 +285,11 @@ print(iter_use1.__next__())
 print(next(iter_use1))
 print(next(iter_use1))
 print(next(iter_use1))
-print(next(iter_use1))
-#运行结果：
-# Traceback (most recent call last):
-#   File "D:\pycharmwork\blog_use.py", line 2224, in &#x3C;module>
-#     print(next(iter_use1))
-#           ^^^^^^^^^^^^^^^
-# StopIteration
+try:
+    print(next(iter_use1))
+except StopIteration:
+    print("StopIteration")
+# 运行结果（编号和地址会变）：
 # 2370164320256
 # 2370164321504
 # &#x3C;list_iterator object at 0x00000227D8CD6800>
@@ -299,9 +299,10 @@ print(next(iter_use1))
 # 3
 # 4
 # 5
+# StopIteration
 </code></pre></div>
-<p>下面开始使用迭代器配合for循环使用：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>dict_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
+<p data-desk-line="358">下面开始使用迭代器配合for循环使用：</p>
+<div class="code-block" data-desk-line="360"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="360"><code>dict_use = {1:'a',2:'b',3:'c',4:'d',5:'e'}
 iter_use=iter(dict_use)
 for i in iter_use:
     print(i,end=" ")
@@ -318,28 +319,28 @@ for i in iter_use:
 # a b c d e 
 # (1, 'a') (2, 'b') (3, 'c') (4, 'd') (5, 'e') 
 </code></pre></div>
-<p>下面使用迭代器，next函数配合while循环使用：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>str_use ="abcdefg"
+<p data-desk-line="379">下面演示用next函数配合while循环手动模拟遍历过程：</p>
+<div class="code-block" data-desk-line="381"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="381"><code>str_use ="abcdefg"
 iter_use =iter(str_use)
 while True:
     try:
         print(next(iter_use),end=" ")
     except StopIteration:
         print()
-        print("error,exit")
-        sys.exit()
+        print("迭代结束")
+        break
 # 运行结果：
 # a b c d e f g
-# error,exit
+# 迭代结束
 </code></pre></div>
-<p>直接使用for循环遍历，实际上也是用迭代器完成的，只是被隐藏了：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_use = [1,2,3,4,5]
+<p data-desk-line="396">直接使用for循环遍历，实际上也是用迭代器完成的，只是被隐藏了：</p>
+<div class="code-block" data-desk-line="398"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="398"><code>list_use = [1,2,3,4,5]
 for i in list_use:
     print(i,end=" ")
 # 1 2 3 4 5
-</code></pre></div>9:["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":["$L14",["$","h1",null,{"tabIndex":-1,"children":"python进阶——高级特性(二)迭代、迭代器"}],["$","p",null,{"className":"article-deck","children":"从容器遍历入手，区分可迭代对象与迭代器，并演示自定义迭代的实现"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-07-13","children":"2023-07-13"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,689"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L19","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L19","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L1a",null,{"headings":[{"id":"section-三迭代","text":"（三）迭代","level":3},{"id":"section-1-概述","text":"1. 概述：","level":4},{"id":"section-2-实例","text":"2. 实例：","level":4},{"id":"section-1list迭代","text":"（1）list迭代：","level":5},{"id":"section-2tuple迭代","text":"（2）tuple迭代：","level":5},{"id":"section-3字符串迭代","text":"（3）字符串迭代：","level":5},{"id":"section-4dict迭代","text":"（4）dict迭代：","level":5},{"id":"section-四迭代器","text":"（四）迭代器","level":3},{"id":"section-1-容器","text":"1. 容器","level":4},{"id":"section-1概述","text":"（1）概述：","level":5},{"id":"section-2底层逻辑","text":"（2）底层逻辑：","level":5},{"id":"section-2-可迭代对象iterable","text":"2. 可迭代对象iterable：","level":4},{"id":"section-3-迭代器iterator","text":"3. 迭代器iterator：","level":4},{"id":"section-1概念","text":"（1）概念：","level":5},{"id":"section-2特征","text":"（2）特征：","level":5},{"id":"section-3为什么要用迭代器而不是直接通过可迭代对象遍历","text":"（3）为什么要用迭代器而不是直接通过可迭代对象遍历：","level":5},{"id":"section-4isinstance方法","text":"（4）isinstance方法：","level":5},{"id":"section-5实例","text":"（5）实例：","level":5}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":["$L1b","$undefined",["$","$L1c",null,{"html":"$1d","zoomImages":false}],"$undefined","$L1e","$L1f","$L20"]}],"$L21"]}]]}]
-22:I[2708,["5587","$15","8612","$16","182","$17","5953","$18"],"FeedbackForm"]
-23:I[3498,["5587","$15","8612","$16","182","$17","5953","$18"],"default"]
+</code></pre></div>22:I[950,["7628","$15","6226","$16","6284","$17","5953","$18"],"FeedbackForm"]
+23:I[1495,["7628","$15","6226","$16","6284","$17","5953","$18"],"default"]
+9:["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":["$L14",["$","h1",null,{"tabIndex":-1,"children":["python进阶——高级特性(二)迭代、迭代器"]}],["$","p",null,{"className":"article-deck","children":"从容器遍历入手，区分可迭代对象与迭代器，并演示自定义迭代的实现"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-07-13","children":"2023-07-13"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,801"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L19","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L19","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L1a",null,{"headings":[{"id":"section-三迭代","text":"（三）迭代","level":3},{"id":"section-1-概述","text":"1. 概述：","level":4},{"id":"section-2-实例","text":"2. 实例：","level":4},{"id":"section-1list迭代","text":"（1）list迭代：","level":5},{"id":"section-2tuple迭代","text":"（2）tuple迭代：","level":5},{"id":"section-3字符串迭代","text":"（3）字符串迭代：","level":5},{"id":"section-4dict迭代","text":"（4）dict迭代：","level":5},{"id":"section-四迭代器","text":"（四）迭代器","level":3},{"id":"section-1-容器","text":"1. 容器","level":4},{"id":"section-1概述","text":"（1）概述：","level":5},{"id":"section-2底层逻辑","text":"（2）底层逻辑：","level":5},{"id":"section-2-可迭代对象iterable","text":"2. 可迭代对象iterable：","level":4},{"id":"section-3-迭代器iterator","text":"3. 迭代器iterator：","level":4},{"id":"section-1概念","text":"（1）概念：","level":5},{"id":"section-2特征","text":"（2）特征：","level":5},{"id":"section-3为什么要用迭代器而不是直接通过可迭代对象遍历","text":"（3）为什么要用迭代器而不是直接通过可迭代对象遍历：","level":5},{"id":"section-4isinstance方法","text":"（4）isinstance方法：","level":5},{"id":"section-5实例","text":"（5）实例：","level":5}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":["$L1b","$undefined",null,["$","$L1c",null,{"html":"$1d","zoomImages":false}],"$undefined","$L1e","$L1f","$L20"]}],"$L21"]}]]}]
 1f:["$","$L22",null,{"contentId":"python-iteration-iterators"}]
 20:["$","div",null,{"className":"related-note","children":[["$","$L23",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
 21:["$","$L1a",null,{"headings":["$9:props:children:1:props:headings:0","$9:props:children:1:props:headings:1","$9:props:children:1:props:headings:2","$9:props:children:1:props:headings:3","$9:props:children:1:props:headings:4","$9:props:children:1:props:headings:5","$9:props:children:1:props:headings:6","$9:props:children:1:props:headings:7","$9:props:children:1:props:headings:8","$9:props:children:1:props:headings:9","$9:props:children:1:props:headings:10","$9:props:children:1:props:headings:11","$9:props:children:1:props:headings:12","$9:props:children:1:props:headings:13","$9:props:children:1:props:headings:14","$9:props:children:1:props:headings:15","$9:props:children:1:props:headings:16","$9:props:children:1:props:headings:17"]}]
@@ -349,14 +350,16 @@ f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","cont
 c:null
 12:[["$","title","0",{"children":"python进阶——高级特性(二)迭代、迭代器 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从容器遍历入手，区分可迭代对象与迭代器，并演示自定义迭代的实现。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-iteration-iterators/"}]]
 24:Tb2c,(()=>{const d={"wallpaper":"banner","layout":"list","cardStyle":"soft","textSize":"normal","hero":true,"carousel":false,"waves":false,"fade":true,"motion":true,"typewriter":true,"progress":true,"petals":false,"dim":28,"blur":0,"cardOpacity":78,"colorMode":"section","customColor":"#32846b","sectionColors":{},"customTheme":"","sectionThemes":{}},enums={"wallpaper":["banner","fullscreen","overlay","none"],"layout":["list","grid"],"cardStyle":["soft","flat"],"textSize":["normal","large"],"colorMode":["section","custom"]},bools=["hero","carousel","waves","fade","motion","typewriter","progress","petals"];let p={};try{p=JSON.parse(localStorage.getItem('07xiaohei-display-v1')||'{}')||{}}catch{}for(const k in enums){const v=enums[k].includes(p[k])?p[k]:d[k];document.documentElement.setAttribute('data-'+k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase()),v)}for(const k of bools)document.documentElement.setAttribute('data-'+k,String(typeof p[k]==='boolean'?p[k]:d[k]));const color=(function(a,b){let c=b.startsWith("/credits")?"about":b.split("/")[1],d=["home","blog","research","projects","about"].includes(c)?c:"home",e=(a.sectionColors&&"object"==typeof a.sectionColors&&!Array.isArray(a.sectionColors)?a.sectionColors:{})[d],f="string"==typeof e&&/^#[\da-f]{6}$/i.test(e)?e.toLowerCase():void 0,g="string"==typeof a.customColor&&/^#[\da-f]{6}$/i.test(a.customColor)?a.customColor.toLowerCase():"#32846b",h=a.sectionThemes&&"object"==typeof a.sectionThemes&&!Array.isArray(a.sectionThemes)?a.sectionThemes:{},i="custom"===a.colorMode?a.customTheme:h[d],j="string"==typeof i&&["home","blog","research","projects","about"].includes(i)?i:void 0;return{section:d,color:"custom"===a.colorMode?g:f??g,customized:"custom"===a.colorMode?!j:!!f,theme:j??d}})(p,location.pathname);document.documentElement.setAttribute('data-custom-palette',String(color.customized));document.documentElement.setAttribute('data-palette-section',color.theme);const palette=(function(a){let b=/^#[\da-f]{6}$/i.test(a)?a:"#32846b",c=[1,3,5].map(a=>Number.parseInt(b.slice(a,a+2),16)),d={};for(let[a,[b,e]]of Object.entries({"light-page":[248,.09],"light-surface":[255,.025],"light-surface-soft":[252,.05],"light-surface-raised":[246,.08],"light-ink":[0,.15],"light-muted":[0,.32],"light-line":[213,.12],"light-accent":[0,.4],"light-accent-strong":[0,.3],"light-accent-soft":[248,.1],"light-on-accent":[255,0],"dark-page":[16,.025],"dark-surface":[26,.045],"dark-surface-soft":[22,.04],"dark-surface-raised":[33,.06],"dark-ink":[255,.12],"dark-muted":[255,.34],"dark-line":[72,.1],"dark-accent":[255,.35],"dark-accent-strong":[255,.22],"dark-accent-soft":[24,.1],"dark-on-accent":[0,.1]}))d[`--palette-${a}`]=`#${c.map(a=>Math.round(b*(1-e)+a*e).toString(16).padStart(2,"0")).join("")}`;return d})(color.color);for(const k in palette)document.documentElement.style.setProperty(k,palette[k])})()2:["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$24"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(()=>{let m=\"system\";try{const s=localStorage.getItem(\"07xiaohei-theme\");if(s===\"light\"||s===\"dark\"||s===\"system\")m=s}catch{}const d=m===\"dark\"||(m===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches);document.documentElement.dataset.theme=d?\"dark\":\"light\";document.documentElement.dataset.themeMode=m;document.documentElement.style.colorScheme=d?\"dark\":\"light\"})()"}}],"$L25"]}],"$L26"]}]
-27:"static/chunks/7107-a5162dd25c1ffcb2.js"
-28:"static/chunks/app/layout-60d9bfd13e51c573.js"
-29:I[5376,["5587","$15","7107","$27","7177","$28"],"DisplayProvider"]
+27:"static/chunks/7012-ae7805bdb1dba052.js"
+28:"static/chunks/app/layout-a0cc6f4ad629b1ad.js"
+29:I[3118,["7628","$15","7012","$27","7177","$28"],"DisplayProvider"]
 2a:"NavigationFeedback"
-2b:I[2842,["5587","$15","7107","$27","7177","$28"],"$2a"]
-2c:I[4085,["5587","$15","7107","$27","7177","$28"],"SiteHeader"]
-2d:I[5803,["5587","$15","7107","$27","7177","$28"],"SiteFrame"]
-2e:I[164,["5587","$15","7107","$27","7177","$28"],"ProfileSidebar"]
+2b:I[6308,["7628","$15","7012","$27","7177","$28"],"$2a"]
+2c:I[6829,["7628","$15","7012","$27","7177","$28"],"SiteHeader"]
+2d:I[114,["7628","$15","7012","$27","7177","$28"],"SiteFrame"]
+2e:I[4658,["7628","$15","7012","$27","7177","$28"],"ProfileSidebar"]
+2f:I[769,["7628","$15","7012","$27","7177","$28"],"DeskFigures"]
 25:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.dataset.section=location.pathname.startsWith('/credits')?'about':location.pathname.split('/')[1]||'home'"}}]
-26:["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"跳到正文"}],["$","$L29",null,{"children":[["$","$L2b",null,{}],["$","$L2c",null,{"tags":["编程语言知识点","Python","C++"],"categoryIds":["foundations","frontend","backend","agent","computing","ai","deployment","algorithms","bugs"],"seriesProject":{"title":"个人主页与博客建设","href":"/projects/personal-site/"}}],["$","$L2d",null,{"sidebar":["$","$L2e",null,{"categoryIds":"$26:props:children:1:props:children:1:props:categoryIds"}],"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell standard-page","children":[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"page-kicker","children":"404"}],["$","h1",null,{"children":"这页暂时找不到。"}],["$","p",null,{"children":"链接可能已更新，部分旧笔记仍在整理。"}]]}],["$","$L23",null,{"className":"button button-primary","href":"/blog/","children":"浏览现有笔记"}],["$","$L23",null,{"className":"text-link not-found-home","href":"/","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer shell","children":[["$","p",null,{"children":["07xiaohei ",["$","span",null,{"children":"学习笔记与技术实践"}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L23",null,{"href":"/about/","children":"关于这个站点"}],["$","$L23",null,{"href":"/credits/","children":"插画来源与设计参考"}]]}]]}]]}]]}]
-14:["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$L23",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L23",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L23",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L19",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}]
+26:["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"跳到正文"}],["$","$L29",null,{"children":[["$","$L2b",null,{}],["$","$L2c",null,{"tags":["编程语言知识点","Python","C++"],"categoryIds":["foundations","frontend","backend","agent","computing","ai","deployment","algorithms","bugs"],"projectItems":[{"href":"/projects/deepseek-export-plus/","label":"DeepSeek Export Plus"},{"href":"/projects/shicheng/","label":"拾程"},{"href":"/projects/personal-site/","label":"个人主页与博客建设"},{"href":"/projects/mental-health-evaluation/","label":"青心护航"}]}],["$","$L2d",null,{"sidebar":["$","$L2e",null,{"categoryIds":"$26:props:children:1:props:children:1:props:categoryIds"}],"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell standard-page","children":[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"page-kicker","children":"404"}],["$","h1",null,{"children":"这页暂时找不到。"}],["$","p",null,{"children":"链接可能已更新，部分旧笔记仍在整理。"}]]}],["$","$L23",null,{"className":"button button-primary","href":"/blog/","children":"浏览现有笔记"}],["$","$L23",null,{"className":"text-link not-found-home","href":"/","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L2f",null,{}],["$","footer",null,{"className":"site-footer shell","children":[["$","p",null,{"children":["07xiaohei ",["$","span",null,{"children":"学习笔记与技术实践"}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L23",null,{"href":"/about/","children":"关于这个站点"}],["$","$L23",null,{"href":"/credits/","children":"插画来源与设计参考"}]]}]]}]]}]]}]
+30:I[5100,["7628","$15","6226","$16","6284","$17","5953","$18"],"TrailDisclosure"]
+14:["$","$L30",null,{"children":[["$","$L23",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L23",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L23",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L19",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}]

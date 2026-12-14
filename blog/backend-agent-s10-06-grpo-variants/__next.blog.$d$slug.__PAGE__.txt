@@ -1,81 +1,86 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}],["$","p",null,{"className":"article-deck","children":"用长度不同的输出和概率比算例比较目标差异，说明动态采样、截断与版本配置"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,438"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","强化学习",{"href":"/blog/#tag=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0","children":"强化学习"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-grpo各版本中的优势裁剪与归约配置","text":"GRPO各版本中的优势、裁剪与归约配置","level":2},{"id":"section-按序列平均与按token平均的样本权重","text":"按序列平均与按Token平均的样本权重","level":2},{"id":"section-dapo的解耦裁剪上下界与动态采样","text":"DAPO的解耦裁剪上下界与动态采样","level":2},{"id":"section-drgrpo对长度与奖励标准差归一化的调整","text":"Dr.GRPO对长度与奖励标准差归一化的调整","level":2},{"id":"section-截断零方差与kl配置的共同影响","text":"截断、零方差与KL配置的共同影响","level":2},{"id":"section-使用短序列核对损失目标与梯度方向","text":"使用短序列核对损失目标与梯度方向","level":2},{"id":"section-面试追问dapo裁剪变化与完整复现条件","text":"面试追问：DAPO裁剪变化与完整复现条件","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/reinforcement-learning/","children":"强化学习与偏好优化"}],["$","span",null,{"children":[6," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s10-returns-ppo",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-returns-ppo/","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}]}],["$","li","backend-agent-s10-dpo",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-dpo/","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}]}],["$","li","backend-agent-s10-grpo-agent",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-grpo-agent/","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}]}],["$","li","backend-agent-s10-04-policy-gradient",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","aria-current":"page","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}]}],"$L12"]}]]}]]}],"$undefined","$L13","$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"]}],["$","p",null,{"className":"article-deck","children":"用长度不同的输出和概率比算例比较目标差异，说明动态采样、截断与版本配置"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,281"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","强化学习",{"href":"/blog/#tag=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0","children":"强化学习"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-grpo各版本中的优势裁剪与归约配置","text":"GRPO各版本中的优势、裁剪与归约配置","level":2},{"id":"section-按序列平均与按token平均的样本权重","text":"按序列平均与按Token平均的样本权重","level":2},{"id":"section-dapo的解耦裁剪上下界与动态采样","text":"DAPO的解耦裁剪上下界与动态采样","level":2},{"id":"section-drgrpo对长度与奖励标准差归一化的调整","text":"Dr.GRPO对长度与奖励标准差归一化的调整","level":2},{"id":"section-截断零方差与kl配置的共同影响","text":"截断、零方差与KL配置的共同影响","level":2},{"id":"section-使用短序列核对损失目标与梯度方向","text":"使用短序列核对损失目标与梯度方向","level":2},{"id":"section-面试追问dapo裁剪变化与完整复现条件","text":"面试追问：DAPO裁剪变化与完整复现条件","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/reinforcement-learning/","children":"强化学习与偏好优化"}],["$","span",null,{"children":[6," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s10-returns-ppo",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-returns-ppo/","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}]}],["$","li","backend-agent-s10-dpo",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-dpo/","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}]}],["$","li","backend-agent-s10-grpo-agent",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-grpo-agent/","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}]}],["$","li","backend-agent-s10-04-policy-gradient",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","aria-current":"page","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}]}],"$L13"]}]]}]]}],"$undefined",null,"$L14","$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s10-06-grpo-variants","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用长度不同的输出和概率比算例比较目标差异，说明动态采样、截断与版本配置。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s10-06-grpo-variants/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-25:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-26:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s10-07-async-rollout-frameworks",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","children":"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"}]}]
-24:T2405,<span id="section-同样叫grpo代码里的分母可能已经不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-grpo各版本中的优势裁剪与归约配置">GRPO各版本中的优势、裁剪与归约配置</h2>
-<p><a href="/blog/backend-agent-s10-grpo-agent/">原始GRPO</a>按同一提示生成一组输出，用奖励的组内相对差异构造优势，再计算逐Token策略目标。实际实现会改变优势缩放、裁剪范围、Token归约和KL项，因此看到一个<code>GRPOTrainer</code>类名，还不能确定执行的是哪条公式。</p>
-<p>本文比较DeepSeekMath中的原始形式、DAPO论文v1与Dr.GRPO论文v2，再用TRL0.24.0说明配置应怎样对应。它们是具体版本下的方法，不代表所有后续实现的默认行为。</p>
-<span id="section-先按序列平均和直接按token平均有何区别" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-按序列平均与按token平均的样本权重">按序列平均与按Token平均的样本权重</h2>
-<p>设<code>ℓᵢ,t</code>是第i份输出第t个有效Token的目标项，两份输出长度为2和4，每个Token项分别为1和3。</p>
-<p>按序列先平均，再对两份输出平均：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用长度不同的输出和概率比算例比较目标差异，说明动态采样、截断与版本配置。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s10-06-grpo-variants/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+27:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+28:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s10-07-async-rollout-frameworks",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","children":"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"}]}]
+26:T316e,<span id="section-同样叫grpo代码里的分母可能已经不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-grpo各版本中的优势裁剪与归约配置" data-desk-line="2">GRPO各版本中的优势、裁剪与归约配置</h2>
+<p data-desk-line="4">同一批回答有长有短，算损失时，是先给每个回答算一个平均值，再对所有回答取平均，还是把所有有效 Token 放在一起算？看到代码里用的是 <code>GRPOTrainer</code>，这个问题仍然没有答案。</p>
+<p data-desk-line="6">从<a href="/blog/backend-agent-s10-grpo-agent/">原始GRPO</a>出发，可以把计算拆开来看。先比较同一提示下各个输出的奖励，得到相对优势，再计算每个 Token 对应的策略目标。最后这一步怎么求平均，会直接改变每个 Token 在损失里占的比重。下面用一组长度不同的输出算一遍，再比较 DAPO 和 Dr.GRPO 各自改了哪些地方。</p>
+<p data-desk-line="8">为了把各种配置差异对应到明确来源，下面把讨论限定在 DeepSeekMath 中的原始形式、DAPO 论文 v1 与 Dr.GRPO 论文 v2 这三个具体版本，再用 TRL0.24.0 说明代码参数应怎样对应。这里陈述的是特定版本下约定好的方法与配置，不代表所有后续框架实现的默认行为。</p>
+<span id="section-先按序列平均和直接按token平均有何区别" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-按序列平均与按token平均的样本权重" data-desk-line="10">按序列平均与按Token平均的样本权重</h2>
+<p data-desk-line="12">同一题采出的多份输出往往长短不一，不同变体怎样做平均会直接改变梯度比重。拿一组极简的短序列先手算对比：设<code>ℓᵢ,t</code>是第 i 份输出中第 t 个有效 Token 对应的目标项，现在同一组有两条输出，长度分别为 2 和 4，两条序列各自每个 Token 位置上的目标项值分别为 1 和 3。</p>
+<p data-desk-line="14">按序列先平均，再对两份输出平均：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mn>1</mn><mn>2</mn></mfrac><mrow><mo fence="true">(</mo><mfrac><mrow><mn>1</mn><mo>+</mo><mn>1</mn></mrow><mn>2</mn></mfrac><mo>+</mo><mfrac><mrow><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn></mrow><mn>4</mn></mfrac><mo fence="true">)</mo></mrow><mo>=</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">\frac12\left(\frac{1+1}{2}+\frac{3+3+3+3}{4}\right)=2</annotation></semantics></math></span>
-<p>按整组全部有效Token平均：</p>
+<p data-desk-line="20">按整组全部有效Token平均：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>+</mo><mn>3</mn></mrow><mrow><mn>2</mn><mo>+</mo><mn>4</mn></mrow></mfrac><mo>=</mo><mfrac><mn>7</mn><mn>3</mn></mfrac><mo>≈</mo><mn>2.333</mn></mrow><annotation encoding="application/x-tex">\frac{1+1+3+3+3+3}{2+4}=\frac73\approx2.333</annotation></semantics></math></span>
-<p><strong>两种归约给长输出的总权重不同。</strong>原始序列内平均使每份输出总权重相同，单个Token的权重随序列变长而下降；Token级平均则让每个有效Token具有相同的归约权重。讨论长度偏差时，应把优势符号和长度关系一起考虑，不能只说“长回答总是更受奖励”。</p>
-<span id="section-dapo怎样调整上下裁剪范围" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dapo的解耦裁剪上下界与动态采样">DAPO的解耦裁剪上下界与动态采样</h2>
-<p>DAPO使用解耦的裁剪上下界，可以写成：</p>
+<p data-desk-line="26">同一组数据算出两种不同的数值，背后反映的是权重分配的区别：<strong>两种归约方式给长输出分配的总权重并不相同</strong>。按照原始序列内平均，每份输出加在一起占到的总权重一样，单条输出越长，里面单个 Token 的权重就会随之摊薄；而改成 Token 级平均，则让全组里的每一个有效 Token 都拿到相同的归约权重。因此讨论长度偏差时，必须把优势的正负符号和序列长短合在一起看，不能笼统说“长回答总是更受奖励”。</p>
+<span id="section-dapo怎样调整上下裁剪范围" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dapo的解耦裁剪上下界与动态采样" data-desk-line="28">DAPO的解耦裁剪上下界与动态采样</h2>
+<p data-desk-line="30">前面比较的是各个 Token 对总损失的贡献。再来看单个 Token。对于优势为正的动作，概率比超过裁剪上界后，继续提高它的概率就不再增加这一项的裁剪目标。DAPO 允许分别设置上下两侧的裁剪范围。</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>min</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mi>ρ</mi><mi>A</mi><mo separator="true">,</mo><mtext> </mtext><mi mathvariant="normal">clip</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>ρ</mi><mo separator="true">,</mo><mn>1</mn><mo>−</mo><msub><mi>ϵ</mi><mtext>low</mtext></msub><mo separator="true">,</mo><mn>1</mn><mo>+</mo><msub><mi>ϵ</mi><mtext>high</mtext></msub><mo stretchy="false">)</mo><mi>A</mi><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\min\left(\rho A,\,
 \operatorname{clip}(\rho,1-\epsilon_{\text{low}},
 1+\epsilon_{\text{high}})A\right)</annotation></semantics></math></span>
-<p>与对称范围相比，它允许分别选择上、下界。教学中取<code>ε_low=0.2</code>、<code>ε_high=0.28</code>，正优势A=1、概率比ρ=1.25时，对称上界1.2会把目标限制在1.2，新的上界1.28则允许目标为1.25。</p>
-<p><strong>提高上界主要放宽正优势样本提升概率的空间。</strong>负优势时min的行为不同，仍需按符号计算，不能把clip当成无条件截断最终梯度的同一种方向。DAPO还采用动态采样、Token级损失归约和超长输出处理，并非只修改一个超参数。<a href="https://arxiv.org/html/2503.14476v1" rel="noopener noreferrer">DAPO论文v1</a></p>
-<p>动态采样会筛选组内没有有效区分信号的样本，再补充采样。这样改变了实际参与训练的问题分布，也增加采样开销；原本困难但全错的题不能仅因没有组内差异就被解释为已经学会。</p>
-<span id="section-drgrpo为什么移除两类归一化" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-drgrpo对长度与奖励标准差归一化的调整">Dr.GRPO对长度与奖励标准差归一化的调整</h2>
-<p>Dr.GRPO讨论了两种权重影响：按每条回答长度除，会改变不同长度Token的贡献；按每题奖励标准差除，会让不同问题获得不同缩放。</p>
-<p>它移除相应长度与标准差归一化，保留奖励中心化，并用固定常数控制整体尺度。例如最大生成长度L固定时，可以使用：</p>
+<p data-desk-line="38">和原本对称的范围相比，它允许人为分别选择下界和上界。用一组教学数值代入算一遍就会清楚：假设设置<code>ε_low=0.2</code>、<code>ε_high=0.28</code>，遇到正优势 A=1、概率比来到 ρ=1.25 时，原本对称的上界 1.2 会把目标限制在 1.2，而放宽后的新上界 1.28 则允许目标保持在 1.25。</p>
+<p data-desk-line="40"><strong>提高上界主要放宽正优势样本提升概率的空间。</strong>负优势时min的行为不同，仍需按符号计算，不能把clip当成无条件截断最终梯度的同一种方向。DAPO还采用动态采样、Token级损失归约和超长输出处理，并非只修改一个超参数。<a href="https://arxiv.org/html/2503.14476v1" rel="noopener noreferrer">DAPO论文v1</a></p>
+<p data-desk-line="42">前面提到的动态采样，会把组内奖励全相同、没有有效区分信号的样本先筛出去，再通过补充采样凑足可用题组。这样做一方面改变了实际参与训练的问题分布，另一方面也增加了额外的采样开销；尤其对于那些因为太难而整组全错的题目，绝不能仅凭它们暂时没有组内差异，就误解为模型已经学会。</p>
+<span id="section-drgrpo为什么移除两类归一化" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-drgrpo对长度与奖励标准差归一化的调整" data-desk-line="44">Dr.GRPO对长度与奖励标准差归一化的调整</h2>
+<p data-desk-line="46">除了序列长度的影响，组内奖励本身方差不同也会改变更新尺度。Dr.GRPO 论文专门分析了这两种权重因素：按每条回答自身长度去做除法，会改变不同长度输出中各个 Token 的贡献比重；按每道题的奖励标准差去做除法，则会让不同问题因离散程度差异而获得不同的梯度缩放。</p>
+<p data-desk-line="48">为了消除这两处缩放引入的偏差，它选择移除相应的长度与标准差归一化，只保留减均值后的奖励中心化，再用一个固定常数来控制整体尺度。举例来说，当最大生成长度 L 固定不变时，分母就可以直接写成：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mn>1</mn><mrow><mi>G</mi><mi>L</mi></mrow></mfrac><munderover><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>1</mn></mrow><mi>G</mi></munderover><munderover><mo>∑</mo><mrow><mi>t</mi><mo>=</mo><mn>1</mn></mrow><mrow><mi mathvariant="normal">∣</mi><msub><mi>o</mi><mi>i</mi></msub><mi mathvariant="normal">∣</mi></mrow></munderover><msub><mi mathvariant="normal">ℓ</mi><mrow><mi>i</mi><mo separator="true">,</mo><mi>t</mi></mrow></msub></mrow><annotation encoding="application/x-tex">\frac1{GL}\sum_{i=1}^{G}\sum_{t=1}^{|o_i|}\ell_{i,t}</annotation></semantics></math></span>
-<p>前面的两份输出若L=4，这个值为14/8=1.75。它与Token平均的分母6不同，不能只因本批次都是乘一个常数，就忽略跨批次长度变化造成的差异。<a href="https://arxiv.org/html/2503.20783v2" rel="noopener noreferrer">Dr.GRPO论文v2</a></p>
-<p>这是一组目标与归约调整，不等于“任何任务使用后必然更好”。训练稳定性、奖励质量和采样分布仍然会影响结果。</p>
-<span id="section-截断零方差与kl怎样一起核对" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-截断零方差与kl配置的共同影响">截断、零方差与KL配置的共同影响</h2>
-<p>输出达到最大长度可能尚未完成答案。把所有截断样本都判错，会混入长度预算的影响；全部忽略又可能丢掉有用信号。DAPO对超长输出的处理应按论文与代码中的具体策略理解，不能简单概括成“越短越好”。</p>
-<p>组内奖励全相同，中心化优势为0；有无KL等其他项决定该样本是否仍产生其他梯度。KL系数设为0与保留参考策略约束是不同实验条件。</p>
-<p>在TRL0.24.0中，<code>loss_type</code>与<code>scale_rewards</code>等配置共同决定计算。<strong>选择<code>dr_grpo</code>归约不应被自动理解为所有奖励缩放也同时关闭。</strong>应逐项核对文档与代码，记录实际配置。<a href="https://huggingface.co/docs/trl/v0.24.0/en/grpo_trainer" rel="noopener noreferrer">TRL0.24.0 GRPOTrainer</a></p>
-<span id="section-怎样验证实现没有换错目标" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-使用短序列核对损失目标与梯度方向">使用短序列核对损失目标与梯度方向</h2>
-<p>先用固定的两条短序列与已知Token项，核对三种分母；再分别设置正负优势、低于下界和高于上界的概率比，检查目标与梯度方向。加入padding、自然结束、长度截断和全同奖励组，检查mask与统计是否一致。</p>
-<p>完成数值核对后，比较算法效果时还应固定<strong>数据、模型、采样预算与奖励</strong>，分别报告有效训练Token、问题分布和墙钟成本。</p>
-<span id="section-面试追问dapo的裁剪变化是什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问dapo裁剪变化与完整复现条件">面试追问：DAPO裁剪变化与完整复现条件</h2>
-<p><span id="q-FQ-doxcnqB3oM7wlcSb4vBmnUmqQId" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnqB3oM7wlcSb4vBmnUmqQId"></a></p>
-<blockquote>
+<p data-desk-line="54">前面的两份输出若L=4，这个值为14/8=1.75。它与Token平均的分母6不同，不能只因本批次都是乘一个常数，就忽略跨批次长度变化造成的差异。<a href="https://arxiv.org/html/2503.20783v2" rel="noopener noreferrer">Dr.GRPO论文v2</a></p>
+<p data-desk-line="56">需要按论文约定客观来看待这组改动：它属于针对目标函数与归约分母的结构调整，并不等同于“任何任务使用后必然更好”。实际跑起来的效果，依然会受到训练稳定性、奖励打分质量和采样分布的影响。</p>
+<span id="section-截断零方差与kl怎样一起核对" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-截断零方差与kl配置的共同影响" data-desk-line="58">截断、零方差与KL配置的共同影响</h2>
+<p data-desk-line="60">在具体实现里，除了分母和裁剪界限，生成长度达到上限而被迫截断的样本同样不好处理，因为它们往往还没写完最终答案。如果把所有截断样本统统判错，会把长度预算限制混同成答题失败；若把它们全部忽略，又可能丢失有效过程信号。理解 DAPO 对超长输出的处理时，应当严格对照论文与代码中的具体策略，不能简单概括成“越短越好”。</p>
+<p data-desk-line="62">此外，如果某一组内所有样本的奖励完全相同，减均值后的中心化优势就为 0；这时这组样本是否还会产生其他梯度，取决于配置里有没有开启 KL 等其他惩罚项。实验上把 KL 系数设为 0 与保留参考策略约束，属于完全不同的两种对比条件。</p>
+<p data-desk-line="64">在TRL0.24.0中，<code>loss_type</code>与<code>scale_rewards</code>等配置共同决定计算。<strong>选择<code>dr_grpo</code>归约不应被自动理解为所有奖励缩放也同时关闭。</strong>应逐项核对文档与代码，记录实际配置。<a href="https://huggingface.co/docs/trl/v0.24.0/en/grpo_trainer" rel="noopener noreferrer">TRL0.24.0 GRPOTrainer</a></p>
+<span id="section-怎样验证实现没有换错目标" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-使用短序列核对损失目标与梯度方向" data-desk-line="66">使用短序列核对损失目标与梯度方向</h2>
+<p data-desk-line="68">面对参数名相近但公式细节不同的各种变体，最可靠的核对方式是在正式训练前先跑一组短序列验证：先用固定的两条短序列与已知 Token 项分别手算核对三种分母；再各自构造正负优势、低于下界和高于上界的概率比，检查损失目标与梯度方向有没有偏；随后加入 padding、自然结束、长度截断和全同奖励组，核实 mask 掩码与统计归约是不是完全一致。</p>
+<p data-desk-line="70">完成上面的数值与边界核对后，如果还要横向比较不同变体的算法表现，实验上也应先把<strong>数据、基座模型、采样预算与奖励规则</strong>固定下来，再分开报告各自消耗的有效训练 Token、过滤后的问题分布和实际墙钟成本。</p>
+<span id="section-面试追问dapo的裁剪变化是什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问dapo裁剪变化与完整复现条件" data-desk-line="72">面试追问：DAPO裁剪变化与完整复现条件</h2>
+<p data-desk-line="74"><span id="q-FQ-doxcnqB3oM7wlcSb4vBmnUmqQId" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnqB3oM7wlcSb4vBmnUmqQId"></a></p>
+<blockquote data-desk-line="76">
 <p>DAPO 相较于 GRPO 的 CLIP 有什么区别？</p>
 </blockquote>
-<p><strong>回答：</strong>原始常见形式使用对称的<code>[1-ε,1+ε]</code>，DAPO把上下界解耦，允许较大的上界来减轻对正优势动作概率提升的限制，同时保留下界控制。分析时仍要结合优势正负和min项。DAPO还包含动态采样、Token级归约与超长处理，所以完整复现不能只修改clip参数。</p>
-<p><strong>自拟追问：改变平均方式只是调学习率吗？</strong>如果分母随序列或批次长度变化，就会改变不同样本的相对权重；固定学习率缩放不能普遍抵消这种变化。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>13:["$","$L23",null,{"html":"$24","zoomImages":false}]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s10-grpo-agent",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-15:["$","$L25",null,{"contentId":"backend-agent-s10-06-grpo-variants"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L26",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
-22:true
+<p data-desk-line="78"><strong>回答：</strong>原始常见形式采用对称的<code>[1-ε,1+ε]</code>裁剪区间，DAPO 则把上下界解耦，允许设置更大的上界来减轻对正优势动作概率继续提升的限制，同时保留下界来控制下降幅度。分析实际行为时，仍然要结合优势的正负符号和外层的 min 取小操作一起判断。</p>
+<p data-desk-line="80">另外还要记住，DAPO 不只修改了一个 clip 范围参数，原方案同时包含动态采样、Token 级归约与超长输出处理，完整复现时这些配套设计不能漏掉。</p>
+<p data-desk-line="82"><strong>自拟追问：改变平均方式只是调学习率吗？</strong>并不能等同看待。只要归约分母会随各条序列长短或批次内总长度变化，就会实质性改变不同样本之间的相对梯度权重；而固定的全局学习率缩放，无法普遍抵消这种随样本长度结构变化带来的权重偏移。</p>
+<p data-desk-line="84">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>14:["$","$L25",null,{"html":"$26","zoomImages":false}]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"]}],["$","$L10",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s10-grpo-agent",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+16:["$","$L27",null,{"contentId":"backend-agent-s10-06-grpo-variants"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L28",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
+24:true
 7:300
-27:null
+29:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

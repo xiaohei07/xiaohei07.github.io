@@ -1,0 +1,60 @@
+2:"$Sreact.fragment"
+3:I[2457,[],""]
+4:I[6653,[],""]
+d:"static/chunks/7628-37e7d1a8f90a1806.js"
+e:"static/chunks/6226-8309c937cc21cee7.js"
+f:"static/chunks/app/projects/mental-health-evaluation/%5Bchapter%5D/page.reading-local-3ac049d896ffba18.js"
+10:I[5100,["7628","$d","6226","$e","2831","$f"],"TrailDisclosure"]
+11:I[1495,["7628","$d","6226","$e","2831","$f"],"default"]
+12:I[7717,["7628","$d","6226","$e","2831","$f"],"FilterLink"]
+13:I[6455,["7628","$d","6226","$e","2831","$f"],"ArticleToc"]
+14:I[3585,["7628","$d","6226","$e","2831","$f"],"ArticleBody"]
+1b:"ViewportBoundary"
+1c:I[7884,[],"$1b"]
+1d:"MetadataBoundary"
+1e:I[7884,[],"$1d"]
+1f:"$Sreact.suspense"
+6:X
+6:C
+7:X
+15:T1692,<p data-desk-line="2">在青心护航里，用户做完一次心理自评，可以从报告页继续聊，也可以把聊到的后续行动记下来。过一段时间再回来，想从某条行动找到当时的聊天记录，或者从一段对话回看相关报告，就得知道这些记录之间的关系。</p>
+<p data-desk-line="4">这里有个容易忽略的情况。同一段对话可能先后讨论过两份报告，会话里却只记着当前关联的那一份。要是从会话出发，只查一次报告编号，较早的那份报告就找不到了。好在旧报告中也可能留有会话编号。把<strong>报告、会话和行动之间已有的引用</strong>放到一起，就能把相关的记录归到同一组。</p>
+<h2 id="section-分组前先确定哪些记录能参与" data-desk-line="6">分组前，先确定哪些记录能参与</h2>
+<p data-desk-line="8"><code>history_records</code> 先根据当前用户或服务器会话确定记录的归属，只取这个范围内的报告、会话和行动。它还会按活动时间从近到远排好序，再把结果交给 <code>group_records</code>。这一步排序看起来和分组关系不大，后面取整组的活动时间时还会用到。</p>
+<p data-desk-line="10"><code>group_records</code> 用<strong>并查集（Union-Find）</strong>维护这些记录的分组。并查集可以查询两条记录是否已经属于同一组，也可以把两个组并在一起。实现里用 <code>by_id</code> 按 ID 查找记录，用 <code>parent</code> 保存父节点。初始化时，每条记录都指向自己，单独成组。</p>
+<p data-desk-line="12"><strong>只要一条引用的两个端点都在当前集合内，就可以合并。</strong> 比如报告 <code>S1</code> 中保存了会话 <code>C</code> 的编号，在 <code>by_id</code> 中也能找到 <code>C</code>，这一条引用就够了。即使 <code>C</code> 没有反过来指向 <code>S1</code>，也不影响合并。缺少引用或找不到目标时，跳过这条边，不会去集合外再取一条记录。</p>
+<h2 id="section-四条记录三次合并" data-desk-line="14">四条记录，三次合并</h2>
+<p data-desk-line="16">用四条合成记录算一遍。<code>S1</code> 和 <code>S2</code> 是先后完成的两份报告，<code>C</code> 是讨论过这两份报告的会话，<code>A</code> 是从会话中引出的一条行动。最开始有四个组，分别是 <code>{S1}</code>、<code>{C}</code>、<code>{S2}</code> 和 <code>{A}</code>。</p>
+<p data-desk-line="18">先从会话当前关联的那份报告开始。</p>
+<ol data-desk-line="20">
+<li><strong><code>C → S2</code></strong>。会话 <code>C</code> 的 <code>data.submission_id</code> 指向当前报告 <code>S2</code>。合并后得到 <code>{C, S2}</code>，连同单独的 <code>S1</code> 和 <code>A</code>，还剩三个组。</li>
+<li><strong><code>S1 → C</code></strong>。较早的报告 <code>S1</code> 的 <code>data.conversation_id</code> 仍然指向会话 <code>C</code>。这时 <code>C</code> 已经和 <code>S2</code> 在一起，所以把 <code>S1</code> 并进来，就得到了 <code>{S1, C, S2}</code>。</li>
+<li><strong><code>A → C</code></strong>。行动 <code>A</code> 的 <code>parent_id</code> 指向会话 <code>C</code>。最后一次合并把四条记录归到同一个组里。</li>
+</ol>
+<p data-desk-line="24">现在回头看，<code>S1</code> 和 <code>S2</code> 没有直接互相引用，却可以通过 <code>C</code> 连起来。这就是这里说的<strong>连通性</strong>。假如把第二步里的 <code>S1 → C</code> 去掉，又没有其他记录能连到 <code>S1</code>，即使两份报告的文字完全一样，<code>S1</code> 也会单独成组。</p>
+<h2 id="section-从分组结果到历史列表" data-desk-line="26">从分组结果到历史列表</h2>
+<p data-desk-line="28">查找记录所属的组时，<code>root</code> 会沿着父节点一直找到根节点，并通过<strong>路径压缩</strong>缩短后续查找的路径。合并函数 <code>join</code> 没有根据树的秩或集合大小选择合并方向。分析这里的时间复杂度时，不能直接套用同时做了路径压缩和按秩合并的结论。</p>
+<p data-desk-line="30">分组完成后，同组的会话、报告和行动分别放进 <code>conversations</code>、<code>reports</code>、<code>actions</code> 三个列表。这是接口返回的数据结构。组标题优先取对话标题，组 ID 取成员中最小的 ID。</p>
+<p data-desk-line="32">接着还要决定哪一组排在前面。单条记录的活动时间 <code>activity_at</code> 取记录更新时间和最新子消息创建时间中较晚的一个。分组代码直接取<strong>组内第一条输入记录的活动时间</strong>作为整组时间，再按活动时间和 ID 对各组排序。这就是 <code>history_records</code> 要提前按时间从近到远排列的原因。如果顺序被打乱，第一条记录就不一定代表最近一次活动了。</p>
+<h2 id="section-为什么先分组再分页" data-desk-line="34">为什么先分组再分页</h2>
+<p data-desk-line="36">还是用刚才的四条记录举例。假设先分页，旧报告 <code>S1</code> 落在第二页，会话 <code>C</code> 却在第一页。只看第一页里的记录，<code>group_records</code> 根本找不到从 <code>S1</code> 指向 <code>C</code> 的那条引用，两份报告就会被分开。</p>
+<p data-desk-line="38">当前实现会先取得当前用户或会话范围内的记录，完成分组、组装和排序，最后才分页。这样能保留跨页的关联，代价是即使只看第一页，也要先处理这个范围内的全部记录。记录量很大时要花多少时间和内存，目前还没有实测数据。</p>c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page project-writing-detail","data-project-page":"qx-groups","children":[["$","header",null,{"className":"article-heading","children":[["$","$L10",null,{"children":[["$","$L11",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L11",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L11",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L12",null,{"className":"trail-current","href":"/projects/","children":["Web 应用",["$","span",null,{"children":1}]]}],["$","$L11",null,{"className":"trail-parent","href":"/projects/mental-health-evaluation/","children":"青心护航"}]]}],["$","h1",null,{"tabIndex":-1,"children":["青心护航：用并查集整理历史记录"]}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["系列第 ",5," 篇"]}],["$","span",null,{"children":["阅读约 ",4," 分钟"]}],false]}]]}],["$","$L13",null,{"headings":[{"id":"section-分组前先确定哪些记录能参与","text":"分组前，先确定哪些记录能参与","level":2},{"id":"section-四条记录三次合并","text":"四条记录，三次合并","level":2},{"id":"section-从分组结果到历史列表","text":"从分组结果到历史列表","level":2},{"id":"section-为什么先分组再分页","text":"为什么先分组再分页","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"青心护航系列文章","children":[["$","div",null,{"children":[["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"青心护航 · 项目总览"}],["$","span",null,{"children":["5 / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"青心护航系列目录"}],["$","ol",null,{"children":[["$","li","qx-snapshot",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-snapshot/","data-reading-start":"true","children":"问卷草稿与历史快照"}]}],["$","li","qx-run",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-run/","data-reading-start":"true","children":"一次对话回复的调度与取消"}]}],["$","li","qx-rebind",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-rebind/","data-reading-start":"true","children":"旧报告续聊的错位与修复"}]}],["$","li","qx-tools",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-tools/","data-reading-start":"true","children":"对话中的检索、方法卡与只读工具"}]}],["$","li","qx-groups",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-groups/","data-reading-start":"true","aria-current":"page","children":"用并查集整理历史记录"}]}]]}]]}]]}],false,["$","$L14",null,{"html":"$15"}],"$L16","$L17"]}],"$L18"]}]]}],null,"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+a:[["children",{"s":{"n":"chapter","t":"d","k":"qx-groups","s":["qx-01"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":"mental-health-evaluation","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"projects","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"青心护航：用并查集整理历史记录 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"07xiaohei 的学习笔记、医学影像研究记录与交互式技术实践。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"MZK1n_8nIDUkrOvp35qJe"}
+23:I[7884,[],"OutletBoundary"]
+16:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-tools/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"对话中的检索、方法卡与只读工具"}]]}],"$undefined"]}]
+17:["$","div",null,{"className":"related-note","children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"返回青心护航项目总览"}]}]
+18:["$","$L13",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
+19:["$","$L23",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+22:true
+7:300
+24:null
+7:C
+21:0
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+20:"$undefined"
+1a:"$undefined"

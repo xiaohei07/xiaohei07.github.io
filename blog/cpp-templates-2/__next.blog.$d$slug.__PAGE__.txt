@@ -1,34 +1,35 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T6167,<span id="一函数模版" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一函数模版">（一）函数模版：</h3>
-<p>重载函数通常基于不同的数据类型实现类似的操作，对不同数据类型有完全相同的操作，用函数模版实现更为简介方便。</p>
-<span id="1-格式与定义" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-格式与定义">1. 格式与定义：</h4>
-<p>　<em><strong>template &#x3C;类型形式参数表></strong></em>
+14:T6c3e,<span id="一函数模版" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一函数模版" data-desk-line="2">（一）函数模版：</h3>
+<p data-desk-line="4">上一篇看过模板的基本原理后，到了写具体函数时常会遇到一种取舍：只是想写个相等比较函数 IsEqual，如果把 int、double、string 全部手动写成函数重载，函数体几乎一模一样却得复制多遍。函数模板正是把这套相同逻辑合并成一份定义，但紧接着就会遇到新问题——混合传入 int 和 double 时为什么编译器推不出模板参数、函数模板与普通重载同时存在时编译器选谁？再把模板用到类上，还要分清哪些友元可以访问当前类的成员，以及哪些对象会共享同一份 static 数据成员。</p>
+<span id="1-格式与定义" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-格式与定义" data-desk-line="6">1. 格式与定义：</h4>
+<p data-desk-line="8">　<em><strong>template &#x3C;类型形式参数表></strong></em>
 　<em><strong>返回类型 函数名(参数列表) { 函数体 }</strong></em></p>
-<p>类型形式参数表= <em><strong>class T<sub>1</sub>, class T<sub>2</sub>, ... , class T<sub>n</sub></strong></em> or  <em><strong>typename T<sub>1</sub>, typename T<sub>2</sub>, ... , typename T<sub>n</sub></strong></em></p>
-<p>函数模版定义由模版说明和函数定义构成。</p>
-<p>模版说明的类属参数必须在函数定义中至少出现一次。</p>
-<p>函数参数表中可以使用类属类型参数，也可以使用一般类型参数。</p>
-<p>函数模板不允许自动类型转化。</p>
-<p>其他要点前文已有讲述，此处不再重复。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<p data-desk-line="11">类型形式参数表= <em><strong>class T<sub>1</sub>, class T<sub>2</sub>, ... , class T<sub>n</sub></strong></em> or  <em><strong>typename T<sub>1</sub>, typename T<sub>2</sub>, ... , typename T<sub>n</sub></strong></em></p>
+<p data-desk-line="13">函数模版定义由模版说明和函数定义构成。</p>
+<p data-desk-line="15">若某个类型形参无法从调用实参中推导，通常需要显式给出对应的模板实参，或者为它提供可用的默认值。</p>
+<p data-desk-line="17">函数参数表中可以使用类属类型参数，也可以使用一般类型参数。</p>
+<p data-desk-line="19">下例中，<code>IsEqual</code> 的两个形参共用 T。传入 int 和 double 时，推导会得到两个不同的 T，编译器不会为此自动选一个公共数值类型。显式指定 T 后，再按普通函数参数的转换规则检查实参。</p>
+<p data-desk-line="21">基础机制在前文已有讲述，下面直接看类型推导与显式指定的对比：</p>
+<div class="code-block" data-desk-line="23"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="23"><code>#include&#x3C;iostream>
 using namespace std;
 template &#x3C;typename T>  
 bool IsEqual(const T&#x26; left, const T&#x26; right)
@@ -46,13 +47,13 @@ int main()
 {
 	cout &#x3C;&#x3C; IsEqual(1, 1) &#x3C;&#x3C; endl;           // 隐式实例化
 	//cout&#x3C;&#x3C;IsEqual(1,1.2)&#x3C;&#x3C;endl;            // 模板参数不匹配,不知道是把int推断为double还是double推断为int
-	cout &#x3C;&#x3C; IsEqual&#x3C;int>(1, 1.2) &#x3C;&#x3C; endl;    // 显式实例化
-	cout &#x3C;&#x3C; IsEqual&#x3C;double>(1, 1.2) &#x3C;&#x3C; endl; // 显式实例化
+	cout &#x3C;&#x3C; IsEqual&#x3C;int>(1, 1.2) &#x3C;&#x3C; endl;    // 显式指定模板实参
+	cout &#x3C;&#x3C; IsEqual&#x3C;double>(1, 1.2) &#x3C;&#x3C; endl; // 显式指定模板实参
 
 	cout &#x3C;&#x3C; IsEqual2(1, 1) &#x3C;&#x3C; endl;          //隐式实例化,表示IsEqual2&#x3C;int,int>
 	cout &#x3C;&#x3C; IsEqual2(1,1.2)&#x3C;&#x3C;endl;           //隐式实例化,表示IsEqual2&#x3C;int,double>
-	cout &#x3C;&#x3C; IsEqual2&#x3C;int,double>(1, 1.2) &#x3C;&#x3C; endl; // 显式实例化
-	cout &#x3C;&#x3C; IsEqual2&#x3C;double,int>(1, 1.2) &#x3C;&#x3C; endl; // 显式实例化,注意此处1.2转为int后为1,返回true
+	cout &#x3C;&#x3C; IsEqual2&#x3C;int,double>(1, 1.2) &#x3C;&#x3C; endl; // 显式指定模板实参
+	cout &#x3C;&#x3C; IsEqual2&#x3C;double,int>(1, 1.2) &#x3C;&#x3C; endl; // 显式指定模板实参,注意此处1.2转为int后为1,返回true
 	return 0;
 }
 //运行结果:
@@ -64,16 +65,16 @@ int main()
 //0
 //1
 </code></pre></div>
-<span id="2-重载函数模版" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2--重载函数模版">2.  重载函数模版：</h4>
-<p>当模版类型不能满足需要（不能提供类型的隐式转换）时，函数模版可以进行重载（效果和普通的函数重载一致），而且可以和普通重载函数并存。</p>
-<p>此时如果均存在匹配，涉及到了匹配的优先级关系，为此，c++的函数模版有匹配约定：</p>
-<ul>
-<li>寻找和使用最符合函数名和函数类型的普通函数，若找到则调用它。</li>
-<li>否则寻找一个函数模版，将其实例化产生一个匹配的函数参数，若找到则调用它。</li>
-<li>否则，寻找可以通过类型转换进行参数匹配的重载函数，若找到则调用它。</li>
-<li>如果前三次的寻找均为找到匹配函数，则调用错误；如果在三次的某次寻找中调用有多余一个的匹配选择，则调用匹配出现二义性。</li>
+<span id="2-重载函数模版" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2--重载函数模版" data-desk-line="61">2.  重载函数模版：</h4>
+<p data-desk-line="63">函数模板可以和普通函数、其他函数模板同名。调用时要进行重载决议。</p>
+<ul data-desk-line="65">
+<li>先查找候选函数，对函数模板进行模板实参推导或使用显式指定的实参，排除不适用的候选。</li>
+<li>对可行函数比较各个实参到形参的转换。例如 int 和 double 分别传给两个独立的模板类型形参，就不必把其中一个值转换成另一个类型。</li>
+<li>转换序列等条件相同时，普通非模板函数优先于函数模板特化。多个函数模板之间还会比较哪个更特化。</li>
+<li>没有可行函数，或者找不到唯一的最佳可行函数，调用都会报错。</li>
 </ul>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<div class="code-block" data-desk-line="70"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="70"><code>#include&#x3C;iostream>
+#include&#x3C;string>
 using namespace std;
 bool IsEqual(const int&#x26; left,const int&#x26; right)//普通函数重载
 {
@@ -127,10 +128,10 @@ bool IsEqual(const T&#x26; right) //重载,参数个数不同
 int main()
 {
 	cout &#x3C;&#x3C; IsEqual(1, 1) &#x3C;&#x3C; endl;//因为有最佳匹配的普通函数1,调用该函数
-	cout &#x3C;&#x3C; IsEqual(1,1.2)&#x3C;&#x3C;endl; //因为没有最佳匹配的普通函数,检查模版类,检查到有最佳的匹配重载模版1,调用该函数模版
+    cout &#x3C;&#x3C; IsEqual(1, 1.2) &#x3C;&#x3C; endl; // 两个独立类型参数，无需转换
 	cout &#x3C;&#x3C; IsEqual(1.2, 1.2) &#x3C;&#x3C; endl; //因为有最佳匹配的普通函数2,调用该函数
-	cout &#x3C;&#x3C; IsEqual(1.2, 1) &#x3C;&#x3C; endl;   //因为没有最佳匹配的普通函数,检查模版类,检查到有最佳的匹配重载模版1,调用该函数模版
-	cout &#x3C;&#x3C; IsEqual("1", "1") &#x3C;&#x3C; endl; //因为没有最佳匹配的普通函数,检查模版类,检查到有最佳的匹配重载模版,调用该函数模版
+    cout &#x3C;&#x3C; IsEqual(1.2, 1) &#x3C;&#x3C; endl; // 两个独立类型参数
+    cout &#x3C;&#x3C; IsEqual(string("1"), string("1")) &#x3C;&#x3C; endl; // 相同类型，选同一 T 的模板并比较字符串内容
 	cout &#x3C;&#x3C; IsEqual&#x3C;int,double>(1, 1) &#x3C;&#x3C; endl;   //显式说明调用的是函数模版,寻找到最佳匹配调用
 	cout &#x3C;&#x3C; IsEqual&#x3C;double,int>(1, 1.2) &#x3C;&#x3C; endl; //显式说明调用的是函数模版,寻找到最佳匹配调用
 	cout &#x3C;&#x3C; IsEqual&#x3C;char>('1') &#x3C;&#x3C; endl;;         //显式说明调用的是函数模版,寻找到最佳匹配调用
@@ -154,22 +155,23 @@ int main()
 //重载模版2，参数个数不同
 //0
 </code></pre></div>
-<span id="二类模版" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二类模版">（二）类模版：</h3>
-<p>类模版用于实现类所需数据的类型参数化。</p>
-<p>类模版在表示如数组、表、图等数据结构上显得特别重要，这些数据结构的表示和算法不受所包含的元素类型的影响。</p>
-<span id="1-格式" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-格式">1. 格式：</h4>
-<p><em><strong>template&#x3C;类型形式参数表></strong></em>
+<span id="二类模版" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二类模版" data-desk-line="154">（二）类模版：</h3>
+<p data-desk-line="156">如果不仅函数形参需要泛化，连类内部存放的数据成员类型也希望交由使用方在实例化时再决定，就要用到类模板来实现类型参数化。</p>
+<p data-desk-line="158">数组、表和图都可以用类模板来写。例如数组的元素从整数换成字符串，按下标访问元素的逻辑可以沿用。要再加上求和或排序操作，就得检查元素类型是否支持相应的运算。</p>
+<span id="1-格式" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-格式" data-desk-line="160">1. 格式：</h4>
+<p data-desk-line="162"><em><strong>template&#x3C;类型形式参数表></strong></em>
 <em><strong>class 类名{ ... };</strong></em></p>
-<p>类属参数可以用于声明类中的成员变量和成员函数，在类中使用内置雷类型的地方也都可以用类属参数来声明。</p>
-<p>另外，类模版中的成员函数放到类模版定义外面写时的语法有限制：</p>
-<p><em><strong>template&#x3C;类型形式参数表></strong></em></p>
-<p><em><strong>返回值类型 类模板名&#x3C;类型参数名列表>::成员函数名(参数表) { 函数体 }</strong></em></p>
-<p>创建对象的格式：</p>
-<p><em><strong>类模板名&#x3C;真实类型参数表> 对象名(构造函数实际参数表);</strong></em></p>
-<p>如果有无参构造函数，可以是：</p>
-<p><em><strong>类模板名&#x3C;真实类型参数表> 对象名;</strong></em></p>
-<p>注意：类模版形参不存在实参推演的问题，不能给真实类型参数表传递实参，只能传递类型。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<p data-desk-line="165">类型参数可以用于声明类中的成员变量和成员函数，在类中使用内置类型的位置通常也都可以改用类型参数来声明。</p>
+<p data-desk-line="167">另外，类模版中的成员函数放到类模版定义外面写时的语法有限制：</p>
+<p data-desk-line="169"><em><strong>template&#x3C;类型形式参数表></strong></em></p>
+<p data-desk-line="171"><em><strong>返回值类型 类模板名&#x3C;类型参数名列表>::成员函数名(参数表) { 函数体 }</strong></em></p>
+<p data-desk-line="173">创建对象的格式：</p>
+<p data-desk-line="175"><em><strong>类模板名&#x3C;真实类型参数表> 对象名(构造函数实际参数表);</strong></em></p>
+<p data-desk-line="177">如果有无参构造函数，可以是：</p>
+<p data-desk-line="179"><em><strong>类模板名&#x3C;真实类型参数表> 对象名;</strong></em></p>
+<p data-desk-line="181">这里显式指定类型实参，如 <code>Person&#x3C;int></code>。类型参数接收类型，数值可传给相应的非类型参数。从 C++17 起，在满足推导条件时，定义对象也可以使用类模板实参推导（CTAD）。</p>
+<div class="code-block" data-desk-line="183"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="183"><code>#include&#x3C;iostream>
+#include&#x3C;string>
 using namespace std;
 template&#x3C;class T>
 class Person {
@@ -183,7 +185,7 @@ public:
 		this->mAge = a.mAge;
 		this->mID = a.mID;
 	}
-	Person() {}
+    Person() : mAge{}, mID{} {}
 	//T在返回值中
 	T getage() 
 	{
@@ -215,7 +217,7 @@ int main()
 	Person&#x3C;string>p2("15", "20031111");
 	Person&#x3C;string>p3(p2);
 	Person&#x3C;char> p4; //无参构造的说明
-	//Person&#x3C;2> p5;  //错误,没有实参类型推导,不能这样操作,必须是类型说明符
+    // Person&#x3C;2> p5; // 错误，2 是值，而模板形参 T 要求传入类型。
 	p1.Show();
 	p2.Show();
 	p3.Show();
@@ -230,10 +232,10 @@ int main()
 //10
 //20031111
 </code></pre></div>
-<span id="2-类模版作为函数参数" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-类模版作为函数参数">2. 类模版作为函数参数：</h4>
-<p>函数的形式参数类型可以是类模版或类模版的引用，对应的实际参数是该类模版实例化的模版类对象。</p>
-<p>因此，只有函数模版能够拥有模版类参数。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="2-类模版作为函数参数" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-类模版作为函数参数" data-desk-line="247">2. 类模版作为函数参数：</h4>
+<p data-desk-line="249">函数的形式参数类型可以是已实例化的模板类（或其引用），也可以在函数模板中写成待推导的类模板参数，传入对应的模板类对象。</p>
+<p data-desk-line="251">因此，如果希望函数形参能直接接收任意类型参数的类模板对象并自动推导类型，就需要把这个函数写成函数模板；若类型已固定为某个具体模板类，普通函数同样可以接收。</p>
+<div class="code-block" data-desk-line="253"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="253"><code>#include&#x3C;iostream>
 using namespace std;
 template&#x3C;class T>
 class Array {
@@ -253,20 +255,18 @@ int main()
 	return 0;
 }
 </code></pre></div>
-<span id="3-模板类和类模板" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-模板类和类模板">3. 模板类和类模板：</h4>
-<p>类模板是模板的一种，可以在使用确定类属参数。</p>
-<p>类模板不是一个类，不会生成对象，也不会占据空间。</p>
-<p>模板类是类模板的一个实例，是确定了类属参数的具体类，可以直接生成对象。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>//模板类:
-//template&#x3C;class T>
-//class Array {};
-//类模板:
+<span id="3-模板类和类模板" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-模板类和类模板" data-desk-line="275">3. 模板类和类模板：</h4>
+<p data-desk-line="277">类模板描述一族类，指定模板实参后才能确定相应的类类型。比如 <code>Array</code> 是类模板，<code>Array&#x3C;double></code> 是它的一个特化，下面的 array 才是这个类型的对象。</p>
+<div class="code-block" data-desk-line="279"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="279"><code>// 类模板
+template&#x3C;class T>
+class Array {};
+// Array&#x3C;double> 是具体的类类型
 Array&#x3C;double> array;
 </code></pre></div>
-<span id="4-函数模板作为类模版成员" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-函数模板作为类模版成员">4. 函数模板作为类模版成员：</h4>
-<p>类模板中的成员函数还可以是一个函数模板成员，函数模板只有在被调用时才会被实例化。</p>
-<p>无论是原则还是声明，模板语法的优先级是最高的，不同模板的优先级先根据其声明顺序来判断，其次是函数修饰，然后是返回值。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include &#x3C;iostream>
+<span id="4-函数模板作为类模版成员" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-函数模板作为类模版成员" data-desk-line="287">4. 函数模板作为类模版成员：</h4>
+<p data-desk-line="289">类模板里还可以定义成员函数模板，例如下面的 Func 和 Func2。类模板和成员函数模板各有自己的模板参数。</p>
+<p data-desk-line="291">在类外定义类模板的成员函数模板时，语法要求必须先写外层类模板的template参数表，再写内层函数模板的template参数表，然后写返回值类型与作用域限定。</p>
+<div class="code-block" data-desk-line="293"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="293"><code>#include &#x3C;iostream>
 using namespace std;
 template &#x3C;class T>
 class A
@@ -298,20 +298,20 @@ int main()
 //hello
 //world
 </code></pre></div>
-<span id="5-类层次中的类模版" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5-类层次中的类模版">5. 类层次中的类模版：</h4>
-<p>在类层次中，类模板可以是基类，也可以是派生类。</p>
-<p>类模板可以从类模板或普通类派生：</p>
-<ul>
+<span id="5-类层次中的类模版" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5-类层次中的类模版" data-desk-line="327">5. 类层次中的类模版：</h4>
+<p data-desk-line="329">在类层次中，类模板可以是基类，也可以是派生类。</p>
+<p data-desk-line="331">类模板可以从类模板或普通类派生：</p>
+<ul data-desk-line="333">
 <li>当一个类模板从普通类派生时，意味着派生类增加了类属参数。</li>
 <li>当一个类模板从类模板派生时，可以添加新的类属参数，也可以保持，同时其他性质和一般的类之间的派生性质相同。</li>
 </ul>
-<p>普通类可以从模板类或普通类派生：</p>
-<ul>
+<p data-desk-line="336">普通类可以从模板类或普通类派生：</p>
+<ul data-desk-line="338">
 <li>当一个普通类从类模板派生时，意味着派生类继承基类时，需要提供实例化的类型参数使派生的普通类内没有类属参数，同时需要编译分配内存。</li>
 <li>普通类之间的派生不涉及模板。</li>
 </ul>
-<p>类模板之间允许有多继承关系（性质简单，此略）。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include &#x3C;iostream>
+<p data-desk-line="341">类模板之间允许有多继承关系（性质简单，此略）。</p>
+<div class="code-block" data-desk-line="343"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="343"><code>#include &#x3C;iostream>
 using namespace std;
 
 //类模板派生普通类
@@ -331,7 +331,7 @@ class SubPerson : public Person&#x3C;int>
 public:
 	double age;
 	//构造函数调用不需要指定Person后面的类型
-	SubPerson() :age(10), Person() {}
+    SubPerson() :Person(), age(10) {}
 	void print() 
 	{
 		cout &#x3C;&#x3C; "age:" &#x3C;&#x3C; age &#x3C;&#x3C; endl;
@@ -412,25 +412,27 @@ int main(void)
 //age5
 //age10
 </code></pre></div>
-<span id="6-类模版和友元" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-6-类模版和友元">6. 类模版和友元：</h4>
-<p>模板类的友元分三类：</p>
-<p>1，非模板友元。</p>
-<p>2，约束模板友元，即友元的类型取决于类被实例化时的类型。</p>
-<p>3，非约束模板友元，即友元的所有具体化都是类的每一个具体化的友元。</p>
-<ul>
+<span id="6-类模版和友元" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-6-类模版和友元" data-desk-line="446">6. 类模版和友元：</h4>
+<p data-desk-line="448">模板类的友元分三类：</p>
+<p data-desk-line="450">1，非模板友元。</p>
+<p data-desk-line="452">2，约束模板友元。这里沿用例子中的叫法，指用当前类模板的参数指定相应的友元特化。</p>
+<p data-desk-line="454">3，非约束模板友元。这里把整个模板声明为友元，各个特化都能访问当前类的私有成员。</p>
+<ul data-desk-line="456">
 <li>一个函数或函数模板或函数模板的实例化（这个函数可以是某个类的成员函数）可以是类或类模板的友元——这会使其成为由该类模板实例化的每个类模板的友元函数。</li>
 <li>一个类或类模板或者一个类模板的实例化可以是类或类模板的友元类——逻辑同上。</li>
 </ul>
-<p>所有友元中的函数的参数或者返回值可以是该模板类的类属参数。</p>
-<p>友元的内容十分复杂，具体内容详见代码的讲解：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include &#x3C;iostream>
+<p data-desk-line="459">所有友元中的函数的参数或者返回值可以是该模板类的类属参数。</p>
+<p data-desk-line="461">对照下面的声明，可以先看 friend 后面写的是普通函数、某个模板特化，还是整个模板。指定某个特化时，参数可以跟着外层类模板的 T 变化，也可以固定为某个类型。把整个模板声明为友元时，它的各个特化都能访问当前类的私有成员。</p>
+<div class="code-block" data-desk-line="463"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="463"><code>#include &#x3C;iostream>
+#include &#x3C;string>
+#include &#x3C;typeinfo>
 using namespace std;
 
 //前置声明
 template&#x3C;class T>
 class base;
 
-//类/类模板作友元均需要提前声明
+// 先声明会在下面用到的类和类模板
 class A1;
 
 template&#x3C;class TA2>
@@ -457,13 +459,13 @@ private:
 public:
 	base(T value) :val(value) {}
 	//非模板友元：
-	friend void externprint();              //普通函数友元,函数没有参数,只能对全局类变量操作
+    friend void externprint(); // 这个无参友元函数在下面访问两个全局对象
 	friend T getvalue(const base&#x3C;T>&#x26; b);    //普通函数友元(不是函数模板),函数有参数,可以操作对应类型
 	friend class A1;                        //类友元
 	friend class A2&#x3C;int>;                   //类模板实例化的友元,只有此一种是其所有实例化的友元
 	//约束模板友元
-	friend void externprint2&#x3C;T>();          //函数模板友元,且两者的实例化友元一一对相应
-	friend T getvalue2&#x3C;>(const base&#x3C;T>&#x26; b); //函数模板友元,且两者的实例化友元一一对相应
+	friend void externprint2&#x3C;T>();          //函数模板友元,且两者的实例化友元一一对应
+	friend T getvalue2&#x3C;>(const base&#x3C;T>&#x26; b); //函数模板友元,且两者的实例化友元一一对应
 	friend class A3&#x3C;T>;                     //类模板友元，且两者的实例化友元一一对应
 
 	//非约束模板友元
@@ -505,7 +507,7 @@ void externprint2()
 template&#x3C;class T>
 T getvalue2(const base&#x3C;T>&#x26; b) 
 {
-	cout &#x3C;&#x3C; typeid(base&#x3C;T>).id() &#x3C;&#x3C; " base:" &#x3C;&#x3C; b.val &#x3C;&#x3C; endl;
+	cout &#x3C;&#x3C; typeid(base&#x3C;T>).name() &#x3C;&#x3C; " base:" &#x3C;&#x3C; b.val &#x3C;&#x3C; endl;
 	return b.val;
 }
 
@@ -628,7 +630,7 @@ int main()
 	externprint();              //访问全局base对象的数据成员
 	//externprint2&#x3C;int>();      //访问bd是base&#x3C;double>,由一一对应关系,此处无法访问bd.val
 	externprint2&#x3C;double>();     //bd与double均为T,是一一对应关系,可以访问
- 	cout &#x3C;&#x3C; externprint3(3) &#x3C;&#x3C; endl;     //由于是自由对应关系,两个externprint3均可访问b.d
+ 	cout &#x3C;&#x3C; externprint3(3) &#x3C;&#x3C; endl;     //由于是自由对应关系,两个externprint3均可访问bd.val
 	cout &#x3C;&#x3C; externprint3(3.14) &#x3C;&#x3C; endl; 
 	cout &#x3C;&#x3C; endl;
 	a1.print();
@@ -670,12 +672,10 @@ int main()
 //bbb
 //bbb
 </code></pre></div>
-<span id="7-类模版和static成员" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-7-类模版和static成员">7. 类模版和static成员：</h4>
-<p>从类模版实例化的每个模版类有自己的类模版数据成员，该模版类的所有对象共享一个static数据成员。</p>
-<p>每个模版类有自己的类模板的static数据成员副本，这之间不是直接共享的。</p>
-<p>和非模版类的static数据成员一样，模版类的static数据成员也应该在文件范围定义和初始化。</p>
-<p>static数据成员可以用类属参数对应的类型声明，在外部定义时无需赋值，但是需要在前面说明template和类属参数表，以对类模版的相关模版类进行定义，这些static成员在创建模版类时自动默认初始化（如int则初始化为0，等等）。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="7-类模版和static成员" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-7-类模版和static成员" data-desk-line="714">7. 类模版和static成员：</h4>
+<p data-desk-line="716">同一类模板的不同特化分别拥有各自的 static 数据成员。例如下面三个 <code>A&#x3C;double></code> 对象共享同一个 totalcount，另外两个 <code>A&#x3C;int></code> 对象共用另一份计数。</p>
+<p data-desk-line="718">这里在命名空间作用域给出静态成员的定义，类外定义也要写模板参数列表。<code>T A&#x3C;T>::totalval;</code> 没有显式初值，例中的 int 和 double 具有静态存储期，初值为零。从 C++17 起，也可以在类内用 <code>inline static</code> 直接定义并初始化成员。</p>
+<div class="code-block" data-desk-line="720"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="720"><code>#include&#x3C;iostream>
 using namespace std;
 template&#x3C;class T>
 class A
@@ -694,10 +694,10 @@ public:
 	T getval() { return val; }
 	~A() { totalcount -= 1; totalval -= val; }
 };
-//定义确定类型静态数据成员
+// 按模板参数 T 确定 totalval 的类型
 template&#x3C;class T>
 T A&#x3C;T>::totalval;
-//定义抽象类型静态数据成员
+// totalcount 的类型固定为 int
 template&#x3C;class T>
 int A&#x3C;T>::totalcount=0;
 int main()
@@ -716,25 +716,27 @@ int main()
 //13
 //2
 //9
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——模版(二)"}],["$","p",null,{"className":"article-deck","children":"展开函数模板重载和类模板用法，涉及函数参数、成员模板、继承、友元及静态成员"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-04-14","children":"2023-04-14"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"4,202"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",16," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一函数模版","text":"（一）函数模版：","level":3},{"id":"section-1-格式与定义","text":"1. 格式与定义：","level":4},{"id":"section-2--重载函数模版","text":"2.  重载函数模版：","level":4},{"id":"section-二类模版","text":"（二）类模版：","level":3},{"id":"section-1-格式","text":"1. 格式：","level":4},{"id":"section-2-类模版作为函数参数","text":"2. 类模版作为函数参数：","level":4},{"id":"section-3-模板类和类模板","text":"3. 模板类和类模板：","level":4},{"id":"section-4-函数模板作为类模版成员","text":"4. 函数模板作为类模版成员：","level":4},{"id":"section-5-类层次中的类模版","text":"5. 类层次中的类模版：","level":4},{"id":"section-6-类模版和友元","text":"6. 类模版和友元：","level":4},{"id":"section-7-类模版和static成员","text":"7. 类模版和static成员：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——模版(二)"]}],["$","p",null,{"className":"article-deck","children":"展开函数模板重载和类模板用法，涉及函数参数、成员模板、继承、友元及静态成员"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-04-14","children":"2023-04-14"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"4,496"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",16," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一函数模版","text":"（一）函数模版：","level":3},{"id":"section-1-格式与定义","text":"1. 格式与定义：","level":4},{"id":"section-2--重载函数模版","text":"2.  重载函数模版：","level":4},{"id":"section-二类模版","text":"（二）类模版：","level":3},{"id":"section-1-格式","text":"1. 格式：","level":4},{"id":"section-2-类模版作为函数参数","text":"2. 类模版作为函数参数：","level":4},{"id":"section-3-模板类和类模板","text":"3. 模板类和类模板：","level":4},{"id":"section-4-函数模板作为类模版成员","text":"4. 函数模板作为类模版成员：","level":4},{"id":"section-5-类层次中的类模版","text":"5. 类层次中的类模版：","level":4},{"id":"section-6-类模版和友元","text":"6. 类模版和友元：","level":4},{"id":"section-7-类模版和static成员","text":"7. 类模版和static成员：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-templates-2","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——模版(二) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"展开函数模板重载和类模板用法，涉及函数参数、成员模板、继承、友元及静态成员。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-templates-2/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——模版(一)"]}],["$","$Lf",null,{"href":"/blog/cpp-templates-3/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——模版(三)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-3",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-3/","data-reading-start":"true","children":"c++类——模版(三)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-templates-2"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——模版(二) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"展开函数模板重载和类模板用法，涉及函数参数、成员模板、继承、友元及静态成员。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-templates-2/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——模版(一)"]}],["$","$L10",null,{"href":"/blog/cpp-templates-3/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——模版(三)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-3",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-3/","data-reading-start":"true","children":"c++类——模版(三)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-templates-2"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

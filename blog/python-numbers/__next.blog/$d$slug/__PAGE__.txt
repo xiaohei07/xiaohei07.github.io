@@ -1,27 +1,28 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T33f0,<span id="1整型int" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-1整型int">1.整型：int</h3>
-<p>整数数据类型，简称整型，没有小数数字。</p>
-<p>数字中的正整数、0和负整数均为整型，但只有int一种整数类型，表示为长整型</p>
-<p>整型的长度范围不限，精度无限。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a=114514
+14:T44e3,<span id="1整型int" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-1整型int" data-desk-line="2">1.整型：int</h3>
+<p data-desk-line="4">写程序时，人数、次数和数组下标都可以用整数表示。Python 里用来表示整数的内置类型叫作 <strong>int（整型）</strong>。</p>
+<p data-desk-line="6">给变量赋一个整数，不需要先选它占多少个字节。Python 的整数可以随数值增大而使用更多存储空间，实际能处理的规模还受可用内存等条件限制。</p>
+<p data-desk-line="8">Python 3 使用 <code>int</code> 表示正整数、0 和负整数。整数可以随着数值增大而占用更多内存，实际能处理的大小仍受可用内存等条件限制。</p>
+<div class="code-block" data-desk-line="10"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="10"><code>a=114514
 b=0
 c=-123456789000000
 print(a," ",type(a))
@@ -32,8 +33,8 @@ print(c," ",type(c))
 # 0   &#x3C;class 'int'>
 # -123456789000000   &#x3C;class 'int'>
 </code></pre></div>
-<p>另外可以用二进制、八进制或者十六进制来表示整型：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a=0x1111 #十六进制
+<p data-desk-line="23">日常计算通常直接写十进制，但在处理位标志、权限编码或硬件颜色值时，按二进制、八进制或十六进制书写会更直观；不管源码里用哪一种进制写出来，Python存下来的依然是同一类整型对象：</p>
+<div class="code-block" data-desk-line="25"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="25"><code>a=0x1111 #十六进制
 b=0Xffff #x可以大写，后面同
 c=0b01010 #二进制
 d=0B101111
@@ -45,18 +46,18 @@ print(a,b,c,d,e,f,sep="\n")
 # 65535
 # 10  对应2^3+2^1
 # 47
-# 73  对应8^2+8^2+8^0
+# 73  对应 8² + 8¹ + 8⁰
 # 219
 </code></pre></div>
-<p>各进制之间允许转换：</p>
-<ul>
+<p data-desk-line="42">各进制之间允许转换：</p>
+<ul data-desk-line="44">
 <li>二进制：bin()</li>
 <li>八进制：oct()</li>
 <li>十六进制：hex()</li>
 <li>十进制：int()</li>
 </ul>
-<p>注意上面三个返回的是字符串，如要当整型使用请使用函数<em>int(对应进制字符串变量名，对应进制数)</em>来完成转换</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>print('十进制数 63 转换为二进制数为：', bin(63))
+<p data-desk-line="49">注意，bin()、oct()、hex()返回的结果其实都是带进制前缀的字符串，不能直接拿去参与加减乘除；如果要把它们变回十进制整型继续算，可以用<em>int(对应进制字符串，对应进制数)</em>完成转换，下面用十进制整数演示一遍双向转换后各自的数据类型：</p>
+<div class="code-block" data-desk-line="51"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="51"><code>print('十进制数 63 转换为二进制数为：', bin(63))
 print('十进制数 63 转换为八进制数为：', oct(63))
 print('十进制数 63 转换为十六进制数为：', hex(63))
 # 输出结果：
@@ -87,32 +88,32 @@ print('二进制数 0b111111 转换为十六进制数为：', hex(0b111111))
 # 二进制数 0b111111 转换为十六进制数为： 0x3f
 # 其他进制转换请自行尝试
 </code></pre></div>
-<p>如果数字太长，可以使用数字分隔符”_“，从右往左每三位添加一个，不会影响结果，方便阅读。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>x=10_000_000_000_000_000
+<p data-desk-line="84">如果数字位数很长，可以在数字之间加上下划线“_”作为分隔符（习惯上从右往左每三位加一个），它不会改变数值本身，只为了方便阅读。</p>
+<div class="code-block" data-desk-line="86"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="86"><code>x=10_000_000_000_000_000
 print(x)
 #输出结果：
 # 10000000000000000
 </code></pre></div>
-<span id="2浮点型float" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-2浮点型float">2.浮点型：float</h3>
-<p>浮点数数据类型，简称为浮点型，专用于存储浮点小数。</p>
-<p>python中没有double浮点数类型，只有float，但是是双精度的。</p>
-<p>float的表示可以是十进制表示形式或者指数形式。</p>
-<p>十进制表示方法中，float类型里必须含有小数点，但可以没有整数部分或小数部分。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = 3.14
+<span id="2浮点型float" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-2浮点型float" data-desk-line="93">2.浮点型：float</h3>
+<p data-desk-line="95">比例和测量结果经常带有小数。Python 常用<strong>浮点数</strong>表示这类数值。浮点数能精确表示一部分实数，对其他实数则只能保存一定精度的近似值。</p>
+<p data-desk-line="97">Python 中表示浮点数的内置类型是 <code>float</code>。在常见平台上，它对应 C 语言的双精度 <code>double</code>。</p>
+<p data-desk-line="99">在写法上，float支持常见的十进制小数写法，也支持科学计数法形式的指数写法。</p>
+<p data-desk-line="101">不带指数的浮点数字面量要有小数点，整数部分和小数部分可以省略其中一项，例如 <code>3.</code> 和 <code>.14</code>。如果写了指数，<code>3e2</code> 也会得到浮点数。</p>
+<div class="code-block" data-desk-line="103"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="103"><code>a = 3.14
 b = 3. #没有后面，默认为0
 c = .14 #没有前面，默认为0
 print(a," ",type(a))
 print(b," ",type(b))
 print(c," ",type(c))
-运行结果：
-3.14   &#x3C;class 'float'>
-3.0   &#x3C;class 'float'>
-0.14   &#x3C;class 'float'>
+# 运行结果：
+# 3.14   &#x3C;class 'float'>
+# 3.0   &#x3C;class 'float'>
+# 0.14   &#x3C;class 'float'>
 </code></pre></div>
-<p>指数形式表示时，形式为<em><strong>aEn</strong></em>或者<em><strong>aen</strong></em> 等价于a x 10<sup>n</sup></p>
-<p>a为尾数部分，是十进制数；n为指数部分，同为10进制数，而E或e是固定字符，表示分割尾数部分和指数部分。</p>
-<p>值得一提的是，只要使用了指数形式来表示一个数，无论这个数的值如何，均为float类型。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a=314159.26e-5
+<p data-desk-line="116">指数形式表示时，形式为<em><strong>aEn</strong></em>或者<em><strong>aen</strong></em> 等价于a x 10<sup>n</sup></p>
+<p data-desk-line="118"><code>a</code> 是十进制尾数，<code>n</code> 是十进制整数指数，<code>E</code> 或 <code>e</code> 用来分隔两部分。例如 <code>1.5e2</code> 表示 1.5 × 10²。</p>
+<p data-desk-line="120">另外还要留意一个写法边界：只要用了指数形式来写一个数，即便它对应的数值本身刚好是一个整数，结果也同样是float类型，就像下面这些例子：</p>
+<div class="code-block" data-desk-line="122"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="122"><code>a=314159.26e-5
 b=1.1e4
 c=3e9 #整数值，但是是浮点数
 d=9e0 #浮点数
@@ -129,9 +130,9 @@ print(e," ",type(e))
 # 9.0   &#x3C;class 'float'>
 # 0.0   &#x3C;class 'float'>
 </code></pre></div>
-<p>浮点数的范围极大，但是如果位数过多会导致输出可能舍去一部分数字，而数字值本身巨大时（不一定是位数多）直接采用科学计数法输出。</p>
-<p>当然也可以直接使用格式化输出（此处略，有兴趣的可以自行测试）。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a=1.234567891011121314151617181920
+<p data-desk-line="141">浮点数的表示范围很大，但<strong>有效精度有限</strong>：有效数字位数过多时超出精度部分会被舍入，而数值本身非常大或非常小时则会自动改用科学计数法输出。</p>
+<p data-desk-line="143">是否以科学计数法显示，还取决于使用的格式。用字符串格式化可以指定保留的小数位数，这会改变输出的文本，<strong>不会改变原来保存的浮点数</strong>。</p>
+<div class="code-block" data-desk-line="145"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="145"><code>a=1.234567891011121314151617181920
 b=12345678910111213141516.171819
 print(a)
 print(b)
@@ -139,9 +140,9 @@ print(b)
 # 1.2345678910111213  #舍去一部分数值输出
 # 1.2345678910111212e+22 #舍去的同时因为数值太大，采用科学计数法输出。
 </code></pre></div>
-<p>计算机以二进制存储小数部分，会导致误差。</p>
-<p>和十进制中1/3此类的无穷小数类似，如1.68，0.3等都是二进制中的无穷小数，所以在某些情况下，原本看似正确的小数（这个其实是计算机对原数值进行推测而显得正确的）输出实际上会产生问题：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = 1 + 0.68
+<p data-desk-line="155">有些十进制小数写起来很短，转成二进制却需要无限多位。浮点数能保存的位数有限，先把输入舍入到可表示的数，再做运算，结果就可能与手算的小数有一点差别。</p>
+<p data-desk-line="157">类似于十进制中写不完 <code>1/3</code> 的小数部分，<code>1.68</code> 和 <code>0.3</code> 的二进制小数也不能用有限位数精确表示。存储和计算时会发生舍入，有时直接打印就能看出差异。</p>
+<div class="code-block" data-desk-line="159"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="159"><code>a = 1 + 0.68
 b=0.1+0.1+0.1
 print(a)
 print(b)
@@ -149,9 +150,9 @@ print(b)
 # 1.6800000000000002
 # 0.30000000000000004
 </code></pre></div>
-<p>因此，如果需要判断两个浮点数是否相等/得到我们想要的正确值，往往需要进行取近似值的操作。</p>
-<p>对于python来说，浮点数是64位的，54位存位数，10位存指数。我们可以不选择在54的范围内比较其正确与否，而是缩小比较位数范围，比如在8位以内比较是否相等。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = 1.68
+<p data-desk-line="169">如果要判断计算结果在允许误差内是否足够接近，可以用 math.isclose，根据数据量级和用途选择相对容差与绝对容差。尤其是和零比较时，要考虑合适的绝对容差。需要判断两个实际保存的值是否严格相等时，仍然可以用 ==。</p>
+<p data-desk-line="171">常见平台的 Python <code>float</code> 使用 IEEE 754 双精度格式，共 64 位，其中 1 位符号、11 位指数、52 位小数。对规格化数来说还有隐含的最高位，二进制有效精度为 53 位。下面用 <code>1e-8</code> 作绝对误差阈值。实际比较时要结合数据的量级和允许的误差来选，也可以用 <code>math.isclose()</code> 同时设置相对容差和绝对容差。</p>
+<div class="code-block" data-desk-line="173"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="173"><code>a = 1.68
 b = 1 + 0.68
 print("a={:.20}".format(a))  #格式化输出
 print("b={:.20}".format(b))
@@ -159,16 +160,15 @@ eps = 0.00000001
 if abs(a - b) &#x3C; eps:    #看看精度在0.00000001范围内是否相等
     print("a == b")
 # 输出结果：
-
-a=1.6799999999999999378
-b=1.6800000000000001599
-a == b
+# a=1.6799999999999999378
+# b=1.6800000000000001599
+# a == b
 </code></pre></div>
-<span id="3布尔型bool" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-3布尔型bool">3.布尔型：bool</h3>
-<p>布尔数据类型，简称布尔型，实际上是int类的一个子类。</p>
-<p>含有关键字<em><strong>True</strong></em> （表示真）和<em><strong>False</strong></em>（表示假）（注意要大写）</p>
-<p>布尔型主要用于判断对错（True=1=正确，False=0=错误），布尔运算，来判断某个条件是否成立。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>print(True)  # True 首字母要大写
+<span id="3布尔型bool" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-3布尔型bool" data-desk-line="187">3.布尔型：bool</h3>
+<p data-desk-line="189">做条件分支或状态判断时，程序需要明确表示“成立”或“不成立”，对应的就是布尔型；在Python中，它实际上是int类的一个子类，因此既能参与逻辑判断，也能在必要时当作整数参与运算。</p>
+<p data-desk-line="191">含有关键字<em><strong>True</strong></em> （表示真）和<em><strong>False</strong></em>（表示假）（注意要大写）</p>
+<p data-desk-line="193">布尔型主要用于真假判断（其中True=1代表真，False=0代表假）以及后续的逻辑组合运算，用来决定某条分支条件是否成立。</p>
+<div class="code-block" data-desk-line="195"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="195"><code>print(True)  # True 首字母要大写
 print(False)  # False 首字母要大写
 print(type(True))  # 查看 True 的类型
 print(type(False))  # 查看 False 的类型
@@ -178,13 +178,13 @@ print(type(False))  # 查看 False 的类型
 # &#x3C;class 'bool'>
 # &#x3C;class 'bool'>
 </code></pre></div>
-<p>尽管bool类型只有True和False两个实例，但是任何对象都可以进行真假值的判断。</p>
-<p>下面举一些特殊的例子</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>print(bool(1)) #True
+<p data-desk-line="207">虽然bool类型本身只有True和False这两个值，但在写<a href="/blog/python-conditionals/">条件分支</a>或做布尔转换时，Python里的任意对象都能参与真假判断：</p>
+<p data-desk-line="209">下面举一些特殊的例子</p>
+<div class="code-block" data-desk-line="211"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="211"><code>print(bool(1)) #True
 print(bool(0)) #False 
 print(bool([])) #False
 print(bool(())) #False
-print(bool({})) #FALSE
+print(bool({})) #False
 print(bool(-1)) #True
 print(bool('')) #False
 print(bool("False")) #True
@@ -193,11 +193,10 @@ print(bool(0.0))  #False
 print(bool(1.0))  #True
 print(bool(-0.0)) #False
 </code></pre></div>
-<p>实际上，各种空的内容被判断为False，而非空内容被判断为True</p>
-<p>数值类型中，只有0.0, -0.0和0是False</p>
-<p>另外range(0) ,0j , None等也是False</p>
-<p>布尔型参与的布尔运算中，使用的关联词是 and or not ，逻辑和一般逻辑运算相同。（不再详细介绍）</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>print(True and True)
+<p data-desk-line="226">对内置的字符串、列表、元组、字典和集合，空容器的真值为 <code>False</code>，非空容器为 <code>True</code>。</p>
+<p data-desk-line="228">各数值类型的零，例如 <code>0</code>、<code>0.0</code>、<code>-0.0</code> 和 <code>0j</code>，真值都为 <code>False</code>。<code>range(0)</code>、<code>None</code> 也是假值。</p>
+<p data-desk-line="230">多个条件需要同时满足、满足其一或者取反时，可以直接用 and、or 和 not 来组合布尔值，它们的组合逻辑与日常逻辑运算一致：</p>
+<div class="code-block" data-desk-line="232"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="232"><code>print(True and True)
 print(True and False)
 print(False and True)
 print(False and False)
@@ -219,15 +218,14 @@ print(not False)
 # False
 # True
 </code></pre></div>
-<span id="特殊类型none" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-特殊类型none">特殊类型：None</h4>
-<p>之所以放在这里，是因为None类型和布尔型的关系比较紧密。</p>
-<p>None表示空，但是并不是空字符串、空列表等等，也不等于False（当然在条件判断中if None被认为是False），而是一个特殊的值，表示的是没有值，也就是空值，属于特殊类型NoneType，而且None是这个类型的唯一值。</p>
-<p>None作用和其他语言中的Null，nil或者undefined类似，不过None可以赋给任何一个变量。</p>
-<p>None实际上就是无返回值的实际返回值。</p>
-<p>不管变量是什么值（包括空列表、空字符串等等），除非变量就是None，否则和None作相等的布尔运算时始终为False。</p>
-<p>对于not 变量，如果变量就是None，not None被认为是True。因此，判定变量空操作时，比较建议写<em>if not 变量</em></p>
-<p>此时不论是None还是其他空值，均返回True。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a=None
+<span id="特殊类型none" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-特殊类型none" data-desk-line="256">特殊类型：None</h4>
+<p data-desk-line="258">写函数或处理可选参数时经常会遇到表示“没有结果”或“暂未赋值”的None类型；之所以把它放在这里，是因为它在条件判断里和布尔型关系很紧，但在相等比较上又容易和假值混淆。</p>
+<p data-desk-line="260">None代表“没有值”，属于独立的NoneType类型（并且None是这个类型的唯一实例）。虽然在条件判断里写if None会被当成False看待，但拿它和空字符串、空列表或者False做相等比较时，结果都会是假——换句话说，它只表示缺失或空缺本身，与具体的“零”或“空容器”是两回事。</p>
+<p data-desk-line="262">None作用和其他语言中的Null，nil或者undefined类似，不过None可以赋给任何一个变量。</p>
+<p data-desk-line="264">当一个函数没有写return（或只写了return没带值）时，它的默认返回值就是None。</p>
+<p data-desk-line="266">如果只想知道变量是否为 <code>None</code>，使用 <code>x is None</code>。例如函数用 <code>None</code> 表示没有传入参数，但允许用户显式传入数字 <code>0</code>，这时就需要区分这两种情况。</p>
+<p data-desk-line="268">如果要把 <code>None</code>、<code>False</code>、数值零、空列表、空字符串等一起判断为假值，可以写 <code>if not x:</code>。</p>
+<div class="code-block" data-desk-line="270"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="270"><code>a=None
 b = False
 c = []
 d=""
@@ -248,18 +246,18 @@ else:
 # N
 # N
 </code></pre></div>
-<span id="4复数类型complex" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-4复数类型complex">4.复数类型：complex</h3>
-<p>复数数据类型，简称复数类型，和其他语言不同，python中复数类型是内置类型，是数字类型的一部分，支持直接书写，不依赖其他库。</p>
-<p>复数由实部和虚部组成，虚部带有后缀<strong>J/j</strong>，且实部和虚部的数值均为浮点数。</p>
-<p>具体形式为 <em><strong>a+bj / a+bJ</strong></em>，a为实部，b为虚部。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>complex1=10+5j
+<span id="4复数类型complex" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-4复数类型complex" data-desk-line="293">4.复数类型：complex</h3>
+<p data-desk-line="295">在做信号处理或科学计算时会用到复数；和其他不少需要额外引库的语言不同，Python把复数直接做成了内置数字类型，写代码时可以直接书写字面量，不用导入其他库。</p>
+<p data-desk-line="297">复数由实部和虚部组成，虚部带有后缀<strong>J/j</strong>，且实部和虚部的数值均为浮点数。</p>
+<p data-desk-line="299">具体形式为 <em><strong>a+bj / a+bJ</strong></em>，a为实部，b为虚部。</p>
+<div class="code-block" data-desk-line="301"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="301"><code>complex1=10+5j
 complex2=10-5j #可以是-号
 print(complex1," ",type(complex1))
 # 运行结果
 # (10+5j)   &#x3C;class 'complex'>
 </code></pre></div>
-<p>python支持从复数中提取实部和虚部：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>complex1=123+321j
+<p data-desk-line="309">python支持从复数中提取实部和虚部：</p>
+<div class="code-block" data-desk-line="311"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="311"><code>complex1=123+321j
 r=complex1.real
 i=complex1.imag
 print(r," ",type(r))
@@ -268,25 +266,27 @@ print(i," ",type(i))
 # 123.0   &#x3C;class 'float'> #实部内的数为浮点数，即使在复数中看起来是整数
 # 321.0   &#x3C;class 'float'> #虚部内的数为浮点数，即使在复数中看起来是整数
 </code></pre></div>
-<p>复数的计算：相信能看到这篇博客的你应该不能不会复数的计算😉，我就不写啦，自己去试试呗~</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python基础——数据类型(二)数字型"}],["$","p",null,{"className":"article-deck","children":"介绍整数的进制表示、浮点数、布尔值和复数，并补充 None 的含义"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-19","children":"2023-03-19"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,344"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-1整型int","text":"1.整型：int","level":3},{"id":"section-2浮点型float","text":"2.浮点型：float","level":3},{"id":"section-3布尔型bool","text":"3.布尔型：bool","level":3},{"id":"section-特殊类型none","text":"特殊类型：None","level":4},{"id":"section-4复数类型complex","text":"4.复数类型：complex","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="322">至于复数的加减乘除，它也能直接和整型、浮点型混合运算，具体的计算结果这里就不一一列了，自己动手试几组式子就能看到效果~</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python基础——数据类型(二)数字型"]}],["$","p",null,{"className":"article-deck","children":"介绍整数的进制表示、浮点数、布尔值和复数，并补充 None 的含义"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-19","children":"2023-03-19"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,003"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-1整型int","text":"1.整型：int","level":3},{"id":"section-2浮点型float","text":"2.浮点型：float","level":3},{"id":"section-3布尔型bool","text":"3.布尔型：bool","level":3},{"id":"section-特殊类型none","text":"特殊类型：None","level":4},{"id":"section-4复数类型complex","text":"4.复数类型：complex","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-numbers","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型(二)数字型 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍整数的进制表示、浮点数、布尔值和复数，并补充 None 的含义。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-numbers/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-data-types/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——数据类型（一）简介"]}],["$","$Lf",null,{"href":"/blog/python-strings/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(三)字符串"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-numbers"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型(二)数字型 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍整数的进制表示、浮点数、布尔值和复数，并补充 None 的含义。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-numbers/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-data-types/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——数据类型（一）简介"]}],["$","$L10",null,{"href":"/blog/python-strings/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(三)字符串"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-numbers"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

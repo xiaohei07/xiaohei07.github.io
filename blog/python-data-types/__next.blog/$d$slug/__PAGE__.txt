@@ -1,28 +1,31 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T9ad,<span id="1概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-1概念">1.概念：</h3>
-<p>python中的数据类型主要是指变量所指的内存中对象的类型。</p>
-<p>变量名绑定到对象，对象本身具有类型，可以用 <code>type()</code> 查看。给变量重新赋值，可能让它改为引用另一个对象。</p>
-<span id="2分类" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-2分类">2.分类：</h3>
-<p>这里先介绍 Python 中六类常见的数据类型：</p>
-<ul>
+14:T11a8,<span id="1概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-1概念" data-desk-line="2">1.概念：</h3>
+<p data-desk-line="4">给一个变量名赋整数，再用同一个名字保存字符串，Python 都能正常运行。那我们平时说的“这个变量是什么类型”，具体指的是什么？</p>
+<p data-desk-line="6"><strong>在 Python 中，类型属于对象。</strong> 对象的类型决定了它能表示哪些值、支持哪些操作。变量名可以先后绑定到不同类型的对象。</p>
+<p data-desk-line="8">每当我们写下一次赋值，就是把变量名绑定到内存里的某个对象上；如果想知道当前变量指向什么类型的对象，可以用 <code>type()</code> 查看。</p>
+<p data-desk-line="10">也正因为类型跟着对象走，给同一个变量重新赋值，并不代表把原来的数据“改了类型”，很多时候只是让这个变量名改去引用另一个新对象。</p>
+<span id="2分类" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-2分类" data-desk-line="12">2.分类：</h3>
+<p data-desk-line="14">在实际写程序时，数字、文本、一组有序数据、去重集合和键值映射各有各的用处，下面先看Python中最常用的六类内置数据类型：</p>
+<ul data-desk-line="16">
 <li>Number（数字） 包括整型、浮点型、复数型和布尔型</li>
 <li>String（字符串）</li>
 <li>List（列表）</li>
@@ -30,11 +33,13 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <li>Set（集合）</li>
 <li>Dictionary（字典）</li>
 </ul>
-<p>其中Number、String和Tuple是不可变数据类型，而List、Dictionary和Set是可变数据类型。</p>
-<span id="3可变数据类型与不可变数据类型" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-3可变数据类型与不可变数据类型">3.可变数据类型与不可变数据类型：</h3>
-<p>可变性描述对象创建后，其内容能否被修改。列表可以在原对象上增删元素；整数对象的值不能被修改。重新给变量赋值改变的是名称绑定，不能据此判断对象是否可变。</p>
-<p>例如下面的 <code>a = 2</code> 让 a 改为引用整数 2，原先的整数 1 并没有被修改。<code>id()</code> 返回对象身份标识；CPython 将它实现为内存地址。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a=1
+<p data-desk-line="23">如果只按“对象创建之后，里面的内容能不能原地改动”来划分，上面这六类又可以分为两组：</p>
+<p data-desk-line="25"><strong>不可变数据类型</strong>包括Number、String和Tuple；<strong>可变数据类型</strong>包括List、Dictionary和Set。区分这两组非常实用，因为它直接决定了你后续能不能原地增删元素，以及这份数据能不能作为字典的键或放进集合里。</p>
+<span id="3可变数据类型与不可变数据类型" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-3可变数据类型与不可变数据类型" data-desk-line="27">3.可变数据类型与不可变数据类型：</h3>
+<p data-desk-line="29">可变性指的是对象在内存中创建之后，它自身保存的内容能不能被直接修改。比如列表对象可以在原位置继续追加或删除元素，对象还是那个对象；而整数对象一旦创建，它里面的数值本身是不能改动的。</p>
+<p data-desk-line="31">实际写代码时很容易混淆“修改对象内容”和“给变量重新赋值”这两件事。只看变量值表面上变了，并不能说明原来的对象是可变的，因为重新赋值改变的往往只是变量名指向的对象绑定。</p>
+<p data-desk-line="33">执行 <code>a = 2</code> 后，a 改为引用整数 2，原来的整数 1 没有被修改。可以通过 <code>id()</code> 观察对象的身份标识。只要两个对象同时存在，它们的身份标识就不会相同。CPython 用对象的内存地址实现这个标识，对象销毁后标识可能被复用。</p>
+<div class="code-block" data-desk-line="35"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="35"><code>a=1
 print(id(a))
 a=2
 b=2
@@ -45,26 +50,28 @@ print(id(b))
 # 140733592564552 a引用的对象改变了
 # 140733592564552 本次记录中b和a引用同一个对象。
 </code></pre></div>
-<p>鉴于每个部分的篇幅太长，接下来将会分成多篇文章进行讲解。</p>
-<p>上面的 <code>id</code> 数值是原文记录，不保证每次运行一致；值相等的整数也不保证总是同一个对象。对象、类型与可变性的定义见 <a href="https://docs.python.org/3.13/reference/datamodel.html#objects-values-and-types" rel="noopener noreferrer">Python 3.13 数据模型</a>，身份标识的说明见 <a href="https://docs.python.org/3.13/library/functions.html#id" rel="noopener noreferrer"><code>id()</code> 文档</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python基础——数据类型（一）简介"}],["$","p",null,{"className":"article-deck","children":"整理常见数据类型，并以对象身份的示例讨论可变类型与不可变类型"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-19","children":"2023-03-19"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"417"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",2," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-1概念","text":"1.概念：","level":3},{"id":"section-2分类","text":"2.分类：","level":3},{"id":"section-3可变数据类型与不可变数据类型","text":"3.可变数据类型与不可变数据类型：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="50">上面先搭起了“变量名绑定到对象”以及“可变与不可变”的基本框架。因为这几类数据类型各自都有不少专属操作和边界细节，全部放在同一篇里篇幅太长，接下来会按类型拆成多篇分别展开；后续看到列表、元组或数字赋值时，也可以顺着“变的是绑定还是对象本身”这条线索去理解。</p>
+<p data-desk-line="52">上面的 <code>id</code> 数值是原文记录，不保证每次运行一致；值相等的整数也不保证总是同一个对象。对象、类型与可变性的定义见 <a href="https://docs.python.org/3.13/reference/datamodel.html#objects-values-and-types" rel="noopener noreferrer">Python 3.13 数据模型</a>，身份标识的说明见 <a href="https://docs.python.org/3.13/library/functions.html#id" rel="noopener noreferrer"><code>id()</code> 文档</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python基础——数据类型（一）简介"]}],["$","p",null,{"className":"article-deck","children":"整理常见数据类型，并以对象身份的示例讨论可变类型与不可变类型"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-19","children":"2023-03-19"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"898"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",3," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-1概念","text":"1.概念：","level":3},{"id":"section-2分类","text":"2.分类：","level":3},{"id":"section-3可变数据类型与不可变数据类型","text":"3.可变数据类型与不可变数据类型：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-data-types","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型（一）简介 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"整理常见数据类型，并以对象身份的示例讨论可变类型与不可变类型。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-data-types/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-lists/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——数据类型(四)列表"]}],["$","$Lf",null,{"href":"/blog/python-numbers/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(二)数字型"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-data-types"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型（一）简介 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"整理常见数据类型，并以对象身份的示例讨论可变类型与不可变类型。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-data-types/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-lists/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——数据类型(四)列表"]}],["$","$L10",null,{"href":"/blog/python-numbers/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(二)数字型"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-data-types"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

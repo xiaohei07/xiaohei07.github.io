@@ -1,79 +1,83 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T2178,<span id="section-一个请求里意图和执行参数不是同一件事" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-请求中的意图执行参数与操作授权">请求中的意图、执行参数与操作授权</h2>
-<p>用户说“帮我看看订单”，可能想查物流，也可能想确认付款、申请退款或询问商品。<strong>意图识别</strong>负责判断用户想完成的任务类型；<strong>参数提取</strong>负责找到任务所需的订单号、日期等内容；<strong>路由</strong>再决定交给哪条流程处理。</p>
-<p>意图判断为退款以后，还需要确认<strong>退款对象、理由、业务资格和用户授权</strong>，才能决定是否调用退款工具。因此，分类负责选出候选流程，后续检查负责确定具体操作是否具备执行条件。</p>
-<p>一个路由结果可以采用明确结构：</p>
-<div class="code-block"><div class="code-toolbar"><span>json</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-json"><span class="hljs-punctuation">{</span>
+14:T3337,<span id="section-一个请求里意图和执行参数不是同一件事" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-请求中的意图执行参数与操作授权" data-desk-line="2">请求中的意图、执行参数与操作授权</h2>
+<p data-desk-line="4">用户打开客服助手，发来一句“帮我看看订单”。如果前一句是“快递已经三天没动了”，多半是在问物流。要是上一句说的是“钱已经扣了，页面怎么还显示待付款”，就得先核对支付状态。同样一句话，前后文不同，需要查询的数据也不同。</p>
+<p data-desk-line="6"><strong>意图识别</strong>负责判断用户想办理哪一类任务。<strong>参数提取</strong>负责从对话和上下文中找出订单号、日期等字段。<strong>路由</strong>再根据这些信息决定接下来走哪条流程。要是用户还没说清楚想查什么，下一步也可以是先向他确认。</p>
+<p data-desk-line="8">也就是说，分类识别出意图只是第一步。即便系统判断用户想办退款，接下来仍然要确认<strong>退款对象、退款理由、是否满足业务资格以及用户是否明确授权提交</strong>，然后才能决定要不要调用退款工具。<strong>分类负责挑出候选流程，后续的校验与授权才决定具体动作究竟能不能执行。</strong></p>
+<p data-desk-line="10">一个路由结果可以采用明确结构：</p>
+<div class="code-block" data-desk-line="12"><div class="code-toolbar"><span>json</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="12"><code class="hljs language-json"><span class="hljs-punctuation">{</span>
   <span class="hljs-attr">"intent"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"order_query"</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"entities"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">"order_id"</span><span class="hljs-punctuation">:</span> <span class="hljs-literal"><span class="hljs-keyword">null</span></span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"missing"</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">"query_target"</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span>
   <span class="hljs-attr">"next_action"</span><span class="hljs-punctuation">:</span> <span class="hljs-string">"clarify"</span>
 <span class="hljs-punctuation">}</span>
 </code></pre></div>
-<p><code>query_target</code>表示具体想查什么。order_id暂时保持null，missing记录尚不明确的查询目标，下一步据此进入澄清流程。</p>
-<span id="section-规则小模型和llm怎样分工" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-规则分类模型与llm的适用条件">规则、分类模型与LLM的适用条件</h2>
-<p>业务类别少、表达固定时，关键词与规则容易解释。例如用户点击“查询物流”按钮，入口已经提供了明确意图，没必要再让模型猜一次。</p>
-<p>表达较多但类别稳定时，可以训练分类模型，维护标签、样本与混淆矩阵。LLM则适合结合较长上下文理解省略表达，并输出结构化分类。<strong>Zero-shot（零样本）分类直接给出类别定义，Few-shot（少样本）分类再提供少量示例</strong>。示例最好包含容易混淆的边界，例如“查看退款规则”和“提交退款申请”，帮助模型判断相近表达对应的不同任务。</p>
-<p>这几种方式可以组合：可信入口先提供初始类型，模型补充理解，代码验证结果是否属于允许枚举。LangGraph的路由示例也是先产生结构化决策，再通过条件边选择处理节点。<a href="https://docs.langchain.com/oss/python/langgraph/workflows-agents" rel="noopener noreferrer">LangGraph路由工作流</a></p>
-<p><strong>LLM输出的“0.95置信度”不天然等于95%的正确率。</strong>如果要用分数决定是否自动执行，需要在标注集上检查校准情况，并针对高风险类别使用更严格的阈值或独立规则。</p>
-<span id="section-帮我看看应该利用哪些上下文" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-含糊请求的上下文补全与必要澄清">含糊请求的上下文补全与必要澄清</h2>
-<p>假设用户刚刚在订单详情页停留，前一轮还问过“这个怎么还没发货”。这时“帮我看看”很可能指向该订单的发货状态，可以先执行只读查询，再根据结果回答。</p>
-<p>如果缺少这些上下文，下一步应先补齐会影响路由的信息，例如询问“你想查看商品信息，还是某个订单的物流或退款进度？”用户选择订单后，再询问必要的订单标识。</p>
-<p><strong>澄清应围绕会改变下一步动作的缺口。</strong>已经明确的内容可以复用；尚无授权的写操作不能靠上下文猜测补足。对于“看看能不能退”，可以先查询退款规则与订单状态，把真正提交退款留给明确的后续动作。</p>
-<p>路由设计的思路是把不同输入交给更合适的处理路径，前提是这些类别和边界能够可靠区分。<a href="https://www.anthropic.com/research/building-effective-agents" rel="noopener noreferrer">工作流中的路由模式</a></p>
-<span id="section-多个意图同时出现时怎样安排顺序" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多意图任务的依赖并行与重新路由">多意图任务的依赖、并行与重新路由</h2>
-<p>“查一下订单，如果还没发货就帮我取消”包含查询与条件操作。可以拆成两个步骤：先查询，再根据状态和已授权范围判断能否取消。</p>
-<p>如果用户同时问“商品有什么区别”和“我的订单到哪了”，两个只读任务可能并行。<strong>存在数据依赖的任务按先后关系执行</strong>，例如先查明订单状态，再根据条件提交取消；没有依赖的只读任务才适合并行。</p>
-<p>执行层应记录每个子任务的输入、依赖、结果与预算。下游Agent如果发现路由不合适，应返回结构化原因和建议类别，由协调层决定是否重路由，避免多个Agent互相转交。可以限制重路由次数，保留已走路径；重复访问同一状态而没有新增信息时，转为澄清或失败返回。</p>
-<span id="section-如何评价路由效果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-按类别与最终任务结果评价路由效果">按类别与最终任务结果评价路由效果</h2>
-<p>总体准确率会掩盖少数高风险类别。假设100条请求中90条是查订单，分类器总预测“查订单”也有90%准确率，但退款和投诉完全无法处理。</p>
-<p>因此应按类别检查精确率、召回率与混淆情况，另外统计澄清率、澄清后成功率、错误写操作率和最终任务完成率。澄清多不一定差：如果它减少了高风险误操作，就需要结合业务成本评价。</p>
-<p>一个小测试集可以同时包含：明确查询、缺订单号、缺具体目标、多个意图、上下文省略、否定意图，以及“退款规则是什么”这种谈论操作而非要求执行操作的句子。保留每条样本的预期下一步，不能只标一个类别名称。</p>
-<p>运行评测时，再逐条记录预测类别、实际下一步和最终结果，按同一批样本比较不同路由方案。</p>
-<span id="section-面试追问含糊请求怎样分发" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问含糊请求的识别与分发流程">面试追问：含糊请求的识别与分发流程</h2>
-<p><span id="q-FQ-doxcnZMV41Dlm5iTIME0DbrErNc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnZMV41Dlm5iTIME0DbrErNc"></a></p>
-<blockquote>
+<p data-desk-line="21">对照上面这份结构化路由结果就能看清后续流转：<code>query_target</code> 用来标明用户具体想查哪项内容；当这些信息还没凑齐时，order_id 先保持 null，missing 里记录尚待补充的查询目标，next_action 则明确指向澄清步骤，而不是凭猜测直接去查库。</p>
+<span id="section-规则小模型和llm怎样分工" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-规则分类模型与llm的适用条件" data-desk-line="23">规则、分类模型与LLM的适用条件</h2>
+<p data-desk-line="25">在实现方式上，并不是所有路由都非要让大模型来猜。当业务类别较少、触发入口固定时，关键词匹配或确定性规则反而更容易解释和维护。例如用户在订单页面直接点击了“查询物流”按钮，这个交互入口本身已经给出了明确的意图和订单来源，就没必要再把请求交回给模型重新识别一遍。</p>
+<p data-desk-line="27">如果用户自然语言表达多变、但业务类别相对稳定，可以训练专门的分类模型，靠持续维护标签体系、标注样本和混淆矩阵来控制边界。而面对长对话、省略主语或者需要顺带抽取出结构化字段的场景，可以考虑用大语言模型（LLM）结合前文做判断。用 LLM 做分类时，<strong>Zero-shot（零样本）分类直接给出类别定义和判断标准，Few-shot（少样本）分类则会再附上少量示例</strong>。设计少样本示例时，最有用的是挑出那些字面相近却对应不同动作的边界表达——比如把“查看退款规则”和“提交退款申请”并排写进示例里，帮助模型分清“只是咨询”和“真正要发起业务操作”的界线。</p>
+<p data-desk-line="29">这几种方式可以组合：可信入口先提供初始类型，模型补充理解，代码验证结果是否属于允许枚举。LangGraph的路由示例也是先产生结构化决策，再通过条件边选择处理节点。<a href="https://docs.langchain.com/oss/python/langgraph/workflows-agents" rel="noopener noreferrer">LangGraph路由工作流</a></p>
+<p data-desk-line="31">还需要提醒的一点是，<strong>LLM 自己输出的“0.95 置信度”并不天然等于 95% 的真实正确率</strong>，模型在遇到模糊边界或未见过的问法时同样可能给出很高的分数。如果打算拿模型打分来决定要不要跳过确认直接执行，就必须在标注验证集上先核对分数的实际校准情况，并且对涉及退款、改单等高风险类别设置更严格的阈值或独立的校验规则。</p>
+<span id="section-帮我看看应该利用哪些上下文" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-含糊请求的上下文补全与必要澄清" data-desk-line="33">含糊请求的上下文补全与必要澄清</h2>
+<p data-desk-line="35">遇到“帮我看看”这种省略表达时，往往可以先借助可信的会话和页面上下文把缺口补全。例如系统知道用户此刻正停留在某张订单的详情页，上一轮又刚问过“这个怎么还没发货”，那么当前这句多半是在追问同一张订单的发货进度。在对象和诉求都能对上号的前提下，系统可以先执行只读查询把物流或发货状态取回来，再围绕查到的事实回答用户。</p>
+<p data-desk-line="37">反过来，如果既没有页面定位也没有前文线索，就不要急着猜测或一口气向用户抛出一长串表单字段，而应先补齐最影响路由分叉的信息。比如先问清楚：“你想查看商品信息，还是某个订单的物流或退款进度？”等用户先确认是要查订单，再接着追问必要的订单标识，分步把候选路径收窄。</p>
+<p data-desk-line="39">这里有一条很实用的判断准则：<strong>澄清应当围绕那些会真正改变下一步动作的信息缺口展开</strong>。前文已经明确提供过的订单号或时间范围可以直接复用，没必要再重复问一遍；而尚未取得用户授权的写操作，绝对不能靠上下文猜想直接代为补足。例如用户只说“看看能不能退”，稳妥的做法是先查询退款规则和该订单是否符合退款条件，把真正提交退款申请留给用户明确确认后的下一步。</p>
+<p data-desk-line="41">路由设计的思路是把不同输入交给更合适的处理路径，前提是这些类别和边界能够可靠区分。<a href="https://www.anthropic.com/research/building-effective-agents" rel="noopener noreferrer">工作流中的路由模式</a></p>
+<span id="section-多个意图同时出现时怎样安排顺序" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多意图任务的依赖并行与重新路由" data-desk-line="43">多意图任务的依赖、并行与重新路由</h2>
+<p data-desk-line="45">除了单句含糊，真实请求里还常把多个意图叠在一起。例如“查一下订单，如果还没发货就帮我取消”就同时包含了一次查询和一次条件写操作，不能当成单个平铺标签处理，而要拆成前后关联的两个步骤：先查询确认发货状态，再结合查询结果和当前授权范围，决定要不要进入取消订单流程。</p>
+<p data-desk-line="47">再对比另一种情况：如果用户在同一句话里问“这两款商品有什么区别，顺便看看我的订单到哪了”，两件事互相之间没有因果依赖，而且都是只读查询，那就可以并发执行以节省等待时间。对比之下边界就很清楚了：<strong>存在数据依赖的任务必须按先后顺序推进</strong>，比如先查订单状态再决定是否取消；只有彼此独立且不改动状态的只读子任务才适合并行。</p>
+<p data-desk-line="49">拆成多步之后，执行层应当完整记录每个子任务的输入、依赖关系、执行结果和剩余预算。一旦下游专职 Agent 在实际处理时发现上游分错了路径，应当把结构化的退回原因和建议目标类别返回出来，<strong>交由协调层统一判断是否重路由，避免多个下游 Agent 之间直接互相转交</strong>。同时还要限制最大重路由次数并保留已经走过的路径；只要发现请求重复回到同一状态却没有任何新增信息，就果断转为向用户澄清，或者结束并给出明确的失败说明。</p>
+<span id="section-如何评价路由效果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-按类别与最终任务结果评价路由效果" data-desk-line="51">按类别与最终任务结果评价路由效果</h2>
+<p data-desk-line="53">评价路由层做得到底好不好，千万不能只看一个总体准确率，因为高频简单类别很容易把少数高风险类别的问题遮盖掉。假设一批样本里有 100 条请求，其中 90 条都是普通查订单，哪怕分类器把所有请求一律猜成“查订单”，总体准确率依然有 90%，可实际上所有的退款和投诉请求全都处理失败了。</p>
+<p data-desk-line="55">正因如此，评测路由效果时一方面要按每个业务类别分别统计精确率、召回率和混淆矩阵，看清到底哪两类请求最容易互相错判；另一方面还要把澄清率、澄清后的任务成功率、错误写操作率以及最终任务完成率一并纳入统计。澄清变多并不一定是坏事——如果多出来的一次确认挡住了高风险误操作，就应当结合实际业务损失和人工成本来综合权衡。</p>
+<p data-desk-line="57">准备一份小规模的路由评测集时，样本最好覆盖各种常见边界：信息齐全的明确查询、缺订单号的请求、缺具体查询目标的请求、包含条件关系的多意图、依赖上文的省略表达、否定意图，以及像“退款规则是什么”这种只是在谈论操作、而非要求执行操作的句子。标注时要保留每条样本对应的预期下一步动作，不能只标一个类别名称。</p>
+<p data-desk-line="59">实际跑评测时，可以固定同一批测试样本，逐条记下不同路由方案给出的预测类别、实际触发的下一步以及最终任务结果再横向对比；这样既能看准分类本身的准确度，也能查出“该澄清时有没有贸然执行”这类流程问题。</p>
+<span id="section-面试追问含糊请求怎样分发" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问含糊请求的识别与分发流程" data-desk-line="61">面试追问：含糊请求的识别与分发流程</h2>
+<p data-desk-line="63"><span id="q-FQ-doxcnZMV41Dlm5iTIME0DbrErNc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnZMV41Dlm5iTIME0DbrErNc"></a></p>
+<blockquote data-desk-line="65">
 <p>意图路由层怎么设计？查商品、查订单、退换货、投诉等业务 Agent，遇到「帮我看看」时怎么分发？</p>
 </blockquote>
-<p><strong>回答：</strong>先定义业务类别、必要参数和允许操作，再结合当前入口与可信会话上下文做识别。能明确定位只读任务时可以查询；无法确定对象或任务类型时，询问能区分候选路径的最少信息。路由输出采用可校验结构，权限与写操作授权单独检查。多意图拆成带依赖的子任务，下游退回也通过协调层处理，并限制循环转交。</p>
-<p><strong>自拟追问：为什么不把所有请求都交给一个大模型？</strong>可以从单一模型起步，但随着工具与业务约束增加，显式路由更便于限制可用工具、管理评测和定位错误。是否拆分应由实际复杂度决定，不能把Agent数量当成效果指标。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}],["$","p",null,{"className":"article-deck","children":"区分意图、参数与授权，用含糊请求推演规则分类、模型分类和必要澄清"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,649"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-请求中的意图执行参数与操作授权","text":"请求中的意图、执行参数与操作授权","level":2},{"id":"section-规则分类模型与llm的适用条件","text":"规则、分类模型与LLM的适用条件","level":2},{"id":"section-含糊请求的上下文补全与必要澄清","text":"含糊请求的上下文补全与必要澄清","level":2},{"id":"section-多意图任务的依赖并行与重新路由","text":"多意图任务的依赖、并行与重新路由","level":2},{"id":"section-按类别与最终任务结果评价路由效果","text":"按类别与最终任务结果评价路由效果","level":2},{"id":"section-面试追问含糊请求的识别与分发流程","text":"面试追问：含糊请求的识别与分发流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/agent-foundations/","children":"Agent执行与任务恢复"}],["$","span",null,{"children":[5," / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s01-loop",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-loop/","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}]}],["$","li","backend-agent-s01-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-recovery/","children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"}]}],["$","li","backend-agent-s01-planning",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-planning/","children":"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"}]}],["$","li","backend-agent-s01-04-langgraph-replay",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}]}],["$","li","backend-agent-s01-05-intent-routing",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","aria-current":"page","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}]}]]}]]}]]}],"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="67"><strong>回答：</strong> 设计意图路由层时，可以先梳理清楚业务类别、每类需要的必填参数以及各自允许的操作边界，再结合触发入口和可信会话上下文来做识别。当上下文能唯一锁定只读任务时，可以先执行查询并据此作答；若任务类型或目标对象仍不确定，就只追问能够区分候选路径的最少信息。路由层输出应当采用可校验的结构化格式，同时把操作权限与写操作授权放在独立逻辑里校验。遇到多意图请求则拆成带依赖关系的子任务，下游发现派错时统一交回协调层重路由，并限制循环转交次数。</p>
+<p data-desk-line="69"><strong>自拟追问：为什么不把所有请求都交给一个大模型？</strong> 业务初期工具少、规则简单时确实可以从单一模型起步；但随着工具数量和业务约束不断增加，把所有工具和判断规则都放进同一个上下文里会让约束互相干扰、误触发变多。引入显式路由后，更容易按分支收窄可用工具集、分别建立评测样本并精准定位错误归因。到底拆不拆、拆多细，还是由实际业务复杂度决定，不能把 Agent 数量多当成系统效果好的指标。</p>
+<p data-desk-line="71">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"]}],["$","p",null,{"className":"article-deck","children":"意图识别解决的是用户想做什么，任务路由则要决定把这件事交给哪个流程处理。即使已经选对了流程，也可能还缺少参数或操作授权。这篇会讨论哪些信息能从上下文补全，哪些需要再问用户"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,850"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-请求中的意图执行参数与操作授权","text":"请求中的意图、执行参数与操作授权","level":2},{"id":"section-规则分类模型与llm的适用条件","text":"规则、分类模型与LLM的适用条件","level":2},{"id":"section-含糊请求的上下文补全与必要澄清","text":"含糊请求的上下文补全与必要澄清","level":2},{"id":"section-多意图任务的依赖并行与重新路由","text":"多意图任务的依赖、并行与重新路由","level":2},{"id":"section-按类别与最终任务结果评价路由效果","text":"按类别与最终任务结果评价路由效果","level":2},{"id":"section-面试追问含糊请求的识别与分发流程","text":"面试追问：含糊请求的识别与分发流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/agent-foundations/","children":"Agent执行与任务恢复"}],["$","span",null,{"children":[5," / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s01-loop",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-loop/","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}]}],["$","li","backend-agent-s01-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-recovery/","children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"}]}],["$","li","backend-agent-s01-planning",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-planning/","children":"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"}]}],["$","li","backend-agent-s01-04-langgraph-replay",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}]}],["$","li","backend-agent-s01-05-intent-routing",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","aria-current":"page","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}]}]]}]]}]]}],"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s01-05-intent-routing","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分意图、参数与授权，用含糊请求推演规则分类、模型分类和必要澄清。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s01-05-intent-routing/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-04-langgraph-replay",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-loop",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-planning",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-planning/","data-reading-start":"true","children":"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"backend-agent-s01-05-intent-routing"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"意图识别解决的是用户想做什么，任务路由则要决定把这件事交给哪个流程处理。即使已经选对了流程，也可能还缺少参数或操作授权。这篇会讨论哪些信息能从上下文补全，哪些需要再问用户。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s01-05-intent-routing/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-04-langgraph-replay",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-loop",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-planning",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-planning/","data-reading-start":"true","children":"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"backend-agent-s01-05-intent-routing"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

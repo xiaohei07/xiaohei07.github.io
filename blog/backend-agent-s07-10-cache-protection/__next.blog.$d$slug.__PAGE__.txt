@@ -1,38 +1,41 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}],["$","p",null,{"className":"article-deck","children":"按不存在的键、单个热点和成批失效区分故障，推演空值缓存、布隆过滤、请求合并和限流的条件与失效路径"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,913"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L10","缓存",{"href":"/blog/#tag=%E7%BC%93%E5%AD%98","children":"缓存"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-缓存未命中与数据库的回源负载","text":"缓存未命中与数据库的回源负载","level":2},{"id":"section-输入校验与不存在记录的短期缓存","text":"输入校验与不存在记录的短期缓存","level":2},{"id":"section-布隆过滤器的成员判断与误判条件","text":"布隆过滤器的成员判断与误判条件","level":2},{"id":"section-热点键失效后的请求合并与互斥加载","text":"热点键失效后的请求合并与互斥加载","level":2},{"id":"section-大面积失效时的错峰限流与降级","text":"大面积失效时的错峰、限流与降级","level":2},{"id":"section-请求合并超时退出与容量的验证方法","text":"请求合并、超时退出与容量的验证方法","level":2},{"id":"section-面试问答穿透击穿与雪崩","text":"面试问答：穿透、击穿与雪崩","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[10," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L12","$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"]}],["$","p",null,{"className":"article-deck","children":"按不存在的键、单个热点和成批失效区分故障，推演空值缓存、布隆过滤、请求合并和限流的条件与失效路径"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,154"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}],["$","$L11","缓存",{"href":"/blog/#tag=%E7%BC%93%E5%AD%98","children":"缓存"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-缓存未命中与数据库的回源负载","text":"缓存未命中与数据库的回源负载","level":2},{"id":"section-输入校验与不存在记录的短期缓存","text":"输入校验与不存在记录的短期缓存","level":2},{"id":"section-布隆过滤器的成员判断与误判条件","text":"布隆过滤器的成员判断与误判条件","level":2},{"id":"section-热点键失效后的请求合并与互斥加载","text":"热点键失效后的请求合并与互斥加载","level":2},{"id":"section-大面积失效时的错峰限流与降级","text":"大面积失效时的错峰、限流与降级","level":2},{"id":"section-请求合并超时退出与容量的验证方法","text":"请求合并、超时退出与容量的验证方法","level":2},{"id":"section-面试问答穿透击穿与雪崩","text":"面试问答：穿透、击穿与雪崩","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[10," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s07-10-cache-protection","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"按不存在的键、单个热点和成批失效区分故障，推演空值缓存、布隆过滤、请求合并和限流的条件与失效路径。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-10-cache-protection/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s07-07-explain",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
-13:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
-14:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
-15:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","aria-current":"page","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
-16:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
-28:T223f,<span id="section-先看哪些请求在同时回源" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缓存未命中与数据库的回源负载">缓存未命中与数据库的回源负载</h2>
-<p><strong>回源</strong>表示缓存不能直接回答时，继续访问数据库等权威来源。缓存命中率很高，并不意味着数据库永远安全；一个很小的未命中比例乘上大流量，也可能超过后端容量。</p>
-<p>假设请求1000次/秒，正常未命中率1%，数据库承受约10次/秒回源。如果一个热门键过期导致其中300次/秒同时未命中，这一小部分键就可能改变后端负载。这是用于理解回源负载变化的计算示例。</p>
-<p>把失效分成三种常见形态，有助于找到针对的约束：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"按不存在的键、单个热点和成批失效区分故障，推演空值缓存、布隆过滤、请求合并和限流的条件与失效路径。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-10-cache-protection/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s07-07-explain",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
+14:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
+15:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
+16:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","aria-current":"page","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
+17:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
+2a:T3517,<span id="section-先看哪些请求在同时回源" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缓存未命中与数据库的回源负载" data-desk-line="2">缓存未命中与数据库的回源负载</h2>
+<p data-desk-line="4">给接口加了缓存以后，平时只要看看命中率，就能知道有多大比例的请求可以直接返回。但如果要估算数据库的压力，还得再看两个数。现在一共有多少请求？其中有多少需要访问数据库？</p>
+<p data-desk-line="6">缓存无法直接返回结果时，请求会继续访问数据库等权威数据源，这个过程叫作<strong>回源</strong>。即使缓存命中率一直很高，请求总量增加后，剩下的那一小部分流量也可能超过数据库的处理能力。</p>
+<p data-desk-line="8">拿一组简化数字来看看数据库负载是怎么瞬间改变的：假设接口每秒收到 1000 次请求，平时正常未命中率是 1%，那么数据库每秒只需承接大约 10 次回源查询。可一旦某一个高频热点键刚好过期，导致每秒有 300 次请求同时未命中并直接打向数据库，哪怕只是这一个键失效，后端负载就已经变成了平时的几十倍。这组算例说明的正是未命中并发如何迅速放大数据库压力。</p>
+<p data-desk-line="10">由于造成回源激增的原因不同，把缓存失效拆成下面三种常见形态，更容易对准各自需要添加的保护边界：</p>
 
 
 
@@ -58,51 +61,56 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>情况</th><th>主要问题</th><th>首要观察</th></tr></thead><tbody><tr><td>穿透</td><td>请求的数据不存在，缓存与数据库都查不到</td><td>不存在键的比例、输入分布</td></tr><tr><td>击穿</td><td>某个热点键失效，大量请求集中回源</td><td>热点、过期时刻、同键并发</td></tr><tr><td>雪崩</td><td>大量键同时失效，或缓存服务整体不可用</td><td>多键回源量、缓存错误、数据库压力</td></tr></tbody></table>
-<p>这些名称用于描述模式，不是严格互斥的故障分类；一场故障可能同时包含多种原因。</p>
-<span id="section-不存在的数据怎样避免每次都查数据库" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-输入校验与不存在记录的短期缓存">输入校验与不存在记录的短期缓存</h2>
-<p>先做合法性校验，拒绝明显不合规则的ID。对合法但不存在的记录，可以缓存一个明确的<strong>“未找到”标记（空值缓存，也称负缓存）</strong>，并设置适当的短TTL。标记要与“缓存没有这个键”区分，否则读取端无法知道自己已经命中过一个空结果。</p>
-<p>空值缓存的代价是新增记录暂时仍可能被视为不存在。假设空结果保存30秒，第5秒数据库插入记录，若没有相应失效通知，后续读取可能仍等待剩余TTL。业务需要立即可见时，应在新增成功后更新或失效相应负缓存，并考虑并发回填。</p>
-<p>缓存键还必须包含会影响结果的租户、权限或查询条件。某用户无权限访问的结果，不一定等同于资源不存在，更不能作为全局空值缓存扩散给其他用户。</p>
-<span id="section-布隆过滤器为什么只能做前置筛选" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-布隆过滤器的成员判断与误判条件">布隆过滤器的成员判断与误判条件</h2>
-<p><strong>布隆过滤器</strong>用位数组和若干哈希位置表达集合成员关系。添加元素时设置对应位；查询时若某个必要位为0，可以判定不在已正确维护的集合中；所有位都为1，则只是“可能存在”，仍需访问后续数据。</p>
-<p>这种结构存在假阳性。对理想近似模型，m个位、n个元素、k个哈希函数的假阳性率约为：</p>
+<table data-desk-line="12"><thead><tr><th>情况</th><th>主要问题</th><th>首要观察</th></tr></thead><tbody><tr><td>穿透</td><td>请求的数据不存在，缓存与数据库都查不到</td><td>不存在键的比例、输入分布</td></tr><tr><td>击穿</td><td>某个热点键失效，大量请求集中回源</td><td>热点、过期时刻、同键并发</td></tr><tr><td>雪崩</td><td>大量键同时失效，或缓存服务整体不可用</td><td>多键回源量、缓存错误、数据库压力</td></tr></tbody></table>
+<p data-desk-line="18">需要留意，上面这三个名称只是用来区分失效模式的常用归类，彼此之间并非严格互斥；一次实际的线上事故里，完全可能同时夹杂了无效请求穿透和热点集中失效两种诱因。</p>
+<span id="section-不存在的数据怎样避免每次都查数据库" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-输入校验与不存在记录的短期缓存" data-desk-line="20">输入校验与不存在记录的短期缓存</h2>
+<p data-desk-line="22">先看第一种情况“穿透”的应对办法。入口处第一步应当先做参数合法性校验，直接挡掉明显不符合规则的请求 ID。如果参数格式合法，但数据库里确实查不到这条记录，可以在缓存里写入一个专门的<strong>“未找到”占位标记（即空值缓存，也称负缓存）</strong>，并给它配一个较短的 TTL。</p>
+<p data-desk-line="24">写这个标记时，必须和“缓存里根本没有这个键”在编码或格式上明确区分开，否则读取方依然分不清这次究竟是命中了空结果，还是缓存缺失需要再查一次库。</p>
+<p data-desk-line="26">当然，空值缓存也带着明确的可见性代价：在这段短期过期时间之内，如果数据库里新插入了这条记录，调用方暂时仍可能读到“不存在”。比如空结果缓存设置了 30 秒过期，第 5 秒时业务往数据库里插入了这条新数据；如果没有同步发失效通知，后面读请求在剩下二十多秒里还是会命中旧的空标记。如果业务要求数据写完就能立刻查到，必须在新增成功之后主动更新或删掉对应的负缓存，同时还要防住旧查询并发回填。</p>
+<p data-desk-line="28">另外，构造缓存键时必须把会影响查询结果的租户 ID、权限角色和过滤条件一并拼进键名里。某个用户因为缺少权限而没查出结果，和资源在系统里根本不存在是两回事，绝不能把某一个用户的无权限结果写进全局空值缓存，导致其他有权限的用户也读不到数据。</p>
+<span id="section-布隆过滤器为什么只能做前置筛选" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-布隆过滤器的成员判断与误判条件" data-desk-line="30">布隆过滤器的成员判断与误判条件</h2>
+<p data-desk-line="32">如果无效查询涉及的不同编号特别多，大量空值缓存会占去过多内存，这时常会配合<strong>布隆过滤器</strong>在前置做拦截。布隆过滤器借助一个位数组和若干哈希位置来表达集合成员关系：加入元素时把对应的位置上标记；查询时只要发现其中某个必要位为 0，就可以确认它不在已经维护好的集合里，直接返回；而如果所有位都为 1，只能说明它“可能存在”，依然需要继续查缓存或数据库来核实。</p>
+<p data-desk-line="34">正因为不同元素映射出的位可能互相重叠，布隆过滤器存在假阳性误判。在理想的均匀哈希近似模型下，位数组长度为 m、已存入 n 个元素、使用 k 个哈希函数时，假阳性率大约满足下面这个公式：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>p</mi><mo>≈</mo><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>k</mi><mi>n</mi><mi mathvariant="normal">/</mi><mi>m</mi></mrow></msup><msup><mo stretchy="false">)</mo><mi>k</mi></msup></mrow><annotation encoding="application/x-tex">p\approx(1-e^{-kn/m})^k</annotation></semantics></math></span>
-<p>例如m=1000、n=100、k=7，约为0.82%。这只是数学模型，哈希分布和实际实现会影响结果。<a href="https://redis.io/docs/latest/develop/data-types/probabilistic/bloom-filter/" rel="noopener noreferrer">布隆过滤器用途</a></p>
-<p><strong>不产生假阴性的前提包含数据已经正确加入。</strong> 如果数据库已新增记录，但过滤器还没有同步，就可能在业务层把真实数据挡掉。普通布隆过滤器也不能直接清除某个位来删除元素，因为该位可能被其他元素共用。需要设计同步时序、重建或适用的可删除结构。</p>
-<span id="section-热点过期时怎样合并回源请求" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-热点键失效后的请求合并与互斥加载">热点键失效后的请求合并与互斥加载</h2>
-<p>让一个请求负责加载，其余同键请求等待或使用允许的旧值，可以把瞬时重复查询合并。常见做法是<strong>同键singleflight（让并发请求共用一次加载结果）</strong>，或在适用范围内设置互斥加载。</p>
-<p>时间线可以这样推演：A发现缺失，取得加载资格；B也缺失，等待A；A查库并回填后，B直接使用已加载结果。<strong>取得资格后还要再次检查缓存</strong>，因为在等待期间其他请求可能已经完成加载。</p>
-<p>失败路径也要完整：A查询超时，等待者不能永久挂起；锁到期后B接手，A又恢复并写入旧结果，需要版本或所有权检查；不同进程各自合并，只能减少各进程内部的重复，不能自动形成全局一次回源。</p>
-<p>如果数据允许短时间陈旧，可以保存业务过期时间并异步刷新，读取暂时返回旧值。若是余额或权限等不能容忍旧数据的场景，就不能把这种方式作为无条件优化。</p>
-<span id="section-大面积失效怎样分散与限制" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-大面积失效时的错峰限流与降级">大面积失效时的错峰、限流与降级</h2>
-<p>给过期时间增加合理抖动，可以避免整批预热数据同时到期；按热点分批预热和逐步恢复也能减少恢复瞬间的回源洪峰。但抖动不能解决缓存服务整体不可达。</p>
-<p>缓存故障时，应限制数据库并发、设置有界等待，并选择明确的降级响应。若每个缓存错误都立即回源，数据库就承接了全部请求。重试又可能把压力倍增，因此要配合总预算、退避和熔断，而不是单纯增加重试次数。</p>
-<p>对于缓存可用、数据库慢的情况，也应区分超时与不存在。把数据库超时缓存成“记录不存在”会改变业务事实，应记录可重试的依赖故障。</p>
-<span id="section-怎样验证保护机制确实有效" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-请求合并超时退出与容量的验证方法">请求合并、超时退出与容量的验证方法</h2>
-<p>小实验可以同时触发几个同键请求，统计真正进入加载函数的次数，再让加载函数失败，检查等待者能否退出。随后改变键，确认不同键没有被一把全局锁无谓串行化。</p>
-<p>测试对象是合并、超时、释放和版本行为，不需要几千QPS。容量可以用估计回源率、单请求服务时间和数据库并发限额计算，再在有条件的环境逐步验证。预估用于确定验证起点，实际承载能力仍需结合对应环境的测量结果判断。</p>
-<h2 id="section-面试问答穿透击穿与雪崩">面试问答：穿透、击穿与雪崩</h2>
-<p><span id="q-FQ-doxcn8aJ1DvOwwCxtYmqxjh5pce" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcn8aJ1DvOwwCxtYmqxjh5pce"></a></p>
-<blockquote>
+<p data-desk-line="40">例如m=1000、n=100、k=7，约为0.82%。这只是数学模型，哈希分布和实际实现会影响结果。<a href="https://redis.io/docs/latest/develop/data-types/probabilistic/bloom-filter/" rel="noopener noreferrer">布隆过滤器用途</a></p>
+<p data-desk-line="42"><strong>标准布隆过滤器不会漏判已经正确加入、且对应位没有被清除的元素。</strong> 这里说的集合，是过滤器实际收录的集合。如果数据库刚新增一条记录，过滤器还没同步，这时按过滤结果直接返回“记录不存在”，用户就查不到刚写入的数据。</p>
+<p data-desk-line="44">删除也需要注意。多个元素可能共用同一个位，直接清零可能让别的元素也查不到。可以根据更新频率安排同步和重建，或者选用支持删除的变体。</p>
+<span id="section-热点过期时怎样合并回源请求" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-热点键失效后的请求合并与互斥加载" data-desk-line="46">热点键失效后的请求合并与互斥加载</h2>
+<p data-desk-line="48">再看第二种情况“击穿”：某个热点键刚好过期时，瞬间涌进来几百个同键查询，其实只需要查一次数据库就够了。解决思路是只让一个请求负责回源加载，其他请求等待结果或暂用允许的旧值，把重复查库合并掉。工程里常见的做法是<strong>同键 singleflight（让当前进程内针对同一键的并发请求共用这一次回源结果）</strong>，或者在适用场景下配合分布式互斥加载。</p>
+<p data-desk-line="50">按时序推演一遍这个合并过程：请求 A 查缓存发现缺失，先拿到了回源加载资格；紧接着请求 B 也发现缺失，于是原地等待 A 的结果；等 A 查完数据库并把新结果写回缓存，B 就直接复用这份已经加载好的数据返回。需要注意一个关键细节：<strong>拿到加载资格之后、真正去查数据库之前，还要再检查一次缓存</strong>，因为就在抢资格或排队那短短一瞬，前面别的请求可能刚刚把缓存填好了。</p>
+<p data-desk-line="52">合并加载除了正常路径，还要把几条失败边界处理完整。如果负责回源的请求 A 查库超时了，后面排着队的等待者必须也能跟着超时退出，不能永久挂起。如果互斥锁超时释放、由请求 B 接手重新查库，而慢了一拍的 A 这时又恢复过来并往缓存写入旧结果，就必须靠版本号或锁所有权校验把这次滞后写入挡住。</p>
+<p data-desk-line="54">另外还要看清作用域限制：单进程内的 singleflight 只能把当前进程里的并发合并成一次，如果部署了多个服务实例，各进程之间仍会各自发起回源，并不能自动变成全集群只查一次。</p>
+<p data-desk-line="56">还有一种适用条件更明确的思路：如果业务数据本身允许短时间略微陈旧，可以不让缓存键真的从内存里立刻过期，而是在值里记录一个业务逻辑过期时间；读取发现逻辑过期后，先给当前请求返回旧值，同时在后台异步触发一次刷新。不过这种方式有严格限制——遇到账户余额、权限校验这类不能容忍读到旧值的关键数据，就不能无条件套用。</p>
+<span id="section-大面积失效怎样分散与限制" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-大面积失效时的错峰限流与降级" data-desk-line="58">大面积失效时的错峰、限流与降级</h2>
+<p data-desk-line="60">最后看第三种情况“雪崩”。为了防止大批预热缓存凑在同一个时刻集体失效，给每条键的过期时间加上合理的随机抖动，让到期时刻分散开，是最直接的预防办法；对于热点集中的数据，也可以分批预热、逐步切入流量，减轻瞬间回源冲击。不过过期抖动只能缓解集中过期，如果缓存服务本身整体不可达，加再多抖动也挡不住回源。</p>
+<p data-desk-line="62">如果缓存节点故障时每个请求都立即回源，数据库就要处理原来由缓存承担的查询。客户端和网关同时重试，还会进一步增加请求量。</p>
+<p data-desk-line="64">可以先限制回源并发数和等待时间，超过限制后，按业务允许的方式返回降级结果。重试也需要统一计算总次数，配合退避和熔断，避免多个环节反复请求同一个故障服务。</p>
+<p data-desk-line="66">反过来，如果缓存正常，数据库查询超时了，能不能先把结果记为空？超时只说明这次没能及时拿到结果，记录是否存在还不确定。把超时当作空结果写入缓存，数据库恢复后，用户可能仍查不到这条记录。这里应该单独记录访问数据库时的故障，再根据请求的性质决定是否重试。</p>
+<span id="section-怎样验证保护机制确实有效" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-请求合并超时退出与容量的验证方法" data-desk-line="68">请求合并、超时退出与容量的验证方法</h2>
+<p data-desk-line="70">验证回源合并和保护逻辑时，不需要一开始就搭建上千并发的压测环境，一组可控的小实验就够看清关键行为：先并发发出几个相同键的请求，统计真正落进查库加载函数里的次数有没有被合并；接着故意让加载函数超时或报错失败，检查排在后面的等待请求能不能及时退出；最后再换成多个不同的键同时并发，确认不同键之间没有被一把粗粒度的全局锁无谓地串行排成一队。</p>
+<p data-desk-line="72">这类小规模实验验证的是请求合并、超时退出、锁释放和版本号校验这些核心行为，用不上很高的 QPS。至于整套链路实际能承受多高的回源流量，可以先根据预估回源率、单次查库耗时以及数据库连接池限额算一个大致起点，再在接近真实配置的测试环境里逐步加压核对。纸面估算只用于定验证起点，实际承载上限依然要以对应环境下的实测数据为准。</p>
+<h2 id="section-面试问答穿透击穿与雪崩" data-desk-line="74">面试问答：穿透、击穿与雪崩</h2>
+<p data-desk-line="76"><span id="q-FQ-doxcn8aJ1DvOwwCxtYmqxjh5pce" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcn8aJ1DvOwwCxtYmqxjh5pce"></a></p>
+<blockquote data-desk-line="78">
 <p>缓存击穿、穿透、雪崩这三个概念上的区别？</p>
 </blockquote>
-<p><strong>回答：</strong> 穿透侧重不存在的数据持续绕过缓存；击穿侧重某个热点失效后同键大量回源；雪崩侧重大批键同时失效或缓存整体不可用造成集中回源。处理应对应原因：合法性校验、负缓存或成员过滤处理不存在键；请求合并、互斥刷新或允许条件下返回旧值处理热点；过期抖动、分批恢复、限流和降级控制大面积回源。</p>
-<p>各方案都有成立条件。负缓存会影响新记录可见性；过滤器更新滞后可能误挡业务新数据；加载锁超时后旧请求回填需要防护；缓存故障时也不能无上限把压力转给数据库。</p>
-<p><strong>延伸追问（自拟）：缓存命中率99%为什么数据库仍可能过载？</strong> 还取决于总请求量、热点瞬时分布和回源成本。100万请求中的1%仍有1万次，平均命中率也会掩盖同一秒的集中失效。需要直接观察回源QPS、并发与等待。</p>
-<p>原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>，更新与旧读回填的一致性问题见<a href="/blog/backend-agent-s07-cache-consistency/">缓存一致性</a>。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-cache-consistency",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s07-10-cache-protection"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="80"><strong>回答：</strong> 穿透侧重不存在的数据持续绕过缓存；击穿侧重某个热点失效后同键大量回源；雪崩侧重大批键同时失效或缓存整体不可用造成集中回源。处理应对应原因：合法性校验、负缓存或成员过滤处理不存在键；请求合并、互斥刷新或允许条件下返回旧值处理热点；过期抖动、分批恢复、限流和降级控制大面积回源。</p>
+<p data-desk-line="82">各方案都有成立条件。负缓存会影响新记录可见性；过滤器更新滞后可能误挡业务新数据；加载锁超时后旧请求回填需要防护；缓存故障时也不能无上限把压力转给数据库。</p>
+<p data-desk-line="84"><strong>延伸追问（自拟）：缓存命中率99%为什么数据库仍可能过载？</strong> 还取决于总请求量、热点瞬时分布和回源成本。100万请求中的1%仍有1万次，平均命中率也会掩盖同一秒的集中失效。需要直接观察回源QPS、并发与等待。</p>
+<p data-desk-line="86">原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>，更新与旧读回填的一致性问题见<a href="/blog/backend-agent-s07-cache-consistency/">缓存一致性</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"]}],["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-cache-consistency",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s07-10-cache-protection"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

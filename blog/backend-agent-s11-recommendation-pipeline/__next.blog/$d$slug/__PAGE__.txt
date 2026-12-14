@@ -1,35 +1,39 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1a:"ViewportBoundary"
-1b:I[887,[],"$1a"]
-1c:"MetadataBoundary"
-1d:I[887,[],"$1c"]
-1e:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1c:"ViewportBoundary"
+1d:I[7884,[],"$1c"]
+1e:"MetadataBoundary"
+1f:I[7884,[],"$1e"]
+20:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"推荐系统01｜推荐系统的数据流：召回、排序、特征与反馈"}],["$","p",null,{"className":"article-deck","children":"沿一次商品推荐说明候选缩小、打分和展示约束，再从误点击分析标签含义、特征时点和离线线上评价的差别"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,663"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","推荐系统",{"href":"/blog/#tag=%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F","children":"推荐系统"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-推荐目标与用户反馈标签的定义","text":"推荐目标与用户反馈标签的定义","level":2},{"id":"section-多路召回资格过滤与排序重排","text":"多路召回、资格过滤与排序重排","level":2},{"id":"section-排序特征要与真正作出决策的时点一致","text":"排序特征要与真正作出决策的时点一致","level":2},{"id":"section-误点击弱反馈与后续兴趣更新","text":"误点击、弱反馈与后续兴趣更新","level":2},{"id":"section-推荐与搜索的共同机制及当前查询约束","text":"推荐与搜索的共同机制及当前查询约束","level":2},{"id":"section-面试问答推荐系统完整链路","text":"面试问答：推荐系统完整链路","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/recommendation-ranking/","children":"推荐与排序"}],["$","span",null,{"children":[1," / ",6," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s11-recommendation-pipeline",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s11-recommendation-pipeline/","aria-current":"page","children":"推荐系统01｜推荐系统的数据流：召回、排序、特征与反馈"}]}],["$","li","backend-agent-s11-ndcg-ranking",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s11-ndcg-ranking/","children":"推荐系统02｜排序结果评价：NDCG算例与搜索打分基线"}]}],["$","li","backend-agent-s11-03-two-tower-negatives",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s11-03-two-tower-negatives/","children":"推荐系统03｜双塔召回的训练：向量打分、负采样与采样校正"}]}],["$","li","backend-agent-s11-04-din-deepfm",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s11-04-din-deepfm/","children":"推荐系统04｜DIN与DeepFM的点击预测：候选相关兴趣与特征交叉"}]}],["$","li","backend-agent-s11-05-multitask-ple",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s11-05-multitask-ple/","children":"推荐系统05｜推荐多任务学习：共享底层、MMoE、CGC与PLE"}]}],["$","li","backend-agent-s11-06-semantic-id-generative",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s11-06-semantic-id-generative/","children":"推荐系统06｜语义ID与生成式推荐：TIGER物品生成与HSTU行为建模"}]}]]}]]}]]}],"$undefined","$L12","$undefined","$L13","$L14","$L15"]}],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["推荐系统01｜推荐系统的数据流：召回、排序、特征与反馈"]}],["$","p",null,{"className":"article-deck","children":"沿一次商品推荐说明候选缩小、打分和展示约束，再从误点击分析标签含义、特征时点和离线线上评价的差别"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,599"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","推荐系统",{"href":"/blog/#tag=%E6%8E%A8%E8%8D%90%E7%B3%BB%E7%BB%9F","children":"推荐系统"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-推荐目标与用户反馈标签的定义","text":"推荐目标与用户反馈标签的定义","level":2},{"id":"section-多路召回资格过滤与排序重排","text":"多路召回、资格过滤与排序重排","level":2},{"id":"section-排序特征要与真正作出决策的时点一致","text":"排序特征要与真正作出决策的时点一致","level":2},{"id":"section-误点击弱反馈与后续兴趣更新","text":"误点击、弱反馈与后续兴趣更新","level":2},{"id":"section-推荐与搜索的共同机制及当前查询约束","text":"推荐与搜索的共同机制及当前查询约束","level":2},{"id":"section-面试问答推荐系统完整链路","text":"面试问答：推荐系统完整链路","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/recommendation-ranking/","children":"推荐与排序"}],["$","span",null,{"children":[1," / ",6," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s11-recommendation-pipeline",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s11-recommendation-pipeline/","aria-current":"page","children":"推荐系统01｜推荐系统的数据流：召回、排序、特征与反馈"}]}],["$","li","backend-agent-s11-ndcg-ranking",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s11-ndcg-ranking/","children":"推荐系统02｜排序结果评价：NDCG算例与搜索打分基线"}]}],["$","li","backend-agent-s11-03-two-tower-negatives",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s11-03-two-tower-negatives/","children":"推荐系统03｜双塔召回的训练：向量打分、负采样与采样校正"}]}],["$","li","backend-agent-s11-04-din-deepfm",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s11-04-din-deepfm/","children":"推荐系统04｜DIN与DeepFM的点击预测：候选相关兴趣与特征交叉"}]}],["$","li","backend-agent-s11-05-multitask-ple",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s11-05-multitask-ple/","children":"推荐系统05｜推荐多任务学习：共享底层、MMoE、CGC与PLE"}]}],["$","li","backend-agent-s11-06-semantic-id-generative",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s11-06-semantic-id-generative/","children":"推荐系统06｜语义ID与生成式推荐：TIGER物品生成与HSTU行为建模"}]}]]}]]}]]}],"$undefined",null,"$L13","$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18","$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s11-recommendation-pipeline","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"推荐系统01｜推荐系统的数据流：召回、排序、特征与反馈 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"沿一次商品推荐说明候选缩小、打分和展示约束，再从误点击分析标签含义、特征时点和离线线上评价的差别。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s11-recommendation-pipeline/"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$7"}},"a":"$@20","u":"$@21","b":"ujNik9gtf2OWvA9nvhsIm"}
-22:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-24:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-25:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-23:T1d43,<span id="section-推荐系统先要明确希望改善什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-推荐目标与用户反馈标签的定义">推荐目标与用户反馈标签的定义</h2>
-<p>给用户展示商品时，点击、购买和满意度并不等价。用户可能误点后立即返回，也可能收藏后几天才购买。<strong>反馈标签是对行为的定义，不能仅凭一个事件就确定长期兴趣。</strong></p>
-<p>因此需要先规定曝光怎样计数，点击如何与曝光关联，购买的归因窗口多长，退货或明确不感兴趣怎样处理。否则不同训练样本和线上指标可能讨论的不是同一种行为。</p>
-<span id="section-大量候选怎样逐步缩小" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多路召回资格过滤与排序重排">多路召回、资格过滤与排序重排</h2>
-<p>常见链路包含<strong>候选召回→打分排序→重排与展示</strong>。召回从较大集合找到可能合适的少量候选，排序使用更丰富的特征计算优先级，重排再处理去重、多样性及业务约束。<a href="https://developers.google.com/machine-learning/recommendation/overview/types" rel="noopener noreferrer">推荐系统基本链路</a></p>
-<p>构造一个只有6件商品的教学例子：用户近期看过跑鞋，商品有跑鞋A、跑鞋B、徒步鞋C、袜子D、篮球E和新上架跑鞋F。</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"推荐系统01｜推荐系统的数据流：召回、排序、特征与反馈 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"沿一次商品推荐说明候选缩小、打分和展示约束，再从误点击分析标签含义、特征时点和离线线上评价的差别。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s11-recommendation-pipeline/"}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$7"}},"a":"$@22","u":"$@23","b":"MZK1n_8nIDUkrOvp35qJe"}
+24:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+26:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+27:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+25:T2b98,<span id="section-推荐系统先要明确希望改善什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-推荐目标与用户反馈标签的定义" data-desk-line="2">推荐目标与用户反馈标签的定义</h2>
+<p data-desk-line="4">打开购物应用的首页，屏幕上只显示了一小部分商品。平台从哪里找到这些候选商品，又是根据什么把它们排在前面的？假如用户点开第一件商品，看了几秒就退回首页，下次还应该继续推荐相似的商品吗？</p>
+<p data-desk-line="6">要理解一次推荐请求，可以先从用户看到结果后的反应说起。用户点进详情页，可能是感兴趣，也可能只是误触。有人先收藏，过几天才下单。如果只看当天有没有购买，这次收藏和之后的成交就很容易被分开看待。</p>
+<p data-desk-line="8"><strong>反馈标签定义了我们要统计或预测的行为。</strong> 点击、购买和满意度各有不同的含义。选了哪种反馈作为目标，会影响后面怎样准备训练样本、召回候选和评价排序。</p>
+<p data-desk-line="10">正因为行为含义不能混用，动手构造样本前必须先定清口径：曝光怎么才算有效计数，点击如何关联回对应那次曝光，下单购买的归因窗口划多长，遇到退货或者明确点“不感兴趣”又该如何处理。把这些边界固定下来，训练样本与线上统计指标才算在讨论同一种用户行为。</p>
+<span id="section-大量候选怎样逐步缩小" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多路召回资格过滤与排序重排" data-desk-line="12">多路召回、资格过滤与排序重排</h2>
+<p data-desk-line="14">常见链路包含<strong>候选召回→打分排序→重排与展示</strong>。召回从较大集合找到可能合适的少量候选，排序使用更丰富的特征计算优先级，重排再处理去重、多样性及业务约束。<a href="https://developers.google.com/machine-learning/recommendation/overview/types" rel="noopener noreferrer">推荐系统基本链路</a></p>
+<p data-desk-line="16">为了看清多路召回、资格过滤和排序在一个请求里是怎样分工接力的，构造一个只有 6 件商品的教学例子：用户近期在站内看过跑鞋，当前候选库里有跑鞋 A、跑鞋 B、徒步鞋 C、袜子 D、篮球 E 和刚上架的新跑鞋 F。</p>
 
 
 
@@ -65,44 +69,46 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>阶段</th><th>得到什么</th><th>需要检查什么</th></tr></thead><tbody><tr><td>向量召回</td><td>A、B、F</td><td>文本或行为表示是否兼容</td></tr><tr><td>关联行为召回</td><td>A、C、D</td><td>是否只重复热门商品</td></tr><tr><td>合并候选</td><td>A、B、C、D、F</td><td>同一商品去重，保留通道来源</td></tr><tr><td>资格过滤</td><td>去掉已下架的B</td><td>库存、地区和展示资格</td></tr><tr><td>排序与重排</td><td>例如A、F、D、C</td><td>相关性、重复程度和探索要求</td></tr></tbody></table>
-<p>这个次序是用于说明处理流程的教学示例。若A根本没有被任何通道召回，后面的排序器无法把它排到第1名，因此召回覆盖与排序质量需要分别测量。</p>
-<p>不同召回通道的分数未必同量纲。向量相似度0.8和规则热度800不能直接相加；可以校准、使用融合方法，或把通道信号作为后续排序特征。<a href="https://developers.google.com/machine-learning/recommendation/dnn/scoring" rel="noopener noreferrer">召回与打分的区别</a></p>
-<h2 id="section-排序特征要与真正作出决策的时点一致">排序特征要与真正作出决策的时点一致</h2>
-<p>排序可使用用户历史、商品属性、当前时间和两者交互特征。关键在于：<strong>请求发生时，哪些信息已经可用？</strong></p>
-<p>假设上午10点曝光了商品，下午2点用户购买。用“当天是否购买”作为10点请求的输入特征，就把未来答案泄漏给模型；购买可以在适当归因规则下作为监督标签，但不能倒填到当时的输入里。</p>
-<p>还需核对离线训练与在线服务的处理方式。价格单位、缺失值、类别映射或特征更新时间不同，都可能让相同业务对象变成不同模型输入。数据集应保留事件时点、特征版本及生成逻辑，而不仅是一张最终CSV。</p>
-<p>负样本同样需要定义。未点击可能因为不感兴趣，也可能因为根本没有看到该位置；未召回商品更不能直接全部当成明确负反馈。采样方式改变训练分布，需要在评估与概率解释中考虑。</p>
-<span id="section-一次误点击怎样影响后续推荐" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-误点击弱反馈与后续兴趣更新">误点击、弱反馈与后续兴趣更新</h2>
-<p>如果用户点击篮球E后立即返回，只凭这次点击把长期兴趣改成篮球，证据太弱。可以结合停留、后续行为、明确负反馈和历史模式，让不同信号影响不同时间尺度的特征。</p>
-<p>短停留的原因需要进一步判断：用户可能已经快速找到需要的信息，或页面加载失败。应保留不确定性，结合业务实验确定权重，而不是写一个所有场景通用的衰减系数。</p>
-<p>新用户和新商品缺少行为数据，可以使用内容属性、上下文与适量探索建立候选。只追随历史高点击，会让新内容一直得不到曝光，形成反馈循环。</p>
-<span id="section-推荐与搜索共享哪些机制又多了什么约束" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-推荐与搜索的共同机制及当前查询约束">推荐与搜索的共同机制及当前查询约束</h2>
-<p>搜索请求还包含明确的<strong>query（用户当前输入的查询）</strong>。用户搜“黑色防水跑鞋”时，颜色、用途和防水条件应参与匹配与过滤，不能只因为用户常买篮球鞋就覆盖当前意图。推荐更多依赖上下文和历史推测意图，搜索则需要协调<strong>User–Query–Item</strong>三者关系。</p>
-<p>两者都可以使用倒排、向量和排序模型，检索基础见<a href="/blog/backend-agent-s02-retrieval/">BM25与向量检索</a>。模型选择应跟随信号和约束，不能仅因名称相近就直接复用训练标签。</p>
-<p>离线指标还需要接到线上实验。排序更准确不一定带来更好长期体验，展示延迟、商品可用性和内容重复都可能影响效果。线上比较应固定分流单位与观察窗口，同时报告业务收益与<strong>保护指标（如延迟、错误率等不应因实验而明显恶化的指标）</strong>。</p>
-<h2 id="section-面试问答推荐系统完整链路">面试问答：推荐系统完整链路</h2>
-<p><span id="q-FQ-doxcnQrXid12ZWhy7ZitWpODiUf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnQrXid12ZWhy7ZitWpODiUf"></a></p>
-<blockquote>
+<table data-desk-line="18"><thead><tr><th>阶段</th><th>得到什么</th><th>需要检查什么</th></tr></thead><tbody><tr><td>向量召回</td><td>A、B、F</td><td>文本或行为表示是否兼容</td></tr><tr><td>关联行为召回</td><td>A、C、D</td><td>是否只重复热门商品</td></tr><tr><td>合并候选</td><td>A、B、C、D、F</td><td>同一商品去重，保留通道来源</td></tr><tr><td>资格过滤</td><td>去掉已下架的B</td><td>库存、地区和展示资格</td></tr><tr><td>排序与重排</td><td>例如A、F、D、C</td><td>相关性、重复程度和探索要求</td></tr></tbody></table>
+<p data-desk-line="26">上面表里的次序用来说明请求在各阶段流转时各自筛什么、排什么，属于简化教学示例。从中能看出各阶段职责的一个基本边界：若跑鞋 A 在前面根本没有被任何召回通道选出来，后面的排序器即便再准也没法把它排到第 1 名，因此召回覆盖度与排序质量需要拆开测量。</p>
+<p data-desk-line="28">不同召回通道的分数未必同量纲。向量相似度0.8和规则热度800不能直接相加；可以校准、使用融合方法，或把通道信号作为后续排序特征。<a href="https://developers.google.com/machine-learning/recommendation/dnn/scoring" rel="noopener noreferrer">召回与打分的区别</a></p>
+<h2 id="section-排序特征要与真正作出决策的时点一致" data-desk-line="30">排序特征要与真正作出决策的时点一致</h2>
+<p data-desk-line="32">候选过完去重和资格过滤之后，排序阶段能用到的特征会丰富许多，常见包括用户历史行为、商品属性、当前请求时间以及两者之间的交互统计特征。但把特征喂进模型前，有一条时间原则必须先看清：<strong>在这次推荐请求真正发生的那一刻，哪些信息已经可用？</strong></p>
+<p data-desk-line="34">拿一个典型的数据穿越场景来对照：假设系统在上午 10 点给用户曝光了商品，而用户直到下午 2 点才完成购买。如果训练时把“当天是否购买”当作上午 10 点请求的输入特征，就相当于把几小时后的未来答案泄漏给了模型；“购买”在符合归因规则时可以作为这条样本的监督标签，却不能倒填回当时请求发生时刻的输入里。</p>
+<p data-desk-line="36">除了严防未来信息泄漏，离线训练与在线服务两端的特征加工逻辑也必须核对一致。哪怕面对同一件商品，只要价格单位、缺失值填充、类别映射或特征更新时间有一处不同，送进模型后都会变成完全不同的输入。因此数据集应当一并保留事件发生时点、特征版本以及字段生成逻辑，而不能只留下一张剥离了上下文的最终 CSV。</p>
+<p data-desk-line="38">正反馈口径要对，负样本的定义同样容易产生偏差。一次曝光后没有点击，未必代表用户对商品不感兴趣，也可能是页面根本没有滑到或没看到那个位置；至于在召回阶段都没选进来的商品，更不能全部直接当成明确负反馈。另外，对负样本做采样会改变训练数据的分布，这点需要在模型评估和概率校准解释时一并考虑进去。</p>
+<span id="section-一次误点击怎样影响后续推荐" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-误点击弱反馈与后续兴趣更新" data-desk-line="40">误点击、弱反馈与后续兴趣更新</h2>
+<p data-desk-line="42">回到前面那位近期看过跑鞋的用户身上：假如展示流里混进了篮球 E，用户点击之后立刻点返回退出，若只凭这一次点击就把他的长期兴趣改写成篮球，证据实在太弱。更稳妥的做法是结合页面停留时长、后续交互、明确负反馈以及历史行为模式，让强弱不同的信号分别去更新不同时间尺度的特征。</p>
+<p data-desk-line="44">当然，短停留本身背后的原因也需要进一步拆解判断：有时用户可能已经快速看完了所需信息，有时则可能是页面加载失败才退出来。因此工程上应当保留这种不确定性，结合具体业务的线上实验效果去确定权重，不要指望写一个适用所有场景的通用衰减系数。</p>
+<p data-desk-line="46">与误点击相对的另一头，是缺少足够交互记录的新用户和新商品，这时可以依托内容属性、请求上下文和适量的探索流量去建立候选。如果策略一味只追着历史高点击的老内容跑，新内容就会一直得不到曝光机会，逐渐固化成难以打破的反馈循环。</p>
+<span id="section-推荐与搜索共享哪些机制又多了什么约束" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-推荐与搜索的共同机制及当前查询约束" data-desk-line="48">推荐与搜索的共同机制及当前查询约束</h2>
+<p data-desk-line="50">前面讲的推荐更多依靠上下文与历史记录去推测意图，而一旦切到搜索请求，输入里还多出了一项必须尊重的明确条件——<strong>query（用户当前输入的查询）</strong>。当用户主动输入“黑色防水跑鞋”时，颜色、用途与防水属性就应当直接参与匹配与过滤，不能只因为系统记得他常买篮球鞋就把当前明确意图覆盖过去。因此推荐偏重上下文猜测，搜索则在排序时需要同时协调好 <strong>User–Query–Item</strong> 三方之间的关系。</p>
+<p data-desk-line="52">两者都可以使用倒排、向量和排序模型，检索基础见<a href="/blog/backend-agent-s02-retrieval/">BM25与向量检索</a>。模型选择应跟随信号和约束，不能仅因名称相近就直接复用训练标签。</p>
+<p data-desk-line="54">离线排序指标提高以后，可以再通过线上实验检验用户体验和业务结果。商品能不能及时展示、现在还有没有货、同类内容重复出现了多少次，这些因素都可能影响用户的选择。</p>
+<p data-desk-line="56">做对照实验时要固定分流单位和观察窗口。除了点击或购买等业务指标，也要一起报告<strong>保护指标</strong>，例如接口延迟和错误率。这样才能看出排序带来的收益是否伴随着服务质量的下降。</p>
+<h2 id="section-面试问答推荐系统完整链路" data-desk-line="58">面试问答：推荐系统完整链路</h2>
+<p data-desk-line="60"><span id="q-FQ-doxcnQrXid12ZWhy7ZitWpODiUf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnQrXid12ZWhy7ZitWpODiUf"></a></p>
+<blockquote data-desk-line="62">
 <p>对整个推荐系统链路有哪些了解</p>
 </blockquote>
-<p><strong>回答：</strong> 推荐系统从业务目标和反馈定义开始，采集曝光及交互事件，构造时点正确的用户、商品与上下文特征；在线通过多路召回生成候选，合并去重和资格过滤，再用排序模型打分，经过重排及展示约束返回结果；新反馈进入后续训练与评估。</p>
-<p>各阶段需要独立诊断。正确商品未召回属于覆盖问题，已召回却靠后属于排序或特征问题，排序后大量下架商品又说明资格或时效处理有缺口。不同召回通道的分数未必可直接比较，训练与服务特征也必须一致。</p>
-<p>评价包含召回覆盖、排序指标和实际业务效果。标签需处理曝光偏差、弱反馈与延迟购买，避免未来信息泄漏。离线改善后还要通过合适线上实验验证，同时观察延迟、多样性及其他保护指标。</p>
-<p><strong>延伸追问（自拟）：点击率提高就代表推荐更好吗？</strong> 不一定，误触或标题吸引也能提高点击。需要结合后续行为、满意度和业务目标，并检查是否牺牲长期价值。</p>
-<p>原问ID：<code>FQ-doxcnQrXid12ZWhy7ZitWpODiUf</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/5c5410fa424d42f9a1608a7fbdf9ef70" rel="noopener noreferrer">原始面经</a>。</p>12:["$","$L22",null,{"html":"$23","zoomImages":false}]
-13:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","span",null,{}],["$","$Lf",null,{"href":"/blog/backend-agent-s11-ndcg-ranking/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"推荐系统02｜排序结果评价：NDCG算例与搜索打分基线"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-retrieval",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-retrieval/","data-reading-start":"true","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-14:["$","$L24",null,{"contentId":"backend-agent-s11-recommendation-pipeline"}]
-15:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-16:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-17:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
-21:true
+<p data-desk-line="64"><strong>回答：</strong>一条完整的推荐链路从明确业务目标和反馈口径起步，采集曝光与交互事件，构造严格对齐请求发生时点的用户、商品及上下文特征；在线请求到达时，系统经多路召回生成候选，合并去重并执行资格过滤，再交给排序模型打分，最后通过重排与展示约束返回页面；用户产生的新反馈会继续回流进入后续训练与评估。</p>
+<p data-desk-line="66">排查链路问题时，各个阶段应当拆开独立诊断：合适商品根本没进入候选属于召回覆盖问题，进了候选却排在末尾往往是排序模型或特征出了偏差，而排完序结果里还残留大量下架商品则说明资格过滤或状态时效更新存在缺口。此外，不同召回通道的分数未必同量纲可直接比较，离线训练与在线服务的特征处理逻辑也必须一致。</p>
+<p data-desk-line="68">在评估与验证上，指标体系需要涵盖召回覆盖率、排序质量与真实业务效果，标注与样本构造要妥善处理曝光偏差、弱反馈与延迟购买归因，防止未来信息泄漏进输入特征。离线指标获得改善之后，仍须经由受控线上实验确认效果，并同步监测接口延迟、内容多样性以及其他保护指标。</p>
+<p data-desk-line="70"><strong>延伸追问（自拟）：点击率提高就代表推荐更好吗？</strong>并不一定。误触跳转或者夸张标题同样能把点击率拉高，但用户很快退出反而损害体感。评估必须把点击和后续转化、停留满意度以及核心业务目标放在一起看，还要检查点击率上升是否以牺牲长期留存价值为代价。</p>
+<p data-desk-line="72">原问ID：<code>FQ-doxcnQrXid12ZWhy7ZitWpODiUf</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/5c5410fa424d42f9a1608a7fbdf9ef70" rel="noopener noreferrer">原始面经</a>。</p>13:["$","$L24",null,{"html":"$25","zoomImages":false}]
+14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","span",null,{}],["$","$L10",null,{"href":"/blog/backend-agent-s11-ndcg-ranking/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"推荐系统02｜排序结果评价：NDCG算例与搜索打分基线"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-retrieval",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-retrieval/","data-reading-start":"true","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+15:["$","$L26",null,{"contentId":"backend-agent-s11-recommendation-pipeline"}]
+16:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+17:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+19:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1a:["$","$L27",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+23:true
 7:300
-26:null
+28:null
 7:C
-20:0
+22:0
 9:"$undefined"
 5:"$undefined"
-1f:"$undefined"
-19:"$undefined"
+21:"$undefined"
+1b:"$undefined"

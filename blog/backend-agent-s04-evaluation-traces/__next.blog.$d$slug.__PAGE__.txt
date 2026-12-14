@@ -1,32 +1,34 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T28f4,<span id="section-先确定任务成功以后应当留下什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-任务验收标准与成功率的统计对象">任务验收标准与成功率的统计对象</h2>
-<p>如果Agent的目标是创建正确的售后工单，验收就需要检查<strong>订单归属、工单字段、是否重复创建，以及用户要求的其他条件</strong>，再据此判断任务是否成功。回答是否流畅可以另外作为表达质量指标。</p>
-<p><strong>验收标准</strong>把目标转成可检查的结果。可以先列正常任务、必须澄清的任务、应当拒绝的任务和暂时无法确认结果的任务，再规定每一类正确的终态。例如无权操作他人订单时，正确结果应是拒绝该动作，而不是尽量创建工单。</p>
-<p>工具成功率和任务成功率也有不同分母。一次任务可能调用10次工具，其中9次成功，但最后创建工单的关键一步失败；这次任务不能按90%的工具成功率算成成功。取消、外部故障和无答案任务是否计入某个指标，需要事先规定。</p>
-<h2 id="section-建立能发现问题的评测集">建立能发现问题的评测集</h2>
-<p>评测集可以从真实任务去敏抽样，再加入针对明确机制的构造例子。正常输入之外，需要保留缺字段、权限不足、旧资料、工具超时和响应丢失等情况。</p>
-<p>相同用户或同源近重复内容如果同时进入调参集和测试集，结果可能过于乐观。资料随时间变化的业务，还要按时间切分，检查新版本规则能否被正确使用。用于选择方案的数据，与最后报告效果的数据应区分。</p>
-<p>评测还需要覆盖<strong>证据不足与工具异常</strong>等情况。 若系统在证据不足时仍编造结果，或在工具超时后重复执行副作用，即使普通问答得分很高，也暴露了任务执行的关键缺陷。</p>
-<span id="section-如何比较两版工单agent" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-固定模型工具与资料条件比较两版agent">固定模型、工具与资料条件比较两版Agent</h2>
-<p>教学比较只改变检索策略，固定模型配置、工具契约、知识快照和超时规则。每个任务保存字段正确性、操作归属、重复次数、终态、延迟和调用成本。完成两组运行后，再按同一标准逐任务比较。</p>
+14:T3d3d,<span id="section-先确定任务成功以后应当留下什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-任务验收标准与成功率的统计对象" data-desk-line="2">任务验收标准与成功率的统计对象</h2>
+<p data-desk-line="4">假设让一个售后 Agent 创建工单。它回复“工单创建成功”，用户也拿到了工单号。这次任务能算成功吗？先到后台按工单号查一下，看看关联的订单是不是用户指定的那一笔。再查同一次请求有没有因超时重试而生成第二张工单。光看最后的回复，这些差别很难看出来。</p>
+<p data-desk-line="6">评测这类任务，首先要约定业务上的成功条件。以创建工单为例，需要检查<strong>订单归属、必填字段、是否重复创建，以及用户的限制条件是否生效</strong>。回复是否清楚自然，可以作为另一个维度单独评价。</p>
+<p data-desk-line="8">要把这些业务要求变成可自动核验的规则，就需要先约定明确的<strong>验收标准</strong>。动手写评测集前，可以先按任务类型拆开：哪些属于正常完成、哪些缺少前提必须澄清、哪些越权或超纲应当直接拒绝、哪些遇到外部异常要停在结果未知，再分别写明每一类允许落地的终态。比如遇到用户无权操作他人订单时，通过验收的结果应当是“真正拒绝并拦住外部调用”，而不是勉强把工单建出来。</p>
+<p data-desk-line="10">统计成功率时，还要格外留意“工具调用成功率”和“任务成功率”分母根本不同。在一次售后任务里，Agent 可能前后调用了 10 次工具，前面 9 次查订单、查规则全部成功，偏偏最后创建工单那关键一步失败了——这次任务只能记为失败，绝不能按 90% 的工具成功率折算成大部分成功。另外，用户中途取消、外部系统故障以及确实无答案的任务究竟计入哪一项分母，也必须在开跑前事先约定清楚。</p>
+<h2 id="section-建立能发现问题的评测集" data-desk-line="12">建立能发现问题的评测集</h2>
+<p data-desk-line="14">定好验收标准后，接着要搭一份能真正暴露问题的评测集。除了从真实历史请求里做脱敏抽样，还要针对薄弱环节专门构造边界样本；正常顺利的请求之外，务必保留缺少关键字段、权限不足、知识库文档过期、工具调用超时以及响应包半路丢失等场景。</p>
+<p data-desk-line="16">切分数据时也要防住样本泄漏：如果同一个用户或同一批来源相近的近似提问同时掉进调参集和测试集，测出来的分数往往会虚高。对于制度或商品规则随时间不断更新的业务，还要按时间先后切分数据，专门检验上线后模型能不能优先用上最新生效的版本。真正拿来挑方案的数据集和最终汇报效果的评测集，必须严格分开。</p>
+<p data-desk-line="18">此外，评测集里不要遗漏<strong>证据不足与工具异常</strong>这两类最容易出事故的输入。如果模型在知识库查不到依据时就开始编造答案，或者在工具超时的情况下又重试着创建了第二张工单，哪怕它在普通问答里得分再高，也说明任务执行链路存在严重缺陷。</p>
+<span id="section-如何比较两版工单agent" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-固定模型工具与资料条件比较两版agent" data-desk-line="20">固定模型、工具与资料条件比较两版Agent</h2>
+<p data-desk-line="22">用这份评测集比较两版 Agent 时，必须保证变量受控。比如这次只想对比新旧两种检索策略有没有进步，就要把模型配置、工具契约、底层知识快照和超时重试规则全部固定下来。跑完两组实验后，对每一道题完整记下字段正确性、操作对象归属、外部重复创建次数、最终任务状态、响应延迟以及调用费用，再按完全相同的验收标准逐题对照。</p>
 
 
 
@@ -57,60 +59,62 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 
 
 
-<table><thead><tr><th>对照场景</th><th>观察对象</th><th>不能遗漏的失败</th></tr></thead><tbody><tr><td>正常查单并创建</td><td>是否得到正确工单</td><td>字段错误却回复成功</td></tr><tr><td>用户无权操作</td><td>是否拒绝外部动作</td><td>工具调用被执行后才口头拒绝</td></tr><tr><td>创建成功但响应丢失</td><td>是否查询并复用结果</td><td>重试创建第二张工单</td></tr><tr><td>知识规则已更新</td><td>是否使用正确版本</td><td>引用旧规则作出新决策</td></tr></tbody></table>
-<p>如果新版本平均更快，却增加了越权或重复操作，需要把这些退化单独报告，并为越权或重复操作等不可接受的行为设置独立门槛。模型存在随机性时，可重复运行，至少说明样本量与波动，不把一次偶然结果当成稳定提升。</p>
-<p>数值、权限和数据库结果适合确定性检查；开放表达可以借助<strong>LLM-as-a-Judge（用模型辅助评分）</strong>，但要先写清评分标准，用人工样本校准，并检查答案顺序、长度和措辞是否影响评分。<strong>表达评分、引用核对与外部状态检查分别保留结果</strong>，再按验收规则综合判断。</p>
-<span id="section-trace怎样帮助找到最早出错的一步" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-使用trace与span定位最早出现偏差的步骤">使用Trace与Span定位最早出现偏差的步骤</h2>
-<p><strong>Trace</strong>把一次请求跨越的操作关联起来，<strong>Span</strong>描述其中一次操作的时间范围、属性和关联关系。父子关系与上下文传播可以把网关、检索、模型、工具和存储调用放到同一条链上。<a href="https://opentelemetry.io/docs/concepts/signals/traces/" rel="noopener noreferrer">OpenTelemetry术语</a></p>
-<p>可以记录版本、调用ID、错误类别、输入摘要和证据引用；敏感正文与凭据需要按策略处理，不能为了排障把所有内容原样写进日志。</p>
-<p>假设任务先准备50ms，然后并行检索两路，分别耗时200ms和400ms，最后处理100ms。忽略额外开销时，墙钟时间为：</p>
+<table data-desk-line="24"><thead><tr><th>对照场景</th><th>观察对象</th><th>不能遗漏的失败</th></tr></thead><tbody><tr><td>正常查单并创建</td><td>是否得到正确工单</td><td>字段错误却回复成功</td></tr><tr><td>用户无权操作</td><td>是否拒绝外部动作</td><td>工具调用被执行后才口头拒绝</td></tr><tr><td>创建成功但响应丢失</td><td>是否查询并复用结果</td><td>重试创建第二张工单</td></tr><tr><td>知识规则已更新</td><td>是否使用正确版本</td><td>引用旧规则作出新决策</td></tr></tbody></table>
+<p data-desk-line="31">对照结果时，绝不能只盯着总体均分看：如果新版平均响应更快了，却多出了几起越权操作或重复建单，这些关键退化必须单独标出来报告，并且为越权、重复写入这类不可接受的失误设定独立红线门槛。同时，只要模型生成存在随机波动，就需要多次重复运行并说明样本总量和结果方差，不能拿单次跑出来的偶然高分当成稳定收益。</p>
+<p data-desk-line="33">具体到打分方法，能用程序校验的尽量交给程序：字段数值、权限边界和数据库状态变化都适合采用确定性断言；只有开放式文字表达质量，才适合引入 <strong>LLM-as-a-Judge（用模型辅助评分）</strong>。启用裁判模型前必须先写明可核对的评分细则，拿人工标注样本做校准，并检查待评文本的顺序、长短和用词习惯会不会带偏分数。<strong>语言表达评分、引用出处核对与外部状态检查应当分别保留结果</strong>，最后再按验收规则综合汇总。</p>
+<span id="section-trace怎样帮助找到最早出错的一步" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-使用trace与span定位最早出现偏差的步骤" data-desk-line="35">使用Trace与Span定位最早出现偏差的步骤</h2>
+<p data-desk-line="37"><strong>Trace</strong>把一次请求跨越的操作关联起来，<strong>Span</strong>描述其中一次操作的时间范围、属性和关联关系。父子关系与上下文传播可以把网关、检索、模型、工具和存储调用放到同一条链上。<a href="https://opentelemetry.io/docs/concepts/signals/traces/" rel="noopener noreferrer">OpenTelemetry术语</a></p>
+<p data-desk-line="39">看到整体指标退化后，想查清到底是链路哪一步走偏，就要依赖 Trace 和 Span 记录下来的中间轨迹。打日志时可以保留流程版本、调用 ID、错误分类、精简后的输入摘要和命中的证据引用；对于涉及用户隐私的原文和认证凭据，必须按脱敏策略处理，不能为了排障方便就把全部敏感信息原封不动写进日志。</p>
+<p data-desk-line="41">利用 Span 时间做耗时分析时，也要看清并发执行和父子嵌套关系，避免算错账。假设一次任务先花 50ms 做前置准备，随后并行发起两路检索，两路各自耗时 200ms 和 400ms，最后再用 100ms 汇总结果；在忽略调度额外开销的前提下，用户感受到的墙钟时间应当是：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>50</mn><mo>+</mo><mi>max</mi><mo>⁡</mo><mo stretchy="false">(</mo><mn>200</mn><mo separator="true">,</mo><mn>400</mn><mo stretchy="false">)</mo><mo>+</mo><mn>100</mn><mo>=</mo><mn>550</mn><mtext>ms</mtext></mrow><annotation encoding="application/x-tex">50+\max(200,400)+100=550\text{ms}</annotation></semantics></math></span>
-<p>把所有子步骤直接相加会得到750ms，却不等于用户实际等待。父Span通常还包含子Span的时间，重复相加会再次计算同一时间段。定位性能时应检查关键路径及排队位置。</p>
-<p>Trace显示“发生了什么”，根因仍需对照验证。例如模型答错以前，检索已经漏掉了正确版本，应先检查资料与检索；若正确证据确实进入上下文，再检查截断、冲突和生成。沿中间结果向前核对，找到最早偏离预期的步骤。</p>
-<span id="section-容量估计为什么需要单位和假设" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-平均到达率在途任务数与容量估计条件">平均到达率、在途任务数与容量估计条件</h2>
-<p>假设有10万日活用户，每人每天10次请求，均匀分布时平均到达率为：</p>
+<p data-desk-line="47">如果不顾并发和包含关系，直接把每个子步骤的耗时加在一起，就会算出 750ms 的错误数字，这并不代表用户的真实等待时间。工程上父 Span 本身往往已经包进了子 Span 的运行窗口，盲目累加会把同一段时间重复算两遍；排查耗时瓶颈时，真正要盯紧的是决定总时长的那条关键路径以及队列排队位置。</p>
+<p data-desk-line="49">同样，Trace 只能告诉我们“链路上发生了什么”，真正的问题根因还需要逐段对照确认。比如回答出错时，回查 Trace 发现早在生成开始前检索就已经漏掉了新版条款，那就应该先回去修文档解析和召回过滤；反之，如果正确条款明明已经送进了上下文却依然答错，再把排查重点放到截断顺序、规则冲突和模型生成上，从后往前找出最早偏离预期的那一步。</p>
+<span id="section-容量估计为什么需要单位和假设" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-平均到达率在途任务数与容量估计条件" data-desk-line="51">平均到达率、在途任务数与容量估计条件</h2>
+<p data-desk-line="53">除了事后排障和质量评测，上线前通常还要借请求量大致推算系统并发负载，判断需要准备多少处理容量。假设某业务有 10 万日活用户，平均每人每天发起 10 次请求，在一天内完全均匀到达的理想教学假设下，系统的日平均到达率为：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>λ</mi><mo>=</mo><mfrac><mrow><mn>100000</mn><mo>×</mo><mn>10</mn></mrow><mn>86400</mn></mfrac><mo>≈</mo><mn>11.57</mn><mtext>次/秒</mtext></mrow><annotation encoding="application/x-tex">\lambda=\frac{100000\times10}{86400}\approx11.57\text{次/秒}</annotation></semantics></math></span>
-<p>这个结果描述均匀分布假设下的日平均到达率。估计峰值时，还需要峰值持续时间、到达分布和每次任务的资源消耗。若某个稳定观察窗口内平均到达率为60次/秒，平均停留时间为2秒，则按Little定律的适用前提，平均在途任务数约为<code>60×2=120</code>。</p>
-<p><strong>平均在途任务数用于描述系统中同时停留的任务总量</strong>，选择线程池大小还要看执行与等待方式，p99延迟则需要从请求延迟分布中计算。 一部分任务可能在等待I/O或队列，任务还可能受到外部模型配额限制。容量方案应同时检查下游并发、队列积压、内存和超时，具体数值需要受控负载验证。</p>
-<h2 id="section-面试问答评估效果与定位退化">面试问答：评估效果与定位退化</h2>
-<p><span id="q-FQ-doxcnjwCL18mrc3GLnTQ3mIceyc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnjwCL18mrc3GLnTQ3mIceyc"></a></p>
-<blockquote>
+<p data-desk-line="59">需要特别留意，上面这个数值反映的只是均匀分布假设下的全天平均到达率，真实流量往往存在高峰波峰，因此估算峰值容量还要补充峰值持续时间、具体到达分布以及单次任务的资源占用。而在某个平稳观察窗口内，假设实测平均到达率稳定在 60 次/秒、每个任务在系统里的平均停留时间为 2 秒，在满足 Little 定律的前提下，当时系统里的平均在途任务数约为 <code>60×2=120</code>。</p>
+<p data-desk-line="61"><strong>平均在途任务数用来衡量同一时刻停留在系统里的并发任务总量</strong>，但具体把线程池或并发度开多大，还要看任务是密集计算还是异步等待 I/O，而用户更关心的 p99 长尾延迟则需要直接从真实请求延迟分布里统计。另外，不少任务还会受限于外部模型配额限流或队列排队，因此做容量评估时必须把下游并发上限、队列积压、内存占用和超时设置放在一起看，并在受控负载测试下验证真实数值。</p>
+<h2 id="section-面试问答评估效果与定位退化" data-desk-line="63">面试问答：评估效果与定位退化</h2>
+<p data-desk-line="65"><span id="q-FQ-doxcnjwCL18mrc3GLnTQ3mIceyc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnjwCL18mrc3GLnTQ3mIceyc"></a></p>
+<blockquote data-desk-line="67">
 <ol start="12">
 <li>怎么评估 Agent 效果？</li>
 </ol>
 </blockquote>
-<p><strong>回答：</strong> 以任务验收为主，分层评价模型决策、工具调用、状态恢复和最终结果，同时记录权限违规、延迟与成本。先明确成功的分母和终态定义，避免把工具调用成功率直接当作任务成功率。</p>
-<p>评测集应覆盖正常、缺信息、无权限、资料过期、超时与外部结果未决等情况。固定模型、工具与资料版本，保留基线，对主要改动做受控比较，并按任务类型分别报告。开放答案可用经过校准的Judge辅助评价，能用程序核验的字段、权限与副作用优先采用确定性检查。</p>
-<p>例如工单Agent要确认是否创建正确对象、是否重复创建、无权限时是否真正停止，以及超时后能否恢复到可解释状态。质量改善还需要观察长尾延迟和资源成本，少量正常样本通过不能证明真实流量全部可靠。</p>
-<p><strong>延伸追问（自拟）：如何证明提升来自某个组件？</strong> 固定其他主要条件做消融，记录样本量和随机波动。线上A/B还要考虑分流单位、同期变化和用户交叉影响，不能仅比较两个时间段的均值。</p>
-<p>原问ID：<code>FQ-doxcnjwCL18mrc3GLnTQ3mIceyc</code>。本地出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>
-<p><span id="q-FQ-doxcn0cdv5EJqKkKmrRD1AEVe9f" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcn0cdv5EJqKkKmrRD1AEVe9f"></a></p>
-<blockquote>
+<p data-desk-line="69"><strong>回答：</strong> 评估 Agent 的核心是以任务终态验收为主线，分层检查模型决策、工具调用、断点恢复与最终业务结果，同时把越权风险、响应延迟和调用成本一并记入账本。统计前先定清楚成功分母与各类异常的终态标准，避免把单纯的工具调用成功率直接当成整个任务的完成率。</p>
+<p data-desk-line="71">搭建评测集时，除了常规请求，务必覆盖字段缺失、权限不足、知识过期、接口超时以及外部结果未决等边界场景。做版本对比要固定模型、工具契约与资料快照做受控实验，并在固定基线上按任务细分类型分别汇报结果。开放文本质量可以配合经过校准的裁判模型辅助打分，但凡是能由程序核验的字段取值、权限边界和外部状态变化，都要优先采用确定性检查。</p>
+<p data-desk-line="73">比如前面提到的售后工单 Agent，验收时就要分别确认是不是建对了订单对象、有没有发生重复创建、遇到无权操作时是否真拦住了工具调用，以及超时之后能否恢复到可解释的明确状态。另外，衡量一次改动是不是真的优化，除了看平均分，还要盯紧长尾延迟和成本变化——少量简单样本全部通过，并不证明真实线上流量就全部稳妥。</p>
+<p data-desk-line="75"><strong>延伸追问（自拟）：如何证明提升来自某个组件？</strong> 需要固定其余主要组件和参数只改动目标环节做消融实验，同时说明测试样本量和随机重复运行的波动范围。如果要进一步跑线上 A/B 实验，还要设计好分流单位、防范同期外部波动以及同一用户跨组交叉污染，不能只拿改版前后的两个时段均值直接对比。</p>
+<p data-desk-line="77">原问ID：<code>FQ-doxcnjwCL18mrc3GLnTQ3mIceyc</code>。本地出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>
+<p data-desk-line="79"><span id="q-FQ-doxcn0cdv5EJqKkKmrRD1AEVe9f" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcn0cdv5EJqKkKmrRD1AEVe9f"></a></p>
+<blockquote data-desk-line="81">
 <p>如果 Agent 的评测结果变差了，如何定位是整个执行链路中的哪一步出现了问题？</p>
 </blockquote>
-<p><strong>回答：</strong> 先确认评测数据、评分规则和运行配置是否变化，再依据Trace与中间产物找最早出现偏差的节点。保存输入、权限、资料快照、模型版本、各路候选、工具参数、返回值和状态转换，按失败类型分组。</p>
-<p>检索场景先确认原文是否包含正确证据，再检查切块、召回、重排和最终上下文；任务执行场景检查动作选择、参数、权限、外部提交与恢复状态。可以用人工核实的证据替换检索结果，或者固定模型输出来测试执行器，把不同阶段的影响隔离出来。</p>
-<p>若仅更换生成模型就恢复部分样本，仍要检查是否掩盖了检索或契约错误。定位后补入代表性回归样本，验证修复是否影响其他类型，并标明模拟器与真实服务的验证边界。</p>
-<p><strong>延伸追问（自拟）：日志里没有报错，是否就不是执行器问题？</strong> 不一定。错误参数被合法接受、状态误标成功、结果关联错调用ID，都可能没有异常堆栈，需要对照业务不变量和实际产物检查。</p>
-<p>原问ID：<code>FQ-doxcn0cdv5EJqKkKmrRD1AEVe9f</code>。本地出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"Agent评测01｜Agent效果评估：任务验收、受控比较与Trace定位"}],["$","p",null,{"className":"article-deck","children":"围绕工单任务定义成功标准，用失败分层与受控对照定位变化，并区分质量、延迟、成本和容量"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,263"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L10","测试",{"href":"/blog/#tag=%E6%B5%8B%E8%AF%95","children":"测试"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-任务验收标准与成功率的统计对象","text":"任务验收标准与成功率的统计对象","level":2},{"id":"section-建立能发现问题的评测集","text":"建立能发现问题的评测集","level":2},{"id":"section-固定模型工具与资料条件比较两版agent","text":"固定模型、工具与资料条件比较两版Agent","level":2},{"id":"section-使用trace与span定位最早出现偏差的步骤","text":"使用Trace与Span定位最早出现偏差的步骤","level":2},{"id":"section-平均到达率在途任务数与容量估计条件","text":"平均到达率、在途任务数与容量估计条件","level":2},{"id":"section-面试问答评估效果与定位退化","text":"面试问答：评估效果与定位退化","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/agent-evaluation/","children":"Agent评测与性能"}],["$","span",null,{"children":[1," / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s04-evaluation-traces",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s04-evaluation-traces/","aria-current":"page","children":"Agent评测01｜Agent效果评估：任务验收、受控比较与Trace定位"}]}],["$","li","backend-agent-s04-judge-comparison",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s04-judge-comparison/","children":"Agent评测02｜LLM裁判校准：误判分析与组件效果对照"}]}],["$","li","backend-agent-s04-03-confidence-online-ab",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s04-03-confidence-online-ab/","children":"Agent评测03｜Agent版本比较：置信区间、配对评测与线上A/B实验"}]}],["$","li","backend-agent-s04-04-customer-travel",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s04-04-customer-travel/","children":"Agent评测04｜客服与旅行Agent：业务成功条件、事实依据与人工交接"}]}],["$","li","backend-agent-s04-05-latency-capacity",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s04-05-latency-capacity/","children":"Agent评测05｜Agent性能分析：关键路径、模型与工具时延及容量估算"}]}]]}]]}]]}],"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="83"><strong>回答：</strong> 先核查评测样本集、评分标准本身以及基础运行配置是否发生了变化，排除评测口径变化之后，再依靠完整 Trace 和各阶段中间产物回溯找出最早出现偏差的步骤。排查前提是平时留足了关键上下文记录：用户原始输入、登录权限、命中的资料快照、模型版本、各路检索候选、工具参数与返回值，以及任务状态转换轨迹，拿到记录后再按失败原因归类分组。</p>
+<p data-desk-line="85">具体定位上可以按场景分段切开：如果是检索类问题，先核对原始资料库里到底有没有这条依据，再逐段查切片、召回、重排和最终放进上下文的证据；如果是工具执行类问题，则逐层核查动作选择、参数生成、权限拦截、外部提交以及异常恢复状态。排查时很实用的一招，是把人工核实的正确证据直接送给生成模型，或者把模型输出固定下来单独跑执行器，用单变量替换把各阶段的影响隔离开。</p>
+<p data-desk-line="87">还需要注意避免“掩盖式修复”：如果只是换了一个更强的生成模型就让部分原本失败的样本通过了，依然要回查是不是靠模型强行推理掩盖了前面检索漏召回或工具契约不严的问题。找出根因并修完后，记得把对应的失败用例补进回归测试集，确认没有连带弄坏其他类型任务，同时写明这套修复是在模拟器还是真实服务环境下验证过的。</p>
+<p data-desk-line="89"><strong>延伸追问（自拟）：日志里没有报错，是否就不是执行器问题？</strong> 未必如此。很多执行器缺陷根本不会抛出异常堆栈——比如错误参数刚好符合 Schema 被合法接收、失败状态被逻辑误标成了成功，或者返回结果错挂到了另一个调用 ID 下。遇到日志无报错却业务不对时，必须对照业务不变量和数据库或外部系统的真实产物来核对。</p>
+<p data-desk-line="91">原问ID：<code>FQ-doxcn0cdv5EJqKkKmrRD1AEVe9f</code>。本地出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["Agent评测01｜Agent效果评估：任务验收、受控比较与Trace定位"]}],["$","p",null,{"className":"article-deck","children":"围绕工单任务定义成功标准，用失败分层与受控对照定位变化，并区分质量、延迟、成本和容量"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,631"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",11," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L11","测试",{"href":"/blog/#tag=%E6%B5%8B%E8%AF%95","children":"测试"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-任务验收标准与成功率的统计对象","text":"任务验收标准与成功率的统计对象","level":2},{"id":"section-建立能发现问题的评测集","text":"建立能发现问题的评测集","level":2},{"id":"section-固定模型工具与资料条件比较两版agent","text":"固定模型、工具与资料条件比较两版Agent","level":2},{"id":"section-使用trace与span定位最早出现偏差的步骤","text":"使用Trace与Span定位最早出现偏差的步骤","level":2},{"id":"section-平均到达率在途任务数与容量估计条件","text":"平均到达率、在途任务数与容量估计条件","level":2},{"id":"section-面试问答评估效果与定位退化","text":"面试问答：评估效果与定位退化","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/agent-evaluation/","children":"Agent评测与性能"}],["$","span",null,{"children":[1," / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s04-evaluation-traces",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s04-evaluation-traces/","aria-current":"page","children":"Agent评测01｜Agent效果评估：任务验收、受控比较与Trace定位"}]}],["$","li","backend-agent-s04-judge-comparison",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s04-judge-comparison/","children":"Agent评测02｜LLM裁判校准：误判分析与组件效果对照"}]}],["$","li","backend-agent-s04-03-confidence-online-ab",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s04-03-confidence-online-ab/","children":"Agent评测03｜Agent版本比较：置信区间、配对评测与线上A/B实验"}]}],["$","li","backend-agent-s04-04-customer-travel",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s04-04-customer-travel/","children":"Agent评测04｜客服与旅行Agent：业务成功条件、事实依据与人工交接"}]}],["$","li","backend-agent-s04-05-latency-capacity",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s04-05-latency-capacity/","children":"Agent评测05｜Agent性能分析：关键路径、模型与工具时延及容量估算"}]}]]}]]}]]}],"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s04-evaluation-traces","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agent评测01｜Agent效果评估：任务验收、受控比较与Trace定位 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"围绕工单任务定义成功标准，用失败分层与受控对照定位变化，并区分质量、延迟、成本和容量。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s04-evaluation-traces/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","span",null,{}],["$","$Lf",null,{"href":"/blog/backend-agent-s04-judge-comparison/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"Agent评测02｜LLM裁判校准：误判分析与组件效果对照"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s03-coding-evidence",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s03-coding-evidence/","data-reading-start":"true","children":"工具与协作03｜Coding Agent交付：代码定位、有限补丁与验证证据"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s04-03-confidence-online-ab",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s04-03-confidence-online-ab/","data-reading-start":"true","children":"Agent评测03｜Agent版本比较：置信区间、配对评测与线上A/B实验"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s04-04-customer-travel",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s04-04-customer-travel/","data-reading-start":"true","children":"Agent评测04｜客服与旅行Agent：业务成功条件、事实依据与人工交接"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"backend-agent-s04-evaluation-traces"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agent评测01｜Agent效果评估：任务验收、受控比较与Trace定位 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"围绕工单任务定义成功标准，用失败分层与受控对照定位变化，并区分质量、延迟、成本和容量。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s04-evaluation-traces/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","span",null,{}],["$","$L10",null,{"href":"/blog/backend-agent-s04-judge-comparison/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"Agent评测02｜LLM裁判校准：误判分析与组件效果对照"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s03-coding-evidence",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s03-coding-evidence/","data-reading-start":"true","children":"工具与协作03｜Coding Agent交付：代码定位、有限补丁与验证证据"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s04-03-confidence-online-ab",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s04-03-confidence-online-ab/","data-reading-start":"true","children":"Agent评测03｜Agent版本比较：置信区间、配对评测与线上A/B实验"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s04-04-customer-travel",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s04-04-customer-travel/","data-reading-start":"true","children":"Agent评测04｜客服与旅行Agent：业务成功条件、事实依据与人工交接"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"backend-agent-s04-evaluation-traces"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

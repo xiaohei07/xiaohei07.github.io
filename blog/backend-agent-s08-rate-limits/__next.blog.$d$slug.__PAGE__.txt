@@ -1,77 +1,82 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"}],["$","p",null,{"className":"article-deck","children":"用边界突发和补充令牌的时间线比较限流算法，再说明多实例原子检查、故障策略与业务资格为何需要分别设计"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,655"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","分布式系统",{"href":"/blog/#tag=%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F","children":"分布式系统"}],["$","$L10","性能",{"href":"/blog/#tag=%E6%80%A7%E8%83%BD","children":"性能"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-技术限流额度与业务资格的区别","text":"技术限流额度与业务资格的区别","level":2},{"id":"section-固定窗口的边界突发与滑动窗口","text":"固定窗口的边界突发与滑动窗口","level":2},{"id":"section-令牌桶的补充速率容量与突发额度","text":"令牌桶的补充速率、容量与突发额度","level":2},{"id":"section-漏桶的有界排队与固定输出节奏","text":"漏桶的有界排队与固定输出节奏","level":2},{"id":"section-多实例共享额度的原子检查与扣减","text":"多实例共享额度的原子检查与扣减","level":2},{"id":"section-面试问答redis常见限流算法","text":"面试问答：Redis常见限流算法","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/distributed-services/","children":"分布式系统与服务设计"}],["$","span",null,{"children":[3," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s08-outbox-delivery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}]}],["$","li","backend-agent-s08-consensus-leases",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-consensus-leases/","children":"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"}]}],["$","li","backend-agent-s08-rate-limits",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-rate-limits/","aria-current":"page","children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"}]}],["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}]}],["$","li","backend-agent-s08-05-queue-backlog-order",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-05-queue-backlog-order/","children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"}]}],["$","li","backend-agent-s08-06-sharding-migration",{"children":"$L12"}],"$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"]}],["$","p",null,{"className":"article-deck","children":"用边界突发和补充令牌的时间线比较限流算法，再说明多实例原子检查、故障策略与业务资格为何需要分别设计"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,608"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","分布式系统",{"href":"/blog/#tag=%E5%88%86%E5%B8%83%E5%BC%8F%E7%B3%BB%E7%BB%9F","children":"分布式系统"}],["$","$L11","性能",{"href":"/blog/#tag=%E6%80%A7%E8%83%BD","children":"性能"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-技术限流额度与业务资格的区别","text":"技术限流额度与业务资格的区别","level":2},{"id":"section-固定窗口的边界突发与滑动窗口","text":"固定窗口的边界突发与滑动窗口","level":2},{"id":"section-令牌桶的补充速率容量与突发额度","text":"令牌桶的补充速率、容量与突发额度","level":2},{"id":"section-漏桶的有界排队与固定输出节奏","text":"漏桶的有界排队与固定输出节奏","level":2},{"id":"section-多实例共享额度的原子检查与扣减","text":"多实例共享额度的原子检查与扣减","level":2},{"id":"section-面试问答redis常见限流算法","text":"面试问答：Redis常见限流算法","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/distributed-services/","children":"分布式系统与服务设计"}],["$","span",null,{"children":[3," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s08-outbox-delivery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}]}],["$","li","backend-agent-s08-consensus-leases",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-consensus-leases/","children":"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"}]}],["$","li","backend-agent-s08-rate-limits",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-rate-limits/","aria-current":"page","children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"}]}],["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}]}],["$","li","backend-agent-s08-05-queue-backlog-order",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-05-queue-backlog-order/","children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"}]}],["$","li","backend-agent-s08-06-sharding-migration",{"children":"$L13"}],"$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s08-rate-limits","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用边界突发和补充令牌的时间线比较限流算法，再说明多实例原子检查、故障策略与业务资格为何需要分别设计。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s08-rate-limits/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","children":"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"}]
-13:["$","li","backend-agent-s08-07-circuit-breaker",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-07-circuit-breaker/","children":"分布式系统07｜熔断、超时与隔离：下游变慢时的请求和资源控制"}]}]
-14:["$","li","backend-agent-s08-08-jwt-csrf",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","children":"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"}]}]
-15:["$","li","backend-agent-s08-09-resumable-upload",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-09-resumable-upload/","children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"}]}]
-16:["$","li","backend-agent-s08-10-api-compatibility",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","children":"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"}]}]
-28:T1f10,<span id="section-限制请求次数之前先确定额度代表什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-技术限流额度与业务资格的区别">技术限流额度与业务资格的区别</h2>
-<p>“每秒允许10次请求”和“每个用户5分钟只能领2张券”看起来都在计数，但前者通常保护系统处理能力，后者是业务资格。还需要明确按用户、租户还是接口计数，失败请求是否消耗额度，以及重试是否算同一次操作。</p>
-<p><strong>请求速率、同时执行的任务数和排队长度，需要分别限制。</strong> 即使每秒只进入10个请求，单次处理很慢仍可能积累大量在途任务。并发上限、队列容量和超时要另外配合，见<a href="/blog/backend-agent-s06-threadpool/">线程池与背压</a>。</p>
-<span id="section-固定窗口为什么在边界处集中放行" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-固定窗口的边界突发与滑动窗口">固定窗口的边界突发与滑动窗口</h2>
-<p>假设每个自然秒最多10次请求，窗口为<code>[0,1)</code>、<code>[1,2)</code>。0.99秒到达10次，1.01秒再到达10次，两批分别满足各自窗口限制，但20毫秒内实际通过20次。</p>
-<p><strong>固定窗口限制每个对齐时间段的数量，不保证任意连续1秒都不超过10次。</strong> 它容易实现、状态少，适合能够接受边界突发的场景。</p>
-<p>滑动日志则保存请求时间，检查<code>(t-W,t]</code>中的数量。新请求到达时先移除不在窗口内的记录，再判断额度并写入新记录，能够更精确地表达滚动时间限制，但需要更多状态和清理工作。时间相同的请求也要有独立成员ID，不能因为时间戳相同而被集合去重。</p>
-<p>滑动计数器用多个桶或相邻窗口加权近似滚动数量，可以减少存储，但近似误差需要明确。它和逐请求时间日志并非同一种精度。</p>
-<span id="section-令牌桶怎样允许可控突发" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-令牌桶的补充速率容量与突发额度">令牌桶的补充速率、容量与突发额度</h2>
-<p>令牌桶以速率r补充令牌，最多保存B个。每次请求消耗1个令牌，数量不足则拒绝或按约定等待。若上次记录为<code>(last, tokens)</code>，当前时刻为t：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用边界突发和补充令牌的时间线比较限流算法，再说明多实例原子检查、故障策略与业务资格为何需要分别设计。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s08-rate-limits/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","children":"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"}]
+14:["$","li","backend-agent-s08-07-circuit-breaker",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-07-circuit-breaker/","children":"分布式系统07｜熔断、超时与隔离：下游变慢时的请求和资源控制"}]}]
+15:["$","li","backend-agent-s08-08-jwt-csrf",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","children":"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"}]}]
+16:["$","li","backend-agent-s08-09-resumable-upload",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-09-resumable-upload/","children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"}]}]
+17:["$","li","backend-agent-s08-10-api-compatibility",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","children":"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"}]}]
+2a:T2de5,<span id="section-限制请求次数之前先确定额度代表什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-技术限流额度与业务资格的区别" data-desk-line="2">技术限流额度与业务资格的区别</h2>
+<p data-desk-line="4">给一个接口配置限流，首先要弄清楚希望限制的是什么。比如“每秒允许 10 次请求”通常是为了控制服务负载，“每个用户 5 分钟只能领 2 张券”则是领取资格的限制。即使当前系统很空闲，同一个用户也不能多领。</p>
+<p data-desk-line="6">拿接口的限制来说，每到整秒重新计数，和从任意时刻往前看一秒，允许通过的请求数就可能不同。如果服务有多个实例，每个实例各计各的，总数还可能超过下游的处理能力。</p>
+<p data-desk-line="8">所以在选算法之前，先明确按用户、租户还是接口计数，额度是否由所有实例共享，失败请求是否消耗额度，客户端重试又算不算一次新的操作。</p>
+<p data-desk-line="10"><strong>请求速率、同时执行的任务数和排队长度，需要分别限制。</strong> 即使每秒只进入10个请求，单次处理很慢仍可能积累大量在途任务。并发上限、队列容量和超时要另外配合，见<a href="/blog/backend-agent-s06-threadpool/">线程池与背压</a>。</p>
+<span id="section-固定窗口为什么在边界处集中放行" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-固定窗口的边界突发与滑动窗口" data-desk-line="12">固定窗口的边界突发与滑动窗口</h2>
+<p data-desk-line="14">先用一组实际的请求到达时刻来看<strong>固定窗口</strong>为什么会放进突发流量：假设规则要求每个自然秒最多允许 10 次请求，计数器按整秒对齐划成 <code>[0,1)</code> 和 <code>[1,2)</code> 两个连续窗口。如果在第 0.99 秒集齐到达了 10 次请求，接着跨过整秒线到第 1.01 秒又到达了 10 次请求，这两批请求在各自窗口里都刚好合乎限制，没有触发任何拦截；但合起来算，在短短 20 毫秒之内，系统实际上连续通过了 20 次请求。</p>
+<p data-desk-line="16">这组分布直接说明了固定窗口的边界：<strong>它限制的是每一个对齐时间段内的请求总数，并不保证任意连续 1 秒之内都不超过 10 次</strong>。由于这种算法只需维护单个时间片计数，状态极少、实现最简单，适合对跨窗口瞬时翻倍有一定容忍度的场景。</p>
+<p data-desk-line="18">如果业务不允许这种跨边界的翻倍突发，就要改用滑动窗口思路。其中<strong>滑动日志</strong>会记录每次通过请求的具体到达时间，每当新请求在 t 时刻到来时，先清理掉已经滑出 <code>(t-W,t]</code> 这个滚动区间外的旧记录，再判断当前剩余条数有没有超额、决定是否写入本次记录。这种方式能精确表达任意连续时间窗口内的限制，代价是需要保存更多请求明细并持续清理过期记录；另外实现时要给同一毫秒到达的不同请求分配独立成员 ID，防止它们因为时间戳完全相同而被有序集合去重合并。</p>
+<p data-desk-line="20">为了减少逐条保存时间日志的内存开销，工程里还常用<strong>滑动计数器</strong>，把大窗口拆成更细的小桶或者拿相邻两个固定窗口的计数按时间比例加权近似。它确实大幅降低了存储成本，但按比例估算出来的数值会带来一定边界误差，和逐请求记录时间戳并不是同一种精确度，选用前需要确认业务是否接受这部分近似偏差。</p>
+<span id="section-令牌桶怎样允许可控突发" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-令牌桶的补充速率容量与突发额度" data-desk-line="22">令牌桶的补充速率、容量与突发额度</h2>
+<p data-desk-line="24">和窗口计数不同，<strong>令牌桶</strong>换了一种控制思路：系统按固定速率 r 往桶里补充令牌，桶本身最多容纳 B 个令牌；每放行一次请求需要消耗 1 个令牌，桶里余量不足时就拒绝请求或按约定等待。如果上一次更新时记录下的状态是 <code>(last, tokens)</code>，等到当前时刻 t 再来请求时，可以先按经过的时间算出桶里新攒下的令牌：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>t</mi><mi>o</mi><mi>k</mi><mi>e</mi><mi>n</mi><msup><mi>s</mi><mo mathvariant="normal" lspace="0em" rspace="0em">′</mo></msup><mo>=</mo><mi>min</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>B</mi><mo separator="true">,</mo><mtext> </mtext><mi>t</mi><mi>o</mi><mi>k</mi><mi>e</mi><mi>n</mi><mi>s</mi><mo>+</mo><mi>r</mi><mo stretchy="false">(</mo><mi>t</mi><mo>−</mo><mi>l</mi><mi>a</mi><mi>s</mi><mi>t</mi><mo stretchy="false">)</mo><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">tokens'=\min(B,\ tokens+r(t-last))</annotation></semantics></math></span>
-<p><strong>只有令牌足够时，才扣减额度并放行请求。</strong>假设B=3、r=2个/秒，初始满桶，t=0连续3次通过，第4次失败；t=0.25补到0.5，仍不足；t=0.5累计补到1，可以再放行1次。</p>
-<p>这里的时间差必须有一致语义，处理时钟回退并保证检查和扣减不可被并发穿插。若采用惰性补充，每次访问计算新增令牌即可，不必真的启动一个定时任务不断往桶里放对象。</p>
-<p><strong>令牌桶控制长期速率并允许有限突发，不能等同于严格的任意滚动窗口次数限制。</strong> 在理想连续时间模型中，一个时间段能消费的数量受到初始可用令牌和期间新增令牌共同约束。</p>
-<span id="section-漏桶怎样把等待与输出速率联系起来" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-漏桶的有界排队与固定输出节奏">漏桶的有界排队与固定输出节奏</h2>
-<p>漏桶常见的整形解释是：请求先进入有界队列，再按固定节奏输出，队列满了就拒绝。突发到达会变成等待，输出较平滑，但排队延迟上升。也有实现采用水位计数进行准入判定，而不真的保存请求队列，需要讲清具体语义。</p>
-<p>如果一个实际调度队列每0.5秒发出1个请求，t=0收到3个请求，可以按约定在0、0.5、1.0秒发出；若服务本身已经持续运行，首次可发出的时间还取决于上一次发送时刻。限流器允许发送，不代表下游一定在0.5秒内处理完。</p>
-<span id="section-多实例为什么需要一次完整的原子判定" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多实例共享额度的原子检查与扣减">多实例共享额度的原子检查与扣减</h2>
-<p>两个实例都读到剩余1个令牌，再分别写回0，会放行两次。要保护的是<strong>读取状态、计算补充、判断资格和扣减更新的整个过程</strong>。Redis Lua或适用的原子接口可把这个过程放到同一执行范围内；单条INCR原子，不表示若干分开的命令天然组成原子业务操作。<a href="https://redis.io/docs/latest/develop/use-cases/rate-limiter/" rel="noopener noreferrer">Redis限流机制</a></p>
-<p>脚本原子执行主要解决中途交错，并不自动处理所有持久化、故障切换或外部副作用。脚本也应在写入前验证输入，避免写到一半才遇到运行错误；不能期待它像关系数据库事务那样自动撤销已执行的所有写操作。<a href="https://redis.io/blog/you-dont-need-transaction-rollbacks-in-redis/" rel="noopener noreferrer">Redis关于事务回滚的说明</a></p>
-<p>共享限流服务不可用时，系统需明确继续放行、局部额度降级还是拒绝。业务领券资格通常还应由<strong>数据库唯一约束或业务状态规则</strong>保障，技术限流计数器则负责控制请求进入系统的速度。</p>
-<h2 id="section-面试问答redis常见限流算法">面试问答：Redis常见限流算法</h2>
-<p><span id="q-FQ-doxcnsUQPlszTEGAytnyQaSkSfb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnsUQPlszTEGAytnyQaSkSfb"></a></p>
-<blockquote>
+<p data-desk-line="30"><strong>只有检查确认令牌数量足够时，才扣减额度并放行请求。</strong> 拿一个具体例子推演：假设桶容量 B=3、补充速率 r=2 个/秒，一开始桶是满的。在 t=0 时刻连续来了几个请求，前 3 次都能直接消耗令牌通过，第 4 次由于桶已经空了会被拒绝；到了 t=0.25 秒，按速率刚补充到 0.5 个令牌，还不足一个，依然放行不了；等到 t=0.5 秒时累计补齐了 1 个令牌，这时就可以再放行 1 次请求。</p>
+<p data-desk-line="32">照这个公式实现时有两点需要注意：第一，用来算时间差的时钟必须具有单调一致的语义，要能妥善处理系统时钟回退，并且保证“读余量、算补充、扣减写回”不会被并发穿插打断；第二，采用上面这种按需惰性计算的方式，每次有请求到达时再补算新增令牌即可，不用真的在后台开一个定时任务不停往桶里发令牌对象。</p>
+<p data-desk-line="34">还要看清令牌桶的保护边界：<strong>令牌桶控制的是长期平均速率并允许桶容量以内的有限突发，并不能等同于任意滚动时间窗口内的严格次数上限</strong>。在连续时间模型里，某一段时间窗口内最多能通过多少请求，既包含这段时间内新补充进来的令牌，也包含开始那一刻桶里本来就攒着的初始存量。</p>
+<span id="section-漏桶怎样把等待与输出速率联系起来" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-漏桶的有界排队与固定输出节奏" data-desk-line="36">漏桶的有界排队与固定输出节奏</h2>
+<p data-desk-line="38">如果业务需要的不只是限制总量，而是希望下游看到的流量曲线尽量平滑，就会用到<strong>漏桶</strong>。对漏桶常见的流量整形理解是：先让到达的请求排进一个容量有限的队列里，再按固定的时间节奏匀速往下游输出，队列装满时就直接拒绝新请求。这样能把突发毛刺削平成等待排队，代价则是排在队列里的请求等待延迟会上升。另外市面上也有不少实现是用模拟水位计数只做准入判定、并不真正维护排队队列，讨论选型时得先把使用的是哪种语义说清。</p>
+<p data-desk-line="40">举个整形排队的例子：假设一个调度队列约定每 0.5 秒才往下游发出 1 个请求，那么在 t=0 时同时涌进 3 个请求，如果之前队列空闲，它们就可以依次在 0、0.5 和 1.0 秒这三个时间点被匀速发出去（若服务本来就已经连续在发请求，第一条能发出的时间还要取决于上一次发送的时刻）。也要留心限流器的职责边界：限流器按节奏放行请求，并不代表下游服务就保证能在 0.5 秒内把这条请求处理完。</p>
+<span id="section-多实例为什么需要一次完整的原子判定" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多实例共享额度的原子检查与扣减" data-desk-line="42">多实例共享额度的原子检查与扣减</h2>
+<p data-desk-line="44">两个实例都读到剩余1个令牌，再分别写回0，会放行两次。要保护的是<strong>读取状态、计算补充、判断资格和扣减更新的整个过程</strong>。Redis Lua或适用的原子接口可把这个过程放到同一执行范围内；单条INCR原子，不表示若干分开的命令天然组成原子业务操作。<a href="https://redis.io/docs/latest/develop/use-cases/rate-limiter/" rel="noopener noreferrer">Redis限流机制</a></p>
+<p data-desk-line="46">脚本原子执行主要解决中途交错，并不自动处理所有持久化、故障切换或外部副作用。脚本也应在写入前验证输入，避免写到一半才遇到运行错误；不能期待它像关系数据库事务那样自动撤销已执行的所有写操作。<a href="https://redis.io/blog/you-dont-need-transaction-rollbacks-in-redis/" rel="noopener noreferrer">Redis关于事务回滚的说明</a></p>
+<p data-desk-line="48">最后回到多实例共享限流时的退路与边界：一旦共享的 Redis 限流组件暂时不可用，系统必须预先定好降级策略——是暂时直接放行、退回单机局部额度限流，还是保守拒绝保护下游。同时再呼应文章开头那条区分：<strong>像“每人限领两张券”这类业务资格，仍然应当交给数据库的唯一约束和业务状态机去把关</strong>，不能拿技术限流计数器代替业务规则，技术限流负责的只是控制请求进入系统的速率。</p>
+<h2 id="section-面试问答redis常见限流算法" data-desk-line="50">面试问答：Redis常见限流算法</h2>
+<p data-desk-line="52"><span id="q-FQ-doxcnsUQPlszTEGAytnyQaSkSfb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnsUQPlszTEGAytnyQaSkSfb"></a></p>
+<blockquote data-desk-line="54">
 <p>Redis 做限流的常见算法有哪些？（固定窗口、滑动窗口、漏桶、令牌桶）</p>
 </blockquote>
-<p><strong>回答：</strong> 固定窗口对对齐时间段计数，简单但有边界突发；滑动日志记录窗口内请求时间，精确但状态成本较高，滑动计数器则以近似换取更低开销；令牌桶按速率补充令牌并允许容量以内的突发；漏桶整形通过有界排队和固定节奏输出平滑流量，也有不保存真实请求队列的准入实现。</p>
-<p>例如每自然秒10次，0.99秒和1.01秒各通过10次，说明固定窗口无法保证任意连续1秒最多10次。令牌桶容量3、速率2/秒，满桶可以立即通过3次，之后需要等待补充令牌。算法应根据业务要求是控制滚动次数、长期速率还是输出节奏来选。</p>
-<p>多实例使用Redis时要让状态读取、判断和更新形成原子操作，并处理键的清理、时钟来源及故障策略。单机原子性不等于跨故障的严格额度保证，也不能代替业务去重和数据库约束。</p>
-<p><strong>延伸追问（自拟）：每个实例各限100QPS，3个实例是不是全局100QPS？</strong> 通常可能合计接近300QPS，且分配随负载变化。需要共享全局额度或协调分片配额；局部预分配可减少访问成本，但要说明额度回收和故障时的误差。</p>
-<p>原问ID：<code>FQ-doxcnsUQPlszTEGAytnyQaSkSfb</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/6968c77e4ac749fbba850ecf033962cd" rel="noopener noreferrer">原始面经</a>。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s08-consensus-leases/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s06-threadpool",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s06-threadpool/","data-reading-start":"true","children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s08-rate-limits"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="56"><strong>回答：</strong> 固定窗口对对齐时间段计数，简单但有边界突发；滑动日志记录窗口内请求时间，精确但状态成本较高，滑动计数器则以近似换取更低开销；令牌桶按速率补充令牌并允许容量以内的突发；漏桶整形通过有界排队和固定节奏输出平滑流量，也有不保存真实请求队列的准入实现。</p>
+<p data-desk-line="58">例如每自然秒10次，0.99秒和1.01秒各通过10次，说明固定窗口无法保证任意连续1秒最多10次。令牌桶容量3、速率2/秒，满桶可以立即通过3次，之后需要等待补充令牌。算法应根据业务要求是控制滚动次数、长期速率还是输出节奏来选。</p>
+<p data-desk-line="60">多实例使用Redis时要让状态读取、判断和更新形成原子操作，并处理键的清理、时钟来源及故障策略。单机原子性不等于跨故障的严格额度保证，也不能代替业务去重和数据库约束。</p>
+<p data-desk-line="62"><strong>延伸追问（自拟）：每个实例各限100QPS，3个实例是不是全局100QPS？</strong> 通常可能合计接近300QPS，且分配随负载变化。需要共享全局额度或协调分片配额；局部预分配可减少访问成本，但要说明额度回收和故障时的误差。</p>
+<p data-desk-line="64">原问ID：<code>FQ-doxcnsUQPlszTEGAytnyQaSkSfb</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/6968c77e4ac749fbba850ecf033962cd" rel="noopener noreferrer">原始面经</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s08-consensus-leases/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"]}],["$","$L10",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s06-threadpool",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s06-threadpool/","data-reading-start":"true","children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s08-rate-limits"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

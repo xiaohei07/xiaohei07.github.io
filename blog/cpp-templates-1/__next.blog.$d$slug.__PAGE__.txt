@@ -1,84 +1,82 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T1f48,<p>全文仅介绍模版的基础内容，后文进行函数模版和类模版的相关实现，再介绍模版的各种特殊情况。</p>
-<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念">（一）概念：</h3>
-<span id="1-泛型编程" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-泛型编程">1. 泛型编程：</h4>
-<ul>
+14:T228c,<p data-desk-line="2">实现比较、排序或者通用容器时，核心逻辑往往完全一致，只是处理的数据类型一会儿是 int、一会儿是 double 或自定义类。如果每多支持一种类型就手动复制一份代码，改逻辑时很容易遗漏同步。C++ 用模板把具体类型先抽成占位参数、到编译阶段再按实际传入的类型按需生成对应函数或类定义；不过模板到底什么时候检查语法、何时才会真正实例化生成代码、为什么通常要把定义写进头文件里，需要先从泛型概念和编译期实例化规则看起（各类细节与特殊规则在后续两篇展开）。</p>
+<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念" data-desk-line="4">（一）概念：</h3>
+<span id="1-泛型编程" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-泛型编程" data-desk-line="6">1. 泛型编程：</h4>
+<ul data-desk-line="8">
 <li>
 <p>泛型：在计算机程序设计领域，为了避免因数据类型的不同而重复编写大量逻辑的代码，不使用具体数据类型，而是使用一种通用类型来进行程序设计的方法，大规模减少程序代码的编写量，此为泛型。</p>
-<p>实际上，泛型也是一种数据类型，只不过它是一种用来代替所有类型的“通用类型”。</p>
+<p>比如写 <code>template&#x3C;class T></code> 时，T 是一个类型参数，使用时要代入满足运算要求的具体类型。</p>
 </li>
 <li>
 <p>泛型编程：是不依赖于某一具体类型而使代码具有很强适应性的编程范式。</p>
-<p>泛型编写的代码不是真正的程序实体，只能算是一个程序实体的样板。</p>
+<p>在 C++ 中可以用一份模板描述一组相关的函数或类。</p>
 <p>泛型编程通常将算法从特定的数据结构中抽象出来，成为通用的，其编程依赖于某种形式的多态。</p>
 </li>
 <li>
 <p>类属：把函数或类要处理的数据类型参数化，表现为参数的多态性，称为类属。</p>
-<p>——类属（参数化多态）：是<strong>类型</strong>参数化，使用程序可以从逻辑功能上抽象，把被处理的对象类型也作为参数传递。</p>
-<p>用于表达逻辑结构相同，但具体数据根据元素类型不同的数据对象的通用行为。</p>
 </li>
 </ul>
-<span id="2-模板" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-模板">2. 模板：</h4>
-<p>模板是一种对类型进行参数化的工具，模板是泛型编程的基础。</p>
-<p>C++提供了模板编程的概念。c++中的模板，实际上是建立一个通用函数或类，其类内部的类型和函数的形参类型不具体指定，用一个虚拟的类型来代表。使用模板可以使用户为类或者函数声明一种一般模式，使得类中的某些数据成员或者成员函数的参数、返回值取得任意类型。</p>
-<p>模板功能非常强大，是c++中代码复用的一种常见方式，是c++支持参数化多态的工具，也是许多c++标准库建立的基础，如STL的各种容器库，IO Stream等等。</p>
-<span id="3-两者的区别" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-两者的区别">3. 两者的区别：</h4>
-<p>模板是泛型的基础，泛型是模板的推广。</p>
-<ul>
-<li>泛型的具体类型的确定是在程序运行时，而模板的实例化是在编译时确定的；</li>
-<li>泛型无特化（自定义实现特定类型的处理），模板特化可以针对特定类型处理；</li>
-<li>泛型无部分特化，模板有；</li>
-<li>模板支持模板类型的形参（虽然一般不那样做）泛型不可以。</li>
-</ul>
-<span id="二模板的机制和格式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二模板的机制和格式">（二）模板的机制和格式：</h3>
-<ul>
+<p data-desk-line="20">类属（参数化多态）强调把<strong>类型</strong>作为参数来抽象逻辑，让代码从单一固定数据类型里抽离出来，把被处理对象的类型也当成参数传入。</p>
+<p data-desk-line="22">用于表达逻辑结构相同，但具体数据根据元素类型不同的数据对象的通用行为。</p>
+<span id="2-模板" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-模板" data-desk-line="24">2. 模板：</h4>
+<p data-desk-line="26">模板是一种对类型进行参数化的工具，模板是泛型编程的基础。</p>
+<p data-desk-line="28">C++ 模板可以接受<strong>类型、值或其他模板</strong>作为参数。以函数模板为例，先用类型参数表示函数要处理的数据类型，再由编译器结合实际给出的模板实参，按需实例化相应的函数。</p>
+<p data-desk-line="30">作为 C++ 支持参数化多态与编译期代码复用的基础机制，模板撑起了 STL 容器库、算法库以及 IO Stream 等众多标准库组件。</p>
+<span id="3-两者的区别" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-两者的区别" data-desk-line="32">3. 两者的区别：</h4>
+<p data-desk-line="34"><strong>泛型编程是一种编程思路</strong>，模板是 C++ 实现它的主要工具。以比较两个值为例，泛型编程要考虑哪些类型可以共用这套比较逻辑。写成函数模板后，编译器再检查具体类型是否支持需要的操作。</p>
+<p data-desk-line="36">对于需要单独处理的类型，C++ 提供了重载和特化。类模板支持偏特化，函数模板可以重载或全特化。模板本身也可以作为另一个模板的参数。</p>
+<span id="二模板的机制和格式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二模板的机制和格式" data-desk-line="38">（二）模板的机制和格式：</h3>
+<ul data-desk-line="40">
 <li>
 <p>模板的声明和定义：只能放在全局，命名空间或者类范围内进行，即不能在局部范围或者函数内部进行，比如不能在main函数中声明和定义一个模板。</p>
 </li>
 <li>
-<p>工作原理：模板定义并不是真正的定义了一个函数或者类，而是编译器根据程序员缩写的模板和形参来自己写出一个对应版本的定义，这个过程叫做模板实例化。编译器成成的版本通常被称为模板的实例。编译器为程序员生成对应版本的具体过程。类似宏替换。</p>
-<p>模板在没有调用之前是不会生成代码的。</p>
-<p>由于编译器并不会直接编译模板本身，所以模板的定义通常放在头文件中。</p>
+<p><strong>模板实例化</strong>指编译器根据模板定义和具体实参生成相应的函数或类等实体。在读到模板定义时，编译器就会检查语法和不依赖模板参数的名字。依赖参数的部分还要等到实例化时结合实参检查。</p>
+<p><strong>模板定义通常放在头文件中</strong>，便于需要隐式实例化的编译单元看到完整定义。</p>
 </li>
 <li>
 <p>格式：</p>
 <p>template&#x3C;class 形参名1，class 形参名2，...></p>
 <p>返回类型  函数名（参数列表）{函数体} /class 类名 { 类的内部定义 } ;</p>
-<p>template和class是关键字，形参前的class可以用typename关键字替代，一般情况下typename和class没有什么区别。</p>
-<p>&#x3C;>里面的参数叫做模板形参，模板形参和函数形参很像，但是模板形参不能为空，一旦声明了模板就可以使用模板形参的形参名作为变量声明、作为返回类型或者作为传入参数，即可以使用内置类型的地方都可以使用模板形参名。</p>
-<p>模板形参在调用该模板相关内容时根据其提供的模板实参类型来初始化模板形参，也就是说一旦编译器确定了实际的模板实参类型就可以称它实例化了模板的一个实例。</p>
 </li>
+</ul>
+<p data-desk-line="52">template 和 class 都是关键字；用来声明模板类型形参时，形参前的 class 可以直接换成 typename，两者含义相同（但在模板内部指代依赖作用域类型名等语法位置上，typename 另有专门用途）。</p>
+<p data-desk-line="54">尖括号中写模板形参。以 <code>template&#x3C;class T></code> 为例，可以用 T 声明函数返回类型、参数和局部变量，具体操作必须适用于代入的类型。</p>
+<ul data-desk-line="56">
 <li>
-<p>分类：分为函数模版和类模版。</p>
+<p>下面先看函数模板和类模板，C++ 中还有别名模板、变量模板等。</p>
 </li>
 <li>
 <p>模板形参作用域：和函数形参/变量类似，是普通的作用域规则。</p>
 </li>
 <li>
 <p>模版实例化：</p>
-<p>隐式实例化：在运行期间生成实例，对于某个对象/函数调用，编译器会自动使用提供的模板实参生成具体的函数或类。一般来说，编译器也会从函数的实参中推导出模板实参。（也就是实例化的内容为&#x3C;T>）</p>
-<p>显式实例化：在编译期间就会生成实例，对于某个对象/函数调用，明确指定T的实例化类型。（实例化的内容为&#x3C;int>等具体类型）</p>
+<p><strong>隐式实例化</strong>发生在编译期间。例如调用 <code>compare(1, 2)</code> 时，编译器从实参推导出 T 是 int，并在需要时实例化函数。写成 <code>compare&#x3C;int>(1, 2)</code> 只是显式指定模板实参，这个调用仍能触发隐式实例化。</p>
+<p><strong>显式实例化</strong>由专门的声明或定义指定。例如在下文的函数模板定义后面写 <code>template int compare&#x3C;int>(int, int);</code>，就是一个显式实例化定义。</p>
 <p>问题：</p>
-<p>在我们使用类模板时，只有当代码中使用了类模板的一个实例的名字，而且上下文环境要求必须存在类的定义时，这个类模板才被实例化。</p>
-<ol>
+</li>
+</ul>
+<p data-desk-line="68">下面只讨论常见的隐式实例化。什么时候编译器需要看到类的完整定义？除了定义对象这类明确要求完整类型的地方，还要看类型是否完整会不会影响表达式的含义。比如要判断两种指针之间能否进行派生类到基类的转换，编译器就需要知道继承关系。下面的 sizeof 和 new 都是针对类对象本身。</p>
+<ol data-desk-line="70">
 <li>
 <p>声明一个类模板的指针和引用，不会引起类模板的实例化，因为没有必要知道该类的定义。</p>
 </li>
@@ -95,61 +93,66 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <p>引用类模板的成员会导致类模板被编译器实例化。</p>
 </li>
 <li>
-<p>需要注意的是，类模板的成员函数本身也是一个模板。标准C++要求这样的成员函数只有在被调用或者取地址的时候，才被实例化。用来实例化成员函数的类型，就是其成员函数要调用的那个类对象的类型。</p>
+<p>类模板的普通成员函数不一定另有自己的模板参数。实例化类时通常只需要这些成员函数的声明，调用或取地址等操作需要定义时，再实例化对应的函数体。</p>
 </li>
 </ol>
-</li>
-<li>
-<p>实例化优化 ：当模板被调用时才会被编译，那么就会存在这样一种情况——相同的实例化可能出现在多个文件对象中。当两个或多个独立编译地源文件适用了相同的模板，并提供了相同的模板参数时，每个文件中就都会有该模板的一个实例。</p>
-<p>为了控制显式实例化，可以用关键字extern显式实例化声明，这表示承诺在程序的其他位置有该实例化的一个非extern声明（定义）。</p>
-<p>由于编译器在使用一个模板时自动对其实例化，因此extern声明必须出现在任何用此实例化版本的代码之前。</p>
-</li>
+<ul data-desk-line="82">
+<li>同一头文件中的模板被多个源文件以相同实参使用时，可能重复进行实例化。对于常用的固定组合，可以在头文件里提前写 <code>extern template int compare&#x3C;int>(int, int);</code>，在一个源文件里提供对应的显式实例化定义。其余包含此头文件的源文件就可以复用该实例。</li>
 </ul>
-<span id="三简单函数模版和类模版的实现" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三简单函数模版和类模版的实现">（三）简单函数模版和类模版的实现：</h3>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="三简单函数模版和类模版的实现" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三简单函数模版和类模版的实现" data-desk-line="84">（三）简单函数模版和类模版的实现：</h3>
+<div class="code-block" data-desk-line="86"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="86"><code>#include&#x3C;iostream>
 using namespace std;
 template &#x3C;typename T>  
 int compare(T t1, T t2) //简单的模版函数
 {
 	if (t1 > t2)
 		return 1;
-	if (t1 == t2)
-		return 0;
-	if (t1 &#x3C; t2)
-		return -1;
+    if (t1 &#x3C; t2)
+        return -1;
+    return 0; // 这里假设两个值可按全序比较，不考虑 NaN 等无序情况
 }
 template &#x3C;typename T> 
-class compare //简单的模版类
+class CompareValue // 与上面的函数模板使用不同的名字
 {
 private:
 	T _val;
 public:
-	explicit compare(T&#x26; val) : _val(val) { }
-	explicit compare(T&#x26;&#x26; val) : _val(val) { }
-	bool operator==(T&#x26; t)
+    explicit CompareValue(const T&#x26; val) : _val(val) {}
+    bool operator==(const T&#x26; t) const
 	{
 		return _val == t;
 	}
 };
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——模版(一)"}],["$","p",null,{"className":"article-deck","children":"从泛型编程引出模板参数与实例化，再用简单代码展示函数模板和类模板"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-04-14","children":"2023-04-14"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,872"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一概念","text":"（一）概念：","level":3},{"id":"section-1-泛型编程","text":"1. 泛型编程：","level":4},{"id":"section-2-模板","text":"2. 模板：","level":4},{"id":"section-3-两者的区别","text":"3. 两者的区别：","level":4},{"id":"section-二模板的机制和格式","text":"（二）模板的机制和格式：","level":3},{"id":"section-三简单函数模版和类模版的实现","text":"（三）简单函数模版和类模版的实现：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+int main()
+{
+    CompareValue&#x3C;int> value(3);
+    cout &#x3C;&#x3C; compare(3, 4) &#x3C;&#x3C; " " &#x3C;&#x3C; compare(4, 4) &#x3C;&#x3C; " " &#x3C;&#x3C; compare(4, 3) &#x3C;&#x3C; endl;
+    cout &#x3C;&#x3C; (value == 3) &#x3C;&#x3C; endl;
+    return 0;
+}
+// -1 0 1
+// 1
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——模版(一)"]}],["$","p",null,{"className":"article-deck","children":"从泛型编程引出模板参数与实例化，再用简单代码展示函数模板和类模板"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-04-14","children":"2023-04-14"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,869"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一概念","text":"（一）概念：","level":3},{"id":"section-1-泛型编程","text":"1. 泛型编程：","level":4},{"id":"section-2-模板","text":"2. 模板：","level":4},{"id":"section-3-两者的区别","text":"3. 两者的区别：","level":4},{"id":"section-二模板的机制和格式","text":"（二）模板的机制和格式：","level":3},{"id":"section-三简单函数模版和类模版的实现","text":"（三）简单函数模版和类模版的实现：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-templates-1","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——模版(一) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从泛型编程引出模板参数与实例化，再用简单代码展示函数模板和类模板。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-templates-1/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"C++ 类型转换：四种转换符"]}],["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——模版(二)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-3",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-3/","data-reading-start":"true","children":"c++类——模版(三)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-templates-1"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——模版(一) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从泛型编程引出模板参数与实例化，再用简单代码展示函数模板和类模板。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-templates-1/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"C++ 类型转换：四种转换符"]}],["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——模版(二)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-3",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-3/","data-reading-start":"true","children":"c++类——模版(三)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-templates-1"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

@@ -1,39 +1,40 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T4c0a,<p>例子均使用 C++ 实现。本文保留汉诺塔、二分查找和线性时间选择三个例子。2026 年修订时移除了原稿中只有标题的七个主题，并修正了查找与选择代码；未完成部分仍保存在迁移源稿中。</p>
-<span id="一汉诺塔问题" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一汉诺塔问题">（一）汉诺塔问题：</h3>
-<span id="1-问题" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-问题">1. 问题：</h4>
-<p>汉诺塔问题是一个经典的问题。该问题是在一块铜板装置上，有三根杆(编号A、B、C)，在A杆自下而上、由大到小按顺序放置n个盘子。</p>
-<p>问题的目标是把A杆上的金盘全部移到C杆上，并仍保持原有顺序叠好。</p>
-<p>操作规则：每次只能移动一个盘子，并且在移动过程中三根杆上都始终保持大盘在下，小盘在上，操作过程中盘子可以置于A、B、C任一杆上。</p>
-<span id="2-基本思想" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-基本思想">2. 基本思想：</h4>
-<p>假设共需要移动A柱的n个盘子。</p>
-<p>首先考虑最大的盘子，如果移到B柱，未来仍需要移动到C柱，等于直接从A柱移到C柱，所以可以省略无用的这一步，直接从A->C，那么其他的n-1个盘子应当为其腾出空间移动，移动至B柱，否则此步无法进行。等待最大的移动到C柱之后将这n-1个盘子其移动到C柱，而此过程可以看作新的汉诺塔问题：从B柱到C柱移动n-1个盘子，问题性质不变.......直到只剩最小的盘子，此时可以直接移到C柱，问题的解是显然的。</p>
-<p>由上面的过程和性质，汉诺塔问题显然可以分治解决，将一个复杂的N问题一步步分解为子问题，直到变成1问题，1问题的解是直观的，再逐步合并子问题，得到原问题的解。</p>
-<span id="3-时间复杂度" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-时间复杂度">3. 时间复杂度：</h4>
-<p>设盘子个数为n时，需要T(n)步，把A柱子n-1个盘子移到B柱子，需要T(n-1)步，而A柱子最后一个盘子移到C柱子1步，B柱子上n-1个盘子移到C柱子上T(n-1)步。
+14:T5006,<p data-desk-line="2">例子均使用 C++ 实现。本文保留汉诺塔、二分查找和线性时间选择三个例子。2026 年修订时移除了原稿中只有标题的七个主题，并修正了查找与选择代码；未完成部分仍保存在迁移源稿中。</p>
+<span id="一汉诺塔问题" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一汉诺塔问题" data-desk-line="4">（一）汉诺塔问题：</h3>
+<span id="1-问题" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-问题" data-desk-line="6">1. 问题：</h4>
+<p data-desk-line="8">汉诺塔问题是一个经典的问题。该问题是在一块铜板装置上，有三根杆(编号A、B、C)，在A杆自下而上、由大到小按顺序放置n个盘子。</p>
+<p data-desk-line="10">问题的目标是把A杆上的金盘全部移到C杆上，并仍保持原有顺序叠好。</p>
+<p data-desk-line="12">操作规则：每次只能移动一个盘子，并且在移动过程中三根杆上都始终保持大盘在下，小盘在上，操作过程中盘子可以置于A、B、C任一杆上。</p>
+<span id="2-基本思想" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-基本思想" data-desk-line="14">2. 基本思想：</h4>
+<p data-desk-line="16">假设共需要移动A柱的n个盘子。</p>
+<p data-desk-line="18">首先考虑最大的盘子，如果移到B柱，未来仍需要移动到C柱，等于直接从A柱移到C柱，所以可以省略无用的这一步，直接从A->C，那么其他的n-1个盘子应当为其腾出空间移动，移动至B柱，否则此步无法进行。等待最大的移动到C柱之后将这n-1个盘子其移动到C柱，而此过程可以看作新的汉诺塔问题：从B柱到C柱移动n-1个盘子，问题性质不变.......直到只剩最小的盘子，此时可以直接移到C柱，问题的解是显然的。</p>
+<p data-desk-line="20">由上面的过程和性质，汉诺塔问题显然可以分治解决，将一个复杂的N问题一步步分解为子问题，直到变成1问题，1问题的解是直观的，再逐步合并子问题，得到原问题的解。</p>
+<span id="3-时间复杂度" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-时间复杂度" data-desk-line="22">3. 时间复杂度：</h4>
+<p data-desk-line="24">设盘子个数为n时，需要T(n)步，把A柱子n-1个盘子移到B柱子，需要T(n-1)步，而A柱子最后一个盘子移到C柱子1步，B柱子上n-1个盘子移到C柱子上T(n-1)步。
 进而可得公式：</p>
-<p><code>T(n) = 2T(n-1) + 1</code>，<code>T(1) = 1</code>。</p>
-<p>因此移动次数为 <code>2^n - 1</code>，时间复杂度为 <code>Θ(2^n)</code>。下面的函数要求 <code>n >= 1</code>；主函数传入 16，注释仅列出原稿中 <code>n = 4</code> 的历史输出。</p>
-<span id="4-代码" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-代码">4. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<p data-desk-line="27"><code>T(n) = 2T(n-1) + 1</code>，<code>T(1) = 1</code>。</p>
+<p data-desk-line="29">因此移动次数为 <code>2^n - 1</code>，时间复杂度为 <code>Θ(2^n)</code>。下面的函数要求 <code>n >= 1</code>；主函数传入 16，注释仅列出原稿中 <code>n = 4</code> 的历史输出。</p>
+<span id="4-代码" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-代码" data-desk-line="31">4. 代码：</h4>
+<div class="code-block" data-desk-line="33"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="33"><code>#include&#x3C;iostream>
 using namespace std;
 //b为辅助的那根柱子，a为盘子所在的柱子，c为要移动到的柱子
 //盘子顺序由小到大排序，最小的为第一个盘子
@@ -73,15 +74,15 @@ int main()
 //第2个盘子由A->C
 //第1个盘子由B->C
 </code></pre></div>
-<span id="二有序二分查找问题" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二有序二分查找问题">（二）有序二分查找问题：</h3>
-<h4 id="section-1-问题-1">1. 问题：</h4>
-<p>在某一个有序序列内查找某个值是否存在。</p>
-<h4 id="section-2-基本思想-1">2. 基本思想：</h4>
-<p>二分查找算法，也称折半搜索算法、对数搜索算法，是一种在有序数组中查找某一特定元素的分治搜索算法。</p>
-<p>下面只讨论已经按升序排列、支持随机访问的数组。若输入尚未有序，应另计排序的成本。</p>
-<p>二分查找算法的搜索过程从数组的中间元素开始，如果中间元素正好是要查找的元素，则搜索过程结束；如果某一特定元素大于或者小于中间元素，则在数组大于或小于中间元素的那一半中查找，而且跟开始一样从中间元素开始比较。如果在某一步骤数组为空，则代表找不到。这种搜索算法每一次比较都使搜索范围缩小一半。</p>
-<p>我们假设查询对象是一个名为array的数组，且为升序排序，使用变量left表示查找范围的左边界，right表示右边界，mid表示中间位置(向下取整)，value为要查找的元素。二分查找算法的实现过程如下：</p>
-<ol>
+<span id="二有序二分查找问题" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二有序二分查找问题" data-desk-line="75">（二）有序二分查找问题：</h3>
+<h4 id="section-1-问题-1" data-desk-line="77">1. 问题：</h4>
+<p data-desk-line="79">在某一个有序序列内查找某个值是否存在。</p>
+<h4 id="section-2-基本思想-1" data-desk-line="81">2. 基本思想：</h4>
+<p data-desk-line="83">二分查找算法，也称折半搜索算法、对数搜索算法，是一种在有序数组中查找某一特定元素的分治搜索算法。</p>
+<p data-desk-line="85">下面只讨论已经按升序排列、支持随机访问的数组。若输入尚未有序，应另计排序的成本。</p>
+<p data-desk-line="87">二分查找算法的搜索过程从数组的中间元素开始，如果中间元素正好是要查找的元素，则搜索过程结束；如果某一特定元素大于或者小于中间元素，则在数组大于或小于中间元素的那一半中查找，而且跟开始一样从中间元素开始比较。如果在某一步骤数组为空，则代表找不到。这种搜索算法每一次比较都使搜索范围缩小一半。</p>
+<p data-desk-line="89">我们假设查询对象是一个名为array的数组，且为升序排序，使用变量left表示查找范围的左边界，right表示右边界，mid表示中间位置(向下取整)，value为要查找的元素。二分查找算法的实现过程如下：</p>
+<ol data-desk-line="91">
 <li>
 <p>初始化数组array的值(有序升序排序)。</p>
 <p>left=0，指向array[ ]的第一个元素。</p>
@@ -95,13 +96,13 @@ int main()
 <p>如果2中判断成立，比较value和 array[mid] 。如果 value == array[mid] ，搜索成功，算法结束，返回相对应的位置或者布尔值；如果 value >array[mid] ，令 left=mid+1，并在下一轮更新中点，继续在数组的后半部分进行搜索，重复2和3步即可；如果 value &#x3C;array[mid] ，令 right=mid-1，同样更新mid，继续在数组的前半部分进行搜索，重复2和3步即可。</p>
 </li>
 </ol>
-<h4 id="section-3-时间复杂度-1">3. 时间复杂度：</h4>
-<p>二分查找每次会使得查找区间缩小一半，从n到n/2，n/4，…，n/2^k。</p>
-<p>k为循环的次数，最坏情况下k次二分之后在区间长度为1时找到了需要的元素。</p>
-<p>当 <code>n >= 1</code> 时，区间长度减半约 <code>log₂n</code> 次后至多剩一个元素，查找过程需要 <code>O(log n)</code> 时间。迭代实现仅维护三个下标，额外空间为 <code>O(1)</code>；输入数组占用的空间和预先排序的成本另计。</p>
-<p>下面用常量引用传入数组，避免原稿按值传参带来的 <code>O(n)</code> 拷贝。数组长度须能用 <code>int</code> 表示；空数组直接返回 -1，未命中也返回 -1，有重复值时返回其中一个匹配位置。</p>
-<h4 id="section-4-代码-1">4. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<h4 id="section-3-时间复杂度-1" data-desk-line="103">3. 时间复杂度：</h4>
+<p data-desk-line="105">二分查找每次会使得查找区间缩小一半，从n到n/2，n/4，…，n/2^k。</p>
+<p data-desk-line="107">k为循环的次数，最坏情况下k次二分之后在区间长度为1时找到了需要的元素。</p>
+<p data-desk-line="109">当 <code>n >= 1</code> 时，区间长度减半约 <code>log₂n</code> 次后至多剩一个元素，查找过程需要 <code>O(log n)</code> 时间。迭代实现仅维护三个下标，额外空间为 <code>O(1)</code>；输入数组占用的空间和预先排序的成本另计。</p>
+<p data-desk-line="111">下面用常量引用传入数组，避免原稿按值传参带来的 <code>O(n)</code> 拷贝。数组长度须能用 <code>int</code> 表示；空数组直接返回 -1，未命中也返回 -1，有重复值时返回其中一个匹配位置。</p>
+<h4 id="section-4-代码-1" data-desk-line="113">4. 代码：</h4>
+<div class="code-block" data-desk-line="115"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="115"><code>#include&#x3C;iostream>
 #include &#x3C;ctime>
 #include &#x3C;random>
 #include&#x3C;vector>
@@ -153,14 +154,14 @@ int main()
 }
 //运行结果随机
 </code></pre></div>
-<h3 id="section-三线性时间选择">（三）线性时间选择：</h3>
-<h4 id="section-1-问题-2">1. 问题：</h4>
-<p>给定线性序集中n个元素（元素不重复）和一个整数k，1≤k≤n，要求找出这n个元素中第k小的元素。</p>
-<h4 id="section-2-基本思想-2">2. 基本思想：</h4>
-<p>使用线性时间选择算法Select()，此方法实际上是从快速排序方法上改进而来的。</p>
-<p>这里求的是当前区间 <code>[p,r]</code> 内第 <code>k</code> 小的值，<code>k</code> 从 1 开始计数，并非原数组的下标。下面沿用原稿“元素互不相同”的前提。区间不超过 75 个元素时直接排序；75 只是本例的小规模处理阈值，不是算法的适用下限。</p>
-<p>步骤为：</p>
-<ol>
+<h3 id="section-三线性时间选择" data-desk-line="169">（三）线性时间选择：</h3>
+<h4 id="section-1-问题-2" data-desk-line="171">1. 问题：</h4>
+<p data-desk-line="173">给定线性序集中n个元素（元素不重复）和一个整数k，1≤k≤n，要求找出这n个元素中第k小的元素。</p>
+<h4 id="section-2-基本思想-2" data-desk-line="175">2. 基本思想：</h4>
+<p data-desk-line="177">使用线性时间选择算法Select()，此方法实际上是从快速排序方法上改进而来的。</p>
+<p data-desk-line="179">这里求的是当前区间 <code>[p,r]</code> 内第 <code>k</code> 小的值，<code>k</code> 从 1 开始计数，并非原数组的下标。下面沿用原稿“元素互不相同”的前提。区间不超过 75 个元素时直接排序；75 只是本例的小规模处理阈值，不是算法的适用下限。</p>
+<p data-desk-line="181">步骤为：</p>
+<ol data-desk-line="183">
 <li>
 <p>每五个元素组成一组，把完整组的第三小元素交换到区间前端。令 <code>m = floor(n/5)</code>；末尾不足五个的元素暂不参与选基准，仍参与后面的全区间划分。</p>
 </li>
@@ -175,13 +176,13 @@ int main()
 <p>基准在当前区间的排名是 <code>rank = q-p+1</code>。若 <code>k == rank</code>，直接返回它；若 <code>k &#x3C; rank</code>，在左区间查第 <code>k</code> 小；否则在右区间查第 <code>k-rank</code> 小。</p>
 </li>
 </ol>
-<h4 id="section-3-时间复杂度-2">3. 时间复杂度：</h4>
-<p>五元分组保证基准两侧各至少有 <code>3n/10-O(1)</code> 个元素，因此查找排名时至多递归处理 <code>7n/10+O(1)</code> 个元素。还需计入递归选择中位数的 <code>T(floor(n/5))</code>，不能只写划分后的一次递归。</p>
-<p>递推上界为 <code>T(n) &#x3C;= T(floor(n/5)) + T(7n/10+O(1)) + O(n)</code>。两项递归规模的主要部分相加为 <code>9n/10</code>，可用代入法证明 <code>T(n)=O(n)</code>。这不是等规模子问题，不能直接套用上一篇列出的简化主定理。</p>
-<p>排名分支和递推依据见 <a href="https://courses.csail.mit.edu/6.046/spring03/handouts/lec6.pdf" rel="noopener noreferrer">MIT 6.046 Lecture 6</a> 与 <a href="https://web.stanford.edu/class/archive/cs/cs161/cs161.1168/lecture5.pdf" rel="noopener noreferrer">Stanford CS161 Lecture 5</a>。</p>
-<h4 id="section-4-代码-2">4. 代码：</h4>
-<p>以下为本次修正后的代码。它会原地调整 <code>[p,r]</code>；要求数组长度可用 <code>int</code> 表示，且元素互不相同。无效区间或排名抛出异常。</p>
-<div class="code-block"><div class="code-toolbar"><span>cpp</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&#x3C;iostream></span></span>
+<h4 id="section-3-时间复杂度-2" data-desk-line="191">3. 时间复杂度：</h4>
+<p data-desk-line="193">五元分组保证基准两侧各至少有 <code>3n/10-O(1)</code> 个元素，因此查找排名时至多递归处理 <code>7n/10+O(1)</code> 个元素。还需计入递归选择中位数的 <code>T(floor(n/5))</code>，不能只写划分后的一次递归。</p>
+<p data-desk-line="195">递推上界为 <code>T(n) &#x3C;= T(floor(n/5)) + T(7n/10+O(1)) + O(n)</code>。两项递归规模的主要部分相加为 <code>9n/10</code>，可用代入法证明 <code>T(n)=O(n)</code>。这不是等规模子问题，不能直接套用上一篇列出的简化主定理。</p>
+<p data-desk-line="197">排名分支和递推依据见 <a href="https://courses.csail.mit.edu/6.046/spring03/handouts/lec6.pdf" rel="noopener noreferrer">MIT 6.046 Lecture 6</a> 与 <a href="https://web.stanford.edu/class/archive/cs/cs161/cs161.1168/lecture5.pdf" rel="noopener noreferrer">Stanford CS161 Lecture 5</a>。</p>
+<h4 id="section-4-代码-2" data-desk-line="199">4. 代码：</h4>
+<p data-desk-line="201">以下为本次修正后的代码。它会原地调整 <code>[p,r]</code>；要求数组长度可用 <code>int</code> 表示，且元素互不相同。无效区间或排名抛出异常。</p>
+<div class="code-block" data-desk-line="203"><div class="code-toolbar"><span>cpp</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="203"><code class="hljs language-cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&#x3C;iostream></span></span>
 <span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&#x3C;vector></span></span>
 <span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&#x3C;algorithm></span></span>
 <span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&#x3C;random></span></span>
@@ -273,25 +274,27 @@ int main()
 	<span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;
 }
 <span class="hljs-comment">// 对这组1至1000的输入，第k小的值应当为k；旧随机输出已移除。</span>
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page algorithm-reading","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#algorithms","children":["算法与数据结构",["$","span",null,{"children":13}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"算法——分治算法(2)"}],["$","p",null,{"className":"article-deck","children":"通过汉诺塔、二分查找与线性选择，说明分治递归、区间边界和复杂度的推导"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-24","children":"2023-03-24"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,182"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","算法",{"href":"/blog/#tag=%E7%AE%97%E6%B3%95","children":"算法"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一汉诺塔问题","text":"（一）汉诺塔问题：","level":3},{"id":"section-1-问题","text":"1. 问题：","level":4},{"id":"section-2-基本思想","text":"2. 基本思想：","level":4},{"id":"section-3-时间复杂度","text":"3. 时间复杂度：","level":4},{"id":"section-4-代码","text":"4. 代码：","level":4},{"id":"section-二有序二分查找问题","text":"（二）有序二分查找问题：","level":3},{"id":"section-1-问题-1","text":"1. 问题：","level":4},{"id":"section-2-基本思想-1","text":"2. 基本思想：","level":4},{"id":"section-3-时间复杂度-1","text":"3. 时间复杂度：","level":4},{"id":"section-4-代码-1","text":"4. 代码：","level":4},{"id":"section-三线性时间选择","text":"（三）线性时间选择：","level":3},{"id":"section-1-问题-2","text":"1. 问题：","level":4},{"id":"section-2-基本思想-2","text":"2. 基本思想：","level":4},{"id":"section-3-时间复杂度-2","text":"3. 时间复杂度：","level":4},{"id":"section-4-代码-2","text":"4. 代码：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",[["$","$L12","0",{"html":"$13"}]],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page algorithm-reading","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#algorithms","children":["算法与数据结构",["$","span",null,{"children":13}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["算法——分治算法(2)"]}],["$","p",null,{"className":"article-deck","children":"通过汉诺塔、二分查找与线性选择，说明分治递归、区间边界和复杂度的推导"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-24","children":"2023-03-24"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,182"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","算法",{"href":"/blog/#tag=%E7%AE%97%E6%B3%95","children":"算法"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一汉诺塔问题","text":"（一）汉诺塔问题：","level":3},{"id":"section-1-问题","text":"1. 问题：","level":4},{"id":"section-2-基本思想","text":"2. 基本思想：","level":4},{"id":"section-3-时间复杂度","text":"3. 时间复杂度：","level":4},{"id":"section-4-代码","text":"4. 代码：","level":4},{"id":"section-二有序二分查找问题","text":"（二）有序二分查找问题：","level":3},{"id":"section-1-问题-1","text":"1. 问题：","level":4},{"id":"section-2-基本思想-1","text":"2. 基本思想：","level":4},{"id":"section-3-时间复杂度-1","text":"3. 时间复杂度：","level":4},{"id":"section-4-代码-1","text":"4. 代码：","level":4},{"id":"section-三线性时间选择","text":"（三）线性时间选择：","level":3},{"id":"section-1-问题-2","text":"1. 问题：","level":4},{"id":"section-2-基本思想-2","text":"2. 基本思想：","level":4},{"id":"section-3-时间复杂度-2","text":"3. 时间复杂度：","level":4},{"id":"section-4-代码-2","text":"4. 代码：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,[["$","$L13","0",{"html":"$14"}]],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"divide-and-conquer-examples","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"算法——分治算法(2) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过汉诺塔、二分查找与线性选择，说明分治递归、区间边界和复杂度的推导。"}],["$","link","2",{"rel":"canonical","href":"/blog/divide-and-conquer-examples/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-operator-overloading-3/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——运算符重载(三)"]}],["$","$Lf",null,{"href":"/blog/python-sets/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(六)集合"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","dummy-node-linked-lists",{"children":[["$","$Lf",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","in-place-hash",{"children":[["$","$Lf",null,{"href":"/blog/in-place-hash/","data-reading-start":"true","children":"原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","linked-list-basics",{"children":[["$","$Lf",null,{"href":"/blog/linked-list-basics/","data-reading-start":"true","children":"链表（一）：节点引用、next连接与插入删除"}],["$","span",null,{"children":"算法与数据结构"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"divide-and-conquer-examples"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],["$","$Lf",null,{"href":"/blog/merge-sort/","children":"体验归并排序"}]]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12","$a:0:1:d:r:props:children:0:props:children:1:props:headings:13","$a:0:1:d:r:props:children:0:props:children:1:props:headings:14"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"算法——分治算法(2) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过汉诺塔、二分查找与线性选择，说明分治递归、区间边界和复杂度的推导。"}],["$","link","2",{"rel":"canonical","href":"/blog/divide-and-conquer-examples/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-operator-overloading-3/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——运算符重载(三)"]}],["$","$L10",null,{"href":"/blog/python-sets/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(六)集合"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","dummy-node-linked-lists",{"children":[["$","$L10",null,{"href":"/blog/dummy-node-linked-lists/","data-reading-start":"true","children":"哑节点（一）：合并两个有序链表、移除链表元素与删除链表的倒数第N个结点"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","in-place-hash",{"children":[["$","$L10",null,{"href":"/blog/in-place-hash/","data-reading-start":"true","children":"原地哈希（一）：缺失的第一个正数、消失的数字与错误的集合"}],["$","span",null,{"children":"算法与数据结构"}]]}],["$","li","linked-list-basics",{"children":[["$","$L10",null,{"href":"/blog/linked-list-basics/","data-reading-start":"true","children":"链表（一）：节点引用、next连接与插入删除"}],["$","span",null,{"children":"算法与数据结构"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"divide-and-conquer-examples"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],["$","$L10",null,{"href":"/blog/merge-sort/","children":"体验归并排序"}]]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12","$a:0:1:d:r:props:children:0:props:children:1:props:headings:13","$a:0:1:d:r:props:children:0:props:children:1:props:headings:14"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

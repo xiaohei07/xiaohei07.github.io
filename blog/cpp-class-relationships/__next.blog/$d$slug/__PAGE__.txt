@@ -1,35 +1,36 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T2593,<span id="一依赖" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一依赖">（一）依赖：</h3>
-<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念">1. 概念：</h4>
-<p>是一种使用关系，耦合度最弱。
-类A使用类B的一部分属性和方法，不会主动改变类B的内容，但是类B的变化会影响到A。
-具有偶然性、临时性。</p>
-<span id="2-体现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-体现">2. 体现：</h4>
-<ul>
+14:T3409,<span id="一依赖" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一依赖" data-desk-line="2">（一）依赖：</h3>
+<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念" data-desk-line="4">1. 概念：</h4>
+<p data-desk-line="6">当程序拆分成多个相互配合的类时，写代码前常需要理清一件事：这个类只是临时拿另一个类当参数用一下，还是要长期保存对方的指针或引用，甚至直接把对方当成自身成员来统一管理创建与销毁。在面向对象设计里，类与类之间常见的关系可以归纳为依赖、关联、聚合、组合、实现和继承六种；其中<strong>依赖是一种临时性的使用关系</strong>，通常耦合较弱。
+在依赖关系中，类 A 并不把类 B 保存为自己的成员变量，只是在某次操作里临时调用类 B 提供的属性或方法；一旦类 B 对外接口发生变化，依赖它的类 A 往往也会跟着受影响。
+例如，在成员函数里临时创建另一个类的对象，或者通过参数接收它并调用其中的方法。函数返回后，调用方通常不需要把这个对象保存为自己的成员。</p>
+<span id="2-体现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-体现" data-desk-line="10">2. 体现：</h4>
+<ul data-desk-line="12">
 <li>类B作为类A的成员函数参数。</li>
 <li>类B作为A的成员函数的局部变量</li>
 <li>类A的成员函数调用的类B的静态方法</li>
 </ul>
-<span id="3-代码" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-代码">3. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="3-代码" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-代码" data-desk-line="16">3. 代码：</h4>
+<div class="code-block" data-desk-line="18"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="18"><code>#include&#x3C;iostream>
 using namespace std;
 class B
 {
@@ -74,158 +75,135 @@ int main()
 //showB
 //showB
 </code></pre></div>
-<span id="二关联" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二关联">（二）关联：</h3>
-<h4 id="section-1-概念-1">1. 概念：</h4>
-<p>关联是对象之间的一种引用关系，用于表示一类对象与另一类对象的联系。</p>
-<p>关连也是一种弱从属关系，是可以有方向的，可以是单向也可以是双向的。</p>
-<p>关联体现的是两个类之间的一种强依赖关系，不存在偶然性和临时性，一般是长期性的、平等的。</p>
-<p>依赖和关联都是一个类用乐另一个类，但是前者是使用，后者是拥有。</p>
-<h4 id="section-2-体现-1">2. 体现：</h4>
-<ul>
-<li>被关联类B以类的属性形式出来在关联类A中。</li>
+<span id="二关联" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二关联" data-desk-line="65">（二）关联：</h3>
+<h4 id="section-1-概念-1" data-desk-line="67">1. 概念：</h4>
+<p data-desk-line="69">如果两个对象在一次函数调用结束后还要继续保持联系（比如互相保存对方的指针或引用以便随时调用），就从临时依赖进入了关联关系。关联用来表达一类对象与另一类对象之间相对稳定的引用联系。</p>
+<p data-desk-line="71">关联也是一种弱从属关系，可以带方向，既可以是单向引用，也可以像下面代码那样互持指针形成双向关联。</p>
+<p data-desk-line="73">相比函数调用期间才发生的依赖，<strong>关联体现的是类与类之间持久的引用关系</strong>，只要保存指针或引用的对象还存活、双方绑定的引用仍有效，就能随时互相访问（注意使用指针时要保证被指向对象未提前销毁，否则就会出现悬空指针）。</p>
+<p data-desk-line="75">依赖和关联都是一个类用到了另一个类，区别在于<strong>前者只是临时使用，后者则是长期拥有引用</strong>。</p>
+<h4 id="section-2-体现-1" data-desk-line="77">2. 体现：</h4>
+<ul data-desk-line="79">
+<li>被关联类B以类的属性形式出现在关联类A中。</li>
 <li>关联类A引用了一个类型为被关联类B的全局变量。</li>
 </ul>
-<h4 id="section-3-代码-1">3. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<h4 id="section-3-代码-1" data-desk-line="82">3. 代码：</h4>
+<div class="code-block" data-desk-line="84"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="84"><code>#include&#x3C;iostream>
 using namespace std;
-//A和B是关联关系：
+// 两个对象分别保存对方的地址，建立双向关联。
 class Me;
 class You
 {
-private: 
-	Me* pm;
+    Me* pm = nullptr;
 public:
-	void printMe();
-	void printYou();
+    void bind(Me&#x26; m) { pm = &#x26;m; }
+    void printMe();
+    void printYou();
 };
 class Me
 {
-private:
-	You* py;
+    You* py = nullptr;
 public:
-	void printme();
-	void printyou();
+    void bind(You&#x26; y) { py = &#x26;y; }
+    void printme();
+    void printyou();
 };
 void You::printMe()
 {
 	cout &#x3C;&#x3C; "You:" &#x3C;&#x3C; endl;
-	pm->printme();
+	if (pm) pm->printme();
 	return;
 }
 void You::printYou()
 {
-	cout &#x3C;&#x3C; "我中有你" &#x3C;&#x3C; endl;
+	cout &#x3C;&#x3C; "你中有我" &#x3C;&#x3C; endl;
 	return;
 }
 void Me::printyou()
 {
 	cout &#x3C;&#x3C; "Me:" &#x3C;&#x3C; endl;
-	py->printYou();
+	if (py) py->printYou();
 	return;
 }
 void Me::printme()
 {
-	cout &#x3C;&#x3C; "你中有我" &#x3C;&#x3C; endl;
+	cout &#x3C;&#x3C; "我中有你" &#x3C;&#x3C; endl;
 	return;
 }
 int main() 
 {
-	Me zzh;
-	zzh.printyou();
-	zzh.printme();
-	You xxx;
-	xxx.printMe();
-	xxx.printYou();
+    Me zzh;
+    You xxx;
+    zzh.bind(xxx);
+    xxx.bind(zzh);
+    // 只在两个对象都存活时使用这些指针。
+    zzh.printyou();
+    zzh.printme();
+    xxx.printMe();
+    xxx.printYou();
 	return 0;
 }
 
-//
+//运行结果
 //Me:
-//我中有你
-//你中有我
-//You :
 //你中有我
 //我中有你
+//You:
+//我中有你
+//你中有我
 </code></pre></div>
-<span id="三聚合" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三聚合">（三）聚合：</h3>
-<h4 id="section-1-概念-2">1. 概念：</h4>
-<p>聚合关系又名委托关系，聚合关系是关联关系的一种，是一种强关联关系，是整体和部分之间的关系，是has-a的关系。</p>
-<p>聚合关系也是一种弱所属关系，整体和部分之间是可分离的，具有各自的生命周期，部分可以属于多个整体的对象，也可以为多个整体对象共享。</p>
-<p>聚合和关联的区别主要是语义，关联的两个对象一般是平等的，而聚合一般不是平等的。</p>
-<h4 id="section-2-体现-2">2. 体现：</h4>
-<p>聚合通过成员对象来实现的。</p>
-<p>聚合需要配合语义，结合上下文才能判断出是否为聚合，无法直接判断。</p>
-<h4 id="section-3-代码-2">3. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="三聚合" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三聚合" data-desk-line="150">（三）聚合：</h3>
+<h4 id="section-1-概念-2" data-desk-line="152">1. 概念：</h4>
+<p data-desk-line="154">聚合关系是关联关系的一种，表示<strong>整体和部分（has-a）的关系</strong>。</p>
+<p data-desk-line="156">聚合也是一种弱所属关系：整体和部分之间可以分离，<strong>各自拥有独立的生命周期</strong>，部分对象既可以属于多个整体对象，也可以被多个整体对象共享。</p>
+<p data-desk-line="158">聚合和一般关联的主要区别在于语义：关联的两个对象通常是平等的，而聚合区分整体与部分，地位并不平等。</p>
+<h4 id="section-2-体现-2" data-desk-line="160">2. 体现：</h4>
+<p data-desk-line="162">例如，把几幢房子登记在一个小区里。小区用引用记录已有的房子，撤销这份登记也不会销毁房子。</p>
+<p data-desk-line="164">如果只看类里放了指针或引用成员，很难直接分清是一般关联还是聚合，最终还要结合业务语义看两者是否构成“整体与部分”，以及部分能否脱离整体继续存活。</p>
+<h4 id="section-3-代码-2" data-desk-line="166">3. 代码：</h4>
+<div class="code-block" data-desk-line="168"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="168"><code>#include &#x3C;iostream>
+#include &#x3C;string>
 using namespace std;
-class Husband;
-class Wife;
-class House
-{
-private:
-	string name;
+
+class House {
+    string name;
 public:
-	House(string s="家"):name(s){}
-	void showname()
-	{
-		cout &#x3C;&#x3C; "家:" &#x3C;&#x3C; name &#x3C;&#x3C; endl;
-	}
+    explicit House(const string&#x26; s) : name(s) {}
+    void showname() const { cout &#x3C;&#x3C; "房子:" &#x3C;&#x3C; name &#x3C;&#x3C; endl; }
 };
-class Husband 
-{
-private:
-	House h;
-	string name;
+
+// 为了演示，只登记一幢房子。
+class Community {
+    const House&#x26; house;
 public:
-	Husband(string s1, string s2="zzh") :h(s1),name(s2) 
-	{
-	}
-	void showHouse() 
-	{
-		h.showname();
-		cout &#x3C;&#x3C; "丈夫" &#x3C;&#x3C; name &#x3C;&#x3C; endl;
-	}
+    explicit Community(House&#x26; h) : house(h) {}
+    void showHouse() const { house.showname(); }
 };
-class Wife
+
+int main()
 {
-private:
-	House h;
-	string name;
-public:
-	Wife(string s1, string s2 = "xxx") :h(s1), name(s2)
-	{
-	}
-	void showHouse()
-	{
-		h.showname();
-		cout &#x3C;&#x3C; "妻子:"&#x3C;&#x3C;name &#x3C;&#x3C; endl;
-	}
-};
-int main() 
-{
-	Husband me("home");
-	Wife who("Home");
-	me.showHouse();
-	who.showHouse();
-	return 0;
+    House home("A");
+    {
+        Community community(home);
+        community.showHouse();
+    } // community 在这里析构，home 仍存活
+    home.showname();
+    return 0;
 }
-//运行结果：
-//家:home
-//丈夫zzh
-//家 : Home
-//妻子 : xxx
+//运行结果
+//房子:A
+//房子:A
 </code></pre></div>
-<span id="四组合" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四组合">（四）组合：</h3>
-<h4 id="section-1-概念-3">1. 概念：</h4>
-<p>也是关联关系的一种特例，是整体和部分的关系，一个对象（是部分）被放到另一个对象中（是整体），是contains-a的关系。</p>
-<p>是一种强所属关系（比聚合更强），和聚合不同的是，整体和部分是不可分的，具有相同的生命周期，整体（组合类）可以控制部分（被组合类）的生命周期，整体的对象不存在，则部分的对象也不存在，也就是部分对象不能独立存在。</p>
-<p>相比聚合，组合的两个对象的不平等性进一步加大。</p>
-<h4 id="section-2-体现-3">2. 体现：</h4>
-<p>同聚合关系，组合也是通过成员对象来实现的。</p>
-<p>组合也需要配合语义，结合上下文才能判断出是否为聚合，无法直接判断。</p>
-<p>聚合和组合的最关键区别是两个对象的生命周期是否一致，而不是出现的形式。</p>
-<h4 id="section-3-代码-3">3. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="四组合" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四组合" data-desk-line="203">（四）组合：</h3>
+<h4 id="section-1-概念-3" data-desk-line="205">1. 概念：</h4>
+<p data-desk-line="207">组合也是关联关系的一种特例，同样表示整体和部分的关系：把作为部分的对象放到作为整体的对象中，体现<strong>contains-a</strong>的包含关系。</p>
+<p data-desk-line="209">这是一种比聚合更强的强所属关系：整体和部分不可分离，<strong>具有相同的生命周期</strong>——整体（组合类）控制部分（被组合类）的生命周期，整体对象不存在时部分对象也不存在，部分不能独立存在。</p>
+<p data-desk-line="211">因此相比聚合，组合中整体与部分的不平等性进一步加大。</p>
+<h4 id="section-2-体现-3" data-desk-line="213">2. 体现：</h4>
+<p data-desk-line="215">组合可以直接使用值成员，例如下文的 person 对象自己管理成员对象 e 的生命周期。</p>
+<p data-desk-line="217">同样，只凭代码里有没有写成员变量也很难一眼区分，比如外层类内部用指针手动管理并在析构函数里一并释放，在语义上也可能属于组合，所以仍要结合对象归属和语义判断。</p>
+<p data-desk-line="219"><strong>区分聚合和组合，关键看部分对象与整体对象的生命周期是否绑定在一起</strong>，不能单凭成员变量写成引用、指针还是值成员下定论。</p>
+<h4 id="section-3-代码-3" data-desk-line="221">3. 代码：</h4>
+<div class="code-block" data-desk-line="223"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="223"><code>#include&#x3C;iostream>
 using namespace std;
 class eye
 {
@@ -268,13 +246,14 @@ int main()
 //左眼 : 1
 //右眼 : 1
 </code></pre></div>
-<span id="五实现" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五实现">（五）实现：</h3>
-<h4 id="section-1-概念-4">1. 概念：</h4>
-<p>是接口与实现类之间的关系，在此关系中，类实现接口，类中的操作实现了接口中所声明的所有的抽象操作。</p>
-<h4 id="section-2-体现-4">2. 体现：</h4>
-<p>接口通过纯虚函数来实现，多态就是通过虚函数来实现的。</p>
-<h4 id="section-3-代码-4">3. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="五实现" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五实现" data-desk-line="268">（五）实现：</h3>
+<h4 id="section-1-概念-4" data-desk-line="270">1. 概念：</h4>
+<p data-desk-line="272">实现描述的是抽象接口与具体实现类之间的关系：一个接口规定了必须具备的操作规范，实现了该接口的类需要把其中声明的全部抽象方法补充完整。</p>
+<h4 id="section-2-体现-4" data-desk-line="274">2. 体现：</h4>
+<p data-desk-line="276">在 C++ 里没有单独的 interface 关键字，通常用包含纯虚函数的抽象基类来充当接口，再由派生类重写这些虚函数并借此支持运行时多态。</p>
+<h4 id="section-3-代码-4" data-desk-line="278">3. 代码：</h4>
+<div class="code-block" data-desk-line="280"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="280"><code>#include&#x3C;iostream>
+#include&#x3C;string>
 using namespace std;
 class person
 {
@@ -304,39 +283,41 @@ int main()
 //这是一个人
 //是学生, 名字是:zzh
 </code></pre></div>
-<span id="六继承" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-六继承">（六）继承：</h3>
-<h4 id="section-1-概念-5">1. 概念：</h4>
-<p>继承关系又名泛化关系，是面向对象的三大特征之一，是对象之间耦合度最大的一种关系，表示一般与特殊的关系，是is-a关系。</p>
-<p>继承表达的是一种上下级关系。</p>
-<p>更多内容详见c++类——继承关系。</p>
-<h4 id="section-2-体现-5">2. 体现：</h4>
-<p>通过面向对象的继承机制实现继承关系。</p>
-<h4 id="section-3-代码-5">3. 代码：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<span id="六继承" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-六继承" data-desk-line="313">（六）继承：</h3>
+<h4 id="section-1-概念-5" data-desk-line="315">1. 概念：</h4>
+<p data-desk-line="317">继承是面向对象程序设计的重要机制之一。下例的公有继承表示一般与特殊之间的 <strong>is-a</strong> 关系。</p>
+<p data-desk-line="319">相较于前几种通过持有成员或调用接口来协作的写法，继承直接在类型体系上建立“父类与子类”的上下级派生关系，子类会自动获得基类允许访问的成员定义。</p>
+<p data-desk-line="321">更多继承语法与细节详见同系列《c++类——继承关系》。</p>
+<h4 id="section-2-体现-5" data-desk-line="323">2. 体现：</h4>
+<p data-desk-line="325">通过面向对象的继承机制实现继承关系。</p>
+<h4 id="section-3-代码-5" data-desk-line="327">3. 代码：</h4>
+<div class="code-block" data-desk-line="329"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="329"><code>#include&#x3C;iostream>
 using namespace std;
 class person {};
 class student :public person {};
 </code></pre></div>
-<span id="七不同类之间关系的强弱比较" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-七不同类之间关系的强弱比较">（七）不同类之间关系的强弱比较：</h3>
-<p>继承=实现>组合>聚合>关联>依赖</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——类与类之间的关系"}],["$","p",null,{"className":"article-deck","children":"结合代码区分类之间的依赖、关联、聚合、组合、实现和继承，比较这些关系"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-31","children":"2023-03-31"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,397"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一依赖","text":"（一）依赖：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-体现","text":"2. 体现：","level":4},{"id":"section-3-代码","text":"3. 代码：","level":4},{"id":"section-二关联","text":"（二）关联：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-体现-1","text":"2. 体现：","level":4},{"id":"section-3-代码-1","text":"3. 代码：","level":4},{"id":"section-三聚合","text":"（三）聚合：","level":3},{"id":"section-1-概念-2","text":"1. 概念：","level":4},{"id":"section-2-体现-2","text":"2. 体现：","level":4},{"id":"section-3-代码-2","text":"3. 代码：","level":4},{"id":"section-四组合","text":"（四）组合：","level":3},{"id":"section-1-概念-3","text":"1. 概念：","level":4},{"id":"section-2-体现-3","text":"2. 体现：","level":4},{"id":"section-3-代码-3","text":"3. 代码：","level":4},{"id":"section-五实现","text":"（五）实现：","level":3},{"id":"section-1-概念-4","text":"1. 概念：","level":4},{"id":"section-2-体现-4","text":"2. 体现：","level":4},{"id":"section-3-代码-4","text":"3. 代码：","level":4},{"id":"section-六继承","text":"（六）继承：","level":3},{"id":"section-1-概念-5","text":"1. 概念：","level":4},{"id":"section-2-体现-5","text":"2. 体现：","level":4},{"id":"section-3-代码-5","text":"3. 代码：","level":4},{"id":"section-七不同类之间关系的强弱比较","text":"（七）不同类之间关系的强弱比较：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<span id="七不同类之间关系的强弱比较" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-七不同类之间关系的强弱比较" data-desk-line="336">（七）不同类之间关系的强弱比较：</h3>
+<p data-desk-line="338">临时传参、长期保存引用、管理成员对象的生命周期，各自会给调用方带来不同约束。比如前面的 Community 不负责销毁 House，却需要保证使用引用时 House 仍然存活。具体的耦合程度还取决于接口和实现细节，单凭关系名称无法排出固定的强弱顺序。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——类与类之间的关系"]}],["$","p",null,{"className":"article-deck","children":"结合代码区分类之间的依赖、关联、聚合、组合、实现和继承，比较这些关系"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-31","children":"2023-03-31"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,088"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一依赖","text":"（一）依赖：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-体现","text":"2. 体现：","level":4},{"id":"section-3-代码","text":"3. 代码：","level":4},{"id":"section-二关联","text":"（二）关联：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-体现-1","text":"2. 体现：","level":4},{"id":"section-3-代码-1","text":"3. 代码：","level":4},{"id":"section-三聚合","text":"（三）聚合：","level":3},{"id":"section-1-概念-2","text":"1. 概念：","level":4},{"id":"section-2-体现-2","text":"2. 体现：","level":4},{"id":"section-3-代码-2","text":"3. 代码：","level":4},{"id":"section-四组合","text":"（四）组合：","level":3},{"id":"section-1-概念-3","text":"1. 概念：","level":4},{"id":"section-2-体现-3","text":"2. 体现：","level":4},{"id":"section-3-代码-3","text":"3. 代码：","level":4},{"id":"section-五实现","text":"（五）实现：","level":3},{"id":"section-1-概念-4","text":"1. 概念：","level":4},{"id":"section-2-体现-4","text":"2. 体现：","level":4},{"id":"section-3-代码-4","text":"3. 代码：","level":4},{"id":"section-六继承","text":"（六）继承：","level":3},{"id":"section-1-概念-5","text":"1. 概念：","level":4},{"id":"section-2-体现-5","text":"2. 体现：","level":4},{"id":"section-3-代码-5","text":"3. 代码：","level":4},{"id":"section-七不同类之间关系的强弱比较","text":"（七）不同类之间关系的强弱比较：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-class-relationships","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——类与类之间的关系 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"结合代码区分类之间的依赖、关联、聚合、组合、实现和继承，比较这些关系。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-class-relationships/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-inheritance-2/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——继承(二)"]}],["$","$Lf",null,{"href":"/blog/cpp-inheritance-1/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——继承(一)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-class-relationships"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12","$a:0:1:d:r:props:children:0:props:children:1:props:headings:13","$a:0:1:d:r:props:children:0:props:children:1:props:headings:14","$a:0:1:d:r:props:children:0:props:children:1:props:headings:15","$a:0:1:d:r:props:children:0:props:children:1:props:headings:16","$a:0:1:d:r:props:children:0:props:children:1:props:headings:17","$a:0:1:d:r:props:children:0:props:children:1:props:headings:18","$a:0:1:d:r:props:children:0:props:children:1:props:headings:19","$a:0:1:d:r:props:children:0:props:children:1:props:headings:20","$a:0:1:d:r:props:children:0:props:children:1:props:headings:21","$a:0:1:d:r:props:children:0:props:children:1:props:headings:22","$a:0:1:d:r:props:children:0:props:children:1:props:headings:23","$a:0:1:d:r:props:children:0:props:children:1:props:headings:24"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——类与类之间的关系 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"结合代码区分类之间的依赖、关联、聚合、组合、实现和继承，比较这些关系。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-class-relationships/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-inheritance-2/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——继承(二)"]}],["$","$L10",null,{"href":"/blog/cpp-inheritance-1/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——继承(一)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-class-relationships"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12","$a:0:1:d:r:props:children:0:props:children:1:props:headings:13","$a:0:1:d:r:props:children:0:props:children:1:props:headings:14","$a:0:1:d:r:props:children:0:props:children:1:props:headings:15","$a:0:1:d:r:props:children:0:props:children:1:props:headings:16","$a:0:1:d:r:props:children:0:props:children:1:props:headings:17","$a:0:1:d:r:props:children:0:props:children:1:props:headings:18","$a:0:1:d:r:props:children:0:props:children:1:props:headings:19","$a:0:1:d:r:props:children:0:props:children:1:props:headings:20","$a:0:1:d:r:props:children:0:props:children:1:props:headings:21","$a:0:1:d:r:props:children:0:props:children:1:props:headings:22","$a:0:1:d:r:props:children:0:props:children:1:props:headings:23","$a:0:1:d:r:props:children:0:props:children:1:props:headings:24"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

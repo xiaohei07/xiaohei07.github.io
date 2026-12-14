@@ -1,49 +1,53 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-d:"static/chunks/5587-bf231f55b3fd3ee7.js"
-e:"static/chunks/8612-b99ba8072dd9edd6.js"
-f:"static/chunks/182-3013bbb685a41e87.js"
-10:"static/chunks/app/projects/%5Bproject%5D/%5Bpage%5D/page.project-writing-aa53fa2ba92f4505.js"
-11:I[3498,["5587","$d","8612","$e","182","$f","4067","$10"],"default"]
-12:I[6279,["5587","$d","8612","$e","182","$f","4067","$10"],"FilterLink"]
-13:I[5128,["5587","$d","8612","$e","182","$f","4067","$10"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+d:"static/chunks/7628-37e7d1a8f90a1806.js"
+e:"static/chunks/6226-8309c937cc21cee7.js"
+f:"static/chunks/6284-d96320dc5f08f567.js"
+10:"static/chunks/app/projects/%5Bproject%5D/%5Bpage%5D/page.project-writing-7af6573136684846.js"
+11:I[5100,["7628","$d","6226","$e","6284","$f","4067","$10"],"TrailDisclosure"]
+12:I[1495,["7628","$d","6226","$e","6284","$f","4067","$10"],"default"]
+13:I[7717,["7628","$d","6226","$e","6284","$f","4067","$10"],"FilterLink"]
+14:I[6455,["7628","$d","6226","$e","6284","$f","4067","$10"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page showcase-detail","data-project-page":"shicheng-sqlite-transactions","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$L11",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L11",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L11",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L12",null,{"className":"trail-current","href":"/projects/","children":["个人工具",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"SQLite短事务与并发写入"}],["$","p",null,{"className":"article-deck","children":"以人工确认和任务领取为例，解释DELETE日志、BEGIN IMMEDIATE、条件更新、唯一约束和SAVEPOINT。"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["1,945"," 字"]}],["$","span",null,{"children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span","SQLite",{"children":"SQLite"}],["$","span","SQL",{"children":"SQL"}],["$","span","事务",{"children":"事务"}]]}],false]}],["$","$L13",null,{"headings":[{"id":"section-一一次确认包含的多步写入","text":"一、一次确认包含的多步写入","level":2},{"id":"section-二delete回滚日志与wal的区别","text":"二、DELETE回滚日志与WAL的区别","level":2},{"id":"section-三begin-immediate与写事务资格","text":"三、BEGIN IMMEDIATE与写事务资格","level":2},{"id":"section-四条件更新与版本检查","text":"四、条件更新与版本检查","level":2},{"id":"section-五批量操作中的savepoint","text":"五、批量操作中的SAVEPOINT","level":2},{"id":"section-六适用规模与重新评估条件","text":"六、适用规模与重新评估条件","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[false,["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"项目内阅读","children":[["$","div",null,{"children":[["$","$L11",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"系列文章与阅读路线"}],["$","$L11",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}],["$","span",null,{"children":[8," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"本项目全部文章"}],[["$","section","architecture",{"children":[["$","strong",null,{"children":"整体架构"}],["$","ol",null,{"children":[["$","li","shicheng-architecture",{"value":1,"children":["$","$L11",null,{"href":"/projects/shicheng/architecture/","data-reading-start":"true","children":"拾程的整体架构与两条材料处理路径"}]}]]}]]}],["$","section","modules",{"children":[["$","strong",null,{"children":"模块构建"}],["$","ol",null,{"children":[["$","li","shicheng-material-intake",{"value":2,"children":["$","$L11",null,{"href":"/projects/shicheng/material-intake/","data-reading-start":"true","children":"微信记录、网页与图片的材料整理"}]}],["$","li","shicheng-model-extraction",{"value":3,"children":["$","$L11",null,{"href":"/projects/shicheng/model-extraction/","data-reading-start":"true","children":"模型提取、结果校验与调用预算"}]}],["$","li","shicheng-review-workflow",{"value":4,"children":["$","$L11",null,{"href":"/projects/shicheng/review-workflow/","data-reading-start":"true","children":"候选确认、批量处理与状态恢复"}]}],["$","li","shicheng-job-queue",{"value":5,"children":["$","$L11",null,{"href":"/projects/shicheng/job-queue/","data-reading-start":"true","children":"串行任务队列与失败恢复"}]}],["$","li","shicheng-mail-reminders",{"value":6,"children":["$","$L11",null,{"href":"/projects/shicheng/mail-reminders/","data-reading-start":"true","children":"邮件提醒的账本、提交与结果处理"}]}],["$","li","shicheng-backup-export",{"value":7,"children":["$","$L11",null,{"href":"/projects/shicheng/backup-export/","data-reading-start":"true","children":"数据备份、状态恢复与日历导出"}]}]]}]]}],["$","section","knowledge",{"children":[["$","strong",null,{"children":"关键知识"}],["$","ol",null,{"children":[["$","li","shicheng-sqlite-transactions",{"value":8,"children":"$L14"}],"$L15"]}]]}],"$L16"]]}]]}],"$L17","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page showcase-detail","data-project-page":"shicheng-sqlite-transactions","children":[["$","header",null,{"className":"article-heading","children":[["$","$L11",null,{"children":[["$","$L12",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L12",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L12",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L13",null,{"className":"trail-current","href":"/projects/","children":["个人工具",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["SQLite短事务与并发写入"]}],["$","p",null,{"className":"article-deck","children":"以人工确认和任务领取为例，解释DELETE日志、BEGIN IMMEDIATE、条件更新、唯一约束和SAVEPOINT。"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["2,833"," 字"]}],["$","span",null,{"children":["阅读约 ",9," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span","SQLite",{"children":"SQLite"}],["$","span","SQL",{"children":"SQL"}],["$","span","事务",{"children":"事务"}]]}],false]}],["$","$L14",null,{"headings":[{"id":"section-一一次确认包含的多步写入","text":"一、一次确认包含的多步写入","level":2},{"id":"section-二delete回滚日志与wal的区别","text":"二、DELETE回滚日志与WAL的区别","level":2},{"id":"section-三begin-immediate与写事务资格","text":"三、BEGIN IMMEDIATE与写事务资格","level":2},{"id":"section-四条件更新与版本检查","text":"四、条件更新与版本检查","level":2},{"id":"section-五批量操作中的savepoint","text":"五、批量操作中的SAVEPOINT","level":2},{"id":"section-六适用规模与重新评估条件","text":"六、适用规模与重新评估条件","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[false,["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"项目内阅读","children":[["$","div",null,{"children":[["$","$L12",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"系列文章与阅读路线"}],["$","$L12",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}],["$","span",null,{"children":[8," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"本项目文章目录"}],[["$","section","architecture",{"children":[["$","strong",null,{"children":"整体架构"}],["$","ol",null,{"children":[["$","li","shicheng-architecture",{"value":1,"children":["$","$L12",null,{"href":"/projects/shicheng/architecture/","data-reading-start":"true","children":"拾程的整体架构与两条材料处理路径"}]}]]}]]}],["$","section","modules",{"children":[["$","strong",null,{"children":"模块构建"}],["$","ol",null,{"children":[["$","li","shicheng-material-intake",{"value":2,"children":["$","$L12",null,{"href":"/projects/shicheng/material-intake/","data-reading-start":"true","children":"微信记录、网页与图片的材料整理"}]}],["$","li","shicheng-model-extraction",{"value":3,"children":["$","$L12",null,{"href":"/projects/shicheng/model-extraction/","data-reading-start":"true","children":"模型提取、结果校验与调用预算"}]}],["$","li","shicheng-review-workflow",{"value":4,"children":["$","$L12",null,{"href":"/projects/shicheng/review-workflow/","data-reading-start":"true","children":"候选确认、批量处理与状态恢复"}]}],["$","li","shicheng-job-queue",{"value":5,"children":["$","$L12",null,{"href":"/projects/shicheng/job-queue/","data-reading-start":"true","children":"串行任务队列与失败恢复"}]}],["$","li","shicheng-mail-reminders",{"value":6,"children":["$","$L12",null,{"href":"/projects/shicheng/mail-reminders/","data-reading-start":"true","children":"邮件提醒的账本、提交与结果处理"}]}],["$","li","shicheng-backup-export",{"value":7,"children":["$","$L12",null,{"href":"/projects/shicheng/backup-export/","data-reading-start":"true","children":"数据备份、状态恢复与日历导出"}]}]]}]]}],["$","section","knowledge",{"children":[["$","strong",null,{"children":"关键知识"}],["$","ol",null,{"children":[["$","li","shicheng-sqlite-transactions",{"value":8,"children":"$L15"}],"$L16"]}]]}],"$L17"]]}]]}],"$L18","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 a:[["children",{"s":{"n":"page","t":"d","k":"sqlite-transactions","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":{"n":"project","t":"d","k":"shicheng","s":["mental-health-evaluation"]},"h":196704,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"projects","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SQLite短事务与并发写入 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"以人工确认和任务领取为例，解释DELETE日志、BEGIN IMMEDIATE、条件更新、唯一约束和SAVEPOINT。"}],["$","link","2",{"rel":"canonical","href":"/projects/shicheng/sqlite-transactions/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:"ProjectLegacyAnchors"
-28:I[1103,["5587","$d","8612","$e","182","$f","4067","$10"],"$27"]
-29:I[4711,["5587","$d","8612","$e","182","$f","4067","$10"],"ArticleBody"]
-2b:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","$L11",null,{"href":"/projects/shicheng/sqlite-transactions/","data-reading-start":"true","aria-current":"page","children":"SQLite短事务与并发写入"}]
-15:["$","li","shicheng-calendar-format",{"value":9,"children":["$","$L11",null,{"href":"/projects/shicheng/calendar-format/","data-reading-start":"true","children":"ICS日历文件的身份、时间与文本规则"}]}]
-16:["$","section","improvements",{"children":[["$","strong",null,{"children":"问题与优化"}],["$","ol",null,{"children":[["$","li","shicheng-date-correction",{"value":10,"children":["$","$L11",null,{"href":"/projects/shicheng/date-correction/","data-reading-start":"true","children":"招聘通知的日期校正与时间依据"}]}],["$","li","shicheng-incremental-dedup",{"value":11,"children":["$","$L11",null,{"href":"/projects/shicheng/incremental-dedup/","data-reading-start":"true","children":"增量处理、活动归并与人工决定保留"}]}]]}]]}]
-17:["$","$L28",null,{"mappings":[]}]
-2a:T24c5,<p>拾程要保存候选、人工决定和邮件账本，当前使用规模还不需要单独维护一套数据库服务。项目因此采用SQLite：<strong>数据库引擎嵌入应用进程，数据保存在一个文件里，Python通过标准库<code>sqlite3</code>访问。</strong> 这样部署时少一个常驻组件，备份和迁移也围绕这个文件进行。</p>
-<p>表、约束和事务的通用基础可以先看<a href="/projects/personal-site/postgresql-tables-queries/">关系表与SQL</a>和<a href="/projects/personal-site/postgresql-transactions-locks/">事务与锁</a>。本篇只说明拾程在SQLite上实际用到的写入方式与并发边界。</p>
-<span id="section-一一次确认为什么需要一个事务" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-一一次确认包含的多步写入">一、一次确认包含的多步写入</h2>
-<p>一次人工确认并不只改一个状态。程序可能要创建日程、关联来源、保存修订历史，再把候选标为已处理；如果用户另外勾选邮件且时间条件满足，还要写入一条提醒意图。</p>
-<p><strong>事务</strong>会把这几步相关修改组织成一次提交：全部成功才保留，中途失败就撤回这一组修改。这里用到的表、主键、外键和唯一约束，可以结合前面的SQL基础文章理解。</p>
-<p>假设创建日程、关联来源、保存修订都成功，最后把候选标为已处理时失败。如果每一步都单独提交，数据库里就会留下“日程已经存在、候选仍在等待确认”的半套结果。放进同一个事务后，失败会回到事务开始前的状态，界面也不会把这次确认当成完成。</p>
-<p>用户确认后，程序先在事务中保存日程与提醒意图，提交成功后再由独立任务发信。<strong>本地保存和远程发信分别记录结果</strong>，因为邮件服务器受理后的正文已经进入后续投递过程，本地回滚无法将它撤回。</p>
-<span id="section-二delete回滚日志与wal是不同机制" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-二delete回滚日志与wal的区别">二、DELETE回滚日志与WAL的区别</h2>
-<p>SQLite以<strong>页</strong>为单位读写数据库文件。页是固定大小的存储单位，表、索引等结构最终都落在这些页上。拾程显式设置<code>journal_mode=DELETE</code>：修改数据前，数据库把原页信息写入<strong>回滚日志</strong>；事务未完成时可以用它恢复旧状态，提交完成后删除日志。可以对照<a href="https://www.sqlite.org/atomiccommit.html" rel="noopener noreferrer">SQLite原子提交说明</a>。</p>
-<p>WAL是另一种日志模式。它把变更先追加到单独的日志文件，再通过检查点合入数据库文件。与DELETE模式相比，WAL允许读取方继续读取先前的数据库快照，同时把新写入追加到日志中。它改善了读写并发，也增加了日志文件和检查点管理。拾程当前使用前面介绍的DELETE模式。</p>
-<p>每条连接还会启用外键检查、设置五秒忙等待和<code>synchronous=FULL</code>，事务由程序显式控制。<code>FULL</code>表示采用更严格的同步策略，但<strong>硬件、文件系统和实际刷盘仍是持久性的前提</strong>。</p>
-<span id="section-三begin-immediate提前争取写入资格" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-三begin-immediate与写事务资格">三、BEGIN IMMEDIATE与写事务资格</h2>
-<p>SQLite可以同时存在多个连接，但同一时刻只允许一个写事务。<code>BEGIN IMMEDIATE</code>在事务开始时就去争取<strong>写事务资格</strong>；另一个写者可能先等待，超过等待条件后再得到busy。相关规则见<a href="https://www.sqlite.org/lang_transaction.html" rel="noopener noreferrer">SQLite事务文档</a>。</p>
-<p>项目把<code>isolation_level=None</code>传给<code>sqlite3.connect</code>。这个设置关闭模块的隐式事务管理，<strong>由程序自己发出<code>BEGIN</code>、<code>COMMIT</code>或<code>ROLLBACK</code></strong>，避免一段操作被模块悄悄包进另一个事务。这里沿用Python 3.10标准库接口的用法。</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SQLite短事务与并发写入 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"以人工确认和任务领取为例，解释DELETE日志、BEGIN IMMEDIATE、条件更新、唯一约束和SAVEPOINT。"}],["$","link","2",{"rel":"canonical","href":"/projects/shicheng/sqlite-transactions/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:"ProjectLegacyAnchors"
+2a:I[5898,["7628","$d","6226","$e","6284","$f","4067","$10"],"$29"]
+2b:I[3585,["7628","$d","6226","$e","6284","$f","4067","$10"],"ArticleBody"]
+2d:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+15:["$","$L12",null,{"href":"/projects/shicheng/sqlite-transactions/","data-reading-start":"true","aria-current":"page","children":"SQLite短事务与并发写入"}]
+16:["$","li","shicheng-calendar-format",{"value":9,"children":["$","$L12",null,{"href":"/projects/shicheng/calendar-format/","data-reading-start":"true","children":"ICS日历文件的身份、时间与文本规则"}]}]
+17:["$","section","improvements",{"children":[["$","strong",null,{"children":"问题与优化"}],["$","ol",null,{"children":[["$","li","shicheng-date-correction",{"value":10,"children":["$","$L12",null,{"href":"/projects/shicheng/date-correction/","data-reading-start":"true","children":"招聘通知的日期校正与时间依据"}]}],["$","li","shicheng-incremental-dedup",{"value":11,"children":["$","$L12",null,{"href":"/projects/shicheng/incremental-dedup/","data-reading-start":"true","children":"增量处理、活动归并与人工决定保留"}]}]]}]]}]
+18:["$","$L2a",null,{"mappings":[]}]
+2c:T335b,<p data-desk-line="2">在拾程里确认一条宣讲会通知，页面上只需要点一次，数据库里可能要同时更新候选状态、保存日程，还要根据授权情况登记邮件提醒。要是保存日程成功了，更新候选状态却失败了，下次打开页面时，这条通知可能还在等着确认。</p>
+<p data-desk-line="4">拾程用 SQLite 管理这些记录。<strong>数据库引擎嵌入应用进程，Python 通过标准库 <code>sqlite3</code> 访问数据库。</strong> 以目前的使用规模，部署时可以少维护一个常驻服务。接下来要解决的是，怎样把同一次确认涉及的几步写入放进同一个事务，以及手机和电脑先后提交时，怎样识别已经过期的内容。</p>
+<p data-desk-line="6">表、约束和事务的通用基础可以先看<a href="/projects/personal-site/postgresql-tables-queries/">关系表与SQL</a>和<a href="/projects/personal-site/postgresql-transactions-locks/">事务与锁</a>。本篇只说明拾程在SQLite上实际用到的写入方式与并发边界。</p>
+<span id="section-一一次确认为什么需要一个事务" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-一一次确认包含的多步写入" data-desk-line="8">一、一次确认包含的多步写入</h2>
+<p data-desk-line="10">先看最常见的一次“确认日程”动作。界面上只是点一下按钮，背后却往往包含好几步写入：程序需要新建或更新日程、关联来源材料、记下修订历史，再把这条候选标记为已处理；如果用户顺手勾选了邮件提醒且时间条件满足，还得往账本里多写一条提醒意图。</p>
+<p data-desk-line="12">把这几步串在一起靠的是数据库<strong>事务</strong>：事务会把这组相互关联的修改打包成一次原子提交——要么全部写成功一起生效，只要中途有一步失败，就全部撤回，不留半截数据。这一层用到的主键、外键和唯一约束，可以对照前面的 SQL 基础文章来看。</p>
+<p data-desk-line="14">拿刚才那几步举个具体例子：假设新建日程、关联来源和保存修订记录都写进了库，刚好在最后一步“把候选标为已处理”时报错。如果前面每步都各自提交，数据库里就会留下“日程已经建好、候选却还在待确认列表里”的矛盾状态；放进同一个事务之后，这一步失败会让数据库自动回到事务开始前的样子，界面也不会把这次确认显示为完成。</p>
+<p data-desk-line="16">还有一类边界不能靠数据库事务包进去：用户确认之后，程序先把日程和提醒意图在本地事务里提交保存，等事务落稳之后，再由独立邮件任务去连邮件服务器发信。<strong>本地保存和远程发信必须分别记录结果</strong>，因为邮件服务器一旦受理了正文，后续投递已经在外部发生，本地数据库回滚并不能把发出去了的信撤回。</p>
+<span id="section-二delete回滚日志与wal是不同机制" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-二delete回滚日志与wal的区别" data-desk-line="18">二、DELETE回滚日志与WAL的区别</h2>
+<p data-desk-line="20">SQLite以<strong>页</strong>为单位读写数据库文件。页是固定大小的存储单位，表、索引等结构最终都落在这些页上。拾程显式设置<code>journal_mode=DELETE</code>：修改数据前，数据库把原页信息写入<strong>回滚日志</strong>；事务未完成时可以用它恢复旧状态，提交完成后删除日志。可以对照<a href="https://www.sqlite.org/atomiccommit.html" rel="noopener noreferrer">SQLite原子提交说明</a>。</p>
+<p data-desk-line="22">前面提到项目显式启用了 DELETE 回滚日志模式，而提到 SQLite 并发时，很多人常听说另一种模式叫 WAL。WAL 的做法是把新变更先追加写进单独的日志文件，再通过检查点合并回主数据库文件；和 DELETE 模式相比，它允许读连接在写入发生的同时继续读取更早的快照，从而改善读写并发，代价是多出日志文件和检查点管理。拾程当前规模下优先保持文件简单，仍然使用前面介绍的 DELETE 模式。</p>
+<p data-desk-line="24">为了在单文件上尽量把状态守稳，每条连接都会主动开启外键检查、设置五秒忙等待超时并启用 <code>synchronous=FULL</code>，所有事务由程序显式开闭。需要说明的是，<code>FULL</code> 代表采用更严格的刷盘同步策略，但<strong>硬件、文件系统和操作系统实际刷盘行为依然是数据持久性的前提</strong>。</p>
+<span id="section-三begin-immediate提前争取写入资格" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-三begin-immediate与写事务资格" data-desk-line="26">三、BEGIN IMMEDIATE与写事务资格</h2>
+<p data-desk-line="28">SQLite可以同时存在多个连接，但同一时刻只允许一个写事务。<code>BEGIN IMMEDIATE</code>在事务开始时就去争取<strong>写事务资格</strong>；另一个写者可能先等待，超过等待条件后再得到busy。相关规则见<a href="https://www.sqlite.org/lang_transaction.html" rel="noopener noreferrer">SQLite事务文档</a>。</p>
+<p data-desk-line="30">SQLite 允许多个连接同时读取，同一时刻却只能有一个写事务。使用 BEGIN IMMEDIATE 时，连接在事务开始时就会尝试取得写入资格。如果其他连接正占用写事务，这一步就可能遇到锁等待。</p>
+<p data-desk-line="32">项目将 <code>isolation_level=None</code> 传给 <code>sqlite3.connect</code>，关闭模块的隐式事务管理。<strong>事务从哪里开始、到哪里结束，由程序通过 <code>BEGIN</code>、<code>COMMIT</code> 或 <code>ROLLBACK</code> 明确指定。</strong> 这里对应 Python 3.10 标准库的行为。</p>
 
 
 
@@ -69,38 +73,42 @@ a:[["children",{"s":{"n":"page","t":"d","k":"sqlite-transactions","s":[]},"h":65
 
 
 
-<table><thead><tr><th>阶段</th><th>是否持有写事务</th><th>原因</th></tr></thead><tbody><tr><td>领取任务、写令牌和预算</td><td>是，尽量短</td><td>这些状态需要一起改变</td></tr><tr><td>请求模型或SMTP</td><td>否</td><td>远程等待不应占住写入资格</td></tr><tr><td>核对令牌、版本并保存结果</td><td>是，尽量短</td><td>防止旧结果覆盖新状态</td></tr></tbody></table>
-<p>请求模型和发送邮件都可能等待几十秒。若把这段等待放进写事务，人工确认、修改材料和写邮件账本都会跟着排队。项目因此把它拆成“短事务领取→网络等待→短事务收尾”，<strong>网络操作移出事务提高了其他写入的机会，也要求返回时重新检查条件</strong>。</p>
-<p>两段事务之间仍会发生其他变化：材料可能被修改，任务租约可能过期。领取时写入的令牌和期限，就是用来判断返回结果是否还属于当前这次执行。</p>
-<span id="section-四有写锁为什么仍需要版本检查" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-四条件更新与版本检查">四、条件更新与版本检查</h2>
-<p>取得写事务资格之后，还需要核对待保存的内容版本。手机打开日程时版本是3，电脑随后把它改到4。手机晚一点开始写，看到的仍是自己加载的版本3；如果直接覆盖，电脑刚才的修改就丢了。</p>
-<p>下面用一个简化的SQL示例说明<strong>条件更新</strong>：</p>
-<div class="code-block"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">UPDATE</span> events
+<table data-desk-line="34"><thead><tr><th>阶段</th><th>是否持有写事务</th><th>原因</th></tr></thead><tbody><tr><td>领取任务、写令牌和预算</td><td>是，尽量短</td><td>这些状态需要一起改变</td></tr><tr><td>请求模型或SMTP</td><td>否</td><td>远程等待不应占住写入资格</td></tr><tr><td>核对令牌、版本并保存结果</td><td>是，尽量短</td><td>防止旧结果覆盖新状态</td></tr></tbody></table>
+<p data-desk-line="40">把控制权拿回自己手里之后，就能看清为什么耗时的网络操作不能留在事务里。请求远端模型或提交 SMTP 邮件，动辄需要等上几十秒；如果把这段等待包在写事务里面，意味着在这几十秒内写锁一直被占着，手机端的人工确认、材料修改和写入邮件账本全都要跟着排队。</p>
+<p data-desk-line="42">因此，项目把流程拆成“短事务领取→网络等待→短事务收尾”三段：<strong>把网络操作移出事务提高了其他写入操作及时执行的机会，代价是两段事务之间数据可能发生变化，所以返回时必须重新核对条件</strong>。</p>
+<p data-desk-line="44">具体来说，在“领取”和“收尾”这两段短事务之间的空档里，用户可能刚好修改了材料，或者任务租约已经过期。领取时写进任务表的随机令牌和有效期限，就是用来在收尾阶段判断“此刻回来的结果，究竟还算不算当前这次有效执行”。</p>
+<span id="section-四有写锁为什么仍需要版本检查" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-四条件更新与版本检查" data-desk-line="46">四、条件更新与版本检查</h2>
+<p data-desk-line="48">写事务资格解决的是“同一时刻谁能写”，但还有一个问题它管不到：不同设备先后修改同一份内容时，后提交的那一端可能拿着旧版本。</p>
+<p data-desk-line="50">回到开头提到的多端修改场景：假如手机打开某条日程时看到的还是版本3，随后电脑端把地点改掉并保存，数据库里的版本涨到了4。等手机端稍后提交修改时，手里带着的仍然是之前加载的版本3；如果不做额外核对直接覆盖，电脑端刚才改好的内容就会无声无息地丢掉。</p>
+<p data-desk-line="52">为了拦住这种旧版本覆盖，项目在取得写事务资格之后，还会再做一层<strong>条件更新</strong>。下面用一段简化的 SQL 说明做法：</p>
+<div class="code-block" data-desk-line="54"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="54"><code class="hljs language-sql"><span class="hljs-keyword">UPDATE</span> events
 <span class="hljs-keyword">SET</span> location <span class="hljs-operator">=</span> ?, revision <span class="hljs-operator">=</span> revision <span class="hljs-operator">+</span> <span class="hljs-number">1</span>
 <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> ? <span class="hljs-keyword">AND</span> revision <span class="hljs-operator">=</span> ?;
 </code></pre></div>
-<p>最后一个参数是用户读取时的预期版本。语句只有在<code>id</code>和<code>revision</code>同时匹配时才修改；若受影响行数为0，程序要检查记录是否已删除或版本是否变化，然后向用户返回对应的刷新或冲突提示。问号表示<strong>绑定参数</strong>，用户输入通过参数传入，不拼进SQL字符串。</p>
-<p><strong>唯一约束解决另一件事：同一个业务键不能被插入两次。</strong> 例如提醒账本用活动、场次、时间版本和提醒类型等字段表达一次意图，重复插入会被拒绝。写事务资格、版本条件和唯一约束分别管理并发顺序、内容新旧和重复记录，结果保存时按这些条件分别检查。</p>
-<span id="section-五批量操作怎样保留单项结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-五批量操作中的savepoint">五、批量操作中的SAVEPOINT</h2>
-<p>一次选择A、B、C三项确认，其中B已经被另一端处理。项目可以在外层事务中为每一项建立<strong>SAVEPOINT</strong>，也就是事务内部的局部回退位置：A成功，B遇到已知业务冲突时只回退到B的保存点，C继续执行，最后由外层事务决定是否整体提交。</p>
-<p><strong>释放保存点后，该项结果仍由外层事务统一提交。</strong> 如果后面出现未预期的异常，外层事务仍然可以整体回滚，A和C也不会保留。这层结构让界面能够说明“哪些项完成、哪些项需要刷新”，但批量操作仍要逐项经过分类、版本和邮件授权检查。具体语义见<a href="https://www.sqlite.org/lang_savepoint.html" rel="noopener noreferrer">SQLite SAVEPOINT</a>。</p>
-<p>具体确认流程和恢复入口见<a href="/projects/shicheng/review-workflow/">人工确认与恢复</a>。</p>
-<span id="section-六什么时候需要重新评估选择" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-六适用规模与重新评估条件">六、适用规模与重新评估条件</h2>
-<p>当前方案适合<strong>单主机、低写入并发、组件较少</strong>的个人工具。所有写入落在同一个数据库文件，任务循环和业务接口共享它，排查数据状态时不需要在多个存储之间对照。</p>
-<p>如果长期读事务或大量写入造成明显的锁等待，应先记录每次等待的耗时和冲突位置，再评估WAL或独立数据库。<strong>选择日志模式需要结合实际的读写比例和锁等待记录</strong>，再比较并发收益与维护成本。</p>
-<p>对这个项目来说，先把网络等待移出写事务、让更新带上前提、用约束表达不可重复的意图，比先增加一种数据库更直接。备份时使用SQLite的backup接口，并同时检查数据库与原始材料，见<a href="/projects/shicheng/backup-export/">备份、导出与回退</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":true}]
-19:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L11",null,{"href":"/projects/shicheng/backup-export/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"数据备份、状态恢复与日历导出"}]]}],["$","$L11",null,{"href":"/projects/shicheng/calendar-format/","data-reading-start":"true","children":[["$","small",null,{"children":"下一篇"}],["$","strong",null,{"children":"ICS日历文件的身份、时间与文本规则"}]]}]]}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$L11",null,{"href":"/projects/","children":"返回全部项目"}],["$","$L11",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"返回系列目录"}],["$","$L11",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}]]}]
-1b:["$","$L13",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2b",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
-26:true
+<p data-desk-line="60">注意条件语句里最后一个问号传进来的就是用户读取时的预期版本：这条 SQL 只有在 <code>id</code> 和 <code>revision</code> 同时与库里一致时才会真正修改记录；如果受影响行数为0，说明记录要么已经被删掉、要么已经被另一端抢先改过了，程序就去查明原因，给用户返回需要刷新或冲突提示。语句里的问号表示<strong>绑定参数</strong>，所有用户输入都通过参数传递，不直接拼接进 SQL 字符串。</p>
+<p data-desk-line="62">除此之外，还有一类并发重复需要靠表结构本身来拦：<strong>唯一约束解决的是另一件事——同一个业务键不能被插入两次</strong>。比如邮件提醒账本会把活动、场次、时间版本和提醒类型等字段组合起来表达一次提醒意图，万一两条请求先后试着插入同一条意图，数据库会直接拒绝第二次写入。</p>
+<p data-desk-line="64">把这三道机制放到一起看，分工就很清楚了：短事务和写事务资格管的是并发写入的先后顺序，版本条件检查管的是写入内容的新旧前提，唯一约束管的是业务记录不重复，结果落库时各司其职。</p>
+<span id="section-五批量操作怎样保留单项结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-五批量操作中的savepoint" data-desk-line="66">五、批量操作中的SAVEPOINT</h2>
+<p data-desk-line="68">到了批量确认多条候选时，问题又多了一层：一次选了 A、B、C 三项一起提交，其中 B 恰好已经被另一端先处理掉了，但 A 和 C 依然有效。为了让另外两项能继续处理，项目在外层事务里为每一项分别建立 <strong>SAVEPOINT</strong>（事务内部的局部回退点）：A 正常处理，B 遇到已知业务冲突时只回退到 B 自己的保存点，C 继续照常执行，最后再由外层事务统一决定是否提交。</p>
+<p data-desk-line="70"><strong>释放保存点后，该项结果仍由外层事务统一提交。</strong> 如果后面出现未预期的异常，外层事务仍然可以整体回滚，A和C也不会保留。这层结构让界面能够说明“哪些项完成、哪些项需要刷新”，但批量操作仍要逐项经过分类、版本和邮件授权检查。具体语义见<a href="https://www.sqlite.org/lang_savepoint.html" rel="noopener noreferrer">SQLite SAVEPOINT</a>。</p>
+<p data-desk-line="72">具体确认流程和恢复入口见<a href="/projects/shicheng/review-workflow/">人工确认与恢复</a>。</p>
+<span id="section-六什么时候需要重新评估选择" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-六适用规模与重新评估条件" data-desk-line="74">六、适用规模与重新评估条件</h2>
+<p data-desk-line="76">整体上看，这套基于 SQLite 的方案适合<strong>单主机、低写入并发、组件较少</strong>的个人工具。所有业务状态和任务记录都落在同一个数据库文件里，后台任务循环和网页 API 共享它，平时排查数据状态不需要在多个存储系统之间来回对照。</p>
+<p data-desk-line="78">这套做法的演进边界也很直观：如果以后出现长期读事务或者大量并发写入，造成明显的锁等待，应该先动手记录每次等待的耗时和具体冲突位置，再去评估要不要切换到 WAL 模式或者拆出独立数据库服务。<strong>选择日志模式和存储方案需要结合实际的读写比例与锁等待记录</strong>，把并发收益和维护成本放在一起权衡。</p>
+<p data-desk-line="80">对这个项目来说，先把网络等待移出写事务、让更新带上前提、用约束表达不可重复的意图，比先增加一种数据库更直接。备份时使用SQLite的backup接口，并同时检查数据库与原始材料，见<a href="/projects/shicheng/backup-export/">备份、导出与回退</a>。</p>19:["$","$L2b",null,{"html":"$2c","zoomImages":true}]
+1a:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L12",null,{"href":"/projects/shicheng/backup-export/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"数据备份、状态恢复与日历导出"}]]}],["$","$L12",null,{"href":"/projects/shicheng/calendar-format/","data-reading-start":"true","children":[["$","small",null,{"children":"下一篇"}],["$","strong",null,{"children":"ICS日历文件的身份、时间与文本规则"}]]}]]}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L12",null,{"href":"/projects/","children":"返回全部项目"}],["$","$L12",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"返回系列目录"}],["$","$L12",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}]]}]
+1c:["$","$L14",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1f:["$","$L2d",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+28:true
 7:300
-2c:null
+2e:null
 7:C
-25:0
+27:0
 b:"$undefined"
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

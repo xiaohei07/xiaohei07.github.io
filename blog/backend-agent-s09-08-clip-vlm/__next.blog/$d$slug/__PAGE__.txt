@@ -1,43 +1,47 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-20:"ViewportBoundary"
-21:I[887,[],"$20"]
-22:"MetadataBoundary"
-23:I[887,[],"$22"]
-24:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+23:"ViewportBoundary"
+24:I[7884,[],"$23"]
+25:"MetadataBoundary"
+26:I[7884,[],"$25"]
+27:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}],["$","p",null,{"className":"article-deck","children":"从图文对比矩阵讲到视觉Token与LLM连接，区分图文匹配能力和视觉问答能力"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,429"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","多模态",{"href":"/blog/#tag=%E5%A4%9A%E6%A8%A1%E6%80%81","children":"多模态"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-图像与文本表示的共同匹配空间","text":"图像与文本表示的共同匹配空间","level":2},{"id":"section-图文相似度矩阵与双向对比训练","text":"图文相似度矩阵与双向对比训练","level":2},{"id":"section-clip通过类别文本进行零样本分类","text":"CLIP通过类别文本进行零样本分类","level":2},{"id":"section-生成式vlm中的视觉编码器连接模块与llm","text":"生成式VLM中的视觉编码器、连接模块与LLM","level":2},{"id":"section-图像分辨率视觉token数量与信息保留","text":"图像分辨率、视觉Token数量与信息保留","level":2},{"id":"section-图文检索视觉问答与细节识别的分别评价","text":"图文检索、视觉问答与细节识别的分别评价","level":2},{"id":"section-面试追问clip的核心机制","text":"面试追问：CLIP的核心机制","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[8," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]}],"$L12","$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined","$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"]}],["$","p",null,{"className":"article-deck","children":"图文检索要找出和图片最匹配的描述，视觉问答还要根据图片和问题生成回答。这篇先介绍 CLIP 怎样比较图像和文本，再看看生成式视觉语言模型怎样把图像特征送给语言模型"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,499"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","多模态",{"href":"/blog/#tag=%E5%A4%9A%E6%A8%A1%E6%80%81","children":"多模态"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-图像与文本表示的共同匹配空间","text":"图像与文本表示的共同匹配空间","level":2},{"id":"section-图文相似度矩阵与双向对比训练","text":"图文相似度矩阵与双向对比训练","level":2},{"id":"section-clip通过类别文本进行零样本分类","text":"CLIP通过类别文本进行零样本分类","level":2},{"id":"section-生成式vlm中的视觉编码器连接模块与llm","text":"生成式VLM中的视觉编码器、连接模块与LLM","level":2},{"id":"section-图像分辨率视觉token数量与信息保留","text":"图像分辨率、视觉Token数量与信息保留","level":2},{"id":"section-图文检索视觉问答与细节识别的分别评价","text":"图文检索、视觉问答与细节识别的分别评价","level":2},{"id":"section-面试追问clip的核心机制","text":"面试追问：CLIP的核心机制","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[8," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":"$L13"}],"$L14","$L15","$L16","$L17","$L18","$L19"]}]]}]]}],"$undefined",null,"$L1a","$undefined","$L1b","$L1c","$L1d"]}],"$L1e"]}]]}],["$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s09-08-clip-vlm","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从图文对比矩阵讲到视觉Token与LLM连接，区分图文匹配能力和视觉问答能力。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-08-clip-vlm/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"ujNik9gtf2OWvA9nvhsIm"}
-28:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-2a:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2b:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
-13:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","aria-current":"page","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
-14:["$","li","backend-agent-s09-09-moe",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-09-moe/","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
-15:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-10-diffusion/","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
-16:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
-17:["$","li","backend-agent-s09-12-vla",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
-29:T1cb8,<span id="section-图像和文本怎样放进可以比较的空间" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图像与文本表示的共同匹配空间">图像与文本表示的共同匹配空间</h2>
-<p>图像是像素，文本是Token，两者不能直接做有意义的相似度比较。<strong>CLIP</strong>使用视觉编码器和文本编码器，分别把图像与文本转换为向量，再通过图文配对数据学习它们之间的对应关系。<a href="https://proceedings.mlr.press/v139/radford21a.html" rel="noopener noreferrer">CLIP论文</a></p>
-<p>训练数据中的一张图像与它的描述是一组正例，同一批次的其他描述通常作为候选负例。目标是让正确图文组合得分更高。这里的配对标签描述相关性，不代表文字已经穷尽图像里的全部事实。</p>
-<span id="section-图文相似度矩阵怎样计算" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图文相似度矩阵与双向对比训练">图文相似度矩阵与双向对比训练</h2>
-<p>假设一个batch有N组图文，图像表示与文本表示都归一化。可以计算：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"图文检索要找出和图片最匹配的描述，视觉问答还要根据图片和问题生成回答。这篇先介绍 CLIP 怎样比较图像和文本，再看看生成式视觉语言模型怎样把图像特征送给语言模型。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-08-clip-vlm/"}]]}]}],null]}],null]}],"p":"$@28","v":null,"s":"$7"}},"a":"$@29","u":"$@2a","b":"MZK1n_8nIDUkrOvp35qJe"}
+2b:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2d:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2e:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]
+14:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
+15:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","aria-current":"page","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
+16:["$","li","backend-agent-s09-09-moe",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-09-moe/","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
+17:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-10-diffusion/","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
+18:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
+19:["$","li","backend-agent-s09-12-vla",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
+2c:T2cd9,<span id="section-图像和文本怎样放进可以比较的空间" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图像与文本表示的共同匹配空间" data-desk-line="2">图像与文本表示的共同匹配空间</h2>
+<p data-desk-line="4">假如用户上传一张照片，希望系统能从图库里挑出对应的文字说明（比如“一只趴在沙发上的猫”），或者反过来根据一段描述去搜图：图像是由像素网格组成的，文本则是离散的 Token 序列，两种格式没法直接放在一起算相似度。<strong>CLIP</strong> 的解决思路，是分别用视觉编码器和文本编码器把图像和文本投影到同一个向量空间里，再借助海量图文配对数据学习它们之间的对应关系（<a href="https://proceedings.mlr.press/v139/radford21a.html" rel="noopener noreferrer">CLIP论文</a>）。</p>
+<p data-desk-line="6">不过，“判断一张整图和一句话配不配”与“看着图片回答局部细节问题”并不是同一项任务；下面先从图文匹配矩阵看清双向对比学习怎么对齐两者，再拆解生成式模型怎样把局部视觉信息交给语言模型。</p>
+<p data-desk-line="8">在对比训练数据里，每一张图片和它原本配对的那段文字描述构成一组正例，同一个训练批次里的其他描述则充当候选负例。训练目标就是让真正匹配的那对图文获得更高的相似度得分。但要清楚前提：这种配对标签只说明“图文整体相关”，并不代表那几句文字描述已经把画面里的所有局部事实都写全了。</p>
+<span id="section-图文相似度矩阵怎样计算" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图文相似度矩阵与双向对比训练" data-desk-line="10">图文相似度矩阵与双向对比训练</h2>
+<p data-desk-line="12">看清批量里的计算结构：假设一个 batch 共有 N 组图文对，先把各自编码出的图像向量和文本向量做长度归一化，再两两组合算出得分矩阵：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>S</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mfrac><mrow><msubsup><mi>v</mi><mi>i</mi><mi mathvariant="normal">⊤</mi></msubsup><msub><mi>t</mi><mi>j</mi></msub></mrow><mi>τ</mi></mfrac></mrow><annotation encoding="application/x-tex">S_{ij}=\frac{v_i^\top t_j}{\tau}</annotation></semantics></math></span>
-<p><code>v_i</code>是第i张图像向量，<code>t_j</code>是第j段文本向量。对每一行，选择匹配文本；对每一列，选择匹配图像，再平均两个方向的交叉熵。</p>
-<p>教学矩阵可以设为：</p>
+<p data-desk-line="18">式子里 <code>v_i</code> 代表第 i 张图像的向量表示，<code>t_j</code> 代表第 j 段文本的向量表示。训练时要同时从两个方向计算交叉熵再取平均：对着矩阵每一行，在一堆文本里挑出与当前图像匹配的那一段；对着矩阵每一列，再在一堆图像里挑出与当前文本匹配的那一张。</p>
+<p data-desk-line="20">教学矩阵可以设为：</p>
 
 
 
@@ -58,45 +62,46 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th></th><th align="right">文本“猫”</th><th align="right">文本“汽车”</th></tr></thead><tbody><tr><td>猫图像</td><td align="right">3</td><td align="right">1</td></tr><tr><td>汽车图像</td><td align="right">0</td><td align="right">2</td></tr></tbody></table>
-<p>每行的正确项都比错误项高2，行方向正确概率约0.8808。但列方向差值分别为3和1，两个方向的难度并不完全相同。<strong>双向训练同时约束图像找文本与文本找图像。</strong>具体计算结构见<a href="https://proceedings.mlr.press/v139/radford21a/radford21a.pdf" rel="noopener noreferrer">CLIP论文方法部分</a>。</p>
-<p>批内负例也可能包含另一张猫或另一句同样正确的描述，因此仍会有假负例与数据噪声问题。</p>
-<span id="section-clip怎样进行零样本分类" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-clip通过类别文本进行零样本分类">CLIP通过类别文本进行零样本分类</h2>
-<p>推理时，可以把候选类别写成文本描述，分别编码，再把待分类图像与这些文本向量比较，选择得分最高的类别。</p>
-<p>“零样本”通常指没有用该目标任务的标注样本专门训练分类器，不表示模型此前完全没有接触过相关概念。类别描述、提示模板、领域差异和候选集合都会影响结果。</p>
-<p>相似度高也不自动是校准后的类别概率。如果候选类别里没有正确答案，模型仍会选一个最高项；需要单独设计开放集识别或拒绝条件。</p>
-<span id="section-vlm怎样把图像用于生成回答" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-生成式vlm中的视觉编码器连接模块与llm">生成式VLM中的视觉编码器、连接模块与LLM</h2>
-<p><strong>VLM（Vision-Language Model，视觉语言模型）</strong>是更广的类别。对于能看图对话的生成式模型，常见结构为视觉编码器、连接模块和LLM。</p>
-<p>视觉编码器可以输出一组局部图像特征。连接模块把这些特征映射或压缩成LLM能够接收的视觉表示特征，也就是<strong>视觉Token序列</strong>，再与文本Token一起参与后续处理。连接模块可能是线性层、MLP、查询式模块或其他设计，不能把所有VLM都归为同一结构。</p>
-<p>LLaVA是连接视觉编码器与LLM、通过视觉指令数据训练的代表工作之一。<a href="https://arxiv.org/html/2304.08485v2" rel="noopener noreferrer">Visual Instruction Tuning</a></p>
-<p>CLIP的全局图像向量适合匹配任务，但细粒度视觉问答常需要保留多个局部特征。判断图片里第三行小字或两个物体的相对位置时，一个全局向量可能丢失必要细节。</p>
-<span id="section-图像尺寸和视觉token数量怎样影响结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图像分辨率视觉token数量与信息保留">图像分辨率、视觉Token数量与信息保留</h2>
-<p>把图像切成patch后，视觉Token数量与分辨率及patch大小有关。教学上，224×224图像按16×16patch切分，会得到<code>14×14=196</code>个patch；是否额外加入特殊Token，以及连接模块最终保留多少Token，要看模型实现。</p>
-<p>提高分辨率可能保留小目标和文字，但增加编码与LLM处理成本。多图、多帧视频还需要保留图像或时间边界，不能把所有特征简单混成一串后假定模型知道来自哪里。</p>
-<p>生成结果缺少视觉细节时，需要沿数据流检查：<strong>相关信息是否在输入裁剪、编码压缩或连接映射时丢失，还是进入LLM后没有被正确使用</strong>。</p>
-<span id="section-怎样评价视觉语言能力" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图文检索视觉问答与细节识别的分别评价">图文检索、视觉问答与细节识别的分别评价</h2>
-<p>图文检索评价匹配排序，视觉问答评价答案正确，OCR任务检查文字，空间关系任务检查位置与数量。一个模型在图文检索上较好，不能据此推断它能可靠读取细小文字或完成专业图像判断。</p>
-<p>对比矩阵和patch数量的算例用于理解计算过程。测试具体模型时，还应保留<strong>原图、预处理参数和问题</strong>，便于定位信息在哪一步发生变化。</p>
-<h2 id="section-面试追问clip的核心机制">面试追问：CLIP的核心机制</h2>
-<p><span id="q-FQ-doxcnx7VnUZlHgKYZV2KW8xwE8f" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnx7VnUZlHgKYZV2KW8xwE8f"></a></p>
-<blockquote>
+<table data-desk-line="22"><thead><tr><th></th><th align="right">文本“猫”</th><th align="right">文本“汽车”</th></tr></thead><tbody><tr><td>猫图像</td><td align="right">3</td><td align="right">1</td></tr><tr><td>汽车图像</td><td align="right">0</td><td align="right">2</td></tr></tbody></table>
+<p data-desk-line="27">每行的正确项都比错误项高2，行方向正确概率约0.8808。但列方向差值分别为3和1，两个方向的难度并不完全相同。<strong>双向训练同时约束图像找文本与文本找图像。</strong>具体计算结构见<a href="https://proceedings.mlr.press/v139/radford21a/radford21a.pdf" rel="noopener noreferrer">CLIP论文方法部分</a>。</p>
+<p data-desk-line="29">不过只要使用了批内负例，对比训练就会遇到和文本检索一样的隐患：同一个批次里完全可能凑巧出现另一张也画着猫的图片，或者另一句同样贴切的文字描述，形成<strong>假负例</strong>，外加互联网配对数据自带的标注噪声，都会直接影响最终学出来的对齐边界。</p>
+<span id="section-clip怎样进行零样本分类" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-clip通过类别文本进行零样本分类" data-desk-line="31">CLIP通过类别文本进行零样本分类</h2>
+<p data-desk-line="33">对齐空间训好之后，就能直接用来做零样本图像分类：先把所有候选类别写成一段段文本提示，用文本编码器提前编码成向量；遇到一张待分类的新图片时，再用视觉编码器算出图像向量，拿它依次和各类别文本向量算相似度，挑得分最高的那一类即可。</p>
+<p data-desk-line="35">需要准确理解这里的“零样本”：它通常指的是在当前这个分类任务上没有专门拿标注样本重新微调分类头，并不代表模型在预训练的图文库里从未见过猫或汽车这些概念。实际使用时，类别描述怎么写、套用什么提示模板、领域分布差多少以及候选类别全不全，都会明显左右分类准确度。</p>
+<p data-desk-line="37">另外要注意，相似度分数高并不自动等于经过校准的类别概率。如果待测图片根本不属于候选列表里的任何一类，模型依然会选出相似度相对最高的一项输出；要应对未知类别，必须另外设计开放集识别或低于阈值时的拒绝判断。</p>
+<span id="section-vlm怎样把图像用于生成回答" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-生成式vlm中的视觉编码器连接模块与llm" data-desk-line="39">生成式VLM中的视觉编码器、连接模块与LLM</h2>
+<p data-desk-line="41">既然双编码器只擅长比较整体匹配度，那能看图对话、读懂图里文字的生成式模型又是怎么搭起来的？这就进入范围更广的 <strong>VLM（Vision-Language Model，视觉语言模型）</strong>。常见生成式结构通常由三块拼成：负责提取图像特征的视觉编码器、负责桥接表示的连接模块，以及负责理解问题并生成回答的 LLM。</p>
+<p data-desk-line="43">在这套结构里，视觉编码器不再只压缩出单一整图向量，而是保留并输出一组对应图片不同区域的局部特征；随后连接模块把这批视觉特征投影或压缩成 LLM 能直接读懂的输入形式，也就是<strong>视觉 Token 序列</strong>，再和用户的文本 Token 拼在一起送入语言模型继续处理。具体到连接模块的实现，不同模型可能是简单线性层、MLP 映射或者带查询机制的采样模块，不能把所有 VLM 都当成完全一样的结构。</p>
+<p data-desk-line="45">LLaVA是连接视觉编码器与LLM、通过视觉指令数据训练的代表工作之一。<a href="https://arxiv.org/html/2304.08485v2" rel="noopener noreferrer">Visual Instruction Tuning</a></p>
+<p data-desk-line="47">两类设计的差异放到具体细节任务上就很清楚了：CLIP 输出的全局图像向量很适合以图搜文或整体分类，但遇到细粒度视觉问答往往不够用。例如要让模型辨认图片里第三行那行小字写着什么，或者判断画面中两个物体谁在左边、谁在右边时，只靠一个整图全局向量很容易把关键位置与局部细节揉丢。</p>
+<span id="section-图像尺寸和视觉token数量怎样影响结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图像分辨率视觉token数量与信息保留" data-desk-line="49">图像分辨率、视觉Token数量与信息保留</h2>
+<p data-desk-line="51">一旦引入局部视觉特征，分辨率和切片数量就会直接决定能留下多少细节。把图片按网格切成 patch 后，最终生成多少视觉 Token 取决于输入图像分辨率和单个 patch 的尺寸：拿教学尺寸来说，一张 224×224 的图像按 16×16 大小的 patch 切分，就会得到 <code>14×14=196</code> 个 patch。至于前后要不要额外加特殊分隔 Token、连接模块又会不会进一步合并压缩出多少个 Token，还要看具体模型的设计。</p>
+<p data-desk-line="53">直观上把输入分辨率拉高能帮模型看清更小的文字和物体，但视觉特征序列拉长之后，前端编码耗时和后面 LLM 处理长序列的显存、算力开销也会跟着上涨。碰到多张图片对比或者长视频多帧输入时，还必须把图片边界和时间顺序标清楚，不能把所有帧的特征混成一长串就假定模型自己分得清先后。</p>
+<p data-desk-line="55">因此，当生成式视觉模型回答漏掉了图片里的关键细节时，需要沿着整条数据流逐段排查：<strong>究竟是原始输入在裁剪或缩放时丢了信息、视觉编码与连接模块压缩过度，还是完整特征明明已经送进 LLM，模型在注意力推理阶段却没有用上？</strong></p>
+<span id="section-怎样评价视觉语言能力" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-图文检索视觉问答与细节识别的分别评价" data-desk-line="57">图文检索、视觉问答与细节识别的分别评价</h2>
+<p data-desk-line="59">走到评测与验收环节，不同能力的评价必须分开设定口径：图文检索测的是跨模态匹配排序，视觉问答测的是问答正确率，OCR 任务检查文字，空间关系任务则测相对方位与计数。一个模型在图文检索榜单上得分高，并不能推出它就能看清海报上的细小文字，或者能胜任专业领域的精细图像判断。</p>
+<p data-desk-line="61">前面算过的对比矩阵和切片 patch 数量例子，主要用于帮读者把计算逻辑走通。放到具体业务模型做选型测试时，每次运行都应当把<strong>原始图像、图像预处理裁剪缩放参数以及具体提问文本</strong>成套留存下来，方便定位视觉信息究竟是在哪一个环节变了样。</p>
+<h2 id="section-面试追问clip的核心机制" data-desk-line="63">面试追问：CLIP的核心机制</h2>
+<p data-desk-line="65"><span id="q-FQ-doxcnx7VnUZlHgKYZV2KW8xwE8f" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnx7VnUZlHgKYZV2KW8xwE8f"></a></p>
+<blockquote data-desk-line="67">
 <p>CLIP 底层原理</p>
 </blockquote>
-<p><strong>回答：</strong>CLIP用视觉编码器和文本编码器分别产生表示，在图文配对batch中计算归一化向量的相似度，通过双向对比目标提升正确配对的相对得分。训练后可以做图文检索，也可以把类别转成文本进行零样本分类。它主要学习图文对齐；生成式视觉问答还需要把视觉信息与语言生成机制连接，并用相应数据训练。</p>
-<p><strong>自拟追问：CLIP能否直接生成图片描述？</strong>原始双编码器主要输出表示与相似度，并不自带完整的自回归文本生成流程。可以把它接入生成系统，但需要额外结构与训练。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>18:["$","$L28",null,{"html":"$29","zoomImages":false}]
-19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s09-09-moe/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-10-diffusion",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-10-diffusion/","data-reading-start":"true","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-11-asr-streaming",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","data-reading-start":"true","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-12-vla",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-12-vla/","data-reading-start":"true","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-1a:["$","$L2a",null,{"contentId":"backend-agent-s09-08-clip-vlm"}]
-1b:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1c:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1e:["$","$L2b",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
-27:true
+<p data-desk-line="69"><strong>回答：</strong> CLIP 的核心是通过视觉编码器和文本编码器各自把图片和文字映射到统一维度，在配对的图文 batch 内对向量做归一化并计算相似度矩阵，再用双向对比交叉熵同时约束“以图找文”和“以文找图”，从而拉高真实配对的相对得分。训练完成后，既能直接做跨模态图文检索，也能把分类标签写成文本提示来实现零样本分类。由于它学的是整体图文语义对齐，想支持多轮看图对话或细粒度视觉问答，通常还需要靠连接模块把局部视觉特征接入自回归语言模型，并用指令数据进行针对性训练。</p>
+<p data-desk-line="71"><strong>自拟追问：CLIP 能否直接生成图片描述？</strong> 不能直接依靠原始结构生成连贯描述。原始的双编码器主要产出用于比较的整图与整句向量以及相似度分数，本身并不包含自回归文本解码器；如果要用它产生自然语言描述，必须额外接上语言生成结构并配合相应训练数据。</p>
+<p data-desk-line="73">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>1a:["$","$L2b",null,{"html":"$2c","zoomImages":false}]
+1b:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"]}],["$","$L10",null,{"href":"/blog/backend-agent-s09-09-moe/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-10-diffusion",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-10-diffusion/","data-reading-start":"true","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-11-asr-streaming",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","data-reading-start":"true","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-12-vla",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-12-vla/","data-reading-start":"true","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+1c:["$","$L2d",null,{"contentId":"backend-agent-s09-08-clip-vlm"}]
+1d:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1e:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+20:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+21:["$","$L2e",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+2a:true
 7:300
-2c:null
+2f:null
 7:C
-26:0
+29:0
 9:"$undefined"
 5:"$undefined"
-25:"$undefined"
-1f:"$undefined"
+28:"$undefined"
+22:"$undefined"

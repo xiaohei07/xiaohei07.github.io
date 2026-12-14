@@ -1,38 +1,41 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}],["$","p",null,{"className":"article-deck","children":"区分对外类型与内部编码，以Redis7.2为参照解释listpack和跳表，再给出受控的小键测量方法与容量计算"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,845"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-redis对外数据类型与内部编码","text":"Redis对外数据类型与内部编码","level":2},{"id":"section-小对象使用紧凑编码的收益与代价","text":"小对象使用紧凑编码的收益与代价","level":2},{"id":"section-ziplist连锁更新的原因与listpack的改进","text":"ziplist连锁更新的原因与listpack的改进","level":2},{"id":"section-跳表的分层查找与zset中的字典配合","text":"跳表的分层查找与ZSet中的字典配合","level":2},{"id":"section-单个键内存开销的测量步骤","text":"单个键内存开销的测量步骤","level":2},{"id":"section-根据单键采样估算容量并保留余量","text":"根据单键采样估算容量并保留余量","level":2},{"id":"section-面试问答redis结构与编码","text":"面试问答：Redis结构与编码","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[9," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L12","$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"]}],["$","p",null,{"className":"article-deck","children":"区分对外类型与内部编码，以Redis7.2为参照解释listpack和跳表，再给出受控的小键测量方法与容量计算"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,680"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Redis",{"href":"/blog/#tag=Redis","children":"Redis"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-redis对外数据类型与内部编码","text":"Redis对外数据类型与内部编码","level":2},{"id":"section-小对象使用紧凑编码的收益与代价","text":"小对象使用紧凑编码的收益与代价","level":2},{"id":"section-ziplist连锁更新的原因与listpack的改进","text":"ziplist连锁更新的原因与listpack的改进","level":2},{"id":"section-跳表的分层查找与zset中的字典配合","text":"跳表的分层查找与ZSet中的字典配合","level":2},{"id":"section-单个键内存开销的测量步骤","text":"单个键内存开销的测量步骤","level":2},{"id":"section-根据单键采样估算容量并保留余量","text":"根据单键采样估算容量并保留余量","level":2},{"id":"section-面试问答redis结构与编码","text":"面试问答：Redis结构与编码","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[9," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s07-09-redis-encoding","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分对外类型与内部编码，以Redis7.2为参照解释listpack和跳表，再给出受控的小键测量方法与容量计算。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-09-redis-encoding/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s07-07-explain",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
-13:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
-14:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","aria-current":"page","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
-15:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
-16:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
-28:T23d4,<span id="section-type与object-encoding回答的问题不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-redis对外数据类型与内部编码">Redis对外数据类型与内部编码</h2>
-<p>业务通过Redis的String、Hash、List、Set、Sorted Set等类型组织数据；内部可以为同一种类型选择不同表示。<strong>数据类型规定操作语义，编码决定当前怎样存放。</strong></p>
-<p>例如一个很小的Hash适合紧凑存储，变大后可以转换成哈希表，对外仍是Hash。不能因为某次OBJECT ENCODING返回listpack，就认为Redis所有Hash都永远使用listpack。版本、元素数量、内容和配置都会影响结果。<a href="https://redis.io/docs/latest/commands/object-encoding/" rel="noopener noreferrer">OBJECT ENCODING</a></p>
-<p>以下以Redis7.2系列为说明范围，后续版本的结构和阈值需重新核对：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分对外类型与内部编码，以Redis7.2为参照解释listpack和跳表，再给出受控的小键测量方法与容量计算。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-09-redis-encoding/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s07-07-explain",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
+14:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
+15:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","aria-current":"page","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
+16:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
+17:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
+2a:T3187,<span id="section-type与object-encoding回答的问题不同" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-redis对外数据类型与内部编码" data-desk-line="2">Redis对外数据类型与内部编码</h2>
+<p data-desk-line="4">排查 Redis 内存偏大或者做上线前容量规划时，常碰到一个疑惑：业务里用的都是同一个 Hash 类型，为什么数据量从小变大之后，内存占用却突然按另一种曲线往上涨？要回答这个问题，必须先把 Redis 对外提供的逻辑类型和内部实际使用的编码分开。</p>
+<p data-desk-line="6">在 Redis 里，业务代码是通过 String、Hash、List、Set、Sorted Set 这些对外类型来组织数据的；但在内存底层，引擎会按条件给同一种类型选用不同的物理表示。简言之，<strong>对外数据类型规定的是这批数据支持哪些操作语义，而内部编码决定的才是它眼下在内存里怎样存放</strong>。</p>
+<p data-desk-line="8">例如一个很小的Hash适合紧凑存储，变大后可以转换成哈希表，对外仍是Hash。不能因为某次OBJECT ENCODING返回listpack，就认为Redis所有Hash都永远使用listpack。版本、元素数量、内容和配置都会影响结果。<a href="https://redis.io/docs/latest/commands/object-encoding/" rel="noopener noreferrer">OBJECT ENCODING</a></p>
+<p data-desk-line="10">由于不同大版本之间的编码转换条件差异较大，下面这张对照表以 Redis7.2 系列为说明范围；如果项目跑在更高或更早的版本上，具体结构和阈值都需要重新核对：</p>
 
 
 
@@ -66,54 +69,57 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>对外对象</th><th>典型内部表示与取舍</th></tr></thead><tbody><tr><td>String</td><td>可采用整数编码或基于SDS的字符串表示，具体形式受内容和长度影响</td></tr><tr><td>Hash</td><td>小对象可紧凑编码，较大对象使用字典等结构</td></tr><tr><td>List</td><td>quicklist组织节点，节点承载紧凑序列等表示</td></tr><tr><td>Set</td><td>依成员与大小选择intset、listpack或哈希表等</td></tr><tr><td>Sorted Set</td><td>小对象可listpack，较大对象结合字典与跳表</td></tr><tr><td>Stream</td><td>基于基数树组织块，块中使用紧凑表示等结构</td></tr></tbody></table>
-<p>Bitmap是对字符串字节的位操作用途；HyperLogLog是概率基数估计结构。它们不能只按业务名称推断成完全独立的基础键类型。</p>
-<span id="section-为什么小对象值得使用紧凑表示" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-小对象使用紧凑编码的收益与代价">小对象使用紧凑编码的收益与代价</h2>
-<p>如果一个Hash只有两个很短的字段，为每项分配节点、指针和独立字符串，管理开销可能大于正文。紧凑编码把内容放得更连续，减少分配与指针成本，也改善局部性。</p>
-<p>代价是查找或插入可能需要扫描、移动内容。因此，需要同时比较<strong>内存占用与操作耗时</strong>。 对小对象，线性扫描的常数成本可能很合适；把紧凑阈值调得很大，则可能在转换或更新时造成延迟。</p>
-<p>Redis官方列出不同版本的配置差异：7.0后的Hash、ZSet相关紧凑阈值使用listpack命名，7.2还引入相应Set的listpack配置。实际测量时记录配置，不能只写“默认就是某个值”。<a href="https://redis.io/docs/latest/operate/oss_and_stack/management/optimization/memory-optimization/" rel="noopener noreferrer">内存优化与版本阈值</a></p>
-<span id="section-ziplist连锁更新与listpack怎样区别" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ziplist连锁更新的原因与listpack的改进">ziplist连锁更新的原因与listpack的改进</h2>
-<p>旧ziplist中的条目需要保存前一个条目的长度。若前项变长到需要更多字节表示，后一项的长度字段可能扩大；这又让后一项自身变长，继续影响再后一项，形成<strong>连锁更新</strong>。</p>
-<p>listpack让每项保存用于反向遍历的自身长度信息，后项不再依赖前项长度字段的表示宽度，因此消除了这一类由前项长度变化触发的连锁修订。整体有总字节数、元素数量等头部信息，条目由编码、数据和相应反向长度信息组成，末尾有终止标记。<a href="https://raw.githubusercontent.com/redis/redis/7.2.5/src/ziplist.c" rel="noopener noreferrer">ziplist实现</a>、<a href="https://raw.githubusercontent.com/redis/redis/7.2.5/src/listpack.c" rel="noopener noreferrer">listpack实现</a></p>
-<p>listpack消除的是<strong>前项长度变化引起后项长度字段不断调整的开销</strong>。插入时仍可能重新分配内存或移动后续字节，因此具体更新成本还要考虑连续内存的修改过程。</p>
-<span id="section-跳表怎样找到分数附近的成员" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-跳表的分层查找与zset中的字典配合">跳表的分层查找与ZSet中的字典配合</h2>
-<p><strong>跳表</strong>在有序链上建立多层前进链接。查找先从较高层跳过一大段不可能的范围，再逐层下降，最终在底层定位。随机化层高使查找、插入和删除具有相应的期望对数成本。</p>
-<p>以分数10、20、30、40、50为例，高层如果连接10、30、50，查找40可以先跳到30，再下降到更细层，避免从10逐项走完整条底层链。具体层形是构造示意，不是Redis必然生成的布局。</p>
-<p>ZSet还需要按成员查分数，因此大对象表示结合字典和跳表：字典服务成员定位，跳表服务有序范围与排名；跨度等信息帮助累计排名。相同分数还要按成员进行明确排序，不能把同分成员误当成同一条记录。<a href="https://github.com/redis/redis/blob/7.2.5/src/t_zset.c" rel="noopener noreferrer">Redis7.2.5 ZSet实现</a></p>
-<span id="section-怎样测量一个键的开销" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-单个键内存开销的测量步骤">单个键内存开销的测量步骤</h2>
-<p>在独立Redis实验实例中，先记录INFO server中的版本和相关编码阈值，再用唯一实验前缀写少量键。以下是客户端命令示例，只包含一个小Hash，不应直接往未知业务实例写入：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-text">HSET article_lab:hash:small name alice level 1
+<table data-desk-line="12"><thead><tr><th>对外对象</th><th>典型内部表示与取舍</th></tr></thead><tbody><tr><td>String</td><td>可采用整数编码或基于SDS的字符串表示，具体形式受内容和长度影响</td></tr><tr><td>Hash</td><td>小对象可紧凑编码，较大对象使用字典等结构</td></tr><tr><td>List</td><td>quicklist组织节点，节点承载紧凑序列等表示</td></tr><tr><td>Set</td><td>依成员与大小选择intset、listpack或哈希表等</td></tr><tr><td>Sorted Set</td><td>小对象可listpack，较大对象结合字典与跳表</td></tr><tr><td>Stream</td><td>基于基数树组织块，块中使用紧凑表示等结构</td></tr></tbody></table>
+<p data-desk-line="21">还要顺带分清两个常被单独列出来的能力：Bitmap 实际上是对 String 类型底层字节做的按位操作，而 HyperLogLog 是一种用来估算基数的概率数据结构。看内存和命令语义时，不能仅凭业务名称就把它们当成脱离基础类型的全新物理结构。</p>
+<span id="section-为什么小对象值得使用紧凑表示" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-小对象使用紧凑编码的收益与代价" data-desk-line="23">小对象使用紧凑编码的收益与代价</h2>
+<p data-desk-line="25">为什么小对象不直接用散列表，还要专门折腾一层紧凑编码呢？假设一个 Hash 里只存了两个很短的字段，如果为每一个字段单独分配哈希表节点、前后指针和独立字符串对象，这些元数据与指针占用的内存，就可能比业务正文还要多。</p>
+<p data-desk-line="27">紧凑编码把多个字段和值连续排进同一块内存里，省去了大量指针和零散内存分配，同时也顺带改善了 CPU 缓存局部性。</p>
+<p data-desk-line="29">不过紧凑编码省下来的空间是有代价的：因为字段都挤在同一块连续内存里，每次按名查找或中间插入新字段，都可能需要顺序扫描并移动后面的字节。因此调整配置时，必须同时比较<strong>内存占用和操作耗时</strong>。</p>
+<p data-desk-line="31">在对象很小时，线性扫描那几个字段的耗时几乎可以忽略；可一旦为了省内存把紧凑编码的阈值调得太大，对象在读取扫描、中途更新或触发结构转换的那一刻，就可能拉高请求延迟。</p>
+<p data-desk-line="33">Redis官方列出不同版本的配置差异：7.0后的Hash、ZSet相关紧凑阈值使用listpack命名，7.2还引入相应Set的listpack配置。实际测量时记录配置，不能只写“默认就是某个值”。<a href="https://redis.io/docs/latest/operate/oss_and_stack/management/optimization/memory-optimization/" rel="noopener noreferrer">内存优化与版本阈值</a></p>
+<span id="section-ziplist连锁更新与listpack怎样区别" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ziplist连锁更新的原因与listpack的改进" data-desk-line="35">ziplist连锁更新的原因与listpack的改进</h2>
+<p data-desk-line="37">早期的紧凑编码 ziplist 有一个著名的瓶颈：它要求每一项在头部记录“前一个条目的长度”。如果前面某一项被改长了，原本只用一个字节记录的长度字段存不下，后面那一项的长度字段就得跟着扩成好几个字节；这一扩又让后一项自己的总长度变长，继续推着再下一项跟着改写长度字段，最终触发一连串的<strong>连锁更新</strong>。</p>
+<p data-desk-line="39">listpack让每项保存用于反向遍历的自身长度信息，后项不再依赖前项长度字段的表示宽度，因此消除了这一类由前项长度变化触发的连锁修订。整体有总字节数、元素数量等头部信息，条目由编码、数据和相应反向长度信息组成，末尾有终止标记。<a href="https://raw.githubusercontent.com/redis/redis/7.2.5/src/ziplist.c" rel="noopener noreferrer">ziplist实现</a>、<a href="https://raw.githubusercontent.com/redis/redis/7.2.5/src/listpack.c" rel="noopener noreferrer">listpack实现</a></p>
+<p data-desk-line="41">需要分清的是，listpack 消除的只是<strong>前一项长度变化引起后面各项长度字段连锁改写的开销</strong>。只要依然是连续内存结构，在中间插入或修改变长数据时，引擎仍然需要重新分配内存并整体向后移动字节，因此评估更新成本时依然要看连续内存修改的影响。</p>
+<span id="section-跳表怎样找到分数附近的成员" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-跳表的分层查找与zset中的字典配合" data-desk-line="43">跳表的分层查找与ZSet中的字典配合</h2>
+<p data-desk-line="45">当 Sorted Set（ZSet）成员数量变多、不再适合线性扫描时，Redis 会用<strong>跳表</strong>来支撑有序遍历和范围查询。跳表的做法是在有序链表之上建立多层向前的快捷索引链接：查找时先在高层索引大跨度跳过不符合条件的区间，逼近目标后再逐层下降，最后在底层链表里精准落位。借助随机化分配的层高，它的查找、插入和删除都具有期望对数级的时间成本。</p>
+<p data-desk-line="47">以分值为 10、20、30、40、50 的五个元素为例。假设图中高层索引依次连接 10、30、50，要查找 40，可以先沿着高层到达 30。再往前一步就会超过目标分值，这时才下降一层继续查找。这样就省去了从 10 开始逐个访问底层节点的过程。图中的层高是为了说明查找过程特意选的，Redis 实际生成的层高可能不同。</p>
+<p data-desk-line="49">ZSet还需要按成员查分数，因此大对象表示结合字典和跳表：字典服务成员定位，跳表服务有序范围与排名；跨度等信息帮助累计排名。相同分数还要按成员进行明确排序，不能把同分成员误当成同一条记录。<a href="https://github.com/redis/redis/blob/7.2.5/src/t_zset.c" rel="noopener noreferrer">Redis7.2.5 ZSet实现</a></p>
+<span id="section-怎样测量一个键的开销" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-单个键内存开销的测量步骤" data-desk-line="51">单个键内存开销的测量步骤</h2>
+<p data-desk-line="53">想在自己的版本和配置下看清键的真实编码与内存占用，可以在独立的实验 Redis 实例里动手实测：先记下 INFO server 里的版本号和相关编码阈值，再用带唯一实验前缀的键名写入少量测试数据。下面这组客户端命令只包含一个小 Hash，不要直接往未知业务实例执行：</p>
+<div class="code-block" data-desk-line="55"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="55"><code class="hljs language-text">HSET article_lab:hash:small name alice level 1
 TYPE article_lab:hash:small
 OBJECT ENCODING article_lab:hash:small
 MEMORY USAGE article_lab:hash:small
 </code></pre></div>
-<p>然后一次只改变一个条件，例如字段数量或单个字段长度，观察编码是否变化。要比较同样正文大小下“多个独立键”和“一个Hash”的开销，应同时考虑键名、过期粒度和访问语义，不能只挑最省的一行数字。</p>
-<p>MEMORY USAGE估算一个键及其值的内存，嵌套对象可能使用采样；它与进程RSS不同。分配器碎片、复制或持久化相关缓冲等也需要额外预算。<a href="https://redis.io/docs/latest/commands/memory-usage/" rel="noopener noreferrer">MEMORY USAGE语义</a></p>
-<p>这些命令给出了测量步骤。每个键具体占用多少字节，需要在选定版本和配置的独立实例中取得结果，再结合编码变化进行比较。</p>
-<span id="section-容量估算怎样保留余量" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据单键采样估算容量并保留余量">根据单键采样估算容量并保留余量</h2>
-<p>假设实际采样得到平均每键240字节，业务预计保存10万键，单份键数据约24MB（十进制）。若只是为做预算，再乘1.3的假设余量，得到31.2MB；这个系数只是教学假设，应依据实际分配器、数据分布和负载调整。</p>
-<p>还要分别预算副本、持久化、客户端缓冲和业务进程内的本地缓存。不能把MEMORY USAGE相加后直接当成整台服务器所需内存。对于小型服务器，可以先采用这种采样与预估方式规划容量，避免通过大量写入把服务推到内存上限。</p>
-<h2 id="section-面试问答redis结构与编码">面试问答：Redis结构与编码</h2>
-<p><span id="q-FQ-doxcnqHEVE5YLKxXNVBRjzhVi9c" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnqHEVE5YLKxXNVBRjzhVi9c"></a></p>
-<blockquote>
+<p data-desk-line="62">写入测试键之后，每次只改动一个变量——比如增加字段数量或者拉长单个字段的值——再观察 OBJECT ENCODING 的输出什么时候发生切换。如果想对比“拆成多个独立 String 键”和“收进同一个 Hash”哪种更省内存，除了看采样字节数，还要把键名重复开销、过期时间能不能按单个字段设置，以及业务读写方式合起来考虑，不能只挑测试里最省空间的那一行数字做决定。</p>
+<p data-desk-line="64">MEMORY USAGE估算一个键及其值的内存，嵌套对象可能使用采样；它与进程RSS不同。分配器碎片、复制或持久化相关缓冲等也需要额外预算。<a href="https://redis.io/docs/latest/commands/memory-usage/" rel="noopener noreferrer">MEMORY USAGE语义</a></p>
+<p data-desk-line="66">上面这一套只提供了测量思路和步骤；每一个业务键具体会占用多少字节，还是必须在你实际选定的 Redis 版本和配置下亲自测出结果，再结合编码是否发生切换来对比。</p>
+<span id="section-容量估算怎样保留余量" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据单键采样估算容量并保留余量" data-desk-line="68">根据单键采样估算容量并保留余量</h2>
+<p data-desk-line="70">测出单键字节数之后，就能按业务规模估算总容量。假设实测采样得到平均每个键占用 240 字节，业务预计存放 10 万个键，那么单份键数据大约就是 24MB（按十进制计算）。如果为了给开销留余地，在估算时再乘上 1.3 这个假设系数，就会得出 31.2MB 的预算结果；但要注意，这里的系数只是教学算例的假设，实际预算必须结合所用内存分配器、真实键分布和写入负载来调整。</p>
+<p data-desk-line="72">做整机容量规划时，除了业务键本身的 MEMORY USAGE，还必须把主从复制、持久化、客户端输出缓冲以及应用侧本地缓存的开销分别算进预算，不能把单键测量结果直接相加就当作整台服务器所需的总内存。对于容量有限的小型实例，提前用小样本实测配合余量预估来规划上限，可以避免大批量业务数据写入时突然触发内存告警。</p>
+<h2 id="section-面试问答redis结构与编码" data-desk-line="74">面试问答：Redis结构与编码</h2>
+<p data-desk-line="76"><span id="q-FQ-doxcnqHEVE5YLKxXNVBRjzhVi9c" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnqHEVE5YLKxXNVBRjzhVi9c"></a></p>
+<blockquote data-desk-line="78">
 <p>17.redis数据结构，底层实现以及编码中字段</p>
 </blockquote>
-<p><strong>回答：</strong> 先区分String、Hash、List、Set、ZSet等对外类型与内部编码。同一类型可因版本、内容、大小和配置改变表示，例如小Hash/ZSet使用listpack，较大对象采用字典或字典加跳表；List可由quicklist组织紧凑节点。</p>
-<p>listpack有整体长度和数量等头部信息，条目包含编码、内容与用于反向遍历的长度信息。它避免ziplist依赖前项长度造成的连锁更新，但插入仍可能移动内存。ZSet的字典支持成员定位，跳表支持有序范围和排名。具体字段与阈值应按版本源码说明，并用TYPE、OBJECT ENCODING和MEMORY USAGE区分语义、表示与开销。</p>
-<p><strong>延伸追问（自拟）：调大紧凑编码阈值一定省钱吗？</strong> 可能减少内存，但要衡量扫描、插入移动和转换的延迟，以及不同访问比例。需要小范围测量，不能只比较静态体积。</p>
-<p>原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>，持久化和复制语义见<a href="/blog/backend-agent-s07-redis-durability/">Redis可靠性</a>。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-redis-durability",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","data-reading-start":"true","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s07-09-redis-encoding"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="80"><strong>回答：</strong> 先区分String、Hash、List、Set、ZSet等对外类型与内部编码。同一类型可因版本、内容、大小和配置改变表示，例如小Hash/ZSet使用listpack，较大对象采用字典或字典加跳表；List可由quicklist组织紧凑节点。</p>
+<p data-desk-line="82">listpack有整体长度和数量等头部信息，条目包含编码、内容与用于反向遍历的长度信息。它避免ziplist依赖前项长度造成的连锁更新，但插入仍可能移动内存。ZSet的字典支持成员定位，跳表支持有序范围和排名。具体字段与阈值应按版本源码说明，并用TYPE、OBJECT ENCODING和MEMORY USAGE区分语义、表示与开销。</p>
+<p data-desk-line="84"><strong>延伸追问（自拟）：调大紧凑编码阈值一定省钱吗？</strong> 可能减少内存，但要衡量扫描、插入移动和转换的延迟，以及不同访问比例。需要小范围测量，不能只比较静态体积。</p>
+<p data-desk-line="86">原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>，持久化和复制语义见<a href="/blog/backend-agent-s07-redis-durability/">Redis可靠性</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"]}],["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-redis-durability",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","data-reading-start":"true","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s07-09-redis-encoding"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

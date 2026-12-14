@@ -1,44 +1,46 @@
 1:"$Sreact.fragment"
-4:I[9630,[],""]
-5:I[1380,[],""]
-a:I[887,[],"OutletBoundary"]
+4:I[2457,[],""]
+5:I[6653,[],""]
+a:I[7884,[],"OutletBoundary"]
 b:"$Sreact.suspense"
 d:"ViewportBoundary"
-e:I[887,[],"$d"]
+e:I[7884,[],"$d"]
 10:"MetadataBoundary"
-11:I[887,[],"$10"]
-13:I[5718,[],"default",1]
+11:I[7884,[],"$10"]
+13:I[4651,[],"default",1]
 :HL["/_next/static/css/ed72070de5f1647a.css","style"]
-:HL["/_next/static/css/1d6e18c6254f9adc.css","style"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
+:HL["/_next/static/css/0289c9cfeb5c44a7.css","style"]
+:HL["/_next/static/css/11034df48273f9f5.css","style"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
 6:X
-8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L9",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$La",null,{"children":["$","$b",null,{"name":"Next.MetadataOutlet","children":"$@c"}]}]]}],"p":false,"v":null}}]]
 7:[["children",{"s":{"n":"slug","t":"d","k":"python-comprehensions-generators","s":["cpp-casts","merge-sort","series"]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q8"}]]
 3:[["children",{"s":"blog","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","blog","python-comprehensions-generators",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ed72070de5f1647a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/1d6e18c6254f9adc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ujNik9gtf2OWvA9nvhsIm"}
-15:"static/chunks/5587-bf231f55b3fd3ee7.js"
-16:"static/chunks/8612-b99ba8072dd9edd6.js"
-17:"static/chunks/182-3013bbb685a41e87.js"
-18:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-19:I[6279,["5587","$15","8612","$16","182","$17","5953","$18"],"FilterLink"]
-1a:I[5128,["5587","$15","8612","$16","182","$17","5953","$18"],"ArticleToc"]
-1c:I[4711,["5587","$15","8612","$16","182","$17","5953","$18"],"ArticleBody"]
+0:{"P":null,"c":["","blog","python-comprehensions-generators",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ed72070de5f1647a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/0289c9cfeb5c44a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/11034df48273f9f5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Le",null,{"children":"$Lf"}],["$","$L11",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$b",null,{"name":"Next.Metadata","children":"$L12"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$13",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"MZK1n_8nIDUkrOvp35qJe"}
+15:"static/chunks/7628-37e7d1a8f90a1806.js"
+16:"static/chunks/6226-8309c937cc21cee7.js"
+17:"static/chunks/6284-d96320dc5f08f567.js"
+18:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+19:I[7717,["7628","$15","6226","$16","6284","$17","5953","$18"],"FilterLink"]
+1a:I[6455,["7628","$15","6226","$16","6284","$17","5953","$18"],"ArticleToc"]
+1c:I[3585,["7628","$15","6226","$16","6284","$17","5953","$18"],"ArticleBody"]
 6:C
-1d:T41f3,<span id="五列表生成式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五列表生成式">（五）列表生成式</h3>
-<span id="1-概述" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概述">1. 概述：</h4>
-<p>列表生成式是Python中内置的创建列表的方法。</p>
-<p>列表生成式基于可迭代对象创建，相较于for循环和if循环，创建快捷（基于C语言实现），代码简介，更具可读性。</p>
-<p>但要注意列表生成式对于简单的任务处理更具优势，如果情况复杂，生成难度可能会很高；而且列表生成式会一次性生成全部列表元素，对于大型列表，会导致内存被大量占用。</p>
-<p>列表生成式是Python的高级特性体现之一。</p>
-<span id="2-语法格式" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-语法格式">2. 语法格式：</h4>
-<p><em><strong>[expression for item in iterable if conditional]</strong></em></p>
-<p>expression：expression对应生成式列表的元素，是生成后需要保存的内容，expression通常利用for循环内的变量来计算表示，expression除了使用range循环外，不可省略。</p>
-<p>注意：for循环前面的if...else语句是算入表达式之中的，因此for循环前面的if条件语句必须有else来保证能够取到元素。</p>
-<p>for循环：语法对应基本的for循环，项item对应了可迭代对象iterable的每一个元素。</p>
-<p>允许使用range循环直接表示，可以进行for循环的迭代嵌套创建新的对应关系作为生成式的元素，循环的item可以使用多个变量。</p>
-<p>if条件语句：用于判断循环的每个元素是否符合生成的要求标准，用于筛选循环的元素，因此不能在后面的if判断中使用else，否则失去了筛选的作用。</p>
-<span id="3-例子" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-例子">3. 例子：</h4>
-<ul>
+1d:T4ca8,<span id="五列表生成式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五列表生成式" data-desk-line="2">（五）列表生成式</h3>
+<span id="1-概述" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概述" data-desk-line="4">1. 概述：</h4>
+<p data-desk-line="6">写程序时经常要做“把一组数全部平方”或者“从名单里挑出符合条件的名字放进新列表”这类转换工作；如果每次都先建一个空列表、再写循环逐个追加元素，样板代码会比较啰嗦。列表生成式（列表推导式）正是Python中内置的、用来按可迭代对象一行构造新列表的快捷写法。</p>
+<p data-desk-line="8">列表生成式基于可迭代对象创建，相较于手写常规for循环和if条件判断逐步追加，创建更快（底层由C循环实现）、代码更简洁，也更具可读性。</p>
+<p data-desk-line="10">但要注意，列表生成式适合处理逻辑较简单的任务，条件过于复杂时反而难读；而且<strong>它会一次性生成并保存全部列表元素</strong>，面对大型数据时会导致内存被大量占用（这也是后文改用生成器的原因）。</p>
+<p data-desk-line="12">列表生成式在Python日常代码里非常常用，理清它的写法顺序和条件位置之后，后面的生成器表达式也能顺带看懂，下面先看它的语法结构：</p>
+<span id="2-语法格式" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-语法格式" data-desk-line="14">2. 语法格式：</h4>
+<p data-desk-line="16"><em><strong>[expression for item in iterable if conditional]</strong></em></p>
+<p data-desk-line="18">expression：对应生成式最终放进列表里的每个元素，通常用for循环里的变量计算得出；在列表生成式语法中不可省略（如果只是把range直接转成列表，可直接调用list(range(...))）。</p>
+<p data-desk-line="20">注意：for循环前面的if...else语句是算入表达式之中的，因此for循环前面的if条件语句必须有else来保证能够取到元素。</p>
+<p data-desk-line="22">for循环：语法对应基本的for循环，项item对应了可迭代对象iterable的每一个元素。</p>
+<p data-desk-line="24">允许使用range循环直接表示，可以进行for循环的迭代嵌套创建新的对应关系作为生成式的元素，循环的item可以使用多个变量。</p>
+<p data-desk-line="26">if条件语句：用于判断循环的每个元素是否符合生成的要求标准，用于筛选循环的元素，因此不能在后面的if判断中使用else，否则失去了筛选的作用。</p>
+<span id="3-例子" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-例子" data-desk-line="28">3. 例子：</h4>
+<ul data-desk-line="30">
 <li>
 <p>首先是没有if语句时的列表生成式：</p>
 <ul>
@@ -109,37 +111,36 @@ print(list_use,end=" ")
 </code></pre></div>
 </li>
 </ul>
-<span id="六生成器" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-六生成器">（六）生成器</h3>
-<p>对于列表生成式，虽然其运行效率高，代码简洁，但是其一次性生成整个列表，内存消耗代价大，因此，为了节约内存，我们可以使用生成器生成列表。</p>
-<p>当然，生成器也可以用于生成其他类型。</p>
-<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念">1. 概念：</h4>
-<p>生成器(generator)是一种返回一个值的迭代器，每次从该迭代器取下一个值。</p>
-<p>生成器实际上是一种高级迭代器，因此也是可迭代对象，可以使得需要返回一系列元素的函数所需的代码更加的简单和高效，当然也因此只能遍历一次。</p>
-<p>生成器通过某种算法，在循环中能够不断计算处下一次需要生成的元素，而不需要创建完整的生成列表，以此来节省空间。</p>
-<p>注意，生成器实际上保存的是算法，调用next方法时能够就能够计算出下一个元素的值。</p>
-<p>一旦计算到最后一个元素，再次调用next方法，就会抛出StopIteration错误。</p>
-<p>生成器有两种表示：生成器表达式和生成器函数。</p>
-<span id="2-生成器表达式" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-生成器表达式">2. 生成器表达式：</h4>
-<p>生成器表达式也被称为隐式生成器，语法与推导式基本相同，但要用圆括号来创建生成器，也就是将其[]换成()。</p>
-<p>生成器表达式会产生新的生成器对象并返回，不会构建出一个列表进行返回，所以直接输出生成器不会输出对应的结果。</p>
-<p>另外，生成器表达式禁止使用yield和yield from表达式（后文会讲）。</p>
-<p>例子如下：</p>
-<p>将上方例子的[]直接更换为()即可获得生成器，然后使用时直接用next函数或者遍历即可</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>generator_use =(x*x for x in range(1,5))
+<span id="六生成器" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-六生成器" data-desk-line="117">（六）生成器</h3>
+<p data-desk-line="119">列表生成式虽然运行快、代码简洁，但会一次性生成整张列表，数据量大时内存消耗很高；如果只需要一边遍历一边按需计算下一个值，就可以改用<strong>生成器</strong>来替代列表生成式，从而节省内存。</p>
+<p data-desk-line="121">而且生成器产出的值不仅能直接用来遍历，把它交给列表或元组构造函数时，也能按需收集成其他容器类型。</p>
+<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念" data-desk-line="123">1. 概念：</h4>
+<p data-desk-line="125">生成器（generator）是一种特殊的迭代器，它不会把全部结果预先算好放进内存，而是每次只按需计算并返回迭代的下一个值。</p>
+<p data-desk-line="127">正因为它本质上是一种内置实现了迭代器协议的迭代器（自然也是可迭代对象），不仅省去了自己编写迭代器类的繁琐代码，也同样具有<strong>只能顺着消耗一次</strong>的特点——遍历完一遍后如果想从头再来，必须重新创建生成器。</p>
+<p data-desk-line="129">生成器通过保存的算法在循环中按需计算出下一次要生成的元素，而不需要提前把完整列表全部创建出来，以此节省存储空间。</p>
+<p data-desk-line="131">关键要分清求值时机：刚创建好生成器对象时，里面的计算并没有立刻启动，只有每次调用next（或__next__()）向它索取数据时，它才往前算一步并吐出下一个值。</p>
+<p data-desk-line="133">一旦计算到最后一个元素，再次调用next方法，就会抛出StopIteration错误。</p>
+<p data-desk-line="135">生成器有两种表示：生成器表达式和生成器函数。</p>
+<span id="2-生成器表达式" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-生成器表达式" data-desk-line="137">2. 生成器表达式：</h4>
+<p data-desk-line="139">生成器表达式常被称为隐式生成器，写法和列表生成式几乎一致，只是把外层的[]换成()——这一对括号之差，就让它不再立刻算完整个列表，而是直接返回一个生成器对象。</p>
+<p data-desk-line="141">生成器表达式返回的是一个生成器对象，并不会立刻算出全部列表元素，因此直接print输出它只会显示生成器对象信息，而不会展开全部结果。</p>
+<p data-desk-line="143">另外，生成器表达式禁止使用yield和yield from表达式（后文会讲）。</p>
+<p data-desk-line="145">例子如下：</p>
+<p data-desk-line="147">将上方例子的[]直接更换为()即可获得生成器，然后使用时直接用next函数或者遍历即可</p>
+<div class="code-block" data-desk-line="149"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="149"><code>generator_use =(x*x for x in range(1,5))
 print(generator_use)
 print(generator_use.__next__(),end=" ")
 print(generator_use.__next__(),end=" ")
 print(generator_use.__next__(),end=" ")
 print(generator_use.__next__(),end=" ")
-print(generator_use.__next__(),end=" ")
-# 运行结果：
-# Traceback (most recent call last):
-#   File "D:\pycharmwork\blog_use.py", line 2330, in &#x3C;module>
-#     print(generator_use.__next__(),end=" ")
-#           ^^^^^^^^^^^^^^^^^^^^^^^^
-# StopIteration
+try:
+    print(next(generator_use), end=" ")
+except StopIteration:
+    print("\nStopIteration")
+# 运行结果（对象地址会变）：
 # &#x3C;generator object &#x3C;genexpr> at 0x0000016F5D849150>
 # 1 4 9 16
+# StopIteration
 
 generator_use =(x*x for x in range(1,5))
 for i in generator_use:
@@ -147,16 +148,16 @@ for i in generator_use:
 #运行结果：
 # 1 4 9 16
 </code></pre></div>
-<p>判断其是否可迭代及其类型：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from collections.abc import *
+<p data-desk-line="172">判断其是否可迭代及其类型：</p>
+<div class="code-block" data-desk-line="174"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="174"><code>from collections.abc import *
 print(isinstance((x*x for x in range(1,5)),Iterable))
 print(type((x*x for x in range(1,5))))
 #运行结果如下：
 # True
 # &#x3C;class 'generator'>
 </code></pre></div>
-<p>嵌套for等语法同样可以用于生成器：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>list_use1=["a","b","c"]
+<p data-desk-line="183">嵌套for等语法同样可以用于生成器：</p>
+<div class="code-block" data-desk-line="185"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="185"><code>list_use1=["a","b","c"]
 list_use2=["1","2","3"]
 generator_use=(i+j for i in list_use1 for j in list_use2)
 for i in generator_use:
@@ -171,21 +172,22 @@ for i in generator_use:
 # 运行结果：
 # a1 b2 c3 d4 
 </code></pre></div>
-<span id="3-生成器函数" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-生成器函数">3. 生成器函数：</h4>
-<p>生成器函数类似一般函数，但是额外增加了yield关键字，此时函数返回的是一个生成器对象。</p>
-<p>生成器函数和一般函数的区别在于，一般函数的执行流程是顺序执行，当遇到return语句或者执行到最后一行语句时才会返回，而对于生成器函数，遇到yield语句会暂停函数的执行并返回此时的中间结果；一般函数的调用是用函数名显式调用，而生成器函数的调用必须显式或者隐式的使用next语句调用，同时恢复到上一次的yield语句处再往下继续执行。</p>
-<p>也就是说，生成器函数能够利用yield语句暂停函数的执行并返回中间元素的对应生成器，并通过next方法恢复函数中断现场，并从暂停的语句处开始继续执行，直到没有yield语句可以运行，此时会引发StopIteration异常。</p>
-<p><strong>yield语句：</strong>语法格式同return语句，只替换关键字。</p>
-<p>yield语句负责产生一个返回值并返回，返回后生成器函数会在yield语句处保存函数的内部状态，并挂起函数，直到再次调用，从上一次yield的地方继续执行，沿用上一轮的函数内部变量的状态。</p>
-<p>注意，return语句对生成器函数返回值不会产生任何影响，函数返回值仍为生成器对象。如果没有return语句的话，注意函数结束时返回的是StopIteration异常，如果有return语句，函数会立刻停止运行并返回StopIteration异常，而return的返回值只作为异常的说明，而不是函数的返回值。</p>
-<p>可以直接显式调用close()来手动关闭生成器函数。</p>
-<p>可以用send()向生成器传入外部的值，但注意不能在启动生成器函数时传入。用一个变量接收send的值。</p>
-<p>接收语法为：<em><strong>receive变量名 = yield value</strong></em>，这里send的信息会被赋给receive变量名。</p>
-<p>send执行时会运行函数，所以如果需要send信息请注意增加yield语句或者修改外部循环。</p>
-<p>生成器函数常用于使用生成器的流数据缓冲区。</p>
-<p>例子如下：</p>
-<p>简单的生成器函数，用next方法显式返回12345序列：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def get_1to5():
+<span id="3-生成器函数" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-生成器函数" data-desk-line="202">3. 生成器函数：</h4>
+<p data-desk-line="204">当生成逻辑需要多条语句、循环控制或保存中间变量（比如后面的杨辉三角），单行生成器表达式写不下时，就要用到生成器函数：它遵循一般函数的定义形式，只是在函数体内额外增加了yield关键字，因此调用这个函数时不会立刻运行函数体，而是返回一个生成器对象。</p>
+<p data-desk-line="206">生成器函数和一般函数的执行时机明显不同：普通函数一调用就会顺序执行到底，遇到return或跑完最后一行才返回并结束；而生成器函数调用后只是建好了生成器对象，函数体内部还没有开始跑。</p>
+<p data-desk-line="208">只有当外部通过next（或循环隐式驱动）推进时，函数体才运行到下一个yield并暂停，交出当前的中间结果；等下一次再向它取值时，再从上一次暂停的那条yield位置继续往下执行。</p>
+<p data-desk-line="210">也就是说，生成器函数能够利用yield语句暂停执行并返回当前中间值，再通过next()从上次暂停的位置恢复现场继续往下跑，直到再没有可执行的yield时抛出StopIteration异常。</p>
+<p data-desk-line="212"><strong>yield语句：</strong>语法格式同return语句，只替换关键字。</p>
+<p data-desk-line="214">yield语句负责产生一个返回值并返回，返回后生成器函数会在yield语句处保存函数的内部状态，并挂起函数，直到再次调用，从上一次yield的地方继续执行，沿用上一轮的函数内部变量的状态。</p>
+<p data-desk-line="216">注意，函数体里的return语句不会改变调用生成器函数本身返回生成器对象这件事。如果没有return，生成器执行到末尾时会抛出StopIteration异常；如果中途遇到return，函数会立刻结束并抛出StopIteration异常，此时return后面的值只作为该异常的附带说明，而不是函数调用的常规返回值。</p>
+<p data-desk-line="218">可以直接显式调用close()来手动关闭生成器函数。</p>
+<p data-desk-line="220">可以用send()从外部向生成器传入值，但<strong>刚创建生成器、尚未运行到第一个yield时不能直接send非None值</strong>（需先用next()或send(None)推进到首个yield），再由内部变量接收send传入的值。</p>
+<p data-desk-line="222">接收语法为：<em><strong>receive变量名 = yield value</strong></em>，这里send的信息会被赋给receive变量名。</p>
+<p data-desk-line="224">调用send()不仅会给暂停处的receive变量赋值，还会继续推进函数运行到下一个yield（或结束），因此使用send时要留意外部循环与yield的匹配。</p>
+<p data-desk-line="226">生成器函数常用于使用生成器的流数据缓冲区。</p>
+<p data-desk-line="228">例子如下：</p>
+<p data-desk-line="230">简单的生成器函数，用next方法显式返回12345序列：</p>
+<div class="code-block" data-desk-line="232"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="232"><code>def get_1to5():
     print("启动生成器函数")
     for i in range(1,6):
         print("生成一个新的值中......")
@@ -197,13 +199,11 @@ print(generator_use.__next__())
 print(generator_use.__next__())
 print(generator_use.__next__())
 print(generator_use.__next__())
-print(generator_use.__next__())
+try:
+    print(next(generator_use))
+except StopIteration:
+    print("StopIteration")
 # 运行结果：
-# Traceback (most recent call last):
-#   File "D:\pycharmwork\blog_use.py", line 2387, in &#x3C;module>
-#     print(generator_use.__next__())
-#           ^^^^^^^^^^^^^^^^^^^^^^^^
-# StopIteration
 # 启动生成器函数
 # 生成一个新的值中......
 # 生成成功
@@ -220,9 +220,10 @@ print(generator_use.__next__())
 # 生成一个新的值中......
 # 生成成功
 # 5
+# StopIteration
 </code></pre></div>
-<p>for循环返回：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def get_1to5():
+<p data-desk-line="269">for循环返回：</p>
+<div class="code-block" data-desk-line="271"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="271"><code>def get_1to5():
     print("启动生成器函数")
     for i in range(1,6):
         print("生成一个新的值中......")
@@ -248,8 +249,8 @@ for i in get_1to5():
 # 生成成功
 # 5
 </code></pre></div>
-<p>return对结果的影响：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def get_1to5():
+<p data-desk-line="299">return对结果的影响：</p>
+<div class="code-block" data-desk-line="301"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="301"><code>def get_1to5():
     print("启动生成器函数")
     for i in range(1,6):
         print("生成一个新的值中......")
@@ -270,8 +271,8 @@ print(t.__next__())
 #           ^^^^^^^^^^^^
 # StopIteration: 错误源于完成了函数
 </code></pre></div>
-<p>close显式停止函数运行：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def get_1to5():
+<p data-desk-line="324">close显式停止函数运行：</p>
+<div class="code-block" data-desk-line="326"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="326"><code>def get_1to5():
     print("启动生成器函数")
     for i in range(1,6):
         print("生成一个新的值中......")
@@ -320,8 +321,8 @@ for i in generator_use:
 # 3
 
 </code></pre></div>
-<p>send发送信息和receive接收信息：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def get_1to5():
+<p data-desk-line="377">send发送信息和receive接收信息：</p>
+<div class="code-block" data-desk-line="379"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="379"><code>def get_1to5():
     for i in range(1,6):
         val =yield i
         print("接收信息"+str(val))
@@ -345,8 +346,8 @@ while True:
 # 接收信息16
 # 5
 </code></pre></div>
-<p>最后用生成器函数设计一个杨辉三角：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def Triangle():
+<p data-desk-line="405">最后用生成器函数设计一个杨辉三角：</p>
+<div class="code-block" data-desk-line="407"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="407"><code>def Triangle():
     result=[1]
     result_next = [1,1]
     while True:
@@ -357,9 +358,9 @@ for i in Triangle():
     print(i)
     if(len(i)==10):
         break
-</code></pre></div>22:I[2708,["5587","$15","8612","$16","182","$17","5953","$18"],"FeedbackForm"]
-23:I[3498,["5587","$15","8612","$16","182","$17","5953","$18"],"default"]
-9:["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":["$L14",["$","h1",null,{"tabIndex":-1,"children":"python进阶——高级特性(三)列表生成式、生成器"}],["$","p",null,{"className":"article-deck","children":"从条件筛选和嵌套循环生成列表，再介绍生成器表达式、yield 暂停与恢复"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-07-13","children":"2023-07-13"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,852"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L19","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L19","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L1a",null,{"headings":[{"id":"section-五列表生成式","text":"（五）列表生成式","level":3},{"id":"section-1-概述","text":"1. 概述：","level":4},{"id":"section-2-语法格式","text":"2. 语法格式：","level":4},{"id":"section-3-例子","text":"3. 例子：","level":4},{"id":"section-六生成器","text":"（六）生成器","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-生成器表达式","text":"2. 生成器表达式：","level":4},{"id":"section-3-生成器函数","text":"3. 生成器函数：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":["$L1b","$undefined",["$","$L1c",null,{"html":"$1d","zoomImages":false}],"$undefined","$L1e","$L1f","$L20"]}],"$L21"]}]]}]
+</code></pre></div>22:I[950,["7628","$15","6226","$16","6284","$17","5953","$18"],"FeedbackForm"]
+23:I[1495,["7628","$15","6226","$16","6284","$17","5953","$18"],"default"]
+9:["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":["$L14",["$","h1",null,{"tabIndex":-1,"children":["python进阶——高级特性(三)列表生成式、生成器"]}],["$","p",null,{"className":"article-deck","children":"从条件筛选和嵌套循环生成列表，再介绍生成器表达式、yield 暂停与恢复"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-07-13","children":"2023-07-13"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,258"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",11," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L19","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L19","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L1a",null,{"headings":[{"id":"section-五列表生成式","text":"（五）列表生成式","level":3},{"id":"section-1-概述","text":"1. 概述：","level":4},{"id":"section-2-语法格式","text":"2. 语法格式：","level":4},{"id":"section-3-例子","text":"3. 例子：","level":4},{"id":"section-六生成器","text":"（六）生成器","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-生成器表达式","text":"2. 生成器表达式：","level":4},{"id":"section-3-生成器函数","text":"3. 生成器函数：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":["$L1b","$undefined",null,["$","$L1c",null,{"html":"$1d","zoomImages":false}],"$undefined","$L1e","$L1f","$L20"]}],"$L21"]}]]}]
 1f:["$","$L22",null,{"contentId":"python-comprehensions-generators"}]
 20:["$","div",null,{"className":"related-note","children":[["$","$L23",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
 21:["$","$L1a",null,{"headings":["$9:props:children:1:props:headings:0","$9:props:children:1:props:headings:1","$9:props:children:1:props:headings:2","$9:props:children:1:props:headings:3","$9:props:children:1:props:headings:4","$9:props:children:1:props:headings:5","$9:props:children:1:props:headings:6","$9:props:children:1:props:headings:7"]}]
@@ -369,14 +370,16 @@ f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","cont
 c:null
 12:[["$","title","0",{"children":"python进阶——高级特性(三)列表生成式、生成器 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从条件筛选和嵌套循环生成列表，再介绍生成器表达式、yield 暂停与恢复。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-comprehensions-generators/"}]]
 24:Tb2c,(()=>{const d={"wallpaper":"banner","layout":"list","cardStyle":"soft","textSize":"normal","hero":true,"carousel":false,"waves":false,"fade":true,"motion":true,"typewriter":true,"progress":true,"petals":false,"dim":28,"blur":0,"cardOpacity":78,"colorMode":"section","customColor":"#32846b","sectionColors":{},"customTheme":"","sectionThemes":{}},enums={"wallpaper":["banner","fullscreen","overlay","none"],"layout":["list","grid"],"cardStyle":["soft","flat"],"textSize":["normal","large"],"colorMode":["section","custom"]},bools=["hero","carousel","waves","fade","motion","typewriter","progress","petals"];let p={};try{p=JSON.parse(localStorage.getItem('07xiaohei-display-v1')||'{}')||{}}catch{}for(const k in enums){const v=enums[k].includes(p[k])?p[k]:d[k];document.documentElement.setAttribute('data-'+k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase()),v)}for(const k of bools)document.documentElement.setAttribute('data-'+k,String(typeof p[k]==='boolean'?p[k]:d[k]));const color=(function(a,b){let c=b.startsWith("/credits")?"about":b.split("/")[1],d=["home","blog","research","projects","about"].includes(c)?c:"home",e=(a.sectionColors&&"object"==typeof a.sectionColors&&!Array.isArray(a.sectionColors)?a.sectionColors:{})[d],f="string"==typeof e&&/^#[\da-f]{6}$/i.test(e)?e.toLowerCase():void 0,g="string"==typeof a.customColor&&/^#[\da-f]{6}$/i.test(a.customColor)?a.customColor.toLowerCase():"#32846b",h=a.sectionThemes&&"object"==typeof a.sectionThemes&&!Array.isArray(a.sectionThemes)?a.sectionThemes:{},i="custom"===a.colorMode?a.customTheme:h[d],j="string"==typeof i&&["home","blog","research","projects","about"].includes(i)?i:void 0;return{section:d,color:"custom"===a.colorMode?g:f??g,customized:"custom"===a.colorMode?!j:!!f,theme:j??d}})(p,location.pathname);document.documentElement.setAttribute('data-custom-palette',String(color.customized));document.documentElement.setAttribute('data-palette-section',color.theme);const palette=(function(a){let b=/^#[\da-f]{6}$/i.test(a)?a:"#32846b",c=[1,3,5].map(a=>Number.parseInt(b.slice(a,a+2),16)),d={};for(let[a,[b,e]]of Object.entries({"light-page":[248,.09],"light-surface":[255,.025],"light-surface-soft":[252,.05],"light-surface-raised":[246,.08],"light-ink":[0,.15],"light-muted":[0,.32],"light-line":[213,.12],"light-accent":[0,.4],"light-accent-strong":[0,.3],"light-accent-soft":[248,.1],"light-on-accent":[255,0],"dark-page":[16,.025],"dark-surface":[26,.045],"dark-surface-soft":[22,.04],"dark-surface-raised":[33,.06],"dark-ink":[255,.12],"dark-muted":[255,.34],"dark-line":[72,.1],"dark-accent":[255,.35],"dark-accent-strong":[255,.22],"dark-accent-soft":[24,.1],"dark-on-accent":[0,.1]}))d[`--palette-${a}`]=`#${c.map(a=>Math.round(b*(1-e)+a*e).toString(16).padStart(2,"0")).join("")}`;return d})(color.color);for(const k in palette)document.documentElement.style.setProperty(k,palette[k])})()2:["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$24"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(()=>{let m=\"system\";try{const s=localStorage.getItem(\"07xiaohei-theme\");if(s===\"light\"||s===\"dark\"||s===\"system\")m=s}catch{}const d=m===\"dark\"||(m===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches);document.documentElement.dataset.theme=d?\"dark\":\"light\";document.documentElement.dataset.themeMode=m;document.documentElement.style.colorScheme=d?\"dark\":\"light\"})()"}}],"$L25"]}],"$L26"]}]
-27:"static/chunks/7107-a5162dd25c1ffcb2.js"
-28:"static/chunks/app/layout-60d9bfd13e51c573.js"
-29:I[5376,["5587","$15","7107","$27","7177","$28"],"DisplayProvider"]
+27:"static/chunks/7012-ae7805bdb1dba052.js"
+28:"static/chunks/app/layout-a0cc6f4ad629b1ad.js"
+29:I[3118,["7628","$15","7012","$27","7177","$28"],"DisplayProvider"]
 2a:"NavigationFeedback"
-2b:I[2842,["5587","$15","7107","$27","7177","$28"],"$2a"]
-2c:I[4085,["5587","$15","7107","$27","7177","$28"],"SiteHeader"]
-2d:I[5803,["5587","$15","7107","$27","7177","$28"],"SiteFrame"]
-2e:I[164,["5587","$15","7107","$27","7177","$28"],"ProfileSidebar"]
+2b:I[6308,["7628","$15","7012","$27","7177","$28"],"$2a"]
+2c:I[6829,["7628","$15","7012","$27","7177","$28"],"SiteHeader"]
+2d:I[114,["7628","$15","7012","$27","7177","$28"],"SiteFrame"]
+2e:I[4658,["7628","$15","7012","$27","7177","$28"],"ProfileSidebar"]
+2f:I[769,["7628","$15","7012","$27","7177","$28"],"DeskFigures"]
 25:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.dataset.section=location.pathname.startsWith('/credits')?'about':location.pathname.split('/')[1]||'home'"}}]
-26:["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"跳到正文"}],["$","$L29",null,{"children":[["$","$L2b",null,{}],["$","$L2c",null,{"tags":["编程语言知识点","Python","C++"],"categoryIds":["foundations","frontend","backend","agent","computing","ai","deployment","algorithms","bugs"],"seriesProject":{"title":"个人主页与博客建设","href":"/projects/personal-site/"}}],["$","$L2d",null,{"sidebar":["$","$L2e",null,{"categoryIds":"$26:props:children:1:props:children:1:props:categoryIds"}],"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell standard-page","children":[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"page-kicker","children":"404"}],["$","h1",null,{"children":"这页暂时找不到。"}],["$","p",null,{"children":"链接可能已更新，部分旧笔记仍在整理。"}]]}],["$","$L23",null,{"className":"button button-primary","href":"/blog/","children":"浏览现有笔记"}],["$","$L23",null,{"className":"text-link not-found-home","href":"/","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer shell","children":[["$","p",null,{"children":["07xiaohei ",["$","span",null,{"children":"学习笔记与技术实践"}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L23",null,{"href":"/about/","children":"关于这个站点"}],["$","$L23",null,{"href":"/credits/","children":"插画来源与设计参考"}]]}]]}]]}]]}]
-14:["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$L23",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L23",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L23",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L19",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}]
+26:["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"跳到正文"}],["$","$L29",null,{"children":[["$","$L2b",null,{}],["$","$L2c",null,{"tags":["编程语言知识点","Python","C++"],"categoryIds":["foundations","frontend","backend","agent","computing","ai","deployment","algorithms","bugs"],"projectItems":[{"href":"/projects/deepseek-export-plus/","label":"DeepSeek Export Plus"},{"href":"/projects/shicheng/","label":"拾程"},{"href":"/projects/personal-site/","label":"个人主页与博客建设"},{"href":"/projects/mental-health-evaluation/","label":"青心护航"}]}],["$","$L2d",null,{"sidebar":["$","$L2e",null,{"categoryIds":"$26:props:children:1:props:children:1:props:categoryIds"}],"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell standard-page","children":[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"page-kicker","children":"404"}],["$","h1",null,{"children":"这页暂时找不到。"}],["$","p",null,{"children":"链接可能已更新，部分旧笔记仍在整理。"}]]}],["$","$L23",null,{"className":"button button-primary","href":"/blog/","children":"浏览现有笔记"}],["$","$L23",null,{"className":"text-link not-found-home","href":"/","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L2f",null,{}],["$","footer",null,{"className":"site-footer shell","children":[["$","p",null,{"children":["07xiaohei ",["$","span",null,{"children":"学习笔记与技术实践"}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L23",null,{"href":"/about/","children":"关于这个站点"}],["$","$L23",null,{"href":"/credits/","children":"插画来源与设计参考"}]]}]]}]]}]]}]
+30:I[5100,["7628","$15","6226","$16","6284","$17","5953","$18"],"TrailDisclosure"]
+14:["$","$L30",null,{"children":[["$","$L23",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L23",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L23",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L19",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}]

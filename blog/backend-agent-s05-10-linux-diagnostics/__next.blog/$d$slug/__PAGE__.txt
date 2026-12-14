@@ -1,49 +1,52 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#deployment","children":["部署与运维",["$","span",null,{"children":4}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}],["$","p",null,{"className":"article-deck","children":"把容器隔离、资源配额和宿主机负载分开，给出CPU、内存、I/O与连接问题的只读排查路径及示例判读"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,080"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Linux",{"href":"/blog/#tag=Linux","children":"Linux"}],["$","$L10","问题排查",{"href":"/blog/#tag=%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5","children":"问题排查"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-容器中的进程仍然需要宿主内核调度","text":"容器中的进程仍然需要宿主内核调度","level":2},{"id":"section-宿主cpu空闲时的容器配额限流","text":"宿主CPU空闲时的容器配额限流","level":2},{"id":"section-内存与io要同时看容量等待和变化趋势","text":"内存与I/O要同时看容量、等待和变化趋势","level":2},{"id":"section-进程资源压力与socket状态的只读检查","text":"进程、资源压力与Socket状态的只读检查","level":2},{"id":"section-close_wait与time_wait的关闭阶段与排查方向","text":"CLOSE_WAIT与TIME_WAIT的关闭阶段与排查方向","level":2},{"id":"section-从请求链定位等待所在的位置","text":"从请求链定位等待所在的位置","level":2},{"id":"section-面试问答容器与宿主进程","text":"面试问答：容器与宿主进程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[10," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-memory/","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":"$L12"}],"$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#deployment","children":["部署与运维",["$","span",null,{"children":4}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"]}],["$","p",null,{"className":"article-deck","children":"把容器隔离、资源配额和宿主机负载分开，给出CPU、内存、I/O与连接问题的只读排查路径及示例判读"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,537"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",11," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Linux",{"href":"/blog/#tag=Linux","children":"Linux"}],["$","$L11","问题排查",{"href":"/blog/#tag=%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5","children":"问题排查"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-容器中的进程仍然需要宿主内核调度","text":"容器中的进程仍然需要宿主内核调度","level":2},{"id":"section-宿主cpu空闲时的容器配额限流","text":"宿主CPU空闲时的容器配额限流","level":2},{"id":"section-内存与io要同时看容量等待和变化趋势","text":"内存与I/O要同时看容量、等待和变化趋势","level":2},{"id":"section-进程资源压力与socket状态的只读检查","text":"进程、资源压力与Socket状态的只读检查","level":2},{"id":"section-close_wait与time_wait的关闭阶段与排查方向","text":"CLOSE_WAIT与TIME_WAIT的关闭阶段与排查方向","level":2},{"id":"section-从请求链定位等待所在的位置","text":"从请求链定位等待所在的位置","level":2},{"id":"section-面试问答容器与宿主进程","text":"面试问答：容器与宿主进程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[10," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-memory/","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":"$L13"}],"$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s05-10-linux-diagnostics","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"把容器隔离、资源配额和宿主机负载分开，给出CPU、内存、I/O与连接问题的只读排查路径及示例判读。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-10-linux-diagnostics/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s05-06-tls/","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]
-13:["$","li","backend-agent-s05-07-congestion",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]}]
-14:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
-15:["$","li","backend-agent-s05-09-ipc",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
-16:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","aria-current":"page","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
-28:T26c9,<h2 id="section-容器中的进程仍然需要宿主内核调度">容器中的进程仍然需要宿主内核调度</h2>
-<p>在常见Linux容器中，应用仍是由Linux内核调度的进程。<strong>namespace</strong>改变进程看到的资源视图，例如PID、网络和挂载空间；<strong>cgroup</strong>组织进程并约束、统计资源使用。文件系统、权限与其他安全机制再共同构成运行边界。<a href="https://man7.org/linux/man-pages/man7/namespaces.7.html" rel="noopener noreferrer">namespace</a>、<a href="https://docs.kernel.org/admin-guide/cgroup-v2.html" rel="noopener noreferrer">cgroup v2</a></p>
-<p>这能解释一种现象：容器里进程编号是1，宿主上却有另一个PID；容器里看见的网卡和根目录也可能不同。排查时首先确认自己站在哪个namespace、目标进程属于哪个cgroup，否则可能把宿主总内存与容器限额混在一起。</p>
-<p>容器与虚拟机的隔离结构不同。在Windows上运行Linux容器还可能经过虚拟机或WSL环境，不能把Linux宿主的描述直接当作当前Windows机器已经具备的运行条件。</p>
-<span id="section-cpu空闲与容器被限流为什么可以同时发生" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-宿主cpu空闲时的容器配额限流">宿主CPU空闲时的容器配额限流</h2>
-<p>cgroup v2的<code>cpu.max</code>用“配额 周期”表达带宽限制。教学配置<code>50000 100000</code>表示每100000微秒周期最多使用50000微秒CPU时间，约相当于0.5个CPU的配额。<strong>这个配额约束一个周期内累计可使用的CPU时间</strong>，进程实际在哪些核上执行，还由调度和CPU绑定等配置决定。</p>
-<p>如果进程短时间使用多个核，可能较早消耗本周期配额，随后等待下一周期。此时宿主总体CPU仍可能空闲，而容器请求延迟上升。应核对<code>cpu.stat</code>中的限流计数和时间增量，再结合应用并发与响应时间，避免看到“CPU不高”就排除CPU限制。<a href="https://docs.kernel.org/admin-guide/cgroup-v2.html" rel="noopener noreferrer">CPU带宽与统计</a></p>
-<p><strong>百分比必须说明分母。</strong> 100%可能相对于一个核、全部核或容器额度；不同监控工具的百分比不能直接相减。</p>
-<h2 id="section-内存与io要同时看容量等待和变化趋势">内存与I/O要同时看容量、等待和变化趋势</h2>
-<p>容器进程被终止时，需要分别检查宿主可用内存和容器自身限额。检查<code>memory.max</code>、<code>memory.current</code>及<code>memory.events</code>的增量，可以识别本组回收压力和OOM相关事件；再结合内核日志与退出信息确认，不只根据一个退出码下结论。</p>
-<p><strong>RSS统计驻留内存</strong>，缓存、匿名页、共享映射及运行时保留空间都可能影响它的数值。需要比较请求结束后的趋势、对象保留和资源上限。JVM堆与堆外的具体区分另见语言运行时篇。</p>
-<p><strong>PSI（Pressure Stall Information，资源压力停顿信息）</strong>记录任务因为CPU、内存或I/O竞争而等待的时间。<code>/proc/pressure</code>中的指标能补充“利用率高不高”，但仍要结合窗口与对象范围；系统级与cgroup级记录不要混为同一观察。<a href="https://docs.kernel.org/accounting/psi.html" rel="noopener noreferrer">Linux PSI</a></p>
-<span id="section-一组只读命令怎样对应证据" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-进程资源压力与socket状态的只读检查">进程、资源压力与Socket状态的只读检查</h2>
-<p>以下是Linux目标机上的命令示例，需要在Linux Shell中执行。把目标PID换成已确认的进程编号；本篇不使用停止进程、修改内核参数或施加负载的命令。</p>
-<div class="code-block"><div class="code-toolbar"><span>bash</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-bash"><span class="hljs-built_in">uname</span> -r
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"把容器隔离、资源配额和宿主机负载分开，给出CPU、内存、I/O与连接问题的只读排查路径及示例判读。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-10-linux-diagnostics/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s05-06-tls/","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]
+14:["$","li","backend-agent-s05-07-congestion",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]}]
+15:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
+16:["$","li","backend-agent-s05-09-ipc",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
+17:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","aria-current":"page","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
+2a:T3cac,<h2 id="section-容器中的进程仍然需要宿主内核调度" data-desk-line="2">容器中的进程仍然需要宿主内核调度</h2>
+<p data-desk-line="4">把后端服务放进 Linux 容器部署之后，排查故障经常会遇到一种错位：从宿主机上看 CPU 和内存都还有富余，容器里的服务响应却突然变慢，甚至被直接终止；或者在容器里查看进程和网卡，看到的编号和名称跟宿主机上完全对不上。要顺着证据往下查，第一步得先认清容器里的程序到底怎样运行在宿主机上。</p>
+<p data-desk-line="6">在常见的 Linux 容器里，应用本质上依然是由宿主机 Linux 内核直接调度的普通进程，并不存在另一套独立内核。容器之所以能跑出独立环境的效果，主要靠内核里的两套机制配合：<strong>namespace</strong> 用来隔离进程看到的资源视图，比如它能看见哪些 PID、网卡接口和文件挂载空间；<strong>cgroup</strong> 则把这批进程组织到同一个控制组里，用来约束并统计它们能消耗多少 CPU、内存等资源。再加上文件系统分层、权限控制与其他安全机制，才共同构成了容器的运行边界（具体机制可参见 <a href="https://man7.org/linux/man-pages/man7/namespaces.7.html" rel="noopener noreferrer">namespace</a> 与 <a href="https://docs.kernel.org/admin-guide/cgroup-v2.html" rel="noopener noreferrer">cgroup v2</a>）。</p>
+<p data-desk-line="8">把这两层分工拆开，就能解释前面那两种错位是从哪来的：因为 namespace 隔离了视图，容器内看到自己的主进程编号是 1，在宿主机进程表里却对应着另一个普通的 PID，两边看到的网卡设备和根目录也各不相同；同时因为 cgroup 单独划出了资源上限，就算宿主机整体资源还有富余，容器内的应用照样可能触顶被限流或被强制终止。因此进入容器环境排查时，先要确认自己当前站在哪个 namespace、目标进程又归属哪个 cgroup，否则拿宿主机总内存去对照容器报错，很容易得出完全相反的判断。</p>
+<p data-desk-line="10">另外还要留心运行环境本身的边界：容器共享宿主内核，和自带独立内核的虚拟机在隔离结构上并不相同。如果平时是在 Windows 上运行 Linux 容器，中间往往还会经过虚拟机或 WSL 环境，因此不能把针对 Linux 宿主机内核的排查路径和指标位置，直接当作当前 Windows 机器也原样具备的条件。</p>
+<span id="section-cpu空闲与容器被限流为什么可以同时发生" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-宿主cpu空闲时的容器配额限流" data-desk-line="12">宿主CPU空闲时的容器配额限流</h2>
+<p data-desk-line="14">顺着上面说的资源隔离来看一个常见的性能排查场景：自有服务部署到容器后，宿主机监控显示整机 CPU 利用率并不高，服务响应延迟却突然拉长。这时需要重点核对 cgroup 的 CPU 带宽配额。以 cgroup v2 为例，它的 <code>cpu.max</code> 用“配额 周期”两个数值来表达时间片限制；比如教学配置 <code>50000 100000</code>，意思是在每 100000 微秒的统计周期里，这组进程累计最多只能消耗 50000 微秒的 CPU 时间，大致相当于 0.5 个 CPU 核心的处理能力。<strong>这个配额卡住的是单周期内允许累计使用的总时间</strong>，至于进程具体被调度到哪几个物理核上跑，依然受内核调度器和 CPU 绑定等配置影响。</p>
+<p data-desk-line="16">如果进程短时间使用多个核，可能较早消耗本周期配额，随后等待下一周期。此时宿主总体CPU仍可能空闲，而容器请求延迟上升。应核对<code>cpu.stat</code>中的限流计数和时间增量，再结合应用并发与响应时间，避免看到“CPU不高”就排除CPU限制。<a href="https://docs.kernel.org/admin-guide/cgroup-v2.html" rel="noopener noreferrer">CPU带宽与统计</a></p>
+<p data-desk-line="18">看监控面板上的 CPU 使用率时，有一条很容易忽略的规则：<strong>百分比必须先说明分母是什么</strong>。同样显示 100%，有的工具指的是占满了单个逻辑核，有的指的是占满了整台宿主机的全部核心，还有的指的是打满了当前容器的分配额度；不同监控工具算出来的百分比口径不同，不能直接放在一起相减或比较。</p>
+<h2 id="section-内存与io要同时看容量等待和变化趋势" data-desk-line="20">内存与I/O要同时看容量、等待和变化趋势</h2>
+<p data-desk-line="22">看完 CPU 限流，再来看容器进程突然被系统终止的情况。发生这类异常时，不能只看宿主机当时还有没有空闲内存，必须把宿主可用内存和容器自身的限额分开核对。通过观察 <code>memory.max</code>（上限）、<code>memory.current</code>（当前用量）以及 <code>memory.events</code> 在故障前后的增量变化，就能判断这个控制组当时是不是正在承受内存回收压力，有没有触发组内 OOM 相关事件；同时还要对照内核日志和进程退出信息一起确认，避免仅凭一个退出码就草率定性。</p>
+<p data-desk-line="24">看内存数值时也要分清统计口径：<strong>RSS 统计的是进程实际驻留在物理内存里的页</strong>，文件缓存、匿名页、共享映射，甚至语言运行时和内存分配器暂时保留的空闲空间，都会把 RSS 数值抬高。排查内存是不是持续泄漏时，不能只盯住某一个瞬间的绝对值，而要对照一轮请求处理结束后的回落趋势、存活对象的保留情况以及容器资源上限来判断。至于 JVM 堆内与堆外内存的具体划分，另见对应的语言运行时文章。</p>
+<p data-desk-line="26"><strong>PSI（Pressure Stall Information，资源压力停顿信息）</strong>记录任务因为CPU、内存或I/O竞争而等待的时间。<code>/proc/pressure</code>中的指标能补充“利用率高不高”，但仍要结合窗口与对象范围；系统级与cgroup级记录不要混为同一观察。<a href="https://docs.kernel.org/accounting/psi.html" rel="noopener noreferrer">Linux PSI</a></p>
+<span id="section-一组只读命令怎样对应证据" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-进程资源压力与socket状态的只读检查" data-desk-line="28">进程、资源压力与Socket状态的只读检查</h2>
+<p data-desk-line="30">排查自有服务时，为了先拿到“进程归属哪个分组、资源等待有没有涨、当前 Socket 停在什么状态”这几项一线证据，可以在确认权限与目标范围后，在目标机对应的 Linux Shell 中用一组只读命令快速采样（执行前记得把示例中的目标 PID 换成自己实际核实过的进程编号；以下仅作只读检查演示，不包含停止进程、修改内核参数或施加负载的操作）：</p>
+<div class="code-block" data-desk-line="32"><div class="code-toolbar"><span>bash</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="32"><code class="hljs language-bash"><span class="hljs-built_in">uname</span> -r
 <span class="hljs-built_in">cat</span> /proc/1234/cgroup
 <span class="hljs-built_in">cat</span> /proc/1234/status
 <span class="hljs-built_in">cat</span> /proc/pressure/cpu
@@ -53,41 +56,44 @@ ss -s
 ss -tan state close-wait
 ss -tan state time-wait
 </code></pre></div>
-<p><code>/proc/1234/cgroup</code>用于定位进程所属组；实际cgroup文件路径还要结合挂载信息和当前命名空间解析，不能无条件把返回字符串拼到某个固定目录。读取<code>cpu.stat</code>等计数时保存两个时间点，用差值判断当前变化，结合时间差，才能判断当前窗口内是否仍在增长。</p>
-<p><code>ss</code>可以查看Socket状态；进一步关联进程通常需要适当权限。命令只看到状态分布，是否为同一应用、同一对端和同一故障窗口仍需核对。<a href="https://man7.org/linux/man-pages/man8/ss.8.html" rel="noopener noreferrer">ss选项与状态筛选</a></p>
-<span id="section-close_wait与time_wait为什么不能使用同一个解释" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-close_wait与time_wait的关闭阶段与排查方向">CLOSE_WAIT与TIME_WAIT的关闭阶段与排查方向</h2>
-<p><strong>CLOSE_WAIT</strong>表示本端已收到对方的FIN，但本地关闭流程尚未完成。少量短暂出现可能正常；持续增长则要看应用是否读取到EOF后忘记关闭、异常路径遗漏释放，或本地业务仍在等待结束。</p>
-<p><strong>TIME_WAIT</strong>与主动关闭后的协议状态有关，承担延迟报文和最终确认等处理。高频短连接可能产生大量TIME_WAIT；只有结合端口资源、建连失败和延迟才能判断它是否形成瓶颈。连接复用往往比先调小等待时间更能解释根因。<a href="https://www.rfc-editor.org/rfc/rfc9293.html" rel="noopener noreferrer">TCP关闭状态</a></p>
-<p>教学场景中，每秒新增100个CLOSE_WAIT，应用的文件描述符同步增长，而请求量稳定。下一步应关联持有Socket的进程、定位读取和关闭路径，再构造对端主动关闭或异常中断的回归样例。增大描述符上限可以暂时延缓耗尽，<strong>真正修复需要让对应的关闭路径及时释放Socket</strong>。</p>
-<h2 id="section-从请求链定位等待所在的位置">从请求链定位等待所在的位置</h2>
-<p>先把请求耗时拆为排队、执行、下游调用和发送，观察哪段从基线变化。假设总耗时从100ms增到700ms，其中数据库执行仍为50ms，但连接池等待从5ms增到600ms，优先核对池容量、未释放连接和下游并发；仅凭总时延就增加Web线程可能使排队更严重。</p>
-<p>反过来，若应用执行时间稳定，发送阶段增长，并伴随接收窗口缩小或重传变化，就需要继续核对客户端消费与网络。<strong>每个假设都应对应可观察的指标和一个能区分它与其他原因的检查。</strong></p>
-<h2 id="section-面试问答容器与宿主进程">面试问答：容器与宿主进程</h2>
-<p><span id="q-FQ-doxcnM37jZtzT0N41x1fHEb11ld" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnM37jZtzT0N41x1fHEb11ld"></a></p>
-<blockquote>
+<p data-desk-line="44">执行这些只读命令时，解读输出也要留意前提条件。比如读取 <code>/proc/1234/cgroup</code> 可以帮我们查出这个进程属于哪个控制组，但它在宿主文件树上的真实路径，还得结合当时的挂载信息和命名空间来解析，不能不看环境就把返回的字符串直接拼到某个固定目录后面。</p>
+<p data-desk-line="46">另外，像 <code>cpu.stat</code> 里的限流次数、等待时间这类指标，大多是从启动开始一直累加的累计值；单看某一次采样的绝对数字，并不知道问题是不是眼下正在发生。比较稳妥的做法是隔一段时间取两个时间点保存下来，用前后差值除以时间间隔，才能看清在故障窗口内限流或等待是不是还在持续增长。</p>
+<p data-desk-line="48"><code>ss</code>可以查看Socket状态；进一步关联进程通常需要适当权限。命令只看到状态分布，是否为同一应用、同一对端和同一故障窗口仍需核对。<a href="https://man7.org/linux/man-pages/man8/ss.8.html" rel="noopener noreferrer">ss选项与状态筛选</a></p>
+<span id="section-close_wait与time_wait为什么不能使用同一个解释" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-close_wait与time_wait的关闭阶段与排查方向" data-desk-line="50">CLOSE_WAIT与TIME_WAIT的关闭阶段与排查方向</h2>
+<p data-desk-line="52">如果在上面用 ss 命令排查连接分布时，发现大量连接停留在特定状态，就需要沿着 TCP 关闭流程往下查。其中 <strong>CLOSE_WAIT</strong> 表示本地这一端已经收到了对方发来的 FIN 断开请求，内核也知道对方要关闭连接了，但本地应用程序这一侧的关闭流程还没有完成。高并发下短暂出现少量 CLOSE_WAIT 属于正常过渡；如果这个数字只增不减，问题多半出在本地应用自己身上——比如读到 EOF 之后忘记调用关闭接口、异常捕获分支里漏掉了释放逻辑，或者本地业务处理被拖住、一直没走到收尾关闭那一步。</p>
+<p data-desk-line="54"><strong>TIME_WAIT</strong>与主动关闭后的协议状态有关，承担延迟报文和最终确认等处理。高频短连接可能产生大量TIME_WAIT；只有结合端口资源、建连失败和延迟才能判断它是否形成瓶颈。连接复用往往比先调小等待时间更能解释根因。<a href="https://www.rfc-editor.org/rfc/rfc9293.html" rel="noopener noreferrer">TCP关闭状态</a></p>
+<p data-desk-line="56">看一个教学排查例子：服务的请求量一直保持平稳，监控里却观测到每秒新增 100 个 CLOSE_WAIT，同时进程占用的文件描述符数量也在同步往上涨。遇到这种互为印证的证据链，下一步就不应该盲目去调系统网络参数，而是要先把这些 Socket 关联回具体持有它们的进程，顺着代码定位连接读取和关闭的路径，随后在测试环境构造“对端主动关闭”或“中途异常断开”的回归样例来复现验证。调大进程的文件描述符上限只能暂时延缓资源耗尽，<strong>真正要把问题修掉，必须确保正常路径和异常路径都能及时释放不再使用的 Socket</strong>。</p>
+<h2 id="section-从请求链定位等待所在的位置" data-desk-line="58">从请求链定位等待所在的位置</h2>
+<p data-desk-line="60">前面讲的 CPU 配额、内存回收和 Socket 状态，最终往往都会反映到同一个现象上：请求变慢。排查慢请求时最忌讳对着“总耗时变长”直接猜原因，而是应该先按请求链路把耗时拆成<strong>排队、本地执行、下游调用、网络发送</strong>几段，对比正常基线看究竟是哪一段突然膨大了。</p>
+<p data-desk-line="62">举个具体的观测例子：如果接口总耗时从 100ms 涨到了 700ms，拆开后发现数据库本身执行一条语句仍然只要 50ms，而从连接池借连接的等待时间却从 5ms 暴涨到了 600ms，那矛盾就不在数据库慢查询，而应该优先去核对连接池容量是不是过小、有没有连接借出后忘记归还，或者下游并发是不是把连接占满了。这时候如果只看到总时延上升就盲目增加 Web 工作线程，反而会让更多请求同时涌向已经吃紧的连接池，使排队变得更严重。</p>
+<p data-desk-line="64">反过来，如果拆完耗时发现应用内部执行和数据库等待都很稳定，拉长的主要是把响应写回网络的那一段发送时间，并且抓包看到接收窗口缩小或者重传比例明显变化，排查重点就要转向客户端消费速度或中间网络链路。归根到底，排查不是凭经验挨个改参数，<strong>对故障原因的每一个假设，都应该对应到一个可观察的指标，以及一项能把它和其他可能性区分开的验证检查</strong>。</p>
+<h2 id="section-面试问答容器与宿主进程" data-desk-line="66">面试问答：容器与宿主进程</h2>
+<p data-desk-line="68"><span id="q-FQ-doxcnM37jZtzT0N41x1fHEb11ld" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnM37jZtzT0N41x1fHEb11ld"></a></p>
+<blockquote data-desk-line="70">
 <p>Docker 容器内运行程序，对比直接在宿主机运行进程，二者有什么区别？</p>
 </blockquote>
-<p><strong>回答：</strong> 在Linux容器场景下，两者都由宿主内核执行和调度，但容器通常结合namespace提供资源视图隔离，结合cgroup提供资源限制和统计，再配合文件系统、能力与安全策略。容器内看到的PID、网络和路径可能不同，资源上限也可能小于宿主可用量。</p>
-<p>例如宿主CPU空闲而容器达到0.5核配额时，进程仍可能被限流；宿主还有内存而容器达到memory.max时，也可能出现本组OOM。因此排查要同时确认进程、命名空间、cgroup与时间窗口。容器不是自动消除所有共享内核风险的边界，也不能把虚拟机的独立内核模型直接套过来。</p>
-<p><strong>延伸追问（自拟）：迁入容器后延迟上升，先调哪一个参数？</strong> 先比较CPU配额、内存事件、连接与I/O等待，定位新增等待。没有证据时，不应同时修改多个参数，否则难以判断有效原因。</p>
-<p><span id="q-FQ-doxcnS2fml2u9XDAgCR1NxcGoDb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnS2fml2u9XDAgCR1NxcGoDb"></a></p>
-<blockquote>
+<p data-desk-line="72"><strong>回答：</strong> 在Linux容器场景下，两者都由宿主内核执行和调度，但容器通常结合namespace提供资源视图隔离，结合cgroup提供资源限制和统计，再配合文件系统、能力与安全策略。容器内看到的PID、网络和路径可能不同，资源上限也可能小于宿主可用量。</p>
+<p data-desk-line="74">例如宿主CPU空闲而容器达到0.5核配额时，进程仍可能被限流；宿主还有内存而容器达到memory.max时，也可能出现本组OOM。因此排查要同时确认进程、命名空间、cgroup与时间窗口。容器不是自动消除所有共享内核风险的边界，也不能把虚拟机的独立内核模型直接套过来。</p>
+<p data-desk-line="76"><strong>延伸追问（自拟）：迁入容器后延迟上升，先调哪一个参数？</strong> 先比较CPU配额、内存事件、连接与I/O等待，定位新增等待。没有证据时，不应同时修改多个参数，否则难以判断有效原因。</p>
+<p data-desk-line="78"><span id="q-FQ-doxcnS2fml2u9XDAgCR1NxcGoDb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnS2fml2u9XDAgCR1NxcGoDb"></a></p>
+<blockquote data-desk-line="80">
 <p>如果服务器中含有大量一直处于close_wait的tcp连接，是为什么？</p>
 </blockquote>
-<p><strong>回答：</strong> 对端已经请求关闭，本地应用仍未完成关闭。需要关联持有连接的进程，检查EOF、异常和取消路径是否释放Socket，以及业务是否卡住；持续增长且伴随描述符增长时尤其需要排查资源泄漏。不能把CLOSE_WAIT解释成TIME_WAIT，也不能仅通过调小TCP等待参数修复应用未关闭连接。</p>
-<p>原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。在ECS独立实验目录、Ubuntu22.04.5与内核5.15.0-131-generic环境中，用一个仅监听回环地址的短连接，实际观察到对端发送FIN、本端读取EOF后仍处于CLOSE_WAIT，关闭本端Socket后结束实验。管道、共享映射及epoll相关检查也完成，共21项通过，详见<a href="/media/backend-agent-series/linux-results.json">实验结果</a>。这组实验以小数据观察I/O和连接状态，没有施加CPU或内存压力。文中的CPU配额与完整请求耗时数据仍是教学示例；实际服务故障需要沿相应指标和调用链重新采集证据。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-09-ipc/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","hexo-tocbot-anchor-conflict",{"children":[["$","$Lf",null,{"href":"/blog/hexo-tocbot-anchor-conflict/","data-reading-start":"true","children":"bug解决——hexo插件冲突导致tocbot生成目录跳转异常"}],["$","span",null,{"children":"Bug解决"}]]}],["$","li","cloud-docker-nginx",{"children":[["$","$Lf",null,{"href":"/projects/personal-site/cloud-docker-nginx/","data-reading-start":"true","children":"部署基础：云服务器、Docker网络与Nginx请求分发"}],["$","span",null,{"children":"部署与运维"}]]}],["$","li","web-http-browser",{"children":[["$","$Lf",null,{"href":"/projects/personal-site/web-http-browser/","data-reading-start":"true","children":"Web基础：浏览器请求、HTTP响应与HTTPS传输"}],["$","span",null,{"children":"部署与运维"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s05-10-linux-diagnostics"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="82"><strong>回答：</strong> 对端已经请求关闭，本地应用仍未完成关闭。需要关联持有连接的进程，检查EOF、异常和取消路径是否释放Socket，以及业务是否卡住；持续增长且伴随描述符增长时尤其需要排查资源泄漏。不能把CLOSE_WAIT解释成TIME_WAIT，也不能仅通过调小TCP等待参数修复应用未关闭连接。</p>
+<p data-desk-line="84">原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。在ECS独立实验目录、Ubuntu22.04.5与内核5.15.0-131-generic环境中，用一个仅监听回环地址的短连接，实际观察到对端发送FIN、本端读取EOF后仍处于CLOSE_WAIT，关闭本端Socket后结束实验。管道、共享映射及epoll相关检查也完成，共21项通过，详见<a href="/media/backend-agent-series/linux-results.json">实验结果</a>。这组实验以小数据观察I/O和连接状态，没有施加CPU或内存压力。文中的CPU配额与完整请求耗时数据仍是教学示例；实际服务故障需要沿相应指标和调用链重新采集证据。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-09-ipc/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","hexo-tocbot-anchor-conflict",{"children":[["$","$L10",null,{"href":"/blog/hexo-tocbot-anchor-conflict/","data-reading-start":"true","children":"bug解决——hexo插件冲突导致tocbot生成目录跳转异常"}],["$","span",null,{"children":"Bug解决"}]]}],["$","li","cloud-docker-nginx",{"children":[["$","$L10",null,{"href":"/projects/personal-site/cloud-docker-nginx/","data-reading-start":"true","children":"部署基础：云服务器、Docker网络与Nginx请求分发"}],["$","span",null,{"children":"部署与运维"}]]}],["$","li","web-http-browser",{"children":[["$","$L10",null,{"href":"/projects/personal-site/web-http-browser/","data-reading-start":"true","children":"Web基础：浏览器请求、HTTP响应与HTTPS传输"}],["$","span",null,{"children":"部署与运维"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s05-10-linux-diagnostics"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

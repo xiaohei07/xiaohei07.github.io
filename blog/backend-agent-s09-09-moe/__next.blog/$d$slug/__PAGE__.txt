@@ -1,80 +1,88 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-20:"ViewportBoundary"
-21:I[887,[],"$20"]
-22:"MetadataBoundary"
-23:I[887,[],"$22"]
-24:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+22:"ViewportBoundary"
+23:I[7884,[],"$22"]
+24:"MetadataBoundary"
+25:I[7884,[],"$24"]
+26:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}],["$","p",null,{"className":"article-deck","children":"通过Token分配算例解释路由、容量与负载均衡，区分总参数、激活参数和实际吞吐"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,405"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","大模型",{"href":"/blog/#tag=%E5%A4%A7%E6%A8%A1%E5%9E%8B","children":"大模型"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-专家指的是模型里的计算模块","text":"专家指的是模型里的计算模块","level":2},{"id":"section-路由器的top-k选择与门控权重","text":"路由器的Top-k选择与门控权重","level":2},{"id":"section-总参数量与单token激活参数量","text":"总参数量与单Token激活参数量","level":2},{"id":"section-专家负载不均与容量溢出","text":"专家负载不均与容量溢出","level":2},{"id":"section-专家并行中的token分发与汇总","text":"专家并行中的Token分发与汇总","level":2},{"id":"section-moe与dense的比较条件和指标","text":"MoE与Dense的比较条件和指标","level":2},{"id":"section-面试追问moe的收益与代价","text":"面试追问：MoE的收益与代价","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[9," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]}],"$L12","$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined","$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"]}],["$","p",null,{"className":"article-deck","children":"通过Token分配算例解释路由、容量与负载均衡，区分总参数、激活参数和实际吞吐"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,517"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","大模型",{"href":"/blog/#tag=%E5%A4%A7%E6%A8%A1%E5%9E%8B","children":"大模型"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-专家指的是模型里的计算模块","text":"专家指的是模型里的计算模块","level":2},{"id":"section-路由器的top-k选择与门控权重","text":"路由器的Top-k选择与门控权重","level":2},{"id":"section-总参数量与单token激活参数量","text":"总参数量与单Token激活参数量","level":2},{"id":"section-专家负载不均与容量溢出","text":"专家负载不均与容量溢出","level":2},{"id":"section-专家并行中的token分发与汇总","text":"专家并行中的Token分发与汇总","level":2},{"id":"section-moe与dense的比较条件和指标","text":"MoE与Dense的比较条件和指标","level":2},{"id":"section-面试追问moe的收益与代价","text":"面试追问：MoE的收益与代价","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[9," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]}],"$L13","$L14","$L15","$L16","$L17","$L18"]}]]}]]}],"$undefined",null,"$L19","$undefined","$L1a","$L1b","$L1c"]}],"$L1d"]}]]}],["$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s09-09-moe","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过Token分配算例解释路由、容量与负载均衡，区分总参数、激活参数和实际吞吐。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-09-moe/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"ujNik9gtf2OWvA9nvhsIm"}
-28:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-2a:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2b:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
-13:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
-14:["$","li","backend-agent-s09-09-moe",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-09-moe/","aria-current":"page","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
-15:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-10-diffusion/","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
-16:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
-17:["$","li","backend-agent-s09-12-vla",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
-29:T1a96,<h2 id="section-专家指的是模型里的计算模块">专家指的是模型里的计算模块</h2>
-<p><strong>MoE（Mixture of Experts，混合专家）</strong>在某些层中放置多个专家模块，再由路由器为输入选择一部分参与计算。在Transformer中，专家常替代原本的前馈网络，也就是对每个Token表示进行非线性变换的部分。</p>
-<p>这里的<strong>专家是拥有不同参数的网络模块</strong>，其处理倾向通常通过训练形成，具体能力需要结合路由行为与任务表现分析。</p>
-<p><strong>Dense模型</strong>让Token经过该层同一组稠密参数；稀疏MoE则让不同Token使用不同专家，使模型能够拥有较多总参数，同时控制每个Token实际使用的专家数量。<a href="https://arxiv.org/html/2101.03961v3" rel="noopener noreferrer">Switch Transformer</a></p>
-<span id="section-路由器怎样决定调用哪些专家" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-路由器的top-k选择与门控权重">路由器的Top-k选择与门控权重</h2>
-<p>设Token表示为x，路由器给E个专家打分，并选择Top-k集合S(x)。一种简化形式为：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过Token分配算例解释路由、容量与负载均衡，区分总参数、激活参数和实际吞吐。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-09-moe/"}]]}]}],null]}],null]}],"p":"$@27","v":null,"s":"$7"}},"a":"$@28","u":"$@29","b":"MZK1n_8nIDUkrOvp35qJe"}
+2a:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2c:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2d:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
+14:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
+15:["$","li","backend-agent-s09-09-moe",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-09-moe/","aria-current":"page","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
+16:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-10-diffusion/","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
+17:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
+18:["$","li","backend-agent-s09-12-vla",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
+2b:T2ba5,<h2 id="section-专家指的是模型里的计算模块" data-desk-line="2">专家指的是模型里的计算模块</h2>
+<p data-desk-line="4">在介绍大模型规模时，有时会看到两个不同的数字，一个是模型的总参数量，另一个是每个 Token 激活的参数量。要估算部署时需要存放多少权重，得先看前一个数字。想知道生成一个 Token 会用到哪些参数，就要看后一个数字为什么小了这么多。</p>
+<p data-desk-line="6"><strong>MoE（Mixture of Experts，混合专家）</strong>在部分层里放置多个专家模块，由路由器为每个 Token 选择其中一部分参与计算。在 Transformer 里，这些专家通常是前馈网络，负责对 Token 表示进行非线性变换。</p>
+<p data-desk-line="8">如果一批 Token 大多选中了同一个专家，其他专家即使空闲，也不一定能帮忙分担这部分计算。下面就从路由器怎样选择专家开始，看一看计算量、负载和实际推理速度之间的关系。</p>
+<p data-desk-line="10">不过，先别把这里的专家想成提前按学科写死的插件。这里的<strong>专家本质上是拥有不同参数的网络模块</strong>，它们各自擅长处理哪类模式，通常是在训练过程中逐步分化的，具体学到了什么能力，还需要结合实际路由行为与下游任务表现来分析。</p>
+<p data-desk-line="12"><strong>Dense模型</strong>让Token经过该层同一组稠密参数；稀疏MoE则让不同Token使用不同专家，使模型能够拥有较多总参数，同时控制每个Token实际使用的专家数量。<a href="https://arxiv.org/html/2101.03961v3" rel="noopener noreferrer">Switch Transformer</a></p>
+<span id="section-路由器怎样决定调用哪些专家" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-路由器的top-k选择与门控权重" data-desk-line="14">路由器的Top-k选择与门控权重</h2>
+<p data-desk-line="16">明白不同输入会走不同模块之后，接下来要看路由器怎样选出分支并组合结果。设当前输入的 Token 表示为 x，路由器先给 E 个专家分别打分，再按分数挑出 Top-k 集合 S(x)。把最终输出写成加权组合，一种简化形式为：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>y</mi><mo>=</mo><munder><mo>∑</mo><mrow><mi>e</mi><mo>∈</mo><mi>S</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow></munder><msub><mi>g</mi><mi>e</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><msub><mi>f</mi><mi>e</mi></msub><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">y=\sum_{e\in S(x)}g_e(x)f_e(x)</annotation></semantics></math></span>
-<p><code>f_e</code>是专家计算，<code>g_e</code>是门控权重。不同模型对所选权重是否重新归一化、是否包含共享专家，有不同约定。</p>
-<p>假设4个专家的路由得分经softmax后为<code>[0.5,0.3,0.15,0.05]</code>，选择Top-2。在“选中后重新归一化”的教学实现里，两个权重是0.625和0.375；若不重新归一化，则仍是0.5和0.3。因此，<strong>门控权重是否重新归一化，是理解具体MoE实现时需要确认的条件</strong>。</p>
-<p>路由本身也有计算与训练成本。Top-k选择是离散操作，模型通常通过门控权重及相应训练设计学习路由，并需要关注稳定性。</p>
-<span id="section-总参数和激活参数为什么差很多" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-总参数量与单token激活参数量">总参数量与单Token激活参数量</h2>
-<p>设一层有8个专家，每个专家1亿参数，每个Token选2个。专家总参数为8亿，单Token使用的专家参数约2亿。模型还包含注意力、嵌入、路由器和可能的共享专家，所以不能据此声称整个模型计算量只剩四分之一。</p>
-<p><strong>未激活的专家仍然需要存储。</strong>在多卡系统中可以把专家分布在不同设备；如果无法全部驻留而频繁加载，也会增加等待。总参数影响存储与部署，激活参数更接近单Token计算的一部分，两者都需要报告。</p>
-<span id="section-负载不均为什么会拖慢整批token" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-专家负载不均与容量溢出">专家负载不均与容量溢出</h2>
-<p>假设8个Token采用Top-1路由，4个专家收到的数量为<code>[5,1,1,1]</code>。平均每个专家2个，但第一个专家承担了大部分工作。</p>
-<p>若教学容量设置为每专家3个Token，就有2个超出容量。实际模型可能丢弃相应专家分支、重路由、增加容量，或使用不丢Token的动态执行方案。具体行为取决于实现，不能一概认为溢出会自动消失。</p>
-<p><strong>负载均衡损失</strong>通过训练信号减少路由过度集中；有些方案采用其他均衡策略。均衡也不是越平均越好，过强约束可能影响路由选择，因此需要同时观察任务质量、每专家Token数、溢出率与吞吐。</p>
-<span id="section-专家并行怎样搬运token" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-专家并行中的token分发与汇总">专家并行中的Token分发与汇总</h2>
-<p>专家分布在多卡时，输入Token需要发送到负责相应专家的设备，完成计算后再按原顺序汇总。这个过程常涉及All-to-All通信。</p>
-<p>通信量、跨节点带宽、小批量专家计算和等待最慢专家，都会影响实际效率。即使理论FLOPs下降，GPU利用率也可能不理想。批量小的时候，每个专家收到的Token太少，矩阵计算不够饱满；批量大时，又要考虑激活与通信缓冲。</p>
-<p>训练和推理的路由还可能受数值精度、批次组织和内核实现影响。需要比较路由结果与输出，而不是只确认权重文件相同。</p>
-<span id="section-怎样比较moe与dense" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-moe与dense的比较条件和指标">MoE与Dense的比较条件和指标</h2>
-<p>应先明确比较条件：相同总参数、相同激活参数、相同训练计算量，或相同部署成本，得到的结论可能不同。</p>
-<p>比较指标至少包括任务质量、首Token延迟、解码吞吐、显存、跨设备通信和尾延迟。对不同输入长度与批量分别评价，避免只展示一个最适合MoE的批次。</p>
-<p>前面的路由权重、参数量与容量算例用于分析机制。实际吞吐还需要在目标设备与互联条件下测量，尤其要观察专家之间的负载差异。</p>
-<h2 id="section-面试追问moe的收益与代价">面试追问：MoE的收益与代价</h2>
-<p><span id="q-FQ-doxcnlEs2mpsbFsUxYMCZVlITNb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnlEs2mpsbFsUxYMCZVlITNb"></a></p>
-<blockquote>
+<p data-desk-line="22">式子里的<code>f_e</code>对应各个专家各自的计算，<code>g_e</code>则是分配给它的门控权重。读不同模型设计时需要注意，所选权重在组合前要不要重新归一化、网络里是否额外包含常驻的共享专家，不同实现有各自的约定。</p>
+<p data-desk-line="24">用一组小数值看清这两种约定算出来的差异：假设 4 个专家的路由得分经 softmax 后为<code>[0.5,0.3,0.15,0.05]</code>，现在选得分最高的 Top-2。在“选中后重新归一化”的教学实现里，选出的两个权重会按比例缩放成 0.625 和 0.375；如果不做这一步而直接沿用原得分，权重就仍是 0.5 和 0.3。因此，<strong>门控权重是否重新归一化，是理解具体 MoE 实现时需要确认的条件</strong>。</p>
+<p data-desk-line="26">路由机制本身同样伴随计算与训练成本。由于 Top-k 选择本质上是离散操作，没法像普通连续层那样直接向索引回传梯度，模型通常会借助连续的门控权重与配套训练设计来学习路由策略，同时在训练中持续关注稳定性。</p>
+<span id="section-总参数和激活参数为什么差很多" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-总参数量与单token激活参数量" data-desk-line="28">总参数量与单Token激活参数量</h2>
+<p data-desk-line="30">提到稀疏激活时，总参数和实际计算量很容易被混为一谈。设想某层放置了 8 个专家，每个专家包含 1 亿参数，但每次只为单个 Token 挑出 2 个参与计算。这样算下来，这一层的专家总参数为 8 亿，而单 Token 真正激活的专家参数大约是 2 亿。</p>
+<p data-desk-line="32">即便如此，也不能据此声称整个模型的计算量只剩四分之一。模型里还包含注意力、词嵌入、路由器以及可能存在的共享专家，这些模块对每个输入依然需要全量参与。</p>
+<p data-desk-line="34"><strong>未激活的专家仍然需要占用存储空间。</strong>在多卡系统里，工程上可以把不同专家切分放置在多台设备上；可如果显存无法让全部参数常驻、推理时频繁从外部来回加载，同样会多出大量等待时间。归根结底，总参数决定部署与存储门槛，激活参数更接近单 Token 计算开销的一部分，评估模型时两者都需要同时报告。</p>
+<span id="section-负载不均为什么会拖慢整批token" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-专家负载不均与容量溢出" data-desk-line="36">专家负载不均与容量溢出</h2>
+<p data-desk-line="38">算清了参数量，接着要面对请求分布不均的麻烦。假设一批输入来了 8 个 Token，路由器按 Top-1 方式分给 4 个专家，最终收到的数量分布成了<code>[5,1,1,1]</code>。如果按平均数摊派，本来每个专家只分到 2 个输入，可实际情况却是第一个专家承担了绝大部分计算，其余三个几乎处于空闲状态。</p>
+<p data-desk-line="40">为了在显存和计算缓冲里预先对齐张量形状，实现里常会设定容量上限。继续沿用刚才的分布：若教学容量设置为每专家最多接纳 3 个 Token，那多出来的就有 2 个超出容量。实际模型遇到溢出没有统一处理：有的直接丢弃对应分支的计算，有的重路由、放宽容量上限，或者改用不丢弃 Token 的动态执行方案。具体会怎样表现取决于框架与模型实现，不能假定溢出会自己消失。</p>
+<p data-desk-line="42">为了缓解路由过度挤向少数模块，训练阶段常引入<strong>负载均衡损失</strong>，用额外训练信号把分配往更均匀的方向拉；也有方案采用其他均衡策略。不过分布也并非越平均越好，约束过强可能打乱路由器原本的语义分工，进而影响任务表现，因此调优时需要同步观察任务质量、每专家 Token 数、溢出率与实际吞吐。</p>
+<span id="section-专家并行怎样搬运token" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-专家并行中的token分发与汇总" data-desk-line="44">专家并行中的Token分发与汇总</h2>
+<p data-desk-line="46">前面提到专家权重很大时，常需把不同专家分散部署到多张显卡上。进入这种专家并行模式后，输入 Token 无法留在本地原地算完，系统必须先把它们发送到负责对应专家的设备，等各自计算完成，再按原来的序列顺序汇总回来。这种跨卡数据交换在工程上通常涉及 All-to-All 通信。</p>
+<p data-desk-line="48">这正是为什么有时理论 FLOPs 降了下来，真跑起来 GPU 利用率却依然不理想。跨设备通信量、节点之间的带宽瓶颈、小规模专家计算效率偏低，以及汇总阶段必须等待负载最重的最慢专家，都会拖慢实际吞吐。</p>
+<p data-desk-line="50">具体到批量大小也很难两全：批量较小时，单个专家分到的 Token 太少，矩阵乘法规模太小，硬件算力难以充分利用；批量拉大之后，中间激活值与通信缓冲区又会迅速挤占显存。</p>
+<p data-desk-line="52">此外，训练和推理两端的路由选择还可能受到数值精度、批次组织方式以及底层内核实现差异的影响。哪怕权重文件完全一致，接近边界的打分排序也可能发生微调，因此排查对齐问题时需要直接对比实际路由结果和最终输出，不能只核对权重文件是否相同。</p>
+<span id="section-怎样比较moe与dense" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-moe与dense的比较条件和指标" data-desk-line="54">MoE与Dense的比较条件和指标</h2>
+<p data-desk-line="56">对比不同架构优劣时很容易各说各话，关键在于先明确比较条件：究竟是在相同总参数、相同激活参数、相同训练计算量，还是相同部署成本下比较？一旦基准口径换了，得到的结论往往也会跟着改变。</p>
+<p data-desk-line="58">基准对齐之后，指标也不能只看单项。一次完整的评估至少应当涵盖任务质量、首 Token 延迟、解码吞吐、显存占用、跨设备通信和尾延迟，并且要针对不同的输入长度与请求批量分别测量，避免只挑选一个最适合 MoE 发挥的数据点来下结论。</p>
+<p data-desk-line="60">前面拆解的路由权重、参数量与容量算例，主要是用来理清稀疏路由背后的工作机制。真要评估线上实际吞吐，还需要在目标硬件设备与对应的卡间互联条件下实测，尤其要重点观察各专家之间的真实负载差异。</p>
+<h2 id="section-面试追问moe的收益与代价" data-desk-line="62">面试追问：MoE的收益与代价</h2>
+<p data-desk-line="64"><span id="q-FQ-doxcnlEs2mpsbFsUxYMCZVlITNb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnlEs2mpsbFsUxYMCZVlITNb"></a></p>
+<blockquote data-desk-line="66">
 <p>为什么大家都开始探索 MoE 架构？MoE 相比 Dense 有什么好处与代价？</p>
 </blockquote>
-<p><strong>回答：</strong>稀疏MoE可以增加模型总容量，同时让每个Token只使用部分专家，控制相应计算开销。代价包括全部专家的存储、路由与负载均衡、跨设备Token通信，以及部署和训练稳定性。理论激活参数较少不保证实际更快，需要按相同质量或成本条件比较延迟、吞吐和资源占用。</p>
-<p><strong>自拟追问：专家越多一定越好吗？</strong>还受到训练数据、路由质量、专家负载和通信成本限制。专家数量增加而每个专家获得的有效训练不足，未必带来收益。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>18:["$","$L28",null,{"html":"$29","zoomImages":false}]
-19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s09-10-diffusion/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-04-rope-context",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-04-rope-context/","data-reading-start":"true","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-05-quantization",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-05-quantization/","data-reading-start":"true","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","data-reading-start":"true","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-1a:["$","$L2a",null,{"contentId":"backend-agent-s09-09-moe"}]
-1b:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1c:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1e:["$","$L2b",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
-27:true
+<p data-desk-line="68"><strong>回答：</strong>稀疏 MoE 能在扩充模型总容量的同时，让每个 Token 只调用部分专家，从而把单步计算开销控制在相对合理的范围。与之对应的代价包括全部专家带来的存储占用、路由选择与负载均衡开销、跨设备分发汇总 Token 的通信成本，以及分布式部署和训练稳定性的维护难度。</p>
+<p data-desk-line="70">因此，理论激活参数较少并不自动保证实际运行更快，评估取舍时需要在相同的任务质量或部署成本条件下，对照实测延迟、吞吐和整机资源占用。</p>
+<p data-desk-line="72"><strong>自拟追问：专家越多一定越好吗？</strong>并不一定。专家数量往上加，整体效果依然受限于有效训练数据量、路由分配质量、专家负载平衡以及跨卡通信成本；如果专家总数拆得很多，单个专家分摊到的有效训练样本反而不足，最终不仅未必带来质量收益，还可能额外加重调度和通信负担。</p>
+<p data-desk-line="74">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>19:["$","$L2a",null,{"html":"$2b","zoomImages":false}]
+1a:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"]}],["$","$L10",null,{"href":"/blog/backend-agent-s09-10-diffusion/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-04-rope-context",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-04-rope-context/","data-reading-start":"true","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-05-quantization",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-05-quantization/","data-reading-start":"true","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","data-reading-start":"true","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+1b:["$","$L2c",null,{"contentId":"backend-agent-s09-09-moe"}]
+1c:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1d:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1f:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+20:["$","$L2d",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+29:true
 7:300
-2c:null
+2e:null
 7:C
-26:0
+28:0
 9:"$undefined"
 5:"$undefined"
-25:"$undefined"
-1f:"$undefined"
+27:"$undefined"
+21:"$undefined"

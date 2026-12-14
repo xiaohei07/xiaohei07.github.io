@@ -1,48 +1,49 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T654c,<span id="三模块module" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三模块module">（三）模块(Module)</h3>
-<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念">1. 概念：</h4>
-<p>Python中的模块，是一个Python的文件，以".py"为后缀，其余部分作为模块名称，包括Python的对象定义和Python的一组可执行代码语句（函数和类）。</p>
-<p>一个模块对应了一组特定的功能，一些定义的对象或者变量使用。</p>
-<p>模块是按照逻辑组织Python代码的方法，文件是按照物理组织模块内Python代码的方法——因此，一个文件被看作是一个独立模块，一个模块可以被看作是一个文件，模块文件名=模块名+.py。</p>
-<p>模块的名称实际上就存储在全局变量__name__中，以字符串表示。</p>
-<p>可以通过导入sys库调用其modules功能来获得__name__的对应模块名。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>import sys
+14:T75b9,<span id="三模块module" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三模块module" data-desk-line="2">（三）模块(Module)</h3>
+<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念" data-desk-line="4">1. 概念：</h4>
+<p data-desk-line="6">当单份脚本越来越长，或者多段代码要复用同一批函数和类时，把全部逻辑堆在一个文件里很快就会难以维护。Python 通过模块和包来拆代码、隔开命名空间；一个模块通常就对应一个以 ".py" 为后缀的 Python 文件（文件名去掉后缀就是模块名），里面可以存放函数、类、变量定义以及可执行语句。</p>
+<p data-desk-line="8">一个模块往往用来集中封装一组特定功能，以及配套用到的对象或常量变量。</p>
+<p data-desk-line="10">从分工上看，模块是在逻辑上组织 Python 代码的单元，文件则是它在磁盘上的物理载体，因此常见情况就是一个文件对应一个独立模块，文件名为模块名加上 .py。</p>
+<p data-desk-line="12">模块的名称实际上就存储在全局变量__name__中，以字符串表示。</p>
+<p data-desk-line="14">直接读取 __name__ 就能拿到当前模块名（作为主程序直接运行时值为 "__main__"）；导入 sys 后再查看 sys.modules[__name__]，则能取出缓存中的对应模块对象。</p>
+<div class="code-block" data-desk-line="16"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="16"><code>import sys
 print(sys.modules[__name__])
 # 运行结果：
 # &#x3C;module '__main__' from 'D:\\pycharmwork\\blog_use.py'>
 </code></pre></div>
-<span id="2-模块的创建" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-模块的创建">2. 模块的创建：</h4>
-<p>Python中一般使用三个方法创建模块：</p>
-<ul>
+<span id="2-模块的创建" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-模块的创建" data-desk-line="23">2. 模块的创建：</h4>
+<p data-desk-line="25">Python中一般使用三个方法创建模块：</p>
+<ul data-desk-line="27">
 <li>创建一个python文件，并用python语言编写其功能。</li>
 <li>用C语言实现功能，在运行时动态加载。</li>
 <li>直接引用内置模块。</li>
 </ul>
-<p>绝大多数时候我们只使用第一个方法，自己写一个.py为后缀的文件即可。</p>
-<p>编写一个模块主要是要注意不要直接编写可执行代码，而是把这些代码封装在函数中或者类中，再定义好需要对外使用的变量即可。</p>
-<p>另外要注意.py文件的对应模块名必须符合标识符的命名规则。</p>
-<span id="3-模块的导入和调用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-模块的导入和调用">3. 模块的导入和调用：</h4>
-<span id="1import" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1import">(1)import：</h5>
-<p>import语句可以引入已经定义好的模块。</p>
-<ul>
+<p data-desk-line="31">绝大多数时候我们只使用第一个方法，自己写一个.py为后缀的文件即可。</p>
+<p data-desk-line="33">编写通用模块时，顶层代码在首次 import 时就会直接执行，因此最好把具体逻辑封装进函数或类中，再定义需要对外提供的变量，避免别人刚导入就意外跑起业务流程。</p>
+<p data-desk-line="35">另外要注意.py文件的对应模块名必须符合标识符的命名规则。</p>
+<span id="3-模块的导入和调用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-模块的导入和调用" data-desk-line="37">3. 模块的导入和调用：</h4>
+<span id="1import" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1import" data-desk-line="39">(1)import：</h5>
+<p data-desk-line="41">import语句可以引入已经定义好的模块。</p>
+<ul data-desk-line="43">
 <li>
 <p>导入整个模块：</p>
 <p>对于导入整个模块，import语句的语法格式为：<em><strong>import module1[, module2[,... moduleN]]</strong></em>，moduleN表示一个模块名。</p>
@@ -54,8 +55,10 @@ print(result)
 # 运行结果：
 # 2.0
 </code></pre></div>
-<p>要注意，一个模块只会被导入一次，以此来防止导入模块被一遍遍执行。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#如在pycharm中编写会发现只有第三个import是高亮的
+</li>
+</ul>
+<p data-desk-line="59">要注意，一个模块在同一次运行中只会被实际导入并执行一次，后续再次 import 会直接复用缓存里的模块对象，以此避免模块顶层代码被重复执行。</p>
+<div class="code-block" data-desk-line="61"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="61"><code>#如在pycharm中编写会发现只有第三个import是高亮的
 import math
 import math
 import math
@@ -64,10 +67,10 @@ print(result)
 # 运行结果：
 # 2.0
 </code></pre></div>
-<p>如果想要重复导入执行模块顶层部分的代码，使用reload()函数重新导入。</p>
-<p>语法格式：<em><strong>reload(module_name)</strong></em></p>
-<p>不过奇葩的是，reload函数的调用需要导入iimportlib包才能使用。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>import time
+<p data-desk-line="72">如果调试时确实需要重新执行模块顶层代码并刷新对象内容，可以改用 reload() 函数显式重载模块。</p>
+<p data-desk-line="74">语法格式：<em><strong>reload(module_name)</strong></em></p>
+<p data-desk-line="76">使用 <code>importlib.reload()</code> 前，需要先导入 <code>importlib</code> 模块。</p>
+<div class="code-block" data-desk-line="78"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="78"><code>import time
 import importlib
 print(time.struct_time)
 importlib.reload(time)
@@ -76,9 +79,9 @@ print(time.struct_time)
 # &#x3C;class 'time.struct_time'>
 # &#x3C;class 'time.struct_time'>
 </code></pre></div>
-<p>可以使用dir()函数返回模块内定义的所有模块、变量和函数。</p>
-<p>语法格式：<em><strong>dir(module)</strong></em>，返回一个列表，列表即为上述的全部定义信息。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>import math
+<p data-desk-line="89">可以使用dir()函数返回模块内定义的所有模块、变量和函数。</p>
+<p data-desk-line="91">语法格式：<em><strong>dir(module)</strong></em>，返回一个列表，列表即为上述的全部定义信息。</p>
+<div class="code-block" data-desk-line="93"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="93"><code>import math
 result = dir(math)
 j=0
 for i in result:
@@ -96,23 +99,29 @@ for i in result:
 # nextafter perm pi pow prod radians remainder sin sinh sqrt 
 # tan tanh tau trunc ulp 
 </code></pre></div>
-<p>这其中有三个固定方法：</p>
-<ul>
-<li>__doc__：指向指定对象的注释部分。</li>
-<li>__file__：指向该模块的导入文件名。</li>
-<li>__name__：指向模块的名字。</li>
-</ul>
+<p data-desk-line="113">这其中有三个固定方法：</p>
+<ul data-desk-line="115">
+<li>
+<p>__doc__：指向指定对象的注释部分。</p>
+</li>
+<li>
+<p>__file__：指向该模块的导入文件名。</p>
+</li>
+<li>
+<p>__name__：指向模块的名字。</p>
 </li>
 <li>
 <p>导入模块中的特定函数和变量：</p>
-<p>当只需要一个模块的某些函数和变量时，可以只导入模块的指定函数和变量到当前的命名空间中。</p>
-<p>使用from ...import语句，语法格式：<em><strong>from modname import name1[, name2[, ... nameN]]</strong></em></p>
-<p>modname是模块名，nameN是函数名或者变量名。</p>
-<p>此语句在全局命名空间中只会引入指定的变量和函数名称。</p>
-<p>和import语句不同的是，import语句不会将这些符号保存到全局命名空间中，所以其调用必须显式指定模块名，而from....import语句是保存到全局命名空间中，所以不需要在调用时指定模块名，可以当做自己的函数使用。</p>
-<p>注意导入功能名字有重复时，调用的是最后定义或者导入的功能。</p>
-<p>例如导入math中的sin()、cos()和tan()函数以及pi变量：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from math import sin,cos,tan,pi
+</li>
+</ul>
+<p data-desk-line="121">只需要用到模块里的少数函数或变量时，可以只把指定的成员导入当前命名空间。</p>
+<p data-desk-line="123">使用from ...import语句，语法格式：<em><strong>from modname import name1[, name2[, ... nameN]]</strong></em></p>
+<p data-desk-line="125">modname是模块名，nameN是函数名或者变量名。</p>
+<p data-desk-line="127">这条语句只在当前作用域绑定指定的名称。</p>
+<p data-desk-line="129"><code>import modname</code> 把模块名绑定到当前作用域，使用其中的成员时要写 <code>modname.成员名</code>。<code>from modname import 变量名</code> 则把指定名称直接绑定到当前作用域。在模块顶层导入时，这些名称属于模块的全局命名空间，在函数内导入时通常是局部名称。</p>
+<p data-desk-line="131">由于导入只是把名称绑定到当前作用域，遇到同名函数或变量时，后导入或后定义的会直接覆盖前面的绑定。</p>
+<p data-desk-line="133">例如导入math中的sin()、cos()和tan()函数以及pi变量：</p>
+<div class="code-block" data-desk-line="135"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="135"><code>from math import sin,cos,tan,pi
 print(globals().keys())
 print(sin(pi/2))
 print(cos(pi))
@@ -123,16 +132,18 @@ print(tan(pi/4))
 # -1.0
 # 0.9999999999999999
 </code></pre></div>
-</li>
+<ul data-desk-line="148">
 <li>
 <p>导入模块中的全部内容：</p>
 <p>除了指定内容，也可以全部的模块内容导入到当前的命名空间中。</p>
 <p>仍使用from...import语句，但import内容为*，代表导入模块的全部内容。</p>
 <p>语法格式为：<em><strong>from modname import *</strong></em>，modname为模块名。</p>
-<p>注意这样的操作可能会导致全局命名空间有大量的冗余变量和函数，可能使其内存占用大大增加，产生很多命名冲突，和我们使用模块化的初衷不符，所以不建议过多使用。</p>
-<p>另外，该方式不会导入下划线__开头的函数。</p>
-<p>例如将time模块全部导入，能够看到time中的全部函数、类和变量都被保存到了全局命名空间中。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from time import *
+</li>
+</ul>
+<p data-desk-line="156">这种写法会把模块里的大量公开名称直接放进当前命名空间，不仅容易让读者看不清某个名称来自哪里，还很容易与已有变量发生同名覆盖，与模块化隔离名称的初衷相违背，因此一般不建议频繁使用。</p>
+<p data-desk-line="158">模块定义了 <code>__all__</code> 时，星号导入以该列表为准。没有定义时，默认跳过名称以单个或多个下划线 <code>_</code> 开头的成员。</p>
+<p data-desk-line="160">例如在模块顶层用星号导入 <code>time</code> 的公开名称，可以在 <code>globals()</code> 的结果中看到这些名称。</p>
+<div class="code-block" data-desk-line="162"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="162"><code>from time import *
 j=0
 for i in list(globals().keys()):
     print(i,end=" ")
@@ -158,7 +169,7 @@ for i in list(dir(time)):
 # __gt__ __hash__ __init__ __init_subclass__ __le__ __lt__ __module__ __name__ __ne__ __new__
 # __qualname__ __reduce__ __reduce_ex__ __repr__ __self__ __setattr__ __sizeof__ __str__ __subclasshook__ __text_signature__
 </code></pre></div>
-<ul>
+<ul data-desk-line="190">
 <li>
 <p>__all__变量：</p>
 <p>如果模块文件中定义了__all__变量，使用from modname import *语句时，只能导入这个列表的元素。</p>
@@ -189,13 +200,11 @@ if "fun3" in globals().keys():
 # True fun3
 </code></pre></div>
 </li>
-</ul>
-</li>
 <li>
 <p>为导入模块定义别名：</p>
 <p>如果觉得原来的模块名比较繁琐，可以为模块名增加一个别名，简化代码的调用写法。</p>
 <p>格式：<em><strong>import modname as newname</strong></em>，modname是原模块名，newname是新的别名。</p>
-<p>在调用时使用两个中的任何一个均可。</p>
+<p><code>import modname as newname</code> 只绑定别名 <code>newname</code>，不会同时绑定 <code>modname</code>。例如只执行下面的导入语句后，可以用 <code>ma.pi</code>，直接写 <code>math.pi</code> 会引发 <code>NameError</code>。</p>
 <p>例如为math模块增加一个ma别名：</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>import math as ma
 print(ma.pi)
@@ -205,12 +214,14 @@ print(ma.pi)
 </li>
 <li>
 <p>模块的单独运行：</p>
-<p>有时我们希望运行或者测试单个python文件时运行代码执行某些操作或者输出结果，但是作为模块被其他文件引用时不运行这些代码，也就是让这个python文件既能够作为脚本单独运行，又能够作为模块被其他文件使用。</p>
-<p>此时需要为python文件中所有单独运行的代码上增加这样一句话：</p>
-<p><strong>if __name__ == "__main__":</strong></p>
-<p>此语句的意思是，只有当前文件单独执行时才会执行此语句下的代码块，作为模块被引用时不会被执行。</p>
-<p>例如我们在一个文件夹下创建.py文件并执行文件，命名为test.py，文件内容和运行结果如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>def fun():
+</li>
+</ul>
+<p data-desk-line="243">开发模块时常见的一个需求，是希望文件既能当作模块被别人导入，又能在单独运行或测试时执行入口代码、输出调试结果，同时又不希望被导入时顺带把测试代码跑一遍。</p>
+<p data-desk-line="245">此时需要为python文件中所有单独运行的代码上增加这样一句话：</p>
+<p data-desk-line="247"><strong>if __name__ == "__main__":</strong></p>
+<p data-desk-line="249">把文件作为主程序直接运行时，Python 会把该模块的 __name__ 设为 "__main__"，代码块就会执行；作为模块被其他文件导入时，__name__ 是模块自身的名称，这段代码块就会跳过。</p>
+<p data-desk-line="251">例如我们在一个文件夹下创建.py文件并执行文件，命名为test.py，文件内容和运行结果如下：</p>
+<div class="code-block" data-desk-line="253"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="253"><code>def fun():
     print("执行模块功能中...")
     print("执行完成")
 if __name__ == "__main__":
@@ -223,41 +234,26 @@ if __name__ == "__main__":
 # 执行完成
 # 无问题
 </code></pre></div>
-<p>然后在另外一个py文件中导入此模块：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>import test
+<p data-desk-line="268">然后在另外一个py文件中导入此模块：</p>
+<div class="code-block" data-desk-line="270"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="270"><code>import test
 test.fun()
 # 运行结果：
 # 执行模块功能中...
 # 执行完成
 </code></pre></div>
-<p>可以发现此时的if __name__ == "__main__":语句下的代码块未被执行。</p>
-</li>
+<p data-desk-line="278">可以发现此时的if __name__ == "__main__":语句下的代码块未被执行。</p>
+<span id="4-模块的搜索路径" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-模块的搜索路径" data-desk-line="280">4. 模块的搜索路径：</h4>
+<p data-desk-line="282">执行导入语句时，如果缓存里还没有现成模块，Python 解释器就会按既定顺序搜索路径，找出最先匹配的模块文件。</p>
+<p data-desk-line="284">以正常启动解释器、按默认方式导入顶层模块为例。</p>
+<ul data-desk-line="286">
+<li>先查 <code>sys.modules</code>。已经成功加载、仍保存在缓存中的模块可以直接复用。</li>
+<li>缓存中没有时，解释器按 <code>sys.meta_path</code> 中查找器的顺序尝试。默认查找器依次处理内置模块、冻结模块和基于路径的导入。</li>
+<li>按路径查找顶层模块时，通常会先查脚本所在目录。如果用 <code>python -m</code> 启动或进入交互环境，通常会优先查启动时的工作目录或当前目录。</li>
+<li><code>PYTHONPATH</code> 是环境变量，用字符串指定附加搜索目录。在 Windows 上用分号分隔路径，在 Linux 上用冒号。这些目录通常排在脚本目录之后、标准库目录之前。</li>
+<li>标准库目录、第三方包目录等还会随安装方式、虚拟环境和启动选项变化。找不到相应模块时，会抛出 <code>ModuleNotFoundError</code>。</li>
 </ul>
-<span id="4-模块的搜索路径" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-模块的搜索路径">4. 模块的搜索路径：</h4>
-<p>当导入一个模块时，Python解释器需要对模块进行路径搜索，以找到最适配的模块文件。</p>
-<p>模块的基本搜索顺序如下：</p>
-<ul>
-<li>
-<p>首先搜索内置模块，一旦查找到内置模块符合要求立刻导入内置模块——内置模块名与自定义的模块名同名时会导致自定义的模块名被覆盖，其功能无法使用，所以不能自定义和内置模块名相同的模块。</p>
-</li>
-<li>
-<p>内置模块不匹配，查找当前执行文件所在目录下的模块，如果匹配则导入，不匹配则继续下一步——如果是一些简单的自定义模块，建议放在同一个文件夹下（上面的例子就是如此）。</p>
-</li>
-<li>
-<p>如果不在当前目录，则搜索在shell变量PYTHONPATH（python环境变量）下的每个目录。</p>
-<p>PYTHONPATH是一个列表，内部的元素是许多目录，这些目录会存储一些python模块文件。</p>
-<p>PYTHONPATH允许我们修改和添加目录，具体步骤此处不再讲述，可自行查阅。</p>
-</li>
-<li>
-<p>如果PYTHONPATH仍未找到，则查找默认路径。默认路径对于不同的安装方式、安装版本和操作系统来说是不同的，不是统一的。</p>
-<p>对于UNIX，默认路径一般为/usr/local/lib/python</p>
-</li>
-<li>
-<p>如果上述查找均未能找到匹配的模块名，查找失败，模块不可用。</p>
-</li>
-</ul>
-<p>模块的搜索路径存储在system模块的sys.path变量中，可以通过输出此列表来查看全部的上述搜索路径。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from sys import path
+<p data-desk-line="292">可以打印列表 <code>sys.path</code> 查看当前顶层模块的搜索路径。查找已导入包中的子模块时，使用的是该包的 <code>__path__</code>。</p>
+<div class="code-block" data-desk-line="294"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="294"><code>from sys import path
 i=0
 for j in path:
     print(j,end=" \t")
@@ -269,24 +265,24 @@ for j in path:
 # D:\pycharmwork 	D:\pycharmwork 	D:\python\python311.zip 	D:\python\DLLs 	D:\python\Lib
 # D:\python 	D:\pycharmwork\venv 	D:\pycharmwork\venv\Lib\site-packages 	D:\python\Lib\site-packages
 </code></pre></div>
-<span id="四包package" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四包package">（四）包(Package)</h3>
-<h4 id="section-1-概念-1">1. 概念：</h4>
-<p><strong>包是模块的集合</strong>，可以理解为是<strong>模块的容器</strong>，通过包-模块的方式构建了命名的空间，避免了多模块之间的课件的命名冲突。</p>
-<p>以文件系统类比时，包实际上就是一个分层次的文件目录结构，它定义了一个由模块及子包，和子包下的模块和子包等组成的 Python 的应用环境——<strong>包是文件系统中的目录，模块是目录中的文件</strong>。</p>
-<span id="2-__init__py文件" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-__init__py文件">2. __init__.py文件：</h4>
-<p>对于Python3.3之前，__init__.py文件是每个包和子包必须具备的文件，用于标识该目录是一个包。即使在Python3.3之后，为了版本的兼容以及包的结构的完整，一般情况下也会在每个包或者子包上包含和配置该文件。</p>
-<p>__init__.py文件允许是一个空文件，但一般会在此文件中执行包的初始化代码或者设置上面的__all__变量。</p>
-<p>一般情况下，新建包时通常会自动创建__init__.py文件__来控制包的导入，如果没有请记得手动创建。</p>
-<span id="3-包的导入" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-包的导入">3. 包的导入：</h4>
-<span id="1只导入包" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1只导入包">（1）只导入包：</h5>
-<p><em><strong>import 包名</strong></em>，注意只导入包名相当于只执行最外层包的__init__.py文件</p>
-<span id="2导入包中的模块" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2导入包中的模块">（2）导入包中的模块：</h5>
-<p>语法格式和上面的模块import的格式类似，但是模块名需要转变为<em><strong>包名.[子包名].模块名</strong></em>。</p>
-<p>另外，对包内的模块使用from 包名.[子包名].模块名 import *时，一般要求对应的__init__.py文件设置__all__变量（此处不设置了，包内函数非常简单）。</p>
-<p>导入模块时，相当于执行路径上每一个包的__init__.py文件和模块文件本身。</p>
-<p>下面简单举例。</p>
-<p>假设有一个包名为test_2的包，包和执行文件在同一级的同一目录内，其有两个子模块mod1、mod2和一个子包test_2_inter，子包内有一个模块mod_inter，所有的__init__.py文件为空，模块的代码如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#test_2/mod1.py
+<span id="四包package" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四包package" data-desk-line="308">（四）包(Package)</h3>
+<h4 id="section-1-概念-1" data-desk-line="310">1. 概念：</h4>
+<p data-desk-line="312"><strong>包是模块的集合</strong>，也可以看作<strong>模块的容器</strong>；通过“包.模块”的层级建立独立命名空间，避免多个模块同名时的命名冲突。</p>
+<p data-desk-line="314">以文件系统类比时，包实际上就是一个分层次的文件目录结构，它定义了一个由模块及子包，和子包下的模块和子包等组成的 Python 的应用环境——<strong>包是文件系统中的目录，模块是目录中的文件</strong>。</p>
+<span id="2-__init__py文件" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-__init__py文件" data-desk-line="316">2. __init__.py文件：</h4>
+<p data-desk-line="318">Python 3.3 之前，普通包目录通过 __init__.py 标明这里是一个包。从 Python 3.3 开始，也支持隐式命名空间包。两种包的组织方式不同，下面的示例按普通包来写。</p>
+<p data-desk-line="320">__init__.py文件允许是一个空文件，但一般会在此文件中执行包的初始化代码或者设置上面的__all__变量。</p>
+<p data-desk-line="322">建立普通包时，如果 IDE 没有自动生成 <code>__init__.py</code>，可以手动补建。Python 3.3 起也支持没有该文件的隐式命名空间包。</p>
+<span id="3-包的导入" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-包的导入" data-desk-line="324">3. 包的导入：</h4>
+<span id="1只导入包" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1只导入包" data-desk-line="326">（1）只导入包：</h5>
+<p data-desk-line="328">使用 <em><strong>import 包名</strong></em> 只导入包本身时，Python 只会执行最外层包的 __init__.py 文件，并不会自动把里面嵌套的子包或子模块全部加载进来。</p>
+<span id="2导入包中的模块" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2导入包中的模块" data-desk-line="330">（2）导入包中的模块：</h5>
+<p data-desk-line="332">语法格式和上面的模块import的格式类似，但是模块名需要转变为<em><strong>包名.[子包名].模块名</strong></em>。</p>
+<p data-desk-line="334">如果想用 from 包名 import * 一次导出包下的指定子模块，一般要在对应包的 __init__.py 中定义 __all__ 列表；要是写法已经具体到模块名（from 包名.模块名 import *），导入范围则由该模块自身的 __all__ 控制。</p>
+<p data-desk-line="336">按层级导入包内某个子模块时，路径上每一层包的 __init__.py 都会先依次执行，最后再加载目标模块文件本身。</p>
+<p data-desk-line="338">下面简单举例。</p>
+<p data-desk-line="340">假设有一个包名为test_2的包，包和执行文件在同一级的同一目录内，其有两个子模块mod1、mod2和一个子包test_2_inter，子包内有一个模块mod_inter，所有的__init__.py文件为空，模块的代码如下：</p>
+<div class="code-block" data-desk-line="342"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="342"><code>#test_2/mod1.py
 def mod1_fun1():
     print("mod1_fun1")
 def mod1_fun2():
@@ -307,8 +303,8 @@ def mod_inter_fun2():
     print("mod_inter_fun2")
 mod_inter_val=30
 </code></pre></div>
-<p>将每个模块分别导入，执行对应函数，有：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>import test_2.mod1
+<p data-desk-line="365">将每个模块分别导入，执行对应函数，有：</p>
+<div class="code-block" data-desk-line="367"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="367"><code>import test_2.mod1
 from test_2.mod2 import *
 import test_2.test_2_inter.mod_inter
 test_2.mod1.mod1_fun1()
@@ -319,12 +315,16 @@ test_2.test_2_inter.mod_inter.mod_inter_fun1()
 # mod2_fun2
 # mod_inter_fun1
 </code></pre></div>
-<p>如果__init__内有内容，执行结果如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#test_2/__init__.py
-print("导入test_2包 ing")
+<p data-desk-line="380">如果__init__内有内容，执行结果如下：</p>
+<div class="code-block" data-desk-line="382"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="382"><code># test_2/__init__.py
+print("导入test_2包ing")
+__all__ = ["mod1", "mod2"]
+print("导入完成")
 
-#test_2/test2_2_inter/__init__.py
-print("导入test_2包 ing")
+# test_2/test_2_inter/__init__.py
+print("导入test_2包的test_2_inter子包ing")
+__all__ = ["mod_inter"]
+print("导入完成")
 
 #执行文件
 import test_2.mod1
@@ -336,15 +336,15 @@ test_2.test_2_inter.mod_inter.mod_inter_fun1()
 # 运行结果：
 # 导入test_2包ing
 # 导入完成
-# 导入test_2包的test2_2_inter子包ing
+# 导入test_2包的test_2_inter子包ing
 # 导入完成
 # mod1_fun1
 # mod2_fun2
 # mod_inter_fun1
 </code></pre></div>
-<p>注意，__init__文件只执行一次。</p>
-<p>如果想要一次性全部导入，需要使用__all__变量和from 包名 import *</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from test_2 import *
+<p data-desk-line="410">这些例子分别在新启动的 Python 进程中运行。在同一个解释器进程中，后续对同一个包的普通导入会复用缓存，不会反复执行初始化代码。</p>
+<p data-desk-line="412">如果想要一次性全部导入，需要使用__all__变量和from 包名 import *</p>
+<div class="code-block" data-desk-line="414"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="414"><code>from test_2 import *
 from test_2.test_2_inter import *
 mod1.mod1_fun1()
 mod2.mod2_fun2()
@@ -352,17 +352,17 @@ mod_inter.mod_inter_fun1()
 # 运行结果：
 # 导入test_2包ing
 # 导入完成
-# 导入test_2包的test2_2_inter子包ing
+# 导入test_2包的test_2_inter子包ing
 # 导入完成
 # mod1_fun1
 # mod2_fun2
 # mod_inter_fun1
 </code></pre></div>
-<p>不增加__all__变量无法使用from 包名 import *格式，必须使用包名.模块名格式。</p>
-<span id="2导入包中的子模块的函数或变量" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2导入包中的子模块的函数或变量">（2）导入包中的子模块的函数或变量：</h5>
-<p>和上面的逻辑类似，只是导入的方式改为函数或者变量。</p>
-<p>使用<em><strong>from 包名.[子包名].模块名 import 函数/变量</strong></em> 格式来完成。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from test_2.mod1 import mod1_fun1
+<p data-desk-line="430">如果没有定义 <code>__all__</code>，<code>from 包名 import *</code> 会导入包命名空间中已有的公开名称，这可能包括已导入的子模块，但不会自动遍历包目录去导入所有子模块。</p>
+<span id="2导入包中的子模块的函数或变量" class="legacy-anchor" aria-hidden="true"></span><span id="section-2导入包中的子模块的函数或变量" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3导入包中的子模块的函数或变量" data-desk-line="432">（3）导入包中的子模块的函数或变量：</h5>
+<p data-desk-line="434">和上面的逻辑类似，只是导入的方式改为函数或者变量。</p>
+<p data-desk-line="436">使用<em><strong>from 包名.[子包名].模块名 import 函数/变量</strong></em> 格式来完成。</p>
+<div class="code-block" data-desk-line="438"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="438"><code>from test_2.mod1 import mod1_fun1
 from test_2.mod2 import mod2_val
 from test_2.test_2_inter.mod_inter import mod_inter_fun2
 mod1_fun1()
@@ -371,33 +371,33 @@ mod_inter_fun2()
 # 运行结果：
 # 导入test_2包ing
 # 导入完成
-# 导入test_2包的test2_2_inter子包ing
+# 导入test_2包的test_2_inter子包ing
 # 导入完成
 # mod1_fun1
 # 20
 # mod_inter_fun2
 </code></pre></div>
-<span id="3相对路径导入包和模块" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-3相对路径导入包和模块">（3）相对路径导入包和模块：</h5>
-<p>在查找使用包内的某个模块或者模块内的函数/类/变量时，需要使用绝对导入指定绝对路径或者使用相对导入指定相对路径，从而在包查找到匹配的模块。</p>
-<p>注意，这两种方式都是针对包内的模块而言的，而执行文件查找包名时，使用的是前面模块的查询顺序。也就是说，先通过内置模块->当前目录->环境变量目录->默认目录查找到包名，再通过相对或者绝对路径查找到指定的包内模块。这两者不要混为一谈。</p>
-<ul>
-<li>
-<p>绝对导入：</p>
-<p>是默认的导入方式，因为它更常见，并且它有相对导入的所有功能。</p>
-<p>绝对导入的出发目录是项目的根目录，需要写明从根目录到要导入模块的完整路径——项目的根目录就是绝对路径。</p>
-<p>绝对路径要求必须从最顶层的目录开始为每个包或者模块提供完整详细的导入路径。</p>
-<p>绝对导入的缺点是：包名一旦改变，导入的语句也需要发生改变；导入的路径可能十分冗长复杂。</p>
-<p>绝对导入就是我们上面所使用的方式，这里不再介绍，这里只讲述相对导入和相对路径</p>
-</li>
+<span id="3相对路径导入包和模块" class="legacy-anchor" aria-hidden="true"></span><span id="section-3相对路径导入包和模块" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-4相对路径导入包和模块" data-desk-line="455">（4）相对路径导入包和模块：</h5>
+<p data-desk-line="457">在查找使用包内的某个模块或者模块内的函数/类/变量时，需要使用绝对导入指定绝对路径或者使用相对导入指定相对路径，从而在包内查找到匹配的模块。</p>
+<p data-desk-line="459">需要注意这两层分工：顶层包本身仍按前面介绍的模块搜索顺序（缓存、查找器链与路径列表等）定位；一旦找到了包，包内部再通过绝对导入或相对导入去定位具体的子包与模块。</p>
+<ul data-desk-line="461">
+<li>绝对导入：</li>
+</ul>
+<p data-desk-line="463">绝对导入是 Python 默认且最常用的导入方式，几乎所有导入场景都能覆盖。</p>
+<p data-desk-line="465">绝对导入从模块搜索路径下的顶层包名写起，需要把通往目标模块的完整包层级依次列出来。</p>
+<p data-desk-line="467">绝对导入从 Python 可以找到的顶层包名或模块名写起。导入后在代码里用哪个名字访问它，还取决于导入语句有没有指定别名、导入了哪些对象。</p>
+<p data-desk-line="469">绝对导入的缺点是：包名一旦改变，导入的语句也需要发生改变；导入的路径可能十分冗长复杂。</p>
+<p data-desk-line="471">前面示例用到的都是绝对导入，下面把重点放在相对导入与相对路径的用法上。</p>
+<ul data-desk-line="473">
 <li>
 <p>相对导入：</p>
-<p>首先要明确，相对导入只能是包内的模块使用的，用于导入包内的其他模块，且只能作为模块文件使用相对导入，外部的执行文件是不会使用相对导入的。</p>
-<p>相对导入的出发目录是当前目录，需要给出相对路径，从当前目录出发查找模块。</p>
-<p>相对路径是指待导入模块与当前执行文件的相对位置，用一个"."来代替当前文件的所在目录。</p>
-<p>from后有一个"."时，"."表示可以访问同级目录下的包或者模块；有两个"."时，可以访问上一级目录的包或者模块。</p>
-<p>相对导入的优势是代码中不会出现包的名称，不需要修改代码，同时多数情况下能够简化路径的长度。</p>
-<p>例如，在上面例子中的子模块test_2/test_2_inter中的mod_inter.py文件内，使用相对路径导入test_2/mod1模块并使用其函数，再由外部函数调用：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#mod_inter.py
+<p>显式相对导入要知道当前模块属于哪个包。例如，用 <code>python -m 包名.模块名</code> 启动时保留了包上下文，直接按文件路径执行同一个脚本时通常就缺少这个信息。</p>
+<p><code>from . import mod</code> 从当前模块所在的包导入 <code>mod</code>，<code>from .. import mod</code> 则从上一层包导入。这里的点表示包的层级，改变工作目录不会改变它的含义。</p>
+</li>
+</ul>
+<p data-desk-line="479">相对导入的好处在于模块内部代码不写死外层包名，重命名外层包时包内引用通常无需跟着改写，同时还能缩短路径写法；但它依赖模块处于完整的包上下文中，不能脱离包结构直接以文件路径启动。</p>
+<p data-desk-line="481">例如，在上面例子中的子模块test_2/test_2_inter中的mod_inter.py文件内，使用相对路径导入test_2/mod1模块并使用其函数，再由外部函数调用：</p>
+<div class="code-block" data-desk-line="483"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="483"><code>#mod_inter.py
 from ..mod1 import mod1_fun1
 def mod_inter_fun1():
     mod1_fun1()
@@ -412,20 +412,18 @@ mod_inter_fun1()
 # 运行结果：
 # 导入test_2包ing
 # 导入完成
-# 导入test_2包的test2_2_inter子包ing
+# 导入test_2包的test_2_inter子包ing
 # 导入完成
 # mod1_fun1
 # mod_inter_fun1
 </code></pre></div>
-</li>
-</ul>
-<span id="5-import的运行和查看导入模块" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5-import的运行和查看导入模块">5. import的运行和查看导入模块：</h4>
-<p>执行import命令时，首先检查导入模块是否在已有模块中，有的话此import命令无效，直接跳过。</p>
-<p>这能够防止模块之间相互引用的无限循环。</p>
-<p>随后，在sys.modules中搜索名为os的模块，如果其缓存存在，将缓存映射内容返回；不存在，继续搜索内置模块，os是预先安装的，所以一般情况下此时就能查找到对应结果；如果依旧没有，就在sys.path列表定义的路径中继续搜索。</p>
-<p>搜索成功后，在本地作用域和命名空间内初始化相应的模块对象。</p>
-<p>可以使用sys内置模块查看已导入的模块，可以得到sys.modules对象，该对象是一个字典，键是模块名，值是文件路径。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>from test_2.test_2_inter.mod_inter import mod_inter_fun1
+<span id="5-import的运行和查看导入模块" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5-import的运行和查看导入模块" data-desk-line="505">5. import的运行和查看导入模块：</h4>
+<p data-desk-line="507">执行import语句时，会先检查该模块是否已经缓存加载过；如果已在缓存中，就直接复用已有的模块对象并完成名称绑定，不再重复执行模块文件。</p>
+<p data-desk-line="509">因为导入在执行模块体之前就会先向缓存登记模块条目，即使两个模块互相引用，也不会在加载阶段无限递归下去。</p>
+<p data-desk-line="511">以常见导入为例，Python 会先去 sys.modules 缓存里查这个模块名，命中就直接取出已有模块对象并绑定名称；没命中才会沿查找器和 sys.path 列表定位模块文件、执行加载并写入缓存。</p>
+<p data-desk-line="513">模块加载并在缓存中落位后，再把对应的模块对象或指定成员绑定到当前作用域的命名空间里。</p>
+<p data-desk-line="515">通过查看 sys.modules 可以看到当前已加载的全部模块：它是一个字典，键为模块名，值为对应的模块对象（里面带有模块文件路径等属性）。</p>
+<div class="code-block" data-desk-line="517"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="517"><code>from test_2.test_2_inter.mod_inter import mod_inter_fun1
 import sys
 j=0
 for i in sys.modules:
@@ -437,7 +435,7 @@ for i in sys.modules:
 #运行结果：
 # 导入test_2包ing
 # 导入完成
-# 导入test_2包的test2_2_inter子包ing
+# 导入test_2包的test_2_inter子包ing
 # 导入完成
 # sys	builtins	_frozen_importlib	_imp	_thread	
 # _warnings	_weakref	winreg	_io	marshal	
@@ -460,25 +458,27 @@ for i in sys.modules:
 # importlib.resources._common	importlib.resources._legacy	importlib.resources	importlib.abc	importlib.util	
 # _virtualenv	_distutils_hack	mpl_toolkits	site	test_2	
 # test_2.test_2_inter	test_2.mod1	test_2.test_2_inter.mod_inter	
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python进阶——模块化(二)模块和包"}],["$","p",null,{"className":"article-deck","children":"介绍模块与包的组织、导入和搜索路径，并说明初始化文件与相对导入的用法"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-07-15","children":"2023-07-15"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"4,495"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",15," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-三模块module","text":"（三）模块(Module)","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-模块的创建","text":"2. 模块的创建：","level":4},{"id":"section-3-模块的导入和调用","text":"3. 模块的导入和调用：","level":4},{"id":"section-1import","text":"(1)import：","level":5},{"id":"section-4-模块的搜索路径","text":"4. 模块的搜索路径：","level":4},{"id":"section-四包package","text":"（四）包(Package)","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-__init__py文件","text":"2. __init__.py文件：","level":4},{"id":"section-3-包的导入","text":"3. 包的导入：","level":4},{"id":"section-1只导入包","text":"（1）只导入包：","level":5},{"id":"section-2导入包中的模块","text":"（2）导入包中的模块：","level":5},{"id":"section-2导入包中的子模块的函数或变量","text":"（2）导入包中的子模块的函数或变量：","level":5},{"id":"section-3相对路径导入包和模块","text":"（3）相对路径导入包和模块：","level":5},{"id":"section-5-import的运行和查看导入模块","text":"5. import的运行和查看导入模块：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python进阶——模块化(二)模块和包"]}],["$","p",null,{"className":"article-deck","children":"介绍模块与包的组织、导入和搜索路径，并说明初始化文件与相对导入的用法"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-07-15","children":"2023-07-15"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"4,762"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",16," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-三模块module","text":"（三）模块(Module)","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-模块的创建","text":"2. 模块的创建：","level":4},{"id":"section-3-模块的导入和调用","text":"3. 模块的导入和调用：","level":4},{"id":"section-1import","text":"(1)import：","level":5},{"id":"section-4-模块的搜索路径","text":"4. 模块的搜索路径：","level":4},{"id":"section-四包package","text":"（四）包(Package)","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-__init__py文件","text":"2. __init__.py文件：","level":4},{"id":"section-3-包的导入","text":"3. 包的导入：","level":4},{"id":"section-1只导入包","text":"（1）只导入包：","level":5},{"id":"section-2导入包中的模块","text":"（2）导入包中的模块：","level":5},{"id":"section-3导入包中的子模块的函数或变量","text":"（3）导入包中的子模块的函数或变量：","level":5},{"id":"section-4相对路径导入包和模块","text":"（4）相对路径导入包和模块：","level":5},{"id":"section-5-import的运行和查看导入模块","text":"5. import的运行和查看导入模块：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-modules-packages","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python进阶——模块化(二)模块和包 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍模块与包的组织、导入和搜索路径，并说明初始化文件与相对导入的用法。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-modules-packages/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-special-methods/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python进阶——类(四)常用内置方法"]}],["$","$Lf",null,{"href":"/blog/python-namespaces/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"“python进阶——模块化(一)命名空间和作用域”"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-modules-packages"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12","$a:0:1:d:r:props:children:0:props:children:1:props:headings:13","$a:0:1:d:r:props:children:0:props:children:1:props:headings:14"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python进阶——模块化(二)模块和包 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍模块与包的组织、导入和搜索路径，并说明初始化文件与相对导入的用法。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-modules-packages/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-special-methods/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python进阶——类(四)常用内置方法"]}],["$","$L10",null,{"href":"/blog/python-namespaces/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"“python进阶——模块化(一)命名空间和作用域”"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-modules-packages"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12","$a:0:1:d:r:props:children:0:props:children:1:props:headings:13","$a:0:1:d:r:props:children:0:props:children:1:props:headings:14"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

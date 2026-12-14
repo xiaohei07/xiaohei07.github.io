@@ -1,36 +1,37 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T42a4,<span id="一概述" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概述">（一）概述：</h3>
-<p>集合set是一个无序的唯一确定元素序列。</p>
-<p>无序代表着其每次输出时元素的排列顺序可能都不相同。</p>
-<p>唯一确定意味着元素是不可重复的，且每个元素互不相同。</p>
-<p>元素的个数无限制。</p>
-<p>set是可变数据类型，其内容是可以改变的，因此set没有哈希值，不能被用作字典的键或是其他集合的元素。</p>
-<p>同一集合中，只能存储不可变的数据类型，不能再存储列表、set集合、字典等可变数据类型元素，因此set集合没有多维形式。（代码见(二)内代码）</p>
-<span id="二创建与形式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二创建与形式">（二）创建与形式：</h3>
-<p>python用{}大括号表示set集合，并用逗号分隔元素。</p>
-<p>形式为： <em><strong>setname = { element1 , element2 , ... , elementn }</strong></em></p>
-<p>注意：set没有直接的空集合创建形式。因为直接用{}创建表示的是空字典，而不是空列表，此时应使用<em><strong>set()</strong></em>表示空集合。</p>
-<p>set创建时若有重复元素，只保留其中一个。（备注：列表去除重复元素最迅速的方法就是转为集合，其运行时间远小于其他去重方法）</p>
-<p>set集合内的bool值True不会被创建，只有False才会被创建（不知道为什么）。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = {1 , "a" , 3.14 , True }
+14:T4e2c,<span id="一概述" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概述" data-desk-line="2">（一）概述：</h3>
+<p data-desk-line="4">写代码时经常会碰到两类需求：把一批数据里重复出现的编号或标签去掉，或者快速判断某个元素在不在一组数据里（以及求两份名单的交集、差集）。遇到这类需求时，集合（set）就派上了用场——它是一个无序、且内部元素互不重复的容器。</p>
+<p data-desk-line="6">集合不保证按插入顺序遍历，也不支持按位置下标访问。同一个集合连续打印几次，看到的顺序可能完全一样，但程序不能依赖这个顺序。</p>
+<p data-desk-line="8">“互不重复”则意味着集合里不会出现两个彼此相等的元素——如果往里放入重复值，它会自动去重，只保留其中一份。</p>
+<p data-desk-line="10">集合可以动态增加元素，实际容量受到可用内存等条件限制。</p>
+<p data-desk-line="12">set是可变数据类型，其内容是可以改变的，因此set没有哈希值，不能被用作字典的键或是其他集合的元素。</p>
+<p data-desk-line="14">set 的元素必须可哈希。列表、普通 set 和字典都不能直接作为集合元素。如果需要把一组值作为一个元素保存，可以用 frozenset。</p>
+<span id="二创建与形式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二创建与形式" data-desk-line="16">（二）创建与形式：</h3>
+<p data-desk-line="18">python用{}大括号表示set集合，并用逗号分隔元素。</p>
+<p data-desk-line="20">形式为： <em><strong>setname = { element1 , element2 , ... , elementn }</strong></em></p>
+<p data-desk-line="22">注意：set没有只用一对大括号表示的空集合字面量。直接写{}在Python里默认创建的是空字典；想要得到空集合，必须显式调用<em><strong>set()</strong></em>。</p>
+<p data-desk-line="24">集合创建时会去除重复元素。把列表转成集合可以用于去重，但原来的排列顺序没有保证。</p>
+<p data-desk-line="26"><code>True</code> 和 <code>False</code> 都能放入集合。在 Python 中，<code>True == 1</code>、<code>False == 0</code>，相等的这两组值分别有相同的哈希值。下面的 <code>a</code> 里已经有了 <code>1</code>，再放入 <code>True</code> 就不会多出一个元素。同理，<code>c</code> 中没有 <code>0</code>，所以 <code>False</code> 会单独保留下来。</p>
+<div class="code-block" data-desk-line="28"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="28"><code>a = {1 , "a" , 3.14 , True }
 b = {}
 bb = set()
 c = {1 , 1 , "a" , "a" , 3.14 , 3.14 , False , True}
@@ -47,11 +48,11 @@ print(c)
 # &#x3C;class 'set'>
 # {'a', 1, 3.14, False}
 </code></pre></div>
-<span id="三集合的特性" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三集合的特性">（三）集合的特性：</h3>
-<span id="1-访问元素" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-访问元素">1. 访问元素：</h4>
-<p>set集合因其无序，没有索引和下标，一般情况下访问元素只能通过遍历和枚举逐一读取（枚举中会有索引值，但不意味着set有索引）。</p>
-<p>遍历一般会使用in关键字。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = {1,2,3,4,True,"a","b","c","d"}
+<span id="三集合的特性" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三集合的特性" data-desk-line="47">（三）集合的特性：</h3>
+<span id="1-访问元素" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-访问元素" data-desk-line="49">1. 访问元素：</h4>
+<p data-desk-line="51">因为set集合本身无序，既没有位置索引也做不了切片，想读取里面的元素通常只能靠循环逐个遍历，或者搭配枚举一起读取（枚举给出的只是本次遍历的计数序号，并不代表集合支持按固定下标取值）。</p>
+<p data-desk-line="53">遍历一般配合for...in循环完成，成员判断则常用in关键字。</p>
+<div class="code-block" data-desk-line="55"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="55"><code>a = {1,2,3,4,True,"a","b","c","d"}
 for i,v in enumerate(a):
 	print(i," ",v,end="\n")
 for i in a:
@@ -67,16 +68,16 @@ for i in a:
 # 7   c
 # 1 2 3 4 d a b c 
 </code></pre></div>
-<span id="2-删除集合" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-删除集合">2. 删除集合</h4>
-<p>python自带垃圾回收机制，已创建的集合如不再使用，将会被编译器自动回收，不会产生内存垃圾。</p>
-<p>如果需要可以手动删除，使用del 关键字手动删除集合。</p>
-<p>形式为： <em><strong>del setname</strong></em></p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a={1,2,3,4,5}
+<span id="2-删除集合" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-删除集合" data-desk-line="73">2. 删除集合</h4>
+<p data-desk-line="75">删除变量名不会清空集合。只要还可以通过其他引用访问它，集合就仍然存在。对象不可达后才可能被回收。</p>
+<p data-desk-line="77">如果需要提前解除变量对集合的绑定，可以用del关键字删去这个变量名（之后再访问就会报错提示未定义）。</p>
+<p data-desk-line="79">形式为： <em><strong>del setname</strong></em></p>
+<div class="code-block" data-desk-line="81"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="81"><code>a={1,2,3,4,5}
 del a
 print(a) #此句无法输出，因为a已经被删除了，a变量处于未定义状态
 </code></pre></div>
-<span id="3-集合的关系" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-集合的关系">3. 集合的关系：</h4>
-<ul>
+<span id="3-集合的关系" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-集合的关系" data-desk-line="87">3. 集合的关系：</h4>
+<ul data-desk-line="89">
 <li>
 <p>判断子集关系：</p>
 <ul>
@@ -99,7 +100,7 @@ print(a) #此句无法输出，因为a已经被删除了，a变量处于未定�
 <li>
 <p>issuperset方法：</p>
 <p>形式：<em><strong>setname1.issuperset(setname2)</strong></em></p>
-<p>与<em><strong>setname>=setname2</strong></em>等价。</p>
+<p>与<em><strong>setname1>=setname2</strong></em>等价。</p>
 </li>
 </ol>
 </li>
@@ -192,7 +193,7 @@ print(c.difference(a,b))
 <p>对称差集运算：</p>
 <p>形式：<em><strong>setname1 ^ setname2</strong></em> / <em><strong>setname1.symmetric_difference(setname2)</strong></em></p>
 <p>两个集合可以交换位置，生成结果相同。</p>
-<p>生成一个集合获得setname1和setname2中不同时出现的元素，即新集合和两个集合的交集的交集一定为空集。</p>
+<p>两个集合的对称差包含只在其中一个集合里出现的元素。两个集合共有的元素不会出现在结果中。</p>
 <p>只能进行多个集合的连续对称差集运算，不能做同时的对称差集运算（也就是每次的运算对象只能有两个）。</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a={1,2,3,4,5}
 b={3,4,5,6,7}
@@ -214,8 +215,8 @@ print(c.symmetric_difference(a.symmetric_difference(b))) #不允许在symmetric_
 <p>判断相交方法：</p>
 <p>形式： <em><strong>setname1.isdisjoint(setname2)</strong></em></p>
 <p>两个集合可以交换位置，生成结果相同。</p>
-<p>两个集合交集为空时返回False，否则返回True(此时有公共元素)。</p>
-<p>不允许连续集合相交判断或者多个集合同时相交判断。</p>
+<p>两个集合没有公共元素时，<code>isdisjoint()</code> 返回 <code>True</code>。只要有一个公共元素，就返回 <code>False</code>。</p>
+<p><code>isdisjoint()</code> 一次接收一个可迭代对象。</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a={1,2,3,4,5}
 b={3,4,5,6,7}
 c={6,7,8,9}
@@ -227,8 +228,8 @@ print(a.isdisjoint(c)) #isdisjoint方法只接受一个参数
 </code></pre></div>
 </li>
 </ul>
-<span id="4-集合的增删改查" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-集合的增删改查">4. 集合的增删改查：</h4>
-<ul>
+<span id="4-集合的增删改查" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-集合的增删改查" data-desk-line="262">4. 集合的增删改查：</h4>
+<ul data-desk-line="264">
 <li>
 <p>向set集合添加元素：</p>
 <p>set集合不支持重复和连接操作（也就是"+"和"*"运算符）。</p>
@@ -275,8 +276,8 @@ print(a)
 <li>
 <p>pop方法：</p>
 <p>形式：<em><strong>setname.pop()</strong></em></p>
-<p>pop方法从集合中移除并返回一个元素，此元素的选择是随机的。</p>
-<p>注意：如果有一系列数字，从0开始删除，不是完全随机的。</p>
+<p><code>pop()</code> 移除并返回集合中的任意一个元素。空集合调用该方法会抛出 <code>KeyError</code>。</p>
+<p>Python 没有规定移除顺序，也不保证均匀随机。下面是一次运行的结果，连续的整数不一定从 0 开始移除。</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a={"a",3,1,2,5,6,4,0}
 b={"我","你","她"}
 print(a.pop())
@@ -289,7 +290,7 @@ print(b)
 # 1
 # {2, 3, 'a', 5, 6, 4}
 # 你
-# {'她', '我'}、
+# {'她', '我'}
 </code></pre></div>
 </li>
 <li>
@@ -320,7 +321,7 @@ print(a)
 </li>
 <li>
 <p>clear方法：</p>
-<p>形式：<em><strong>setname.discard()</strong></em></p>
+<p>形式：<em><strong>setname.clear()</strong></em></p>
 <p>清空元素</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a={1,2,3,4,5,6}
 a.clear()
@@ -334,26 +335,28 @@ print(a)
 <li>
 <p>查询set集合元素</p>
 <p>not in和in关键字。</p>
-<p>使用形式不在赘述</p>
-<p>注意：集合的查询时间是θ(1)，而列表的时间是θ(n)。</p>
+<p>使用形式不再赘述。</p>
+<p>在哈希计算和比较成本为常数的前提下，CPython 中集合的成员查询平均为 O(1)，严重哈希冲突时最坏可达 O(n)。列表按顺序查找，最坏为 O(n)。</p>
 </li>
 </ul>
-<span id="5集合的其他操作" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5集合的其他操作">5.集合的其他操作：</h4>
-<p>内置函数：</p>
-<ol>
+<span id="5集合的其他操作" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5集合的其他操作" data-desk-line="392">5.集合的其他操作：</h4>
+<p data-desk-line="394">内置函数：</p>
+<ol data-desk-line="396">
 <li>len()求集合长度（即元素数量）。</li>
 <li>max()求集合内元素最大值。</li>
 <li>min()求集合内元素最小值。</li>
 <li>sum()求集合元素之和(如果可以求出的话)。</li>
 </ol>
-<p>集合的复制：</p>
-<p>集合的复制一般不考虑深浅拷贝。</p>
-<ul>
+<p data-desk-line="401">集合的复制：</p>
+<p data-desk-line="403">用 copy() 做浅拷贝后，两个集合可以各自增删成员，但其中的元素对象仍然共享。<strong>可哈希并不等于不可变。</strong> 如果集合里存放的是按身份比较和计算哈希的自定义对象，修改它的某个属性，两个集合里看到的对象都会反映这个变化。</p>
+<ul data-desk-line="405">
 <li>
 <p>直接赋值：</p>
 <p>= 直接赋值是非拷贝方法。</p>
-<p>两个集合是等价的，修改其中任何一个集合都会影响另一个集合。（代码略）</p>
 </li>
+</ul>
+<p data-desk-line="409">用=直接赋值只是让两个变量名指向内存里的同一个集合对象，通过其中任何一个变量名增删元素，另一个变量看到的集合也会同步变化。（代码略）</p>
+<ul data-desk-line="411">
 <li>
 <p>集合推导式：</p>
 <p>形式：<em><strong>setname1 = { i for i in setname2 }</strong></em></p>
@@ -391,43 +394,45 @@ print(b)
 </code></pre></div>
 </li>
 </ul>
-<p>排序：</p>
-<p>sorted函数排序：略（有需要请看前面的内容）。</p>
-<span id="四不可变集合frozenset" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-四不可变集合frozenset-">（四）不可变集合frozenset ：</h4>
-<p>和set相关，是不可变的，且为hashable，其元素一经创建无法更改。</p>
-<p>可以用作字典的键或者其他集合的元素。</p>
-<p>set中所有改变集合本身的方法都不支持（如add、remove方法等等），其余的方法都支持。</p>
-<p>和set进行集合运算时，返回类型为运算左侧对象对应的类型。</p>
-<p>如果set需要不可变就用frozenset来代替。</p>
-<p>由元素创建时，frozenset必须由强制转化指定类型。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a=frozenset({1,2,3,4,5,6}) #由强制转化创建
+<p data-desk-line="454">排序：</p>
+<p data-desk-line="456">sorted函数排序会返回一个新的排序列表（用法与前面列表、元组篇相同，此处略）。</p>
+<span id="四不可变集合frozenset" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-四不可变集合frozenset-" data-desk-line="458">（四）不可变集合frozenset ：</h4>
+<p data-desk-line="460">如果想把一组元素整体用作字典的键，或者放进另一个集合，可以考虑 frozenset。它是<strong>不可变且可哈希的集合</strong>，创建后不能再增删成员。至于成员对象自身能否改变，还要看对象的类型。</p>
+<p data-desk-line="462">可以用作字典的键或者其他集合的元素。</p>
+<p data-desk-line="464">set中所有改变集合本身的方法都不支持（如add、remove方法等等），其余的方法都支持。</p>
+<p data-desk-line="466">它和set进行混合集合运算时，返回结果的类型由运算符左侧的对象决定（见下方代码结果）：</p>
+<p data-desk-line="468">如果set需要不可变就用frozenset来代替。</p>
+<p data-desk-line="470">frozenset没有大括号字面量语法，创建时必须显式调用frozenset(...)来构造。</p>
+<div class="code-block" data-desk-line="472"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="472"><code>a=frozenset({1,2,3,4,5,6}) #由强制转化创建
 b={4,5,6,7,8,9} #可变
 print(type(a&#x26;b))
-print(type(b&#x26;a)) #和右边类型相同
-a.issubset(b) #支持不改变集合的set的所用方法
+print(type(b&#x26;a)) # 结果与左侧集合的类型相同
+a.issubset(b) # frozenset 支持所有不改变集合本身的 set 方法
 # a.remove(1) 此句报错，frozenset没有改变元素的方法
 # 输出结果
 # &#x3C;class 'frozenset'>
 # &#x3C;class 'set'>
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python基础——数据类型(六)集合"}],["$","p",null,{"className":"article-deck","children":"介绍集合的创建、元素增删与集合关系运算，并补充不可变集合的用法"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-23","children":"2023-03-23"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,705"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一概述","text":"（一）概述：","level":3},{"id":"section-二创建与形式","text":"（二）创建与形式：","level":3},{"id":"section-三集合的特性","text":"（三）集合的特性：","level":3},{"id":"section-1-访问元素","text":"1. 访问元素：","level":4},{"id":"section-2-删除集合","text":"2. 删除集合","level":4},{"id":"section-3-集合的关系","text":"3. 集合的关系：","level":4},{"id":"section-4-集合的增删改查","text":"4. 集合的增删改查：","level":4},{"id":"section-5集合的其他操作","text":"5.集合的其他操作：","level":4},{"id":"section-四不可变集合frozenset-","text":"（四）不可变集合frozenset ：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python基础——数据类型(六)集合"]}],["$","p",null,{"className":"article-deck","children":"介绍集合的创建、元素增删与集合关系运算，并补充不可变集合的用法"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-23","children":"2023-03-23"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,194"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",12," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一概述","text":"（一）概述：","level":3},{"id":"section-二创建与形式","text":"（二）创建与形式：","level":3},{"id":"section-三集合的特性","text":"（三）集合的特性：","level":3},{"id":"section-1-访问元素","text":"1. 访问元素：","level":4},{"id":"section-2-删除集合","text":"2. 删除集合","level":4},{"id":"section-3-集合的关系","text":"3. 集合的关系：","level":4},{"id":"section-4-集合的增删改查","text":"4. 集合的增删改查：","level":4},{"id":"section-5集合的其他操作","text":"5.集合的其他操作：","level":4},{"id":"section-四不可变集合frozenset-","text":"（四）不可变集合frozenset ：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-sets","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型(六)集合 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍集合的创建、元素增删与集合关系运算，并补充不可变集合的用法。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-sets/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/divide-and-conquer-examples/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"算法——分治算法(2)"]}],["$","$Lf",null,{"href":"/blog/python-tuples/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(五)元组"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-sets"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型(六)集合 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍集合的创建、元素增删与集合关系运算，并补充不可变集合的用法。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-sets/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/divide-and-conquer-examples/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"算法——分治算法(2)"]}],["$","$L10",null,{"href":"/blog/python-tuples/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python基础——数据类型(五)元组"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-sets"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

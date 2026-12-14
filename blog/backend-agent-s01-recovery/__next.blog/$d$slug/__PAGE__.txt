@@ -1,29 +1,32 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T2e7b,<span id="section-为什么恢复进度还需要核对外部结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-检查点中的程序进度与外部执行结果">检查点中的程序进度与外部执行结果</h2>
-<p>前面介绍<a href="/blog/backend-agent-s01-loop/">Agent循环</a>时，把“提出创建工单”和“确认工单已创建”分成了两步。服务中断以后，这个区别尤其重要：程序里最后保存的状态，可能落后于外部系统已经发生的变化。</p>
-<p><strong>检查点（checkpoint）是为后续恢复保存的执行状态。</strong> 它可以包含节点进度、任务输入、已完成的工具结果，以及必要的版本信息。检查点应该明确恢复边界：重新进入某个节点，还是复用已持久化的子任务结果，都要由具体运行时保证。</p>
-<p>LangGraph把线程内图状态的持久化交给checkpointer，把跨线程的数据持久化交给store。这个划分有助于区分当前任务进度和长期数据；具体恢复时，是重新执行节点还是复用已持久化的子任务结果，需要按所用版本的执行边界理解。<a href="https://docs.langchain.com/oss/python/langgraph/persistence" rel="noopener noreferrer">持久化职责</a></p>
-<p><strong>检查点保存调用方进度，工单系统保存业务结果</strong>。两边分开提交，就可能出现外部工单已经创建、调用方还没来得及保存结果的间隙，恢复时需要核对这部分差异。</p>
-<h2 id="section-创建工单超时的三个可能位置">创建工单超时的三个可能位置</h2>
-<p>假设工单系统支持业务操作ID<code>op-17</code>。该ID代表“为这次用户意图创建一张工单”，不是每次HTTP尝试都重新生成的编号。</p>
+14:T45fa,<span id="section-为什么恢复进度还需要核对外部结果" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-检查点中的程序进度与外部执行结果" data-desk-line="2">检查点中的程序进度与外部执行结果</h2>
+<p data-desk-line="4">售后 Agent 根据用户的要求向工单系统发送创建请求，等了一会儿，接口超时了。服务重启以后，任务还停在“创建工单”这一步。现在应该重新发一次请求，还是先查一下工单有没有建好？</p>
+<p data-desk-line="6">前面介绍<a href="/blog/backend-agent-s01-loop/">Agent循环</a>时，把“提出创建工单”和“确认工单已创建”分成了两步。假如对方已经保存了工单，只是成功响应没能传回来，本地的记录就会落后一步。此时直接重发，可能创建两张工单。要是请求压根没有到达对方，直接把任务标成完成又会漏掉用户的请求。</p>
+<p data-desk-line="8">因此，恢复时需要同时核对两份记录。程序保存的进度告诉我们上次执行到了哪里，外部系统的记录才说明工单是否创建成功。如果暂时查不到明确结论，就先保留<strong>结果未知</strong>的状态，再根据接口支持的查询、幂等重试或对账机制继续处理。</p>
+<p data-desk-line="10">先看程序自己保存的那一侧。为了让任务在重启后接上之前的进度，运行时通常会定期记录<strong>检查点（checkpoint）</strong>，也就是为后续恢复保存的执行状态。它可以包含当前执行到哪个节点、任务原始输入、已经拿到的工具结果，以及状态结构对应的版本信息。在设计检查点时，需要把恢复边界交代清楚：重启后到底是从头重新进入发生中断的节点，还是直接复用之前已经持久化的子任务结果，这一点取决于具体的运行时保证。</p>
+<p data-desk-line="12">LangGraph把线程内图状态的持久化交给checkpointer，把跨线程的数据持久化交给store。这个划分有助于区分当前任务进度和长期数据；具体恢复时，是重新执行节点还是复用已持久化的子任务结果，需要按所用版本的执行边界理解。<a href="https://docs.langchain.com/oss/python/langgraph/persistence" rel="noopener noreferrer">持久化职责</a></p>
+<p data-desk-line="14">这里容易被忽略的一点是：<strong>检查点保存的是调用方自己的进度，工单系统保存的才是真正的业务结果</strong>。这两次写入通常分别落在本地状态库和外部业务服务里，不在同一个原子事务中完成，因此中间天然存在一个时间窗口——外部系统已经把工单建好了，调用方还没来得及把返回结果写进检查点，进程就已经断开。恢复之后，程序只看得到自己最后留下的检查点，那么到底怎么判断这一次请求发出去之后发生了什么？</p>
+<h2 id="section-创建工单超时的三个可能位置" data-desk-line="16">创建工单超时的三个可能位置</h2>
+<p data-desk-line="18">假设工单系统支持用业务操作 ID <code>op-17</code> 识别这次创建请求。用户希望创建的是一张工单，即使网络超时后重试了几次，几次 HTTP 请求也都要带上同一个标识。这样工单系统才有依据识别它们对应的是同一次业务操作。</p>
 
 
 
@@ -53,69 +56,71 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 
 
 
-<table><thead><tr><th>中断位置</th><th>工单系统状态</th><th>调用方最后可能保存的状态</th><th>恢复时应如何判断</th></tr></thead><tbody><tr><td>请求发出前</td><td>没有工单</td><td>已准备创建</td><td>可按原操作ID提交</td></tr><tr><td>请求发出后、响应前</td><td>可能已创建，也可能未创建</td><td>正在调用</td><td>先标记结果未知，再查询</td></tr><tr><td>收到成功后、保存结果前</td><td>已创建</td><td>仍显示正在调用</td><td>查询并复用原结果</td></tr></tbody></table>
-<p>第二种情况需要重点区分调用方超时和外部操作结果。<strong>超时只说明调用方在期限内没拿到可用结果。</strong> 如果工单系统已经提交，只是响应丢失，重新生成一个操作ID再次创建，就可能得到两张工单。</p>
-<p>再把过程展开成时间线：</p>
-<ol>
+<table data-desk-line="20"><thead><tr><th>中断位置</th><th>工单系统状态</th><th>调用方最后可能保存的状态</th><th>恢复时应如何判断</th></tr></thead><tbody><tr><td>请求发出前</td><td>没有工单</td><td>已准备创建</td><td>可按原操作ID提交</td></tr><tr><td>请求发出后、响应前</td><td>可能已创建，也可能未创建</td><td>正在调用</td><td>先标记结果未知，再查询</td></tr><tr><td>收到成功后、保存结果前</td><td>已创建</td><td>仍显示正在调用</td><td>查询并复用原结果</td></tr></tbody></table>
+<p data-desk-line="26">三种情况里，最容易让程序做出错误判断的是第二种：请求已经发出去，但在等响应时超时了。此时调用方既没有收到成功回执，也没有收到明确的业务拒绝，很容易误以为“没建成功”，于是干脆换个新请求重来一次。但<strong>超时只说明调用方在规定期限内没有拿到可用结果，并不代表外部操作没有发生</strong>——如果工单系统其实已经完成了提交，只是返回途中的响应数据包丢了，此时重新生成一个操作 ID 再次创建，就会凭空多出一张工单。</p>
+<p data-desk-line="28">再把过程展开成时间线：</p>
+<ol data-desk-line="30">
 <li>调用方先保存<code>op-17</code>和创建参数，再发送请求。</li>
 <li>工单系统创建<code>T17</code>并记录<code>op-17 → T17</code>。</li>
 <li>返回途中连接断开，调用方没有保存成功结果。</li>
 <li>调用方重启，从“正在创建”的检查点恢复。</li>
 <li>调用方用<code>op-17</code>查询，得到<code>T17</code>，保存结果后继续通知。</li>
 </ol>
-<p>这里用查询恢复了证据。若查询也暂时失败，应继续保存<strong>结果未知</strong>，等取得可用结果后再推进依赖工单编号的步骤。如果查询读的是有延迟的副本，“暂时查不到”也未必足以证明动作从未执行；是否允许重试还需要接口的幂等保证。</p>
-<span id="section-幂等怎样处理重复请求" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-请求幂等的操作标识唯一约束与保留期">请求幂等的操作标识、唯一约束与保留期</h2>
-<p><strong>幂等约束同一业务操作重复提交时的效果。</strong> 在这个例子中，相同操作ID与相同参数重复提交，应返回同一业务结果，不能创建新工单。</p>
-<p>服务端需要把“判定这个ID是否处理过”和“创建业务记录、保存结果”放在足够可靠的协调边界中。一个可行的数据库设计是给操作ID加唯一约束，并在同一事务中完成业务创建与结果登记。仅在程序里先查一次“有没有”，随后再插入，两个并发请求仍可能同时通过查询。</p>
-<p>还要明确几个条件。相同ID携带不同参数，应拒绝或明确报告冲突，不能静默复用另一项操作的结果。幂等记录保留期要覆盖业务允许的重试周期；记录删除以后收到旧请求，不能继续承诺原来的去重效果。长任务可能有<code>pending</code>、<code>succeeded</code>等中间状态，需要给重复调用者返回真实进度。AWS的幂等API设计说明也分别讨论了请求身份、参数冲突与迟到请求，具体保留周期仍由业务契约决定。<a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/" rel="noopener noreferrer">幂等请求的身份与保留期</a></p>
-<p><strong>请求ID、执行尝试ID和业务操作ID可以同时存在。</strong> 请求ID用于追踪一次网络请求，尝试ID区分各轮重试，业务操作ID则把这些尝试关联到同一业务意图。把三者混成一个每次都变化的随机值，会丢失幂等依据。</p>
-<span id="section-多实例接管为什么需要防止旧实例继续写" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多实例接管中的租约执行代次与旧写入隔离">多实例接管中的租约、执行代次与旧写入隔离</h2>
-<p>如果任务可以由多台工作机执行，还需要解决“现在由谁推进”。通常可以保存任务所有者、租约到期时间和递增的执行代次。<strong>租约</strong>表示所有权只在规定时间内有效，工作者要定期续租；<strong>执行代次</strong>用于区分新旧持有者。</p>
-<p>假设A的租约是第7代。A长时间停顿后租约过期，B领取第8代并继续执行。随后A恢复，如果它仍能写任务结果，就可能覆盖B的新状态。</p>
-<p>因此任务状态更新可以使用条件<code>run_id匹配且epoch=8</code>，拒绝第7代的旧写入。外部资源如果支持<strong>fencing token（隔离旧持有者的单调令牌）</strong>，也可以拒绝过时代次的修改。租约过期只改变协调服务记录的所有权；A此前发出的网络请求仍可能继续到达外部系统，因此还需要接收方检查代次或业务操作ID。</p>
-<p>这又回到了外部副作用：如果工单服务不认识执行代次，仍要用业务幂等和查询保护创建动作。租约处理任务所有权，幂等处理重复业务效果，两者需要各自落实。</p>
-<span id="section-取消重试和补偿分别意味着什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-取消重试与业务补偿的处理范围">取消、重试与业务补偿的处理范围</h2>
-<p>取消到达时，动作可能还没开始，也可能已经提交。前一种可以阻止新动作，后一种需要查询已发生的结果，再判断是否需要撤销。<strong>取消请求不能直接证明外部操作已回滚。</strong></p>
-<p><strong>补偿通过新的业务操作处理已经发生的结果</strong>，例如关闭误建工单。补偿同样会遇到超时、权限变化和重复调用，也要记录状态与操作ID。</p>
-<p>重试还需要统一预算。假设HTTP客户端最多尝试3次、工具层最多尝试3次、Agent再尝试3轮，同一逻辑操作最多可能触发27次底层尝试。这个教学计算假定各层每次都耗尽重试；实际应明确一层统一控制，其他层把已用次数和结果状态向上传递。</p>
-<p>如果下游没有幂等键，也不能按业务标识查询结果，就不存在可以通用保证不重复的盲重试方案。可以先停止依赖这个结果的动作，保留待对账记录，由人工或专门流程确认。要进一步实现自动恢复，需要先补充可查询的操作标识、幂等接口或可靠的业务对账能力。</p>
-<h2 id="section-面试问答多实例恢复与无损的条件">面试问答：多实例恢复与“无损”的条件</h2>
-<p><span id="q-FQ-doxcnEFAErQm00vlq7AaDtahMbg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnEFAErQm00vlq7AaDtahMbg"></a></p>
-<blockquote>
+<p data-desk-line="36">上面流程里，调用方正是用同一个业务操作 ID 去查外部记录，才把原本丢失的结果证据补了回来。但如果连这一次查询也因为网络抖动暂时失败了，程序依然只能把状态维持在<strong>结果未知</strong>，等到后续拿到确定答复再推进依赖工单编号的步骤（比如通知用户）。另外还有一种容易忽略的情况：如果查询接口读的是存在主从同步延迟的副本，那么“暂时查不到工单”也未必足以证明动作从未执行；此时到底能不能安全重发请求，最终还是取决于接口本身的幂等保证。</p>
+<span id="section-幂等怎样处理重复请求" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-请求幂等的操作标识唯一约束与保留期" data-desk-line="38">请求幂等的操作标识、唯一约束与保留期</h2>
+<p data-desk-line="40">那到底什么才算接口的幂等保证？<strong>幂等（idempotency）约束的是同一笔业务操作被重复提交时的效果。</strong> 放在当前这个售后例子里，它的要求很直接：只要客户端带着同一个业务操作 ID 和相同的创建参数再次提交，工单系统就应该返回先前那一次的业务结果，而不能再建出一张新工单。</p>
+<p data-desk-line="42">要让这个承诺在并发场景下也站得住脚，服务端必须把“判定这个 ID 是否处理过”和“创建业务记录、登记操作结果”放进同一个可靠的协调边界里。一种常见的数据库做法，是给业务操作 ID 加上唯一约束，并在同一个数据库事务里完成工单写入和幂等结果登记。如果只是在应用代码里先查一次数据库“有没有”，再决定要不要插入，那么当两个相同的请求几乎同时到达时，它们可能都会读到“还没有”，随后各自执行插入，照样建出两张工单。</p>
+<p data-desk-line="44">还要明确几个条件。相同ID携带不同参数，应拒绝或明确报告冲突，不能静默复用另一项操作的结果。幂等记录保留期要覆盖业务允许的重试周期；记录删除以后收到旧请求，不能继续承诺原来的去重效果。长任务可能有<code>pending</code>、<code>succeeded</code>等中间状态，需要给重复调用者返回真实进度。AWS的幂等API设计说明也分别讨论了请求身份、参数冲突与迟到请求，具体保留周期仍由业务契约决定。<a href="https://aws.amazon.com/builders-library/making-retries-safe-with-idempotent-APIs/" rel="noopener noreferrer">幂等请求的身份与保留期</a></p>
+<p data-desk-line="46">在排障和去重时，<strong>请求 ID、执行尝试 ID 和业务操作 ID 通常需要同时存在</strong>，各自管一摊事：请求 ID 用来在日志里追踪某一次具体的网络往返，尝试 ID 用来区分这是第几轮重试，而业务操作 ID 才负责把这些重试全部关联到同一笔用户意图上。如果图省事，在每次重发时都把这三者混成一个重新生成的随机值，服务端就再也分不清这几轮请求其实想办的是同一件事，幂等依据也就丢了。</p>
+<span id="section-多实例接管为什么需要防止旧实例继续写" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多实例接管中的租约执行代次与旧写入隔离" data-desk-line="48">多实例接管中的租约、执行代次与旧写入隔离</h2>
+<p data-desk-line="50">前面讨论的是一台调用方实例重启后的恢复。如果把系统放进多实例环境，任务可能被多台工作机（worker）接手，这时除了防外部重复建单，还要先解决“当前到底由哪一台机器来推进任务”。工程上通常会在任务存储里保存当前所有者、租约到期时间和单调递增的执行代次（epoch）。其中，<strong>租约（lease）</strong>规定了执行所有权只在一段期限内有效，持有者需要定期续租；<strong>执行代次</strong>则用来严格区分新旧两任持有者。</p>
+<p data-desk-line="52">打个比方，假设工作机 A 拿到任务时对应的租约是第 7 代。执行途中 A 发生了长时间停顿（比如 GC 停顿或网络短暂失联），一直没能续租，直到租约过期；这时协调服务认定任务空闲，由工作机 B 领走了第 8 代租约并继续往下推进。如果过了一会儿 A 恢复过来，它手里拿的还是过期之前的内存进度，一旦允许它直接往任务库写回结果，就会把 B 已经推进的新状态覆盖掉。</p>
+<p data-desk-line="54">要挡住这种过期写入，状态存储的更新语句就必须带上条件检查，比如要求满足 <code>run_id匹配且epoch=8</code> 才允许写入，从而把仍带着旧代次的写入请求挡在门外（哪怕它声称自己曾持有第 7 代租约）。更进一步，如果下游外部资源支持 <strong>fencing token（用于隔离旧持有者的单调递增令牌）</strong>，也能直接拒绝过时代次的修改。需要注意的是，租约过期只改变了协调服务记录的所有权，工作机 A 在停顿之前就已经发出去的网络请求，仍可能在路上绕一圈后到达外部系统，所以最终还得由外部接收方核对代次或业务操作 ID。</p>
+<p data-desk-line="56">讲到这里，问题又回到了外部副作用这一层：现实里很多业务服务（比如工单系统）并不认识调度层传入的执行代次，这时依然要靠业务幂等键和结果查询来保护创建动作。<strong>租约和代次管的是多实例之间的任务所有权，业务幂等管的是外部世界的重复副作用，两者解决的问题不同，需要各自落实。</strong></p>
+<span id="section-取消重试和补偿分别意味着什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-取消重试与业务补偿的处理范围" data-desk-line="58">取消、重试与业务补偿的处理范围</h2>
+<p data-desk-line="60">除了异常中断和实例接管，任务推进途中还经常遇到用户主动取消或失败重试。当取消指令到达时，待执行的外部动作可能还没发出，也可能已经提交到了下游。对于前一种情况，程序可以直接拦截后续步骤；对于已经发出去的请求，则必须先查询确认到底有没有产生外部结果，再决定需不需要走撤销流程。<strong>收到取消请求本身，并不能直接证明外部操作已经回滚。</strong></p>
+<p data-desk-line="62">如果外部工单已经真实建出来了，很多系统无法像单机数据库事务那样直接回滚，这时就需要靠补偿动作来善后。<strong>所谓补偿（compensation），就是发起一笔新的业务操作去抵消或修正已经发生的结果</strong>，例如调用关单接口关闭误建的那张工单。别忘了，补偿操作本身也是一种外部请求，同样会遇到超时、权限变化和重复调用，因此也要像正常建单一样记录状态和独立的业务操作 ID。</p>
+<p data-desk-line="64">再看失败重试的失控问题。如果调用链里每一层都按自己的习惯加一点重试，底层的尝试次数就会成倍放大：假设 HTTP 客户端最多尝试 3 次、工具封装层最多尝试 3 次、外层的 Agent 循环再尝试 3 轮，在各层都耗尽重试的前提下，同一个逻辑操作最多可能触发 27 次底层尝试。因此，重试不能在每一层各自为政，实际工程中应当明确由一层统一控制总预算，其他层只负责把已经用掉的次数和当前结果状态如实向上传递。</p>
+<p data-desk-line="66">最后还要面对一个现实边界：如果下游接口既不支持幂等键，也没有提供按业务标识查询结果的能力，那么任何自动重发都无法排除重复提交的风险。遇到这种条件不具备的情况，<strong>最稳妥的做法是先停止所有依赖该结果的后续动作，把当前记录保留在待对账状态</strong>，交由人工或专门的核对流程来收尾；要想在这类场景下真正做到安全的自动恢复，还是得先从接口侧补上可查询的操作标识、幂等写入或可靠的业务对账机制。</p>
+<h2 id="section-面试问答多实例恢复与无损的条件" data-desk-line="68">面试问答：多实例恢复与“无损”的条件</h2>
+<p data-desk-line="70"><span id="q-FQ-doxcnEFAErQm00vlq7AaDtahMbg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnEFAErQm00vlq7AaDtahMbg"></a></p>
+<blockquote data-desk-line="72">
 <p>我有一个多实例的 agent 服务，我应该怎么去做中断和恢复？就比如说我的实例、我的 pod 重启了，然后任务还在执行当中，我应该怎么做中断和恢复呢？</p>
 </blockquote>
-<p><strong>回答：</strong> 将任务状态持久化到实例外部，在可重放的执行边界保存检查点；使用持久任务队列或任务表重新调度，通过租约与执行代次控制多实例接管。恢复时先核对未决外部动作，再决定复用结果、继续执行或重试。</p>
-<p>检查点至少要能关联任务输入、执行节点、已确认结果和未完成操作的业务ID。Pod退出前可以停止接收新任务并尝试保存状态，但不能依赖优雅退出一定执行，机器故障和强制终止仍要由租约超时和持久数据处理。</p>
-<p>新实例获得第8代执行权后，状态写入应验证当前代次，防止旧实例恢复后覆盖进度。外部创建类工具使用稳定幂等键；工具请求超时但可能已提交时，按该键查结果。若外部系统既不能查询又不保证幂等，应把动作保留为结果未决，不能直接重放后宣称恢复正确。</p>
-<p><strong>延伸追问（自拟）：检查点越频繁，能否消除重复副作用？</strong> 不能。检查点与外部提交不在同一原子边界时，总会存在一方成功、另一方尚未保存的窗口。更频繁保存可以减少需要重算的工作，但副作用仍需独立协议保护。</p>
-<p>原问ID：<code>FQ-doxcnEFAErQm00vlq7AaDtahMbg</code>。本地出处与题组关系保留在<a href="/media/backend-agent-series/questions.json">私有逐题映射</a>，原记录没有提供公开来源URL。</p>
-<p><span id="q-FQ-doxcnk2EFetWefGPc5yc6r57EMh" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnk2EFetWefGPc5yc6r57EMh"></a></p>
-<blockquote>
+<p data-desk-line="74"><strong>回答：</strong> 将任务状态持久化到实例外部，并在可重放的执行边界保存检查点；同时使用持久任务队列或任务表重新调度，通过租约与执行代次控制多实例接管。恢复时先核对未决的外部动作，再决定复用已有结果、继续往下执行还是重新尝试。</p>
+<p data-desk-line="76">检查点至少要能关联任务输入、当前执行节点、已确认的结果以及未完成操作的业务 ID。Pod 退出前可以停止接收新任务并尝试保存状态，但不能指望优雅退出每次都能执行到，机器突然断电和强制终止仍然要靠租约超时和持久存储来处理。</p>
+<p data-desk-line="78">新实例获得第 8 代执行权后，状态写入必须验证当前代次，防止旧实例恢复后把新进度覆盖掉。外部创建类工具要使用稳定的幂等键；工具请求超时但可能已经提交时，按该键去查询结果。如果外部系统既不能查询又不保证幂等，就应该把动作保留为结果未决，不能直接重放后再宣称恢复正确。</p>
+<p data-desk-line="80"><strong>延伸追问（自拟）：检查点越频繁，能否消除重复副作用？</strong> 不能。只要检查点写入和外部系统提交不在同一个原子边界内，就总会存在一方已经成功、另一方尚未保存的窗口。更频繁地保存检查点可以减少重启后需要重算的工作量，但外部副作用仍然需要独立的幂等或查询协议来保护。</p>
+<p data-desk-line="82">原问ID：<code>FQ-doxcnEFAErQm00vlq7AaDtahMbg</code>。本地出处与题组关系保留在<a href="/media/backend-agent-series/questions.json">私有逐题映射</a>，原记录没有提供公开来源URL。</p>
+<p data-desk-line="84"><span id="q-FQ-doxcnk2EFetWefGPc5yc6r57EMh" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnk2EFetWefGPc5yc6r57EMh"></a></p>
+<blockquote data-desk-line="86">
 <p>故障恢复与续跑：任务执行期间发生服务重启、进程被 Kill 或机器故障时，怎样保证任务能够无损恢复？</p>
 </blockquote>
-<p><strong>回答：</strong> 应先定义“无损”的对象：已接受的任务不能丢、已确认结果不能丢、外部动作不能重复，分别需要持久接收、状态保存和业务幂等等保证。仅有检查点不能对任意故障承诺绝对无损。</p>
-<p>任务应在持久化成功后才向调用方确认受理，恢复系统必须能重新发现未完成任务。执行边界需要设计为可重放，已保存结果要带输入与版本信息；上游输入改变后，原结果可能失效。外部提交状态必须通过查询、幂等记录或业务对账确定，不能只相信调用方最后一次状态。</p>
-<p>还应说明持久存储本身的故障假设。单机磁盘永久损坏、已确认写入未得到足够持久化、备份过旧，都会影响恢复能力。系统需要给出实际的恢复点目标和恢复时间目标，并通过故障注入验证；实际演练应分别记录中断位置、恢复的数据范围和耗时，再与上述目标比较。</p>
-<p><strong>延伸追问（自拟）：恢复后代码升级了怎么办？</strong> 检查点要能识别状态Schema、工具契约和关键输入版本。兼容升级可以迁移状态；不兼容时应固定旧执行环境、从安全边界重算或进入人工处理，不能让新代码误读旧字段后继续执行。</p>
-<p>原问ID：<code>FQ-doxcnk2EFetWefGPc5yc6r57EMh</code>。出处见<a href="/media/backend-agent-series/questions.json">私有逐题映射</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"}],["$","p",null,{"className":"article-deck","children":"沿一次创建工单超时的过程，区分程序状态与外部事实，推演单实例恢复、多实例接管及取消的边界"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,814"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L10","幂等性",{"href":"/blog/#tag=%E5%B9%82%E7%AD%89%E6%80%A7","children":"幂等性"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-检查点中的程序进度与外部执行结果","text":"检查点中的程序进度与外部执行结果","level":2},{"id":"section-创建工单超时的三个可能位置","text":"创建工单超时的三个可能位置","level":2},{"id":"section-请求幂等的操作标识唯一约束与保留期","text":"请求幂等的操作标识、唯一约束与保留期","level":2},{"id":"section-多实例接管中的租约执行代次与旧写入隔离","text":"多实例接管中的租约、执行代次与旧写入隔离","level":2},{"id":"section-取消重试与业务补偿的处理范围","text":"取消、重试与业务补偿的处理范围","level":2},{"id":"section-面试问答多实例恢复与无损的条件","text":"面试问答：多实例恢复与“无损”的条件","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/agent-foundations/","children":"Agent执行与任务恢复"}],["$","span",null,{"children":[2," / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s01-loop",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-loop/","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}]}],["$","li","backend-agent-s01-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-recovery/","aria-current":"page","children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"}]}],["$","li","backend-agent-s01-planning",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-planning/","children":"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"}]}],["$","li","backend-agent-s01-04-langgraph-replay",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}]}],["$","li","backend-agent-s01-05-intent-routing",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}]}]]}]]}]]}],"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="88"><strong>回答：</strong> 讨论恢复前应先定义“无损”的对象：已接受的任务不能丢、已确认的结果不能丢、外部动作不能重复，它们分别需要持久接收、状态保存和业务幂等来保证。单靠检查点本身，不能对任意故障承诺绝对无损。</p>
+<p data-desk-line="90">任务应当在持久化成功后才向调用方确认受理，恢复系统也必须能重新发现未完成的任务。执行边界需要设计为可重放，已保存的结果要带上输入与版本信息；上游输入改变之后，原结果就可能失效。外部提交状态必须通过查询、幂等记录或业务对账来确定，不能只相信调用方最后一次留下的状态。</p>
+<p data-desk-line="92">此外还应说明持久存储本身的故障假设。单机磁盘永久损坏、已确认写入未得到足够持久化、或者备份过旧，都会影响实际的恢复能力。系统需要给出实际的恢复点目标和恢复时间目标，并通过故障注入验证；实际演练时应分别记录中断位置、恢复的数据范围和耗时，再与上述目标比较。</p>
+<p data-desk-line="94"><strong>延伸追问（自拟）：恢复后代码升级了怎么办？</strong> 检查点要能识别状态 Schema、工具契约和关键输入版本。兼容升级时可以迁移状态；如果不兼容，就应当固定旧的执行环境、从安全边界重新计算，或者转入人工处理，不能让新代码误读旧字段后继续往下执行。</p>
+<p data-desk-line="96">原问ID：<code>FQ-doxcnk2EFetWefGPc5yc6r57EMh</code>。出处见<a href="/media/backend-agent-series/questions.json">私有逐题映射</a>。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"]}],["$","p",null,{"className":"article-deck","children":"Agent 执行到一半中断了，恢复任务时得先弄清楚哪些操作已经完成。检查点记下了程序运行到哪一步，外部服务有没有把请求处理完，还得另行核对。这个结果决定了同一个请求能不能再发一次"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"4,362"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",13," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L11","幂等性",{"href":"/blog/#tag=%E5%B9%82%E7%AD%89%E6%80%A7","children":"幂等性"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-检查点中的程序进度与外部执行结果","text":"检查点中的程序进度与外部执行结果","level":2},{"id":"section-创建工单超时的三个可能位置","text":"创建工单超时的三个可能位置","level":2},{"id":"section-请求幂等的操作标识唯一约束与保留期","text":"请求幂等的操作标识、唯一约束与保留期","level":2},{"id":"section-多实例接管中的租约执行代次与旧写入隔离","text":"多实例接管中的租约、执行代次与旧写入隔离","level":2},{"id":"section-取消重试与业务补偿的处理范围","text":"取消、重试与业务补偿的处理范围","level":2},{"id":"section-面试问答多实例恢复与无损的条件","text":"面试问答：多实例恢复与“无损”的条件","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/agent-foundations/","children":"Agent执行与任务恢复"}],["$","span",null,{"children":[2," / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s01-loop",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-loop/","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}]}],["$","li","backend-agent-s01-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-recovery/","aria-current":"page","children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"}]}],["$","li","backend-agent-s01-planning",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-planning/","children":"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"}]}],["$","li","backend-agent-s01-04-langgraph-replay",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}]}],["$","li","backend-agent-s01-05-intent-routing",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}]}]]}]]}]]}],"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s01-recovery","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"沿一次创建工单超时的过程，区分程序状态与外部事实，推演单实例恢复、多实例接管及取消的边界。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s01-recovery/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s01-planning/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-loop",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"backend-agent-s01-recovery"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"Agent 执行到一半中断了，恢复任务时得先弄清楚哪些操作已经完成。检查点记下了程序运行到哪一步，外部服务有没有把请求处理完，还得另行核对。这个结果决定了同一个请求能不能再发一次。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s01-recovery/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"]}],["$","$L10",null,{"href":"/blog/backend-agent-s01-planning/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"Agent基础03｜Agent任务规划：ReAct、计划执行与反馈修订"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-loop",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-loop/","data-reading-start":"true","children":"Agent基础01｜Agent执行循环：模型、工具、状态与任务验收"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"backend-agent-s01-recovery"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

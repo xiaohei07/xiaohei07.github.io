@@ -1,75 +1,74 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T21c3,<span id="类的类型转换" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-类的类型转换">类的类型转换：</h3>
-<span id="一概述" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-一概述">（一）概述</h4>
-<p>数据类型转换在程序编译或者运行时实现，当使用基本类型的时候，如int和double之间可以直接进行灵活的类型转换，如果我们需要把一个类对象转换为其他类型类的对象或者基本类型呢？</p>
-<p>类对象的类型转换可由两种方式实现：构造函数和转换函数（即类型转换运算符重载函数）。</p>
-<p>前者是把其他类型转换为该类对象类型，后者是把该类对象类型转换为其他类型。</p>
-<p>本文只考虑后者（前者已经在其他文章说明过）。</p>
-<span id="二重载类型转换运算符" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-二重载类型转换运算符">（二）重载类型转换运算符</h4>
-<ul>
+14:T2884,<span id="类的类型转换" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-类的类型转换" data-desk-line="2">类的类型转换：</h3>
+<span id="一概述" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-一概述" data-desk-line="4">（一）概述</h4>
+<p data-desk-line="6">前面在构造函数和运算符重载几篇里，已经见过怎样把内置数值转换成自定义类对象；但写代码时同样常需要相反方向的转换——比如把一个新版向量对象转换成兼容的旧向量类型、把自定义包装对象转成 double 参与后续计算，或者让流对象放进条件判断里直接当布尔值使用。这时就需要为类专门定义向外转换的规则。</p>
+<p data-desk-line="8">类对象的类型转换可由两种方式实现：构造函数和转换函数（即类型转换运算符重载函数）。</p>
+<p data-desk-line="10">前者是把其他类型转换为该类对象类型，后者是把该类对象类型转换为其他类型。</p>
+<p data-desk-line="12">前者已在构造函数篇介绍过，本篇聚焦后者：不过一旦允许对象自动转成目标类型，就可能和内置运算符或转换构造函数同时匹配多条路径并引发二义性，甚至让写错的表达式意外通过编译——因此类型转换运算符的定义形式、explicit 限制以及冲突排查必须放在一起看清。</p>
+<span id="二重载类型转换运算符" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-二重载类型转换运算符" data-desk-line="14">（二）重载类型转换运算符</h4>
+<ul data-desk-line="16">
 <li>
-<p>类型转换运算符函数是一种特殊的成员函数（不可以是友元函数），提供类对象之间或者类对象到基本类型显示类型转换的机制。</p>
+<p>类型转换运算符是一种非静态成员函数，可以把当前对象转换为另一个类类型或内置类型。是否能参与隐式转换还要看 <code>explicit</code> 和使用场景。</p>
 </li>
 <li>
 <p>语法形式为： <em><strong>类名::operator type() { 函数体 }</strong></em></p>
-<p>type一般为用户定义的其他类类型或者内置的数据类型（可以是typedef定义的别名），不允许是void，一般也不允许是数组或者函数类型，但可以是指针或者引用类型。</p>
-<p>该函数无参数和返回类型，但是需要return语句，返回type类型的对象/数据。</p>
+<p>type 指明转换的目标类型，可以是类类型、基本类型、指针或引用。不能直接转换成数组或函数类型。可以声明 <code>operator void()</code>，但一般转换到 void 时不会调用它。</p>
+<p>这种成员函数没有普通形参，函数名前也不再另写返回类型。<strong>目标类型已经写在 operator 后面</strong>。</p>
 </li>
 <li>
 <p>功能：将该类对象转换为type类型的对象/数据。</p>
 </li>
 <li>
-<p>一般情况下会用const修饰，因为其通常不会改变待转换对象的状态。、</p>
+<p>一般情况下会用const修饰，因为其通常不会改变待转换对象的状态。</p>
 </li>
 </ul>
-<span id="三重载类型转换运算符的二义性和explicit" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-三重载类型转换运算符的二义性和explicit">（三）重载类型转换运算符的二义性和explicit</h4>
-<ul>
-<li>
-<p>类型转换运算符可能产生意外结果：</p>
-<p>对于类向bool的类型转换，有一个需要注意的问题。</p>
-<p>我们以istream类对象cin为例：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>int a=10;
-cin&#x3C;&#x3C;a;
+<span id="三重载类型转换运算符的二义性和explicit" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-三重载类型转换运算符的二义性和explicit" data-desk-line="27">（三）重载类型转换运算符的二义性和explicit</h4>
+<ul data-desk-line="29">
+<li>类型转换运算符可能产生意外结果：</li>
+</ul>
+<p data-desk-line="31">尤其是把类往 bool 类型做隐式转换时，表面上看只是为了写进 if 判断，但因为 bool 属于整型体系、可以继续整型提升，常常会连累其他算术或移位表达式。</p>
+<p data-desk-line="33">我们以istream类对象cin为例：</p>
+<div class="code-block" data-desk-line="35"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="35"><code>int a=10;
+cin &#x3C;&#x3C; a; // 故意写反方向，下面说明为什么这行会编译失败。
 </code></pre></div>
-<p>虽然istream未定义&#x3C;&#x3C;，代码应当产生错误，但是实际上此处istream的bool类型转换运算符将cin转换成了bool，而这个bool值再经过第二次类型转换提升为int作为了内置的左移运算符的左侧运算对象，这样会使得这个bool值（1或0）被左移了10个位置，虽然没有报错，但是结果与我们的预期完全不同。</p>
-<p>解决方法：</p>
-<p>IO类型中定义了向void*的转换规则来避免该问题。</p>
-<p>新c++11标准中，IO标准库定义了一个向bool的显示类型转换来避免问题。</p>
-<p>综上，在我们定义时，通常需要对operator bool用explicit关键字声明为显式的类型转换，避免隐式的。</p>
-</li>
+<p data-desk-line="40">这里把输入操作 <code>cin >> a</code> 写成了左移。如果某个自定义流类提供了隐式的 <code>operator bool()</code>，流对象就可能先转成 bool，再提升为 int，参与内置的左移。这样一来，写错的表达式也可能通过编译。</p>
+<p data-desk-line="42">标准输入流不会通过上述路径完成左移。C++11 之前，标准流提供到 <code>void*</code> 的转换。从 C++11 起使用 <code>explicit operator bool()</code>，可以写 <code>if (cin >> a)</code> 来<strong>判断输入是否成功</strong>，同时避免自动参与整数运算。</p>
+<ul data-desk-line="44">
 <li>
-<p>explicit关键字：在类型转换运算符上声明，每次的类型转换需要显式的强制类型转换，可以避免隐式类型转换。</p>
-<p>但是，如果表达式被用作条件，编译器会将显式的类型转换自动应用于它，即在以下场景时发生显式的类型转换被隐式地执行：</p>
+<p>显式转换可以写成 <code>static_cast&#x3C;bool>(cin)</code>。在下列需要布尔判断的场合，语言还允许使用显式的 <code>operator bool()</code>，这叫作<strong>到 bool 的语境转换</strong>。</p>
 <ol>
 <li>if、while及do语句的条件部分。</li>
 <li>for语句头的条件表达式。</li>
-<li>作为逻辑非(!)/或(||)/与(&#x26;&#x26;)的运算对象。</li>
+<li>内置逻辑非、逻辑或、逻辑与的操作数。</li>
 <li>条件运算符（?:）的条件表达式。</li>
 </ol>
 </li>
 <li>
 <p>类型转换运算符的二义性：</p>
-<p>通常情况下，不要为类定义相同的类型转换，也不要在类中定义两个及两个以上转换源或转换目标是算术类型的转换来避免二义性转换。</p>
-<p>以下是二义性情况：</p>
-<ol>
+</li>
+</ul>
+<p data-desk-line="53">下面的例子里，从 B 转成 A 既可以调用 A 的<a href="/blog/cpp-constructors/">转换构造函数</a>，也可以调用 B 的类型转换运算符。如果两条路径都可行，且<strong>重载决议无法选出更好的一条</strong>，编译器就会报告二义性。类提供多种算术类型的转换时也要留意这一点，能否选出唯一的转换还取决于表达式需要的目标类型。</p>
+<p data-desk-line="55">以下是二义性情况：</p>
+<ol data-desk-line="57">
 <li>
 <p>两个类提供了相同的类型转换。</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>//相同的类型转换：
@@ -97,7 +96,7 @@ A f(const A&#x26; a)
 </code></pre></div>
 <p>解决方法：显式调用。</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>//修改a = f(b);
-a = f(A(b);
+a = f(A(b));
 a = f(b.operator A());
 </code></pre></div>
 </li>
@@ -119,12 +118,12 @@ void f(long double){}
 int main()
 {
 	A a;
-	f(a);     //二义性，是从double还是int的运算符重载提升为long double？
-	long d = a；//二义性，是从double还是int的运算符重载提升为long double？
+    f(a); // int 和 double 均可再转换成 long double，无法选出唯一最佳转换。
+    long d = a; // 目标类型为 long，两条转换路径也有二义性。
 	return 0;
 }
 </code></pre></div>
-<p>如果有谁优于的原则不会产生此问题。（本题的两个提升地位相同）</p>
+<p>例如，若目标类型恰好是 int，<code>operator int()</code> 直接得到所需类型，优于先得到 double 再转成 int。</p>
 </li>
 <li>
 <p>重载运算符和类型转换函数结合导致了二义性：</p>
@@ -153,31 +152,25 @@ int main()
 	return 0;
 }
 </code></pre></div>
-<p>解决方法：在构造函数上加explicit或者直接进行显式的强制类型转化。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>//可以是；
-explicit operator int()const { return a; }
-//或者是：
-a3 = A(1) + a1
-a3 = int(a2) + 1
+<p>想按 A 的加法计算，可以将类里的转换函数改为显式转换，避免内置的整数加法也参与竞争。</p>
+<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>explicit operator int() const { return a; }
+</code></pre></div>
+<p>如果保留原来的类定义，也可以在调用处直接选定运算路径。</p>
+<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a3 = A(1) + a1;  // 调用重载的加法
+a3 = int(a2) + 1; // 先做整数加法，再用和构造 A
 </code></pre></div>
 <p>注意：出现此种情况说明我们的代码设计不够好。</p>
 </li>
 </ol>
-</li>
-</ul>
-<span id="四代码展示" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-四代码展示">（四）代码展示</h4>
-<p>对上一章中的newvector2提供相关的类型转化（转化为vector2和转换成基本类型double）</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>//vector2.h
+<span id="四代码展示" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-四代码展示" data-desk-line="164">（四）代码展示</h4>
+<p data-desk-line="166">接着上一篇的二维向量示例，给 newvector2 增加两个转换函数。初始化 vector2 时保留 x、y 两个分量，初始化 double 时只取 x。</p>
+<div class="code-block" data-desk-line="168"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="168"><code>//vector2.h
 //添加两个成员函数
 operator double();
 operator vector2();
 </code></pre></div>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>//vector2。cpp
-//定义两个成员函数
-double newvector2::operator()(double xx, double yy) 
-{
-	return sqrt(xx * xx + yy * yy);
-}
+<div class="code-block" data-desk-line="175"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="175"><code>//vector2.cpp
+// 只新增下面两个转换函数，上一节的 operator() 不用重复定义。
 
 newvector2::operator double() 
 {
@@ -188,7 +181,7 @@ newvector2::operator vector2()
 	return vector2(x, y);
 }
 </code></pre></div>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>//main.cpp
+<div class="code-block" data-desk-line="189"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="189"><code>//main.cpp
 #include"vector2.h"
 int main()
 {
@@ -199,25 +192,27 @@ int main()
 	cout &#x3C;&#x3C; "x:" &#x3C;&#x3C; x &#x3C;&#x3C; endl;
 	return 0;
 }
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——运算符重载(三)"}],["$","p",null,{"className":"article-deck","children":"讨论类对象向其他类型的转换，结合转换函数说明二义性与 explicit 的使用"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-24","children":"2023-03-24"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,494"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-类的类型转换","text":"类的类型转换：","level":3},{"id":"section-一概述","text":"（一）概述","level":4},{"id":"section-二重载类型转换运算符","text":"（二）重载类型转换运算符","level":4},{"id":"section-三重载类型转换运算符的二义性和explicit","text":"（三）重载类型转换运算符的二义性和explicit","level":4},{"id":"section-四代码展示","text":"（四）代码展示","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——运算符重载(三)"]}],["$","p",null,{"className":"article-deck","children":"讨论类对象向其他类型的转换，结合转换函数说明二义性与 explicit 的使用"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-24","children":"2023-03-24"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,715"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-类的类型转换","text":"类的类型转换：","level":3},{"id":"section-一概述","text":"（一）概述","level":4},{"id":"section-二重载类型转换运算符","text":"（二）重载类型转换运算符","level":4},{"id":"section-三重载类型转换运算符的二义性和explicit","text":"（三）重载类型转换运算符的二义性和explicit","level":4},{"id":"section-四代码展示","text":"（四）代码展示","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-operator-overloading-3","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——运算符重载(三) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"讨论类对象向其他类型的转换，结合转换函数说明二义性与 explicit 的使用。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-operator-overloading-3/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-operator-overloading-2/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——运算符重载(二)"]}],["$","$Lf",null,{"href":"/blog/divide-and-conquer-examples/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"算法——分治算法(2)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-operator-overloading-3"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——运算符重载(三) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"讨论类对象向其他类型的转换，结合转换函数说明二义性与 explicit 的使用。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-operator-overloading-3/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-operator-overloading-2/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——运算符重载(二)"]}],["$","$L10",null,{"href":"/blog/divide-and-conquer-examples/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"算法——分治算法(2)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-operator-overloading-3"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

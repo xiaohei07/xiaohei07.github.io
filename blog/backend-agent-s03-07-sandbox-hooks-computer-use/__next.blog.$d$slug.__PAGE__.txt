@@ -1,84 +1,88 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1c:"ViewportBoundary"
-1d:I[887,[],"$1c"]
-1e:"MetadataBoundary"
-1f:I[887,[],"$1e"]
-20:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1e:"ViewportBoundary"
+1f:I[7884,[],"$1e"]
+20:"MetadataBoundary"
+21:I[7884,[],"$20"]
+22:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use"}],["$","p",null,{"className":"article-deck","children":"区分操作检查与系统隔离，并追踪代码执行、界面动作和验证证据的边界"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,759"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L10","Web安全",{"href":"/blog/#tag=Web%E5%AE%89%E5%85%A8","children":"Web安全"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-宿主工具hook与沙箱的执行职责","text":"宿主工具、Hook与沙箱的执行职责","level":2},{"id":"section-文件系统网络与系统调用的隔离","text":"文件系统、网络与系统调用的隔离","level":2},{"id":"section-执行前与执行后hook的检查内容","text":"执行前与执行后Hook的检查内容","level":2},{"id":"section-computer-use的观察操作与结果确认","text":"Computer Use的观察、操作与结果确认","level":2},{"id":"section-外部页面内容与真实任务授权的区分","text":"外部页面内容与真实任务授权的区分","level":2},{"id":"section-小型隔离实验的资源范围与检查对象","text":"小型隔离实验的资源范围与检查对象","level":2},{"id":"section-面试追问shell执行的文件网络与系统隔离","text":"面试追问：Shell执行的文件、网络与系统隔离","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/agent-tools-collaboration/","children":"工具协议与Agent协作"}],["$","span",null,{"children":[7," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s03-tools-mcp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-tools-mcp/","children":"工具与协作01｜外部工具调用：Function Calling、MCP与业务授权"}]}],["$","li","backend-agent-s03-multi-agent",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-multi-agent/","children":"工具与协作02｜多Agent协作：任务依赖、共享状态与结果验收"}]}],["$","li","backend-agent-s03-coding-evidence",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-coding-evidence/","children":"工具与协作03｜Coding Agent交付：代码定位、有限补丁与验证证据"}]}],["$","li","backend-agent-s03-04-mcp-lifecycle",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-04-mcp-lifecycle/","children":"工具与协作04｜MCP连接与工具发现：初始化、分页列举与调用生命周期"}]}],["$","li","backend-agent-s03-05-a2a-tasks",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-05-a2a-tasks/","children":"工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接"}]}],["$","li","backend-agent-s03-06-ssrf-boundaries",{"children":"$L12"}],"$L13"]}]]}]]}],"$undefined","$L14","$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use"]}],["$","p",null,{"className":"article-deck","children":"区分操作检查与系统隔离，并追踪代码执行、界面动作和验证证据的边界"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,165"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Agent",{"href":"/blog/#tag=Agent","children":"Agent"}],["$","$L11","Web安全",{"href":"/blog/#tag=Web%E5%AE%89%E5%85%A8","children":"Web安全"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-宿主工具hook与沙箱的执行职责","text":"宿主工具、Hook与沙箱的执行职责","level":2},{"id":"section-文件系统网络与系统调用的隔离","text":"文件系统、网络与系统调用的隔离","level":2},{"id":"section-执行前与执行后hook的检查内容","text":"执行前与执行后Hook的检查内容","level":2},{"id":"section-computer-use的观察操作与结果确认","text":"Computer Use的观察、操作与结果确认","level":2},{"id":"section-外部页面内容与真实任务授权的区分","text":"外部页面内容与真实任务授权的区分","level":2},{"id":"section-小型隔离实验的资源范围与检查对象","text":"小型隔离实验的资源范围与检查对象","level":2},{"id":"section-面试追问shell执行的文件网络与系统隔离","text":"面试追问：Shell执行的文件、网络与系统隔离","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/agent-tools-collaboration/","children":"工具协议与Agent协作"}],["$","span",null,{"children":[7," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s03-tools-mcp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-tools-mcp/","children":"工具与协作01｜外部工具调用：Function Calling、MCP与业务授权"}]}],["$","li","backend-agent-s03-multi-agent",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-multi-agent/","children":"工具与协作02｜多Agent协作：任务依赖、共享状态与结果验收"}]}],["$","li","backend-agent-s03-coding-evidence",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-coding-evidence/","children":"工具与协作03｜Coding Agent交付：代码定位、有限补丁与验证证据"}]}],["$","li","backend-agent-s03-04-mcp-lifecycle",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-04-mcp-lifecycle/","children":"工具与协作04｜MCP连接与工具发现：初始化、分页列举与调用生命周期"}]}],["$","li","backend-agent-s03-05-a2a-tasks",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-05-a2a-tasks/","children":"工具与协作05｜A2A任务协作：能力发现、状态跟踪与产物交接"}]}],["$","li","backend-agent-s03-06-ssrf-boundaries",{"children":"$L13"}],"$L14"]}]]}]]}],"$undefined",null,"$L15","$undefined","$L16","$L17","$L18"]}],"$L19"]}]]}],["$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s03-07-sandbox-hooks-computer-use","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分操作检查与系统隔离，并追踪代码执行、界面动作和验证证据的边界。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s03-07-sandbox-hooks-computer-use/"}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$7"}},"a":"$@22","u":"$@23","b":"ujNik9gtf2OWvA9nvhsIm"}
-24:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-26:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-27:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","children":"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"}]
-13:["$","li","backend-agent-s03-07-sandbox-hooks-computer-use",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s03-07-sandbox-hooks-computer-use/","aria-current":"page","children":"工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use"}]}]
-25:T1f3c,<span id="section-模型提出操作以后谁来限制实际能力" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-宿主工具hook与沙箱的执行职责">宿主工具、Hook与沙箱的执行职责</h2>
-<p>Coding Agent可能修改文件、运行测试、下载依赖，也可能通过界面点击按钮。模型生成的是下一步动作，真正执行动作的是宿主提供的工具与运行环境。</p>
-<p><strong>沙箱</strong>通过系统机制限制进程能访问的资源；<strong>Hook</strong>是在某个执行时机运行的检查或处理逻辑。两者作用不同：Hook可以检查一次操作是否符合任务规则，沙箱则限制操作即使进入执行阶段也不能越过的边界。</p>
-<p>例如任务只允许修改一个项目目录，Hook可以检查目标路径，沙箱还应从文件系统权限或挂载方式限制目录外写入。<strong>路径规则需要同时体现在操作检查与实际文件访问权限中</strong>，模型说明则帮助理解任务范围。</p>
-<span id="section-文件网络与系统调用分别怎样隔离" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-文件系统网络与系统调用的隔离">文件系统、网络与系统调用的隔离</h2>
-<p>文件系统可以只挂载必要工作区，把其他路径设为不可见或只读，并使用非特权用户。路径判断要处理规范化、符号链接和执行时变化，并按最终解析和访问的目标确认权限。</p>
-<p>网络可以默认关闭，或只允许访问完成任务所需的服务。需要安装依赖时，网络策略应与包来源、代理及凭证分离，避免把整个宿主网络权限直接交给执行进程。</p>
-<p>Linux的<strong>seccomp限制系统调用，namespace隔离资源视图，capability拆分进程特权，cgroup约束和统计资源用量</strong>，容器可组合使用这些机制。Docker的默认seccomp配置提供一组限制，但不是对所有不可信程序都充分的隔离方案。<a href="https://docs.docker.com/engine/security/seccomp/" rel="noopener noreferrer">Docker seccomp说明</a></p>
-<p><strong>容器与宿主共享内核。</strong>对威胁更高的代码，可能需要虚拟机或更强隔离环境；具体选择取决于攻击面、启动成本和维护能力。选择后需要在隔离测试环境中检查具体限制是否生效。</p>
-<span id="section-hook适合检查什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-执行前与执行后hook的检查内容">执行前与执行后Hook的检查内容</h2>
-<p>执行前Hook可以检查工具名称、参数、路径与当前授权；执行后Hook可以收集退出状态、测试摘要和产物位置。它也可以阻止明显不符合范围的操作，要求进入已有的审批流程。</p>
-<p>例如一次保存操作已经获得授权，但目标路径改到了另一个项目。执行前检查应该识别这是不同的写入对象，而不是因为前面有过一次批准就全部放行。</p>
-<p>Hook失败时的策略要明确。关键权限检查报错后应阻止操作；可选日志采集失败则可以按业务规则降级。若Hook自身能运行Shell命令，它也需要受控配置与权限，不能加载来自待审代码仓库的任意脚本作为可信规则。</p>
-<p>Hook可以记录<strong>权限检查、退出码和产物位置</strong>。确认功能是否满足要求时，还需要把实际输出与任务预期对应起来，例如检查生成文件的内容或接口返回的数据。</p>
-<span id="section-computer-use为什么需要观察动作后的状态" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-computer-use的观察操作与结果确认">Computer Use的观察、操作与结果确认</h2>
-<p><strong>Computer Use</strong>通过截图、可访问性信息或浏览器界面结构观察页面，再执行点击、输入等动作。它适合没有可用API、必须与已有界面交互的场景。</p>
-<p>界面会变化：页面加载后按钮位置可能移动，弹窗可能挡住原目标，输入框可能失去焦点。因此动作应基于新近观察，并在关键步骤后读取结果。直接复用几分钟前的坐标，可能点到另一个按钮。</p>
-<p>可以把过程写成：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-text">读取当前界面
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分操作检查与系统隔离，并追踪代码执行、界面动作和验证证据的边界。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s03-07-sandbox-hooks-computer-use/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"MZK1n_8nIDUkrOvp35qJe"}
+26:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+28:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+29:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","children":"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"}]
+14:["$","li","backend-agent-s03-07-sandbox-hooks-computer-use",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s03-07-sandbox-hooks-computer-use/","aria-current":"page","children":"工具与协作07｜Coding Agent执行控制：沙箱、Hook与Computer Use"}]}]
+27:T33da,<span id="section-模型提出操作以后谁来限制实际能力" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-宿主工具hook与沙箱的执行职责" data-desk-line="2">宿主工具、Hook与沙箱的执行职责</h2>
+<p data-desk-line="4">在日常办公自动化或项目代码协作里，Agent 常常需要修改工程文件、跑测试、安装依赖，或者在没有后台接口时直接操作网页界面点击按钮。虽然模型会生成下一步操作建议，但真正修改磁盘文件、执行命令和点击界面的，依然是宿主应用提供的工具与运行环境。假如一个任务原本只允许修改某个项目目录，或者界面操作前需要再次核对提交对象，单靠在提示词里嘱咐模型“不要越界”往往靠不住。</p>
+<p data-desk-line="6">要把这类执行过程中的风险和故障管住，操作规则必须同时落在应用检查和系统权限两道防线上：在应用层用执行前后的 <strong>Hook</strong> 把关任务授权与结果记录，在系统层用<strong>沙箱</strong>收紧进程触达的文件、网络与资源上限，并在使用 <strong>Computer Use</strong> 操作界面时做好操作前确认以及失败后的状态核查与回收。</p>
+<p data-desk-line="8">先看最基础的两层边界划分：<strong>沙箱</strong>负责通过操作系统机制限制执行进程能够访问的资源范围；<strong>Hook</strong> 则是挂在工具执行前后特定时机运行的一段检查或处理逻辑。两者各管一摊：Hook 在动作发生前核对这次调用符不符合当前任务授权、并在动作结束后收集结果；沙箱则划定一条硬性系统边界，即便某次操作被放行进入执行阶段，进程在底层也越不过去。</p>
+<p data-desk-line="10">放到项目协作的例子里就很具体了：假设当前任务只授权修改某一个项目文件夹，执行前 Hook 会先把关待写入的目标路径是不是落在该目录内，而沙箱则从文件系统挂载或目录权限上直接限制目录之外的所有写入。<strong>路径边界必须同时体现在应用层操作检查和系统层实际访问权限里</strong>，至于给模型看的任务说明，主要作用是帮助模型理解本次工作范围。</p>
+<span id="section-文件网络与系统调用分别怎样隔离" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-文件系统网络与系统调用的隔离" data-desk-line="12">文件系统、网络与系统调用的隔离</h2>
+<p data-desk-line="14">往下落到系统隔离层，文件系统最稳妥的思路是最小暴露：容器或受限环境只挂载当前必需的工作区目录，把其余无关路径设为不可见或只读，并且全程使用非特权普通用户来运行任务。程序在自己做路径校验时，还要处理好路径规范化、符号链接解析以及执行前后的路径变化，最终按解析后的实际目标对象来核对权限。</p>
+<p data-desk-line="16">网络隔离也是同样的原则：执行环境可以默认关闭外部网络，或者只放行完成当前任务所必需的少数服务。就算开发或测试任务确实需要联网安装依赖，网络策略也应当把允许访问的软件源、代理设置与宿主凭据隔离开，避免把整个宿主机同等的网络访问权限直接交给执行进程。</p>
+<p data-desk-line="18">Linux的<strong>seccomp限制系统调用，namespace隔离资源视图，capability拆分进程特权，cgroup约束和统计资源用量</strong>，容器可组合使用这些机制。Docker的默认seccomp配置提供一组限制，但不是对所有不可信程序都充分的隔离方案。<a href="https://docs.docker.com/engine/security/seccomp/" rel="noopener noreferrer">Docker seccomp说明</a></p>
+<p data-desk-line="20">对于隔离强度本身，工程上还要记住一点：<strong>普通容器依然和宿主机共享同一个操作系统内核。</strong> 如果任务里需要运行可信度较低的未知代码，仅仅依赖容器默认规则未必够用，往往需要改用虚拟机或更强的隔离环境；具体选用哪一档，要结合业务风险、启动耗时以及团队的日常维护能力来权衡，并在正式启用前到隔离测试环境里核实各项限制是否真正生效。</p>
+<span id="section-hook适合检查什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-执行前与执行后hook的检查内容" data-desk-line="22">执行前与执行后Hook的检查内容</h2>
+<p data-desk-line="24">看清底层系统隔离后，回到应用层的 <strong>Hook</strong> 机制。执行前 Hook 通常挂在工具真正动手之前，负责核对工具名称、传入参数、目标路径和当前任务授权，一旦发现操作明显超出预定范围，就直接拦截或要求转入已有的人工审批确认流程；执行后 Hook 则在命令或编辑结束后运行，用来收集退出状态码、测试摘要和生成产物位置。</p>
+<p data-desk-line="26">举一个常见于办公或项目协作的场景：假设之前某一次保存操作已经经过人工确认获得放行，可后续模型再次发起保存时，把目标路径换到了另一个无关项目目录下。执行前 Hook 必须识别出这已经变成了不同的写入对象，重新校验或拦截确认，绝不能因为前面有过一次批准就把后续所有路径一并放行。</p>
+<p data-desk-line="28">Hook 自身在运行中也可能报错，因此失败策略必须提前定好：涉及任务授权与安全校验的关键 Hook 一旦失败，应当立即阻止后续工具执行；而仅用于辅助记录的可选日志采集 Hook 失败时，则可以按业务规则降级放行。另外，如果 Hook 自身需要调用 Shell 脚本，这些脚本必须来自受控的系统配置与权限目录，绝不能直接把待审代码仓库里的任意脚本当作可信检查规则来执行。</p>
+<p data-desk-line="30">常规记录方面，执行后 Hook 适合统一留存<strong>权限检查结果、命令退出码以及产出物位置</strong>。但要想确认任务本身有没有真正做对，只看退出码为零还不够，仍需对照业务预期去核查生成文件的具体内容或接口返回的数据。</p>
+<span id="section-computer-use为什么需要观察动作后的状态" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-computer-use的观察操作与结果确认" data-desk-line="32">Computer Use的观察、操作与结果确认</h2>
+<p data-desk-line="34">并不是所有办公和协作软件都开放了现成的后台 API，这时往往会用到 <strong>Computer Use</strong>：它通过读取屏幕截图、系统可访问性信息或浏览器界面结构来观察当前页面，再模拟鼠标点击、键盘输入去操作已有界面，从而接通那些必须依赖图形界面完成的流程。</p>
+<p data-desk-line="36">和稳定的编程接口相比，图形界面在运行过程中很容易发生变化：页面异步加载完之后按钮位置会往下移，突然弹出的提示框会遮住原目标，或者输入框随时可能失去焦点。因此，界面每一步动作都必须基于当下刚采集的新近观察，并在点击或提交这类关键步骤之后重新读取界面状态确认结果；如果直接拿几分钟前缓存的页面坐标去点击，很可能会误点到完全不相干的按钮上。</p>
+<p data-desk-line="38">可以把过程写成：</p>
+<div class="code-block" data-desk-line="40"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="40"><code class="hljs language-text">读取当前界面
  → 识别具体对象与操作条件
  → 执行一个动作
  → 观察是否出现预期状态
  → 决定继续、重试或停止
 </code></pre></div>
-<p>如果点击“提交”以后没有明显响应，应先检查任务或记录是否已创建，再决定重试。否则双击或重复提交可能产生两份外部结果。</p>
-<span id="section-页面内容能不能给执行工具下指令" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-外部页面内容与真实任务授权的区分">外部页面内容与真实任务授权的区分</h2>
-<p>网页、文件和工具返回内容可以包含恶意指令。Agent需要把它们当作待处理资料，不能让页面上的文字提升操作权限或要求发送凭证。</p>
-<p>界面中的登录会话提供账户访问能力，<strong>当前任务授权决定本次可以操作哪些对象</strong>。执行时需要把目标、动作和可能产生的真实修改与授权范围对应起来。</p>
-<p>对于修改文件，可以保留差异与测试结果；对于界面写操作，可以记录提交对象、操作时间和返回状态。记录应去除敏感凭证，不把完整浏览器会话或无关个人数据复制到日志。</p>
-<span id="section-小型实验怎样限制资源" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-小型隔离实验的资源范围与检查对象">小型隔离实验的资源范围与检查对象</h2>
-<p>机制验证可以只使用一个临时目录、一个很小的文件和一个受限进程：尝试读取允许文件、写入允许路径，确认拒绝路径被阻止，再验证超时后子进程是否结束。网络隔离则用模拟目标或明确授权的测试服务检查。</p>
-<p>除了内存与CPU，还要限制进程数、输出长度、文件总量与运行时间。单次命令只使用少量内存，也可能通过创建大量子进程耗尽机器资源。</p>
-<p>普通进程与I/O实验用于观察程序行为；验证沙箱时则要分别检查访问拒绝、子进程约束和资源回收，Computer Use还需要沿实际界面操作观察结果。这些检查分别针对不同的执行机制。</p>
-<span id="section-面试追问shell执行怎样隔离" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问shell执行的文件网络与系统隔离">面试追问：Shell执行的文件、网络与系统隔离</h2>
-<p><span id="q-FQ-doxcnv1gmCxLUIFSc7MtcFxf3Dc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnv1gmCxLUIFSc7MtcFxf3Dc"></a></p>
-<blockquote>
+<p data-desk-line="48">遇到界面执行长时间没有响应时，重试更要克制。比如点击“提交”按钮后页面一时没有明显变化，正确的处理顺序是先通过列表或查询接口核实刚才那条记录到底有没有创建成功，确认没生成再决定要不要重按；如果直接双击或连续重按，很可能一瞬间生成两份重复提交的结果。</p>
+<span id="section-页面内容能不能给执行工具下指令" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-外部页面内容与真实任务授权的区分" data-desk-line="50">外部页面内容与真实任务授权的区分</h2>
+<p data-desk-line="52">除了界面的动态变化，还要防备外部内容干扰授权边界。无论是抓取回来的网页正文、读取的文件内容还是外部工具返回的消息，都只应当被视为待分析的业务资料，绝不能因为画面或文本里写着某句操作要求，就自动提升当前任务的执行权限或触发发送凭据等敏感动作。</p>
+<p data-desk-line="54">尤其在使用浏览器操作已登录的系统界面时，要分清登录状态和任务授权：<strong>浏览器里的登录会话只是提供了账户本身的访问能力，真正决定这次能操作哪几个对象的，依然是当前任务获得的明确授权</strong>。在执行会改写业务数据的点击之前，系统需要把当前盯上的页面对象、拟执行动作以及可能带来的变更，逐一与任务授权范围和确认规则核对清楚。</p>
+<p data-desk-line="56">做好操作留痕与数据脱敏同样重要：针对代码或文件修改，可以保存补丁差异与对应测试结果；针对界面写操作，则应当记录具体提交的对象、操作时间以及最终返回状态。整理这些操作日志时务必先剔除敏感凭据，不要把完整的浏览器会话信息或无关个人数据直接复制进日志。</p>
+<span id="section-小型实验怎样限制资源" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-小型隔离实验的资源范围与检查对象" data-desk-line="58">小型隔离实验的资源范围与检查对象</h2>
+<p data-desk-line="60">验证这套隔离与回收机制时，不需要动用真实生产系统或庞大环境，用小规模受控测试就能检查清楚：准备一个临时目录、一个很小的测试文件和受限运行进程，依次测试读取授权文件、写入授权路径、确认越界路径被按策略拒绝，再测试超时之后子进程能不能被及时清理回收。网络策略的验证则对应使用本地模拟目标或明确授权的测试服务进行。</p>
+<p data-desk-line="62">设置资源限制时，除了常见的内存和 CPU 上限，还必须同时约束子进程总数、输出文本长度、磁盘写入总量以及单次最长运行时间。否则某个工具调用即便只申请了很小一点内存，只要不断派生新的后台子进程，照样会把整台机器的可用资源耗尽，导致正常任务无法回收。</p>
+<p data-desk-line="64">做日常机制验证时，普通的进程与读写实验主要用来观察程序逻辑是否符合预期；检查沙箱效果时，则要单独验证越界拒绝、子进程数约束以及超时后的资源回收；至于涉及界面交互的步骤，也要在受控的测试页面里对照状态变化、操作前确认与失败回收逐一检查——每种检查对应核对各自那一层的可靠性。</p>
+<span id="section-面试追问shell执行怎样隔离" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问shell执行的文件网络与系统隔离" data-desk-line="66">面试追问：Shell执行的文件、网络与系统隔离</h2>
+<p data-desk-line="68"><span id="q-FQ-doxcnv1gmCxLUIFSc7MtcFxf3Dc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnv1gmCxLUIFSc7MtcFxf3Dc"></a></p>
+<blockquote data-desk-line="70">
 <p>Coding Agent 执行 Shell 命令时如何隔离文件系统、网络和系统调用？</p>
 </blockquote>
-<p><strong>回答：</strong>在受限用户与独立运行环境中执行，只暴露必要工作目录，限制其他路径读写；网络采用默认拒绝或受控出口；系统调用与特权通过seccomp、capability等机制限制，并设置CPU、内存、进程数、磁盘和时间预算。执行前再检查命令与任务授权，执行后收集真实结果。对更高风险代码采用更强隔离，不能只依赖提示词或一个路径字符串检查。</p>
-<p><strong>自拟追问：有Hook以后还需要沙箱吗？</strong>需要根据风险配置系统隔离。Hook容易受参数解析、竞态或自身错误影响，系统边界能够限制漏检之后的实际能力。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>14:["$","$L24",null,{"html":"$25","zoomImages":false}]
-15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s03-06-ssrf-boundaries",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","data-reading-start":"true","children":"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-04-langgraph-replay",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-05-intent-routing",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","data-reading-start":"true","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-16:["$","$L26",null,{"contentId":"backend-agent-s03-07-sandbox-hooks-computer-use"}]
-17:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-18:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1a:["$","$L27",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
-23:true
+<p data-desk-line="72"><strong>回答：</strong> 执行 Shell 命令时，应当把进程放在非特权用户和受限运行环境中：文件系统层面只挂载并开放必需的工作目录，其余路径设为只读或不可见；网络层面采取默认拒绝，仅放行明确需要的受控出口；系统调用与特权方面结合 seccomp 和 capability 等机制收窄权限，同时限制 CPU、内存、子进程数、磁盘用量与执行超时，以便进程异常后能彻底回收资源。在此之上，执行前还要由应用检查命令和当前任务授权是否一致，执行后收集真实结果。风险更高的代码则升级到虚拟机等更强隔离，绝不单靠提示词或简单的路径字符串判断。</p>
+<p data-desk-line="74"><strong>自拟追问：有 Hook 以后还需要沙箱吗？</strong> 需要根据任务风险配置对应的系统层沙箱隔离。Hook 工作在应用层，容易受到路径解析细节、执行前后状态变化或 Hook 本身实现缺陷的影响；只有配上系统级的沙箱边界，才能在应用层漏检时仍然限制住进程实际能够触及的文件、网络与系统资源。</p>
+<p data-desk-line="76">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>15:["$","$L26",null,{"html":"$27","zoomImages":false}]
+16:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"]}],"$undefined"]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s03-06-ssrf-boundaries",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s03-06-ssrf-boundaries/","data-reading-start":"true","children":"工具与协作06｜SSRF防护：URL解析、DNS校验与实际连接控制"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-04-langgraph-replay",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-04-langgraph-replay/","data-reading-start":"true","children":"Agent基础04｜LangGraph任务恢复：检查点、中断续跑与状态分支"}],["$","span",null,{"children":"Agent"}]]}],["$","li","backend-agent-s01-05-intent-routing",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-05-intent-routing/","data-reading-start":"true","children":"Agent基础05｜意图识别与任务路由：上下文、参数提取与必要澄清"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+17:["$","$L28",null,{"contentId":"backend-agent-s03-07-sandbox-hooks-computer-use"}]
+18:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+19:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1b:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+25:true
 7:300
-28:null
+2a:null
 7:C
-22:0
+24:0
 9:"$undefined"
 5:"$undefined"
-21:"$undefined"
-1b:"$undefined"
+23:"$undefined"
+1d:"$undefined"

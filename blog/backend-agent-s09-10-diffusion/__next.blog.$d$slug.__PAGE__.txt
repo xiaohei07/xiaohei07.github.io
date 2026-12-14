@@ -1,94 +1,100 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-20:"ViewportBoundary"
-21:I[887,[],"$20"]
-22:"MetadataBoundary"
-23:I[887,[],"$22"]
-24:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+22:"ViewportBoundary"
+23:I[7884,[],"$22"]
+24:"MetadataBoundary"
+25:I[7884,[],"$24"]
+26:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}],["$","p",null,{"className":"article-deck","children":"从前向加噪公式和噪声预测目标说明生成过程，再解释潜空间扩散与采样代价"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,282"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",4," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","多模态",{"href":"/blog/#tag=%E5%A4%9A%E6%A8%A1%E6%80%81","children":"多模态"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-扩散模型的前向加噪与反向生成","text":"扩散模型的前向加噪与反向生成","level":2},{"id":"section-任意时间步含噪图像的直接计算","text":"任意时间步含噪图像的直接计算","level":2},{"id":"section-噪声预测目标与原始数据估计","text":"噪声预测目标与原始数据估计","level":2},{"id":"section-文本条件与无分类器引导","text":"文本条件与无分类器引导","level":2},{"id":"section-潜空间扩散的压缩过程与计算收益","text":"潜空间扩散的压缩过程与计算收益","level":2},{"id":"section-生成质量条件对应与资源评价","text":"生成质量、条件对应与资源评价","level":2},{"id":"section-面试追问扩散模型的生成机制与取舍","text":"面试追问：扩散模型的生成机制与取舍","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[10," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]}],"$L12","$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined","$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"]}],["$","p",null,{"className":"article-deck","children":"从前向加噪公式和噪声预测目标说明生成过程，再解释潜空间扩散与采样代价"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,282"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","多模态",{"href":"/blog/#tag=%E5%A4%9A%E6%A8%A1%E6%80%81","children":"多模态"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-扩散模型的前向加噪与反向生成","text":"扩散模型的前向加噪与反向生成","level":2},{"id":"section-任意时间步含噪图像的直接计算","text":"任意时间步含噪图像的直接计算","level":2},{"id":"section-噪声预测目标与原始数据估计","text":"噪声预测目标与原始数据估计","level":2},{"id":"section-文本条件与无分类器引导","text":"文本条件与无分类器引导","level":2},{"id":"section-潜空间扩散的压缩过程与计算收益","text":"潜空间扩散的压缩过程与计算收益","level":2},{"id":"section-生成质量条件对应与资源评价","text":"生成质量、条件对应与资源评价","level":2},{"id":"section-面试追问扩散模型的生成机制与取舍","text":"面试追问：扩散模型的生成机制与取舍","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[10," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]}],"$L13","$L14","$L15","$L16","$L17","$L18"]}]]}]]}],"$undefined",null,"$L19","$undefined","$L1a","$L1b","$L1c"]}],"$L1d"]}]]}],["$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s09-10-diffusion","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从前向加噪公式和噪声预测目标说明生成过程，再解释潜空间扩散与采样代价。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-10-diffusion/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"ujNik9gtf2OWvA9nvhsIm"}
-28:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-2a:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2b:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
-13:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
-14:["$","li","backend-agent-s09-09-moe",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-09-moe/","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
-15:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-10-diffusion/","aria-current":"page","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
-16:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
-17:["$","li","backend-agent-s09-12-vla",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
-29:T252f,<span id="section-训练时为什么要给真实图像加噪声" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-扩散模型的前向加噪与反向生成">扩散模型的前向加噪与反向生成</h2>
-<p><strong>扩散模型</strong>学习从含噪数据逐步恢复数据分布。以DDPM为例，训练时先定义一个逐渐加噪的前向过程，再学习相反方向的去噪过程。<a href="https://arxiv.org/html/2006.11239v2" rel="noopener noreferrer">DDPM论文</a></p>
-<p>原始图像记为<code>x₀</code>，第t步的噪声水平由预先设定的参数控制。经过足够多步后，数据接近容易采样的噪声分布。生成时从噪声开始，多次调用模型与采样器，逐步得到图像。</p>
-<p>去噪过程中，模型根据<strong>当前含噪状态、时间步和生成条件</strong>，估计符合训练数据分布的恢复方向。</p>
-<span id="section-怎样直接得到任意一步的含噪图像" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-任意时间步含噪图像的直接计算">任意时间步含噪图像的直接计算</h2>
-<p>定义<code>α_t=1-β_t</code>，其中β控制每步噪声强度；再令<code>ᾱ_t</code>为前t步α的乘积，可以写成：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从前向加噪公式和噪声预测目标说明生成过程，再解释潜空间扩散与采样代价。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-10-diffusion/"}]]}]}],null]}],null]}],"p":"$@27","v":null,"s":"$7"}},"a":"$@28","u":"$@29","b":"MZK1n_8nIDUkrOvp35qJe"}
+2a:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2c:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2d:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
+14:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
+15:["$","li","backend-agent-s09-09-moe",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-09-moe/","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
+16:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-10-diffusion/","aria-current":"page","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
+17:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
+18:["$","li","backend-agent-s09-12-vla",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
+2b:T3479,<span id="section-训练时为什么要给真实图像加噪声" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-扩散模型的前向加噪与反向生成" data-desk-line="2">扩散模型的前向加噪与反向生成</h2>
+<p data-desk-line="4">用扩散模型生成图片时，画面通常从一片噪声开始，经过多次采样才逐渐出现轮廓和细节。训练时却可以从一张清晰的图片出发，自己往里面加噪声。为什么训练和生成的顺序恰好相反？</p>
+<p data-desk-line="6">以 <a href="https://arxiv.org/html/2006.11239v2" rel="noopener noreferrer">DDPM论文</a> 中的方法为例，前向过程规定了每一步怎样加噪。训练时知道原图，也知道加入了什么噪声，就能构造出带有监督目标的样本。<strong>扩散模型学习的是反向去噪过程</strong>。生成时手里没有原图，只能从噪声样本出发，利用学到的反向过程一步步采样。</p>
+<p data-desk-line="8">先把一张图片简化成一个数，分别算一遍训练和采样时能得到哪些量，再看文本条件怎样参与去噪。</p>
+<p data-desk-line="10">把原始清晰图像记为<code>x₀</code>，前向过程中第 t 步叠加多少噪声，由预先设定的调度参数控制。经过足够多步加噪后，原本结构复杂的图像逐渐退化，接近一个容易直接采样的纯噪声分布。真正进入生成采样阶段时，模型手里并没有原图，只能从这样一份随机噪声出发，多次迭代调用网络与采样器，一步步得到最终图像。</p>
+<p data-desk-line="12">在每一步去噪过程中，模型手里已有的信息主要是<strong>当前含噪状态、所处时间步以及文本等生成条件</strong>，它需要据此估计出更符合训练数据分布的恢复方向。</p>
+<span id="section-怎样直接得到任意一步的含噪图像" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-任意时间步含噪图像的直接计算" data-desk-line="14">任意时间步含噪图像的直接计算</h2>
+<p data-desk-line="16">如果训练时每次想取中间时刻的含噪样本，都得从头循环加噪一遍，计算效率会非常低。为了直接算出任意时刻的加噪状态，先定义<code>α_t=1-β_t</code>，其中 β 用来控制每一步的噪声强度；再令<code>ᾱ_t</code>表示前 t 步 α 累乘的乘积，任意时刻的含噪图像就可以直接写成：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>x</mi><mi>t</mi></msub><mo>=</mo><msqrt><msub><mover accent="true"><mi>α</mi><mo>ˉ</mo></mover><mi>t</mi></msub></msqrt><msub><mi>x</mi><mn>0</mn></msub><mo>+</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msub><mover accent="true"><mi>α</mi><mo>ˉ</mo></mover><mi>t</mi></msub></mrow></msqrt><mi>ϵ</mi><mo separator="true">,</mo><mspace width="2em"></mspace><mi>ϵ</mi><mo>∼</mo><mi mathvariant="script">N</mi><mo stretchy="false">(</mo><mn>0</mn><mo separator="true">,</mo><mi>I</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">x_t=\sqrt{\bar\alpha_t}x_0+
 \sqrt{1-\bar\alpha_t}\epsilon,\qquad
 \epsilon\sim\mathcal N(0,I)</annotation></semantics></math></span>
-<p>因此训练时不必每次从第1步循环加噪到t，可以直接采样t与ε，计算对应的x_t。</p>
-<p>取一个标量教学例子：<code>x₀=2</code>、<code>ᾱ_t=0.64</code>、<code>ε=-1</code>，则：</p>
+<p data-desk-line="24">有了这条闭式表达式，训练时就不必每次从第 1 步循环加噪到第 t 步，可以直接随机采样时间步 t 与噪声 ε，立刻算出对应的 x_t，从而同时拿到网络输入和对应的监督参考。</p>
+<p data-desk-line="26">为了看清式子里的系数怎么配合工作，取一个简化的标量教学例子：假设<code>x₀=2</code>、<code>ᾱ_t=0.64</code>、<code>ε=-1</code>，把它们代入后得到：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>x</mi><mi>t</mi></msub><mo>=</mo><mn>0.8</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>0.6</mn><mo>×</mo><mo stretchy="false">(</mo><mo>−</mo><mn>1</mn><mo stretchy="false">)</mo><mo>=</mo><mn>1.0</mn></mrow><annotation encoding="application/x-tex">x_t=0.8\times2+0.6\times(-1)=1.0</annotation></semantics></math></span>
-<p><strong>信号和噪声都带缩放系数。</strong>如果直接写成<code>x_t=x₀+ε</code>，就没有表达DDPM中的噪声调度。</p>
-<span id="section-模型学习预测什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-噪声预测目标与原始数据估计">噪声预测目标与原始数据估计</h2>
-<p>一种常用训练目标让网络<code>ε_θ(x_t,t)</code>预测加入的噪声，最小化均方误差：</p>
+<p data-desk-line="32"><strong>原始信号和随机噪声都带有缩放系数。</strong>随着步数往后推进，信号比例逐步缩小而噪声比例逐步放大；如果直接写成<code>x_t=x₀+ε</code>，信号不会衰减而只是不断叠加噪声，也就没有表达出 DDPM 中的噪声调度。</p>
+<span id="section-模型学习预测什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-噪声预测目标与原始数据估计" data-desk-line="34">噪声预测目标与原始数据估计</h2>
+<p data-desk-line="36">训练时之所以能够直接拿到监督目标，正是因为混进样本里的那份噪声是我们自己采样得到的。因此，一种常用的训练目标会让网络<code>ε_θ(x_t,t)</code>去预测当时加入的噪声，并最小化预测值与真实噪声之间的均方误差：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="script">L</mi><mtext>simple</mtext></msub><mo>=</mo><msub><mi mathvariant="double-struck">E</mi><mrow><msub><mi>x</mi><mn>0</mn></msub><mo separator="true">,</mo><mi>t</mi><mo separator="true">,</mo><mi>ϵ</mi></mrow></msub><mrow><mo fence="true">[</mo><mi mathvariant="normal">∥</mi><mi>ϵ</mi><mo>−</mo><msub><mi>ϵ</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>x</mi><mi>t</mi></msub><mo separator="true">,</mo><mi>t</mi><mo stretchy="false">)</mo><msup><mi mathvariant="normal">∥</mi><mn>2</mn></msup><mo fence="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">\mathcal L_{\text{simple}}
 =\mathbb E_{x_0,t,\epsilon}
 \left[\|\epsilon-\epsilon_\theta(x_t,t)\|^2\right]</annotation></semantics></math></span>
-<p>网络输入含噪数据和时间步，因为不同噪声强度需要不同的恢复方式。条件生成还会加入文本、类别等条件c。</p>
-<p>根据预测噪声，可以估计原始数据：</p>
+<p data-desk-line="44">网络需要同时接收含噪数据和时间步作为输入，因为轻度噪声和重度噪声下所需要的恢复尺度截然不同。在文生图等条件生成任务里，输入端还会额外加入文本或类别等条件 c，用来约束恢复的内容方向。</p>
+<p data-desk-line="46">根据预测噪声，可以估计原始数据：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mover accent="true"><mi>x</mi><mo>^</mo></mover><mn>0</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>x</mi><mi>t</mi></msub><mo>−</mo><msqrt><mrow><mn>1</mn><mo>−</mo><msub><mover accent="true"><mi>α</mi><mo>ˉ</mo></mover><mi>t</mi></msub></mrow></msqrt><msub><mi>ϵ</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>x</mi><mi>t</mi></msub><mo separator="true">,</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><msqrt><msub><mover accent="true"><mi>α</mi><mo>ˉ</mo></mover><mi>t</mi></msub></msqrt></mfrac></mrow><annotation encoding="application/x-tex">\hat x_0=
 \frac{x_t-\sqrt{1-\bar\alpha_t}\epsilon_\theta(x_t,t)}
 {\sqrt{\bar\alpha_t}}</annotation></semantics></math></span>
-<p>若在上面的例子里预测噪声恰好为-1，就得到<code>x̂₀=2</code>。实际预测有误差，采样器还要按相应公式计算下一步状态，不能把这个x̂₀公式直接当成所有采样器的完整更新。</p>
-<p>不同模型也会预测x₀、速度参数或其他等价相关量；训练目标与采样公式必须配套。</p>
-<span id="section-文本条件怎样影响图像" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-文本条件与无分类器引导">文本条件与无分类器引导</h2>
-<p>文本编码器把提示转换为表示，去噪网络通过交叉注意力等结构使用这些条件。模型在每一步同时考虑当前图像状态与文本要求。</p>
-<p><strong>Classifier-free guidance（无分类器引导）</strong>是一类组合有条件与无条件预测的方式，常见表达为：</p>
+<p data-desk-line="54">回到上面那个标量算例，若网络在对应含噪输入下给出的预测噪声恰好为 -1，代入这个估计式就能算回<code>x̂₀=2</code>。不过真实预测总会带着误差，采样器在实际生成时还需要按照各自的更新规则推进到下一步状态，不能把这个估计 x̂₀ 的公式直接当成所有采样器的完整更新过程。</p>
+<p data-desk-line="56">预测噪声也只是常见做法之一，不同模型在设计训练目标时，还会选择预测原始数据 x₀、速度参数或其他等价相关量；训练目标一旦调整，推理时配套的采样更新公式也必须对应匹配，不能随意混用。</p>
+<span id="section-文本条件怎样影响图像" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-文本条件与无分类器引导" data-desk-line="58">文本条件与无分类器引导</h2>
+<p data-desk-line="60">在按文字生成图像的任务中，文本编码器先把提示词转换成向量表示，去噪网络再通过交叉注意力等结构去读取这些条件特征。于是在反向去噪的每一步里，模型都会同时参考当前的含噪图像状态与文本提示的要求。</p>
+<p data-desk-line="62">不过仅靠交叉注意力注入提示，有时生成的图像对文字描述的贴合度还不够高。<strong>Classifier-free guidance（无分类器引导）</strong>不需要额外训练独立的分类器，它让同一个去噪模型同时给出有条件和无条件两组预测，再把两者的差值往条件方向适当放大，常见表达为：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>ϵ</mi><mtext>guided</mtext></msub><mo>=</mo><msub><mi>ϵ</mi><mtext>uncond</mtext></msub><mo>+</mo><mi>w</mi><mo stretchy="false">(</mo><msub><mi>ϵ</mi><mtext>cond</mtext></msub><mo>−</mo><msub><mi>ϵ</mi><mtext>uncond</mtext></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\epsilon_{\text{guided}}
 =\epsilon_{\text{uncond}}
 +w(\epsilon_{\text{cond}}-\epsilon_{\text{uncond}})</annotation></semantics></math></span>
-<p>w调节条件引导强度。较强引导可能提高与提示的对应程度，也可能降低多样性或带来失真，不应把w越大理解成质量越好。具体参数定义在不同实现中可能有命名差异。<a href="https://arxiv.org/abs/2207.12598" rel="noopener noreferrer">Classifier-Free Diffusion Guidance</a></p>
-<span id="section-潜空间扩散为什么能减少计算" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-潜空间扩散的压缩过程与计算收益">潜空间扩散的压缩过程与计算收益</h2>
-<p><strong>Latent Diffusion</strong>先用编码器把图像压缩到较小的潜变量空间，在潜空间进行扩散，再用解码器还原图像。这样避免每一步都在完整像素分辨率上计算。<a href="https://arxiv.org/abs/2112.10752" rel="noopener noreferrer">Latent Diffusion论文</a></p>
-<p>压缩会引入信息瓶颈，细小文字或精细结构可能受影响。图像尺寸、潜空间大小、网络结构和采样步数共同决定成本，不是只改一个“步数”就能保证速度与质量。</p>
-<p>减少采样步骤通常需要合适的采样器、蒸馏或训练方案，不能任意跳过更新步骤后假定分布保持不变。</p>
-<span id="section-怎样评价扩散模型" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-生成质量条件对应与资源评价">生成质量、条件对应与资源评价</h2>
-<p>图像质量、提示对应、多样性、文字准确和空间关系是不同指标。FID等分布指标有助于比较某些生成分布，但依赖特征和样本设置，也不能完全代表单张图是否满足用户要求。</p>
-<p>固定随机种子有助于局部比较，但不同硬件和实现未必严格逐像素一致。报告实验时应保留模型、采样器、步数、引导系数、分辨率和提示。</p>
-<p>前面的标量算例说明加噪与恢复公式的关系。具体模型的图像效果，需要结合上述指标与实际生成结果判断。</p>
-<span id="section-面试追问如何理解扩散模型" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问扩散模型的生成机制与取舍">面试追问：扩散模型的生成机制与取舍</h2>
-<p><span id="q-FQ-doxcnxbabJoYcrm2XY3bGnTGXgh" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnxbabJoYcrm2XY3bGnTGXgh"></a></p>
-<blockquote>
+<p data-desk-line="70">w调节条件引导强度。较强引导可能提高与提示的对应程度，也可能降低多样性或带来失真，不应把w越大理解成质量越好。具体参数定义在不同实现中可能有命名差异。<a href="https://arxiv.org/abs/2207.12598" rel="noopener noreferrer">Classifier-Free Diffusion Guidance</a></p>
+<span id="section-潜空间扩散为什么能减少计算" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-潜空间扩散的压缩过程与计算收益" data-desk-line="72">潜空间扩散的压缩过程与计算收益</h2>
+<p data-desk-line="74"><strong>Latent Diffusion</strong>先用编码器把图像压缩到较小的潜变量空间，在潜空间进行扩散，再用解码器还原图像。这样避免每一步都在完整像素分辨率上计算。<a href="https://arxiv.org/abs/2112.10752" rel="noopener noreferrer">Latent Diffusion论文</a></p>
+<p data-desk-line="76">把迭代搬到潜空间虽然避开了每步都在高分辨率像素上运算的开销，但压缩本身也会引入信息瓶颈：细小文字或精细纹理在压缩阶段损失的信息，还原时往往难以完全补回。同时，单次生成的计算成本由图像尺寸、潜空间大小、网络结构和采样步数共同决定，不能只调小或调大“步数”这一项，就认为能同时保证速度与质量。</p>
+<p data-desk-line="78">如果确实需要把采样步骤压少，通常要依赖合适的数值采样器、模型蒸馏或专门的训练方案来重新适配轨迹，不能在原本模型上任意跳过更新步骤后，还假定最终生成的图像分布保持不变。</p>
+<span id="section-怎样评价扩散模型" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-生成质量条件对应与资源评价" data-desk-line="80">生成质量、条件对应与资源评价</h2>
+<p data-desk-line="82">评价生成效果时，画面整体质量、提示对应度、样本多样性、文字准确度与空间位置关系指向的是不同维度的表现。像 FID 这类分布指标在比较整体生成分布时很有用，但结果依赖所用特征提取器与样本设置，并不能完全代表单张生成图像是否满足用户的具体要求。</p>
+<p data-desk-line="84">对比参数或调试提示词时，固定随机种子有助于做局部对照，但受底层算子精度、硬件平台与软件实现差异影响，跨环境未必能做到严格逐像素一致。因此在报告实验结果时，应当完整保留模型版本、采样器、步数、引导系数、分辨率和输入提示。</p>
+<p data-desk-line="86">前面走通的标量算例，主要用来说明前向加噪系数与反向去噪恢复公式之间的数值联系。至于具体模型的实际成像效果，依然需要结合上述多维指标与真实生成结果来综合判断。</p>
+<span id="section-面试追问如何理解扩散模型" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问扩散模型的生成机制与取舍" data-desk-line="88">面试追问：扩散模型的生成机制与取舍</h2>
+<p data-desk-line="90"><span id="q-FQ-doxcnxbabJoYcrm2XY3bGnTGXgh" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnxbabJoYcrm2XY3bGnTGXgh"></a></p>
+<blockquote data-desk-line="92">
 <p>怎么看待扩散模型？</p>
 </blockquote>
-<p><strong>回答：</strong>扩散模型通过已知加噪过程构造训练样本，再学习逐步反向生成，具有较强的生成与条件控制能力。理解时应区分训练目标、采样器和潜空间表示：预测噪声只是常见参数化之一，多步采样带来计算成本，潜空间压缩则在效率与细节之间取舍。评价要同时看质量、条件一致性、多样性和实际资源，不只看示例图是否漂亮。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>18:["$","$L28",null,{"html":"$29","zoomImages":false}]
-19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-09-moe/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-08-clip-vlm",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","data-reading-start":"true","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-11-asr-streaming",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","data-reading-start":"true","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-12-vla",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-12-vla/","data-reading-start":"true","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-1a:["$","$L2a",null,{"contentId":"backend-agent-s09-10-diffusion"}]
-1b:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1c:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1e:["$","$L2b",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
-27:true
+<p data-desk-line="94"><strong>回答：</strong>扩散模型先借助已知规则的前向加噪过程构造出带监督信号的训练样本，再让网络学习逐步反向去噪生成，兼具较强的生成质量与条件控制能力。</p>
+<p data-desk-line="96">理解这套框架时，需要把训练目标、采样器和潜空间表示区分开来看：预测噪声只是常见参数化之一，多步迭代采样决定了推理侧的基础计算成本，而潜空间压缩则是在计算效率与精细细节之间做权衡。评价效果时要同时看图像质量、条件一致性、多样性和实际资源开销，不能只凭几张示例图是否漂亮就下判断。</p>
+<p data-desk-line="98">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>19:["$","$L2a",null,{"html":"$2b","zoomImages":false}]
+1a:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-09-moe/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"]}],["$","$L10",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-08-clip-vlm",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","data-reading-start":"true","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-11-asr-streaming",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","data-reading-start":"true","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-12-vla",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-12-vla/","data-reading-start":"true","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+1b:["$","$L2c",null,{"contentId":"backend-agent-s09-10-diffusion"}]
+1c:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1d:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1f:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+20:["$","$L2d",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+29:true
 7:300
-2c:null
+2e:null
 7:C
-26:0
+28:0
 9:"$undefined"
 5:"$undefined"
-25:"$undefined"
-1f:"$undefined"
+27:"$undefined"
+21:"$undefined"

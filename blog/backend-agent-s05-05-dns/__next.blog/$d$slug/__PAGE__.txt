@@ -1,39 +1,45 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1e:"ViewportBoundary"
-1f:I[887,[],"$1e"]
-20:"MetadataBoundary"
-21:I[887,[],"$20"]
-22:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#computing","children":["计算机基础",["$","span",null,{"children":10}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}],["$","p",null,{"className":"article-deck","children":"沿一次域名查询解释递归解析、授权区域、TTL和负缓存，再推演改地址后为何仍有人访问旧服务器"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,792"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","计算机网络",{"href":"/blog/#tag=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C","children":"计算机网络"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-dns资源记录与递归解析器权威服务器","text":"DNS资源记录与递归解析器、权威服务器","level":2},{"id":"section-缓存未命中时沿区域委派查找记录","text":"缓存未命中时沿区域委派查找记录","level":2},{"id":"section-ttl计时既有缓存与地址切换窗口","text":"TTL计时、既有缓存与地址切换窗口","level":2},{"id":"section-名称不存在的回答也会缓存","text":"名称不存在的回答也会缓存","level":2},{"id":"section-dns排查中的时间记录类型解析器与ttl","text":"DNS排查中的时间、记录类型、解析器与TTL","level":2},{"id":"section-面试问答dns查询流程","text":"面试问答：DNS查询流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[5," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-memory/","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","aria-current":"page","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-06-tls/","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]}],["$","li","backend-agent-s05-07-congestion",{"children":"$L12"}],"$L13","$L14","$L15"]}]]}]]}],"$undefined","$L16","$undefined","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#computing","children":["计算机基础",["$","span",null,{"children":10}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"]}],["$","p",null,{"className":"article-deck","children":"沿一次域名查询解释递归解析、授权区域、TTL和负缓存，再推演改地址后为何仍有人访问旧服务器"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,523"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","计算机网络",{"href":"/blog/#tag=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C","children":"计算机网络"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-dns资源记录与递归解析器权威服务器","text":"DNS记录与两类解析角色","level":2},{"id":"section-缓存未命中时沿区域委派查找记录","text":"缓存未命中：沿区域委派查询","level":2},{"id":"section-ttl计时既有缓存与地址切换窗口","text":"地址切换：TTL计时与连接复用","level":2},{"id":"section-名称不存在的回答也会缓存","text":"负缓存：否定回答与缓存期限","level":2},{"id":"section-dns排查中的时间记录类型解析器与ttl","text":"排查对比：解析结果、TTL与连接","level":2},{"id":"section-面试问答dns查询流程","text":"面试问答：DNS查询流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[5," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-memory/","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","aria-current":"page","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-06-tls/","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]}],["$","li","backend-agent-s05-07-congestion",{"children":"$L13"}],"$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s05-05-dns","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"沿一次域名查询解释递归解析、授权区域、TTL和负缓存，再推演改地址后为何仍有人访问旧服务器。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-05-dns/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"ujNik9gtf2OWvA9nvhsIm"}
-26:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-28:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-29:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]
-13:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
-14:["$","li","backend-agent-s05-09-ipc",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
-15:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
-27:T1f94,<span id="section-浏览器需要的地址由谁提供" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dns资源记录与递归解析器权威服务器">DNS资源记录与递归解析器、权威服务器</h2>
-<p>打开<code>https://notes.example.test</code>时，URL中的主机名是<code>notes.example.test</code>。建立连接之前，客户端通常需要得到它的IP地址。<strong>DNS（Domain Name System，域名系统）</strong>负责查询域名对应的资源记录：A记录提供IPv4地址，AAAA提供IPv6地址，CNAME表示别名。DNS还承载其他记录，所以它的职责比“域名转IP”更广。</p>
-<p>下面使用保留的示例域名和地址解释流程。以A记录为例，客户端最后拿到<code>192.0.2.10</code>，只是获得了一个连接目标；端口来自URL或协议默认值，路径<code>/posts</code>属于后续HTTP请求，不交给DNS查询。</p>
-<p><strong>递归解析器</strong>替客户端完成查找并缓存结果，通常由网络配置或浏览器设置指定；<strong>权威服务器</strong>负责给自己管理的域提供答案。这两个名称描述的是服务职责，一台机器可以按配置承担其中一种或多种角色。<a href="https://www.rfc-editor.org/rfc/rfc1034.html" rel="noopener noreferrer">DNS基本结构</a></p>
-<span id="section-没有缓存时查询怎样逐级推进" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缓存未命中时沿区域委派查找记录">缓存未命中时沿区域委派查找记录</h2>
-<p>先简化为解析器没有可复用记录，域名也没有别名跳转：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"沿一次域名查询解释递归解析、授权区域、TTL和负缓存，再推演改地址后为何仍有人访问旧服务器。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-05-dns/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:"LocalIllustrations"
+2a:I[8477,["7628","$b","6226","$c","6284","$d","5953","$e"],"$29"]
+2b:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2d:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2e:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]
+14:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
+15:["$","li","backend-agent-s05-09-ipc",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
+16:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
+17:["$","$L2a",null,{"id":"backend-agent-s05-05-dns","count":5}]
+2c:T2dc5,<span id="section-dns记录与两类解析角色" class="legacy-anchor" aria-hidden="true"></span><span id="section-浏览器需要的地址由谁提供" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dns资源记录与递归解析器权威服务器" data-desk-line="2">DNS记录与两类解析角色</h2>
+<p data-desk-line="4">为什么服务器已经把域名切到了新IP，还是有一部分人会访问到旧服务器，或者刚加上新记录却在有些网络里依然查不到？只确认权威配置已经改对往往不够，因为域名在变成实际连接之前要经过解析器和各级缓存，连上之后还受已有连接生命周期的影响。下面用保留的示例域名和地址，沿着一次域名查询拆开递归解析器、TTL缓存、负缓存与连接复用各自的作用，并说明排查时怎样把这些环节区分开（时序示例假设不启用特殊的缓存过期策略）。</p>
+<p data-desk-line="6">打开<code>https://notes.example.test</code>时，URL中的主机名是<code>notes.example.test</code>。建立连接之前，客户端通常需要先拿到它的IP地址。负责查询域名对应资源记录的就是<strong>DNS（Domain Name System，域名系统）</strong>，其中A记录提供IPv4地址，AAAA记录提供IPv6地址，CNAME表示别名。DNS还承载其他类型的记录，因此它的职责不只是把域名转成IP。</p>
+<p data-desk-line="8">以查询A记录为例，客户端最终拿到<code>192.0.2.10</code>，只是获得了连接目标的地址；端口号来自URL或协议默认值，而路径<code>/posts</code>属于后续HTTP请求，不会交给DNS查询。</p>
+<p data-desk-line="10">在查找这条记录时，主要涉及两类服务角色：<strong>递归解析器</strong>替客户端完成查找并缓存结果，通常由网络配置或浏览器设置指定；<strong>权威服务器</strong>则负责给自己管理的区域提供答案。这两个名称描述的是职责分工，一台机器按配置可以承担其中一种或多种角色（参见<a href="https://www.rfc-editor.org/rfc/rfc1034.html" rel="noopener noreferrer">DNS基本结构</a>）。</p>
+<span id="section-缓存未命中沿区域委派查询" class="legacy-anchor" aria-hidden="true"></span><span id="section-没有缓存时查询怎样逐级推进" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缓存未命中时沿区域委派查找记录" data-desk-line="12">缓存未命中：沿区域委派查询</h2>
+<p data-desk-line="14">先做两个简化：假设递归解析器里没有可复用的缓存记录，目标域名也没有做别名跳转。一次完整查询的去向如下：</p>
 
 
 
@@ -69,47 +75,49 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>步骤</th><th>请求对象</th><th>需要得到的信息</th></tr></thead><tbody><tr><td>客户端请求</td><td>递归解析器</td><td>请给出目标名称的A记录或明确错误</td></tr><tr><td>查根区域</td><td>根服务器</td><td>哪些服务器负责下一层区域</td></tr><tr><td>查下级区域</td><td>对应区域服务器</td><td>目标名称所在区域由谁负责</td></tr><tr><td>查目标区域</td><td>权威服务器</td><td>目标A记录，或该名称/类型不存在</td></tr><tr><td>返回</td><td>递归解析器到客户端</td><td>答案、剩余TTL或错误信息</td></tr></tbody></table>
-<p>这是<strong>递归解析器代为迭代查询</strong>的过程。客户端把完整查找交给递归解析器，解析器再根据根和下级区域返回的委派信息继续查询。现实中，解析器往往已缓存区域委派信息，因此一次查询不必每次从根重新开始。</p>
-<p>遇到CNAME时，要继续解析别名指向的名称；别名链上的各条记录有自己的TTL。区域边界也不总与域名每一个点一一对应，应根据实际委派前进。委派回答中可能携带glue地址记录，帮助找到被委派服务器，需要根据记录所属名称，区分服务器地址与目标名称的最终记录。<a href="https://www.rfc-editor.org/rfc/rfc1034.html#section-4.3.2" rel="noopener noreferrer">RFC1034查询与委派</a></p>
-<span id="section-ttl怎样决定旧地址还能被使用多久" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ttl计时既有缓存与地址切换窗口">TTL计时、既有缓存与地址切换窗口</h2>
-<p><strong>TTL（Time to Live，存活时间）</strong>表示一条记录允许被缓存的时长。假设权威A记录的TTL为300秒，递归解析器在12:00拿到旧地址：</p>
-<ul>
-<li>12:02再次查询时，解析器可以返回旧地址，剩余TTL约180秒。</li>
-<li>权威服务器在12:02改成新地址，不会自动通知所有既有缓存立即清除。</li>
-<li>在不考虑特殊过期服务策略的模型中，这份缓存到12:05到期，后续查询才重新取得新记录。</li>
+<table data-desk-line="16"><thead><tr><th>步骤</th><th>请求对象</th><th>需要得到的信息</th></tr></thead><tbody><tr><td>客户端请求</td><td>递归解析器</td><td>请给出目标名称的A记录或明确错误</td></tr><tr><td>查根区域</td><td>根服务器</td><td>哪些服务器负责下一层区域</td></tr><tr><td>查下级区域</td><td>对应区域服务器</td><td>目标名称所在区域由谁负责</td></tr><tr><td>查目标区域</td><td>权威服务器</td><td>目标A记录，或该名称/类型不存在</td></tr><tr><td>返回</td><td>递归解析器到客户端</td><td>答案、剩余TTL或错误信息</td></tr></tbody></table>
+<p data-desk-line="24">客户端只把完整查找交给递归解析器，再由解析器根据根服务器和下级区域返回的委派信息逐层往下问，这就是<strong>递归解析器代为迭代查询</strong>的过程。现实中，递归解析器往往已经缓存了常见区域的委派信息，因此一次查询不必每次都从根服务器重新开始。</p>
+<p data-desk-line="26">放开“没有别名跳转”的假设后，查询遇到CNAME时还要继续解析别名指向的名称，而且<strong>别名链上的各条记录都有自己的TTL</strong>。另外，区域边界并不总是和域名里的每一个点一一对应，解析器需要按实际返回的委派关系前进。委派回答中还可能附带glue地址记录，用来帮助找到被委派的服务器；解析时需要根据每条记录所属的名称，把被委派服务器的地址和目标名称的最终记录区分开（见<a href="https://www.rfc-editor.org/rfc/rfc1034.html#section-4.3.2" rel="noopener noreferrer">RFC1034查询与委派</a>）。</p>
+<span id="section-地址切换ttl计时与连接复用" class="legacy-anchor" aria-hidden="true"></span><span id="section-ttl怎样决定旧地址还能被使用多久" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ttl计时既有缓存与地址切换窗口" data-desk-line="28">地址切换：TTL计时与连接复用</h2>
+<p data-desk-line="30"><strong>TTL（Time to Live，存活时间）</strong>表示一条记录允许被缓存的时长，递归解析器拿到记录后会按TTL缓存结果。回到开头的问题：假设权威服务器上A记录的TTL为300秒，一个递归解析器在12:00查到了旧地址并写入缓存：</p>
+<ul data-desk-line="32">
+<li>到12:02再次向这个解析器查询时，它可以直接返回缓存里的旧地址，剩余TTL约180秒。</li>
+<li>权威服务器在12:02把记录改成新地址时，并不会自动通知所有已经缓存旧记录的解析器立即清除缓存。</li>
+<li>在不考虑特殊过期服务策略的模型中，这份缓存要到12:05才会到期，后续查询才会重新向权威服务器取得新记录。</li>
 </ul>
-<p>这里最容易漏掉的是<strong>TTL从缓存取得记录时开始消耗</strong>。如果先把权威TTL从300降到30，再立即切地址，已经缓存的300秒记录仍可能有效。迁移通常要先降低TTL，等旧TTL窗口过去，再切换并保留旧端服务一段过渡时间。</p>
-<p>客户端可能还有浏览器、操作系统或应用自己的缓存；连接池也可能继续使用已经建立的连接。因而“DNS查到新IP”和“所有请求已到新服务器”是两个观察点。检查切换时要同时看解析答案、实际连接地址与旧服务流量，确认这些观察点都进入预期的过渡状态。</p>
-<h2 id="section-名称不存在的回答也会缓存">名称不存在的回答也会缓存</h2>
-<p><strong>NXDOMAIN</strong>表示查询的名称不存在；<strong>NODATA</strong>表示名称存在，但没有所查询类型的记录。比如一个域名只有A记录，查询AAAA没有结果，不等于域名本身不存在。</p>
-<p>负缓存避免每个失败查询都访问权威服务器。RFC2308规定相应否定答案的缓存期限与SOA记录有关，基本取SOA自身TTL和SOA.MINIMUM中的较小值。假设两者是600和60秒，这份否定答案按60秒缓存。刚创建一个先前不存在的名称后，旧负缓存仍可能让部分用户暂时查不到它。<a href="https://www.rfc-editor.org/rfc/rfc2308.html" rel="noopener noreferrer">负缓存与期限</a></p>
-<p>因此，排查“已经加了记录却打不开”时，需要区分旧正缓存、负缓存、记录类型不匹配与解析器故障。SERVFAIL表示解析失败，不能直接解释成域名不存在。</p>
-<span id="section-怎样做一次有证据的dns排查" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dns排查中的时间记录类型解析器与ttl">DNS排查中的时间、记录类型、解析器与TTL</h2>
-<p>先保留查询时间、名称、类型、所用解析器、答案和TTL。Windows可用<code>Resolve-DnsName</code>或<code>nslookup</code>查询；Linux环境常用<code>dig</code>。使用前先确认本机已提供相应命令，并把示例域名替换为需要排查的实际域名。</p>
-<p>对比同一递归解析器连续两次返回的TTL，可以判断是否看见同一份缓存；再与权威答案比较，识别“源数据已更新，缓存仍有效”的情况。多个网络返回不同结果，还可能来自分地域解析策略，需要结合权威配置和解析路径继续判断。</p>
-<p>如果DNS结果正常但连接失败，下一步检查端口、路由、TLS身份和服务状态，接着读<a href="/blog/backend-agent-s05-06-tls/">TLS验证</a>。DNSSEC用于验证DNS数据的来源与完整性，DoH/DoT保护到解析器的传输，两者解决的问题不同，也都不能代替HTTPS服务器身份验证。</p>
-<h2 id="section-面试问答dns查询流程">面试问答：DNS查询流程</h2>
-<p><span id="q-FQ-doxcnMimALyVqALGwRJAMUjaAjc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnMimALyVqALGwRJAMUjaAjc"></a></p>
-<blockquote>
+<p data-desk-line="36"><strong>TTL从缓存取得记录的那一刻开始消耗。</strong> 如果等到切换时才把权威TTL从300秒降到30秒并立即换地址，外面在12:00已经缓存的300秒记录依然有效，并不会因为权威侧改小了TTL而提前作废。因此做地址迁移时，通常要先降低TTL，等旧的TTL窗口完全过去，再切换地址，同时保留旧端服务一段过渡时间。</p>
+<p data-desk-line="38">即便递归解析器已经刷新到新IP，请求也不一定全部立刻切过去。解析结果、剩余TTL与连接复用处在不同的环节：除了递归解析器的缓存，客户端里的浏览器、操作系统或应用自身也可能存有缓存；即使客户端已经查到了新IP，连接池也可能继续复用此前已经建立的连接，把后续请求继续发往旧服务器。</p>
+<p data-desk-line="40">因此，<strong>DNS查到新IP</strong>和<strong>所有请求已到新服务器</strong>是两个不同的观察点。检查切换进展时，要同时核对当前解析答案与剩余TTL、客户端实际建立连接的地址，以及旧服务器上的流量变化，确认这些观察点都进入了预期的过渡状态。</p>
+<span id="section-负缓存否定回答与缓存期限" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-名称不存在的回答也会缓存" data-desk-line="42">负缓存：否定回答与缓存期限</h2>
+<p data-desk-line="44">不仅查到的地址会留在缓存里，查不到记录的否定回答也会被缓存。先区分两种常见结果：<strong>NXDOMAIN</strong>表示所查询的名称不存在；<strong>NODATA</strong>表示名称存在，但没有所查询类型的记录。例如一个域名只配置了A记录，查询它的AAAA记录时没有结果，得到的是NODATA，不等于域名本身不存在。</p>
+<p data-desk-line="46">把查不到记录的否定回答存下来就是<strong>负缓存</strong>，它可以避免每个失败查询都直接访问权威服务器。RFC2308规定，否定答案的缓存期限与区域SOA记录有关，基本取<strong>SOA自身的TTL和SOA.MINIMUM中的较小值</strong>。假设这两个值分别是600秒和60秒，那么这份否定答案就会按60秒缓存（见<a href="https://www.rfc-editor.org/rfc/rfc2308.html" rel="noopener noreferrer">负缓存与期限</a>）。</p>
+<p data-desk-line="48">这也解释了为什么先前不存在的名称刚创建好后，在之前生成的旧负缓存过期之前，仍可能有一部分用户暂时查不到它。排查“已经加了记录却打不开”时，需要把<strong>旧正缓存、负缓存、记录类型不匹配与解析器故障</strong>区分开；另外，<strong>SERVFAIL</strong>表示解析失败，不能直接解释成域名不存在。</p>
+<span id="section-排查对比解析结果ttl与连接" class="legacy-anchor" aria-hidden="true"></span><span id="section-怎样做一次有证据的dns排查" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-dns排查中的时间记录类型解析器与ttl" data-desk-line="50">排查对比：解析结果、TTL与连接</h2>
+<p data-desk-line="52">记录排查现场时，先保留查询时间、名称、类型、所用解析器、返回的答案和剩余TTL。Windows下可以用<code>Resolve-DnsName</code>或<code>nslookup</code>查询，Linux环境常用<code>dig</code>。执行前先确认本机已经提供相应命令，并把示例域名替换成需要排查的实际域名。</p>
+<p data-desk-line="54">要判断是不是缓存导致了新旧结果不一致，可以对同一个递归解析器连续查询两次，对比两次返回的TTL来判断是否看见了同一份缓存；再把结果与权威服务器返回的答案比较，就能识别“源数据已更新，缓存仍有效”的情况。如果多个网络返回了不同结果，除了缓存时间差，还可能来自分地域解析策略，需要结合权威配置和解析路径继续判断。</p>
+<p data-desk-line="56">如果确认DNS结果已经正常但依然连接失败，说明问题出在解析之后，下一步应检查端口、路由、TLS身份和服务状态，可以接着读<a href="/blog/backend-agent-s05-06-tls/">TLS验证</a>。此外还要分清两类常见安全机制的作用：<strong>DNSSEC</strong>用于验证DNS数据的来源与完整性，<strong>DoH/DoT</strong>保护客户端到解析器之间的传输；两者解决的问题不同，也都不能代替HTTPS对服务器身份的验证。</p>
+<h2 id="section-面试问答dns查询流程" data-desk-line="58">面试问答：DNS查询流程</h2>
+<p data-desk-line="60"><span id="q-FQ-doxcnMimALyVqALGwRJAMUjaAjc" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnMimALyVqALGwRJAMUjaAjc"></a></p>
+<blockquote data-desk-line="62">
 <p>DNS 流程。</p>
 </blockquote>
-<p><strong>回答：</strong> 客户端根据自己的解析配置查询递归解析器。命中有效缓存时直接返回；未命中时，解析器沿区域委派查询相应服务器，最终获得权威记录或否定回答，再按TTL缓存并返回。目标可能经过CNAME链，查询类型也可能是A、AAAA等，过程不保证每次都从根开始。</p>
-<p>例如旧A记录在12:00被缓存300秒，12:02权威地址变更，递归解析器仍可能在12:05之前返回旧地址。记录变更不会推送清除所有缓存；已建立连接又有自己的生命周期。名称不存在的负缓存也可能使新加的记录暂时不可见。</p>
-<p><strong>延伸追问（自拟）：把TTL改成0能不能保证所有请求立即切换？</strong> TTL控制缓存复用，但无法撤销已有缓存或已建立连接，也要考虑客户端行为、重试与权威服务容量。需要结合提前降TTL、连接切换和旧端过渡，而不是把一个字段当作即时全局开关。</p>
-<p>原问与出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>16:["$","$L26",null,{"html":"$27","zoomImages":false}]
-17:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-memory/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s05-06-tls/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-06-tls",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-06-tls/","data-reading-start":"true","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
-18:["$","$L28",null,{"contentId":"backend-agent-s05-05-dns"}]
-19:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1a:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
-25:true
+<p data-desk-line="64"><strong>回答：</strong> 客户端根据自己的解析配置查询递归解析器。命中有效缓存时直接返回；未命中时，解析器沿区域委派查询相应服务器，最终获得权威记录或否定回答，再按TTL缓存并返回。目标可能经过CNAME链，查询类型也可能是A、AAAA等，过程不保证每次都从根开始。</p>
+<p data-desk-line="66">例如旧A记录在12:00被缓存300秒，12:02权威地址变更，递归解析器仍可能在12:05之前返回旧地址。记录变更不会推送清除所有缓存，已建立连接又有自己的生命周期；而名称不存在的负缓存也可能使新加的记录暂时不可见。</p>
+<p data-desk-line="68"><strong>延伸追问（自拟）：把TTL改成0能不能保证所有请求立即切换？</strong> TTL控制的是新记录允许被缓存复用的时长，既无法撤销外部已有的缓存，也无法断开已经建立的连接，同时还要考虑客户端行为、重试与权威服务容量。稳妥的做法是结合提前降TTL、连接切换和旧端过渡，而不是把一个字段当作即时全局开关。</p>
+<p data-desk-line="70">原问与出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>18:["$","$L2b",null,{"html":"$2c","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-memory/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"]}],["$","$L10",null,{"href":"/blog/backend-agent-s05-06-tls/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-06-tls",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-06-tls/","data-reading-start":"true","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
+1a:["$","$L2d",null,{"contentId":"backend-agent-s05-05-dns"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2e",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+28:true
 7:300
-2a:null
+2f:null
 7:C
-24:0
+27:0
 9:"$undefined"
 5:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+26:"$undefined"
+20:"$undefined"

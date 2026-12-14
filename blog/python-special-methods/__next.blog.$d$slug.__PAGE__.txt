@@ -1,32 +1,34 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T4370,<span id="七常用内置方法" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-七常用内置方法">（七）常用内置方法</h3>
-<span id="1-简介" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-简介">1. 简介：</h4>
-<p>这里介绍的常用内置方法主要是对类的一些相关用法的补充，便于解决创建类遇到的一些常见问题，同时对其进行简单演示来表示其具体的应用场景。</p>
-<p>__init__方法不再介绍，前面的使用和介绍已经非常详细了。</p>
-<ul>
-<li>
-<p>__str__()和__repr__()：</p>
-<p>这两个方法的目的使为了显式的显示对象的必要信息，方便查看和调试。</p>
-<p>__str__()被print默认调用，控制用户的展示；而__repr__被控制台输出默认调用,控制调试的展示。</p>
-<ul>
+14:T4f21,<span id="七常用内置方法" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-七常用内置方法" data-desk-line="2">（七）常用内置方法</h3>
+<span id="1-简介" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-简介" data-desk-line="4">1. 简介：</h4>
+<p data-desk-line="6">把一个自定义对象交给 print()，我们可能更想看到它保存的名字和数值。再比如自己写了一个容器类，怎样才能像使用列表一样，通过下标取出元素，用 for 循环逐个遍历？</p>
+<p data-desk-line="8">Python 为这些操作约定了相应的<strong>特殊方法</strong>，也常叫作魔术方法。类实现了对应的方法，解释器执行相关语法时就能按约定调用它们。</p>
+<p data-desk-line="10">负责实例化初始化的 __init__ 前面已经介绍过，下面按日常开发中会用到的场景，依次梳理另外六组常用特殊方法：</p>
+<ul data-desk-line="12">
+<li>__str__()和__repr__()：</li>
+</ul>
+<p data-desk-line="14">这两个方法都能提供对象的字符串表示。通常，<strong>str() 面向日常阅读，repr() 更侧重调试</strong>。只实现了后者、没有单独定义前者时，默认的字符串表示也会用到它。</p>
+<p data-desk-line="16">__str__() 主要面向最终阅读和输出（print()、str() 默认优先调用它，未定义时才退回使用 __repr__）；__repr__() 则面向开发调试（交互式命令行直接回显或调用 repr() 时触发）。</p>
+<ul data-desk-line="18">
 <li>
 <p>__str__用于表示对象代表的含义，返回一个字符串，可以根据需要返回一个实例转化成字符串之后的结果。</p>
 <p>具体用法如下：</p>
@@ -51,9 +53,9 @@ print(e2)
 <p>能够看出输出实例时的内容发生了改变。</p>
 </li>
 <li>
-<p>__repr__的用途和用法都与__str__类似，所以一般直接使用__repr__= __str__将其返回字符串复制给__repr__</p>
+<p>如果调试和日常显示需要相同的格式，可以在类中写 <code>__repr__ = __str__</code>，让两个名称指向同一个函数。它们各自被调用时才会生成字符串。</p>
 <p>如果为使用者和开发者提供的信息不一致，再单独定义__repr__即可。</p>
-<p>简单例子如下（）此为控制台的输入和输出。</p>
+<p>下面是控制台中的输入和输出。</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class exmp3:
     def __init__(self):
         self.x=1
@@ -69,16 +71,16 @@ e
 
 </code></pre></div>
 </li>
-</ul>
-</li>
 <li>
 <p>__call__()：</p>
-<p>不管是内置函数还是自定以函数，函数实际上是实现了__call__方法的对象，这是可调用对象的一种——调用函数时，"名称()"实际上等价于"名称.__call__()"的写法。</p>
-<p>其他的可调用对象还包括Python的实例对象和实例方法。</p>
-<p>__call__方法除了函数以外，也可以给实例对象提供被执行的能力，也就是将实例对象转变为一个可调用对象，其实际功能效果类似于在类中重载了()运算符，使得类的实例对象可以以"对象名()"的形式使用。</p>
-<p>实现了__call__方法的类实例，可以传入参数也可以返回值。</p>
-<p>具体例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class exmp:
+<p>内置函数和自定义函数都是可调用对象。一个类如果实现了 <code>__call__</code> 方法，通常也可以像调用函数一样调用它的实例。</p>
+</li>
+</ul>
+<p data-desk-line="70">除了函数与类的方法外，实现过 __call__ 的自定义类实例同样属于可调用对象（而普通未实现 __call__ 的实例直接加括号调用会报 TypeError）。</p>
+<p data-desk-line="72">在类里定义 __call__，相当于给实例重载了函数调用语法 ()：初始化一次后既能在对象里保留状态，又可以直接写“对象名(参数)”去运行它（下文也会看到函数本身同样带有 __call__ 方法）。</p>
+<p data-desk-line="74">实现了__call__方法的类实例，可以传入参数也可以返回值。</p>
+<p data-desk-line="76">具体例子如下：</p>
+<div class="code-block" data-desk-line="78"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="78"><code>class exmp:
     def __init__(self,a):
         self.a=a
     def __call__(self,b):
@@ -101,14 +103,16 @@ fun.__call__(20)
 # fun 10
 # fun 20
 </code></pre></div>
-</li>
+<ul data-desk-line="103">
 <li>
 <p>__iter__()和__next__()：</p>
-<p>这两个方法的具体内容在<a href="/blog/python-iteration-iterators/">python进阶——高级特性(二)迭代、迭代器 - ZZHの个人博客 (07xiaohei.com)</a>种已经进行了详细的介绍，这里只进行简要介绍。</p>
-<p>这两个方法用于将一个对象模拟成序列，内部类型如列表、元组等都可以迭代，重写这两个方法就可以实现自定义的迭代对象。
-__iter__方法向系统说明了这是一个可迭代对象，__next__方法向系统说明了该可迭代对象的迭代算法。</p>
-<p>__iter__方法需要返回self，__next__方法需要返回对应的元素。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class Myfib:
+<p>这两个方法的具体内容在<a href="/blog/python-iteration-iterators/">Python 进阶——迭代与迭代器</a>中已经进行了详细的介绍，这里只进行简要介绍。</p>
+</li>
+</ul>
+<p data-desk-line="107">让自定义容器支持 <code>for</code> 循环，常用的做法是让 <code>__iter__</code> <strong>返回一个迭代器</strong>。容器可以直接返回已有的迭代器，也可以自己实现迭代器协议。哪怕数据是动态算出来的（比如按需生成的无限数列），也不必事先把全部元素装进列表。
+其中 __iter__ 让 Python 识别出这是一个可迭代对象并返回一个迭代器，__next__ 则规定每次推进时具体产出哪一个元素（序列耗尽时抛出 StopIteration 结束循环，无限数列则按需由调用方手动 break）。</p>
+<p data-desk-line="110">当<strong>同一个类兼任迭代器本身</strong>时（如下面两个示例），__iter__ 返回 self，__next__ 则负责更新状态并返回下一个元素。</p>
+<div class="code-block" data-desk-line="112"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="112"><code>class Myfib:
     def __iter__(self):
         self.i1=0
         self.i2=1
@@ -134,8 +138,8 @@ for i in use_fib:
 # 89 144 233 377 610 987 1597 2584 4181
 # 6765 10946 17711 28657 46368 75025
 </code></pre></div>
-<p>再举一个例子，写一个首项为10，公差为5的等差数列：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class Mysequence:
+<p data-desk-line="140">再举一个例子，写一个首项为10，公差为5的等差数列：</p>
+<div class="code-block" data-desk-line="142"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="142"><code>class Mysequence:
     def __iter__(self):
         self.i=10
         return self
@@ -151,14 +155,14 @@ for i in se:
 # 运行结果:
 # 15 20 25 30 35 40 45 50 55 60 65 70 75 80 85 90 95 100
 </code></pre></div>
-</li>
-<li>
-<p>__getitem__()，__setitem__()，__delitem__()：</p>
-<p>__getitem__()方法把类中的属性定义为序列或者字典，并且可以用此方法输出其中的某个元素，其效果类似于重载[]运算符给类，可以通过"实例名[索引]/[切片]"的方式来访问实例对象的某个元素。</p>
-<p>对于传入的是索引还是切片，可以通过isinstance函数判断。</p>
-<p>判断是索引，使用ininstance(item,int)判断item是否为int类型，确定其是否为数字索引；使用ininstance(item,slice)判断其是否为切片；使用ininstance(item,str)等判断其是否为key。</p>
-<p>具体的例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class mynumlist:
+<ul data-desk-line="160">
+<li>__getitem__()，__setitem__()，__delitem__()：</li>
+</ul>
+<p data-desk-line="162">想让自定义对象像列表那样支持“对象[索引]”、“对象[起点:终点]”切片取值，或者像字典那样按“对象[键]”读取，就要实现 __getitem__() 方法。它会把方括号下标访问语法接管进类里，每次写“实例名[索引]”或切片时自动触发。</p>
+<p data-desk-line="164">对于传入的是<strong>索引还是切片</strong>，可以通过isinstance函数判断。</p>
+<p data-desk-line="166">这里用 <code>isinstance(item, int)</code> 检查整数索引，用 <code>isinstance(item, slice)</code> 检查切片。自定义映射还可以用 <code>isinstance(item, str)</code> 判断是否传入了字符串键。</p>
+<p data-desk-line="168">具体的例子如下：</p>
+<div class="code-block" data-desk-line="170"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="170"><code>class mynumlist:
     def __init__(self):
         self.list_use=[]
     def __iter__(self):
@@ -172,10 +176,8 @@ for i in se:
     def __getitem__(self, item):
         if isinstance(item,int):
             return self.list_use[item]
-        elif isinstance(item,slice):
-            start=item.start
-            stop=item.stop
-            return self.list_use[start:stop]
+        elif isinstance(item, slice):
+            return self.list_use[item]  # 同时保留 start、stop、step
         else:
             return "error"
 mn=mynumlist()
@@ -190,6 +192,7 @@ print()
 print(mn[10])
 print(mn[:])
 print(mn[2:10])
+print(mn[2:10:2])
 print(mn[-8:-2])
 print(mn["1"])
 # 运行结果:
@@ -197,11 +200,12 @@ print(mn["1"])
 # 60
 # [10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105, 110, 115, 120, 125, 130, 135, 140, 145, 150, 155, 160, 165]
 # [20, 25, 30, 35, 40, 45, 50, 55]
+# [20, 30, 40, 50]
 # [130, 135, 140, 145, 150, 155]
 # error
 </code></pre></div>
-<p>除了上面的列表，还可以是字典：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class mydic:
+<p data-desk-line="214">除了上面的列表，还可以是字典：</p>
+<div class="code-block" data-desk-line="216"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="216"><code>class mydic:
     def __init__(self):
         self.dirc_use={}
         self.index=1
@@ -239,10 +243,10 @@ print(md["1000"])
 # error
 # None
 </code></pre></div>
-<p>可以自行定义更具体的判断条件和处理方法。</p>
-<p>__setitem__方法则是对上面某个使用索引内值的修改，可以让类按照一定的方法存储和映射key对应的value，该方法的赋值是通过类实例名直接完成的。</p>
-<p>具体例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class mynumlist:
+<p data-desk-line="256">可以自行定义更具体的判断条件和处理方法。</p>
+<p data-desk-line="258">读取靠 __getitem__，当代码执行“实例名[key] = value”修改或写入元素时，Python 则会调用 __setitem__(self, key, value)，你可以在里面校验键类型并更新内部存储。</p>
+<p data-desk-line="260">具体例子如下：</p>
+<div class="code-block" data-desk-line="262"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="262"><code>class mynumlist:
     def __init__(self):
         self.list_use=[]
     def __iter__(self):
@@ -256,10 +260,8 @@ print(md["1000"])
     def __getitem__(self, item):
         if isinstance(item,int):
             return self.list_use[item]
-        elif isinstance(item,slice):
-            start=item.start
-            stop=item.stop
-            return self.list_use[start:stop]
+        elif isinstance(item, slice):
+            return self.list_use[item]  # 同时保留 start、stop、step
         else:
             return "error"
     def __setitem__(self, key, value):
@@ -284,7 +286,7 @@ print(mn[8:11])
 # 60
 # [50, 55, 114514]
 </code></pre></div>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class mydic:
+<div class="code-block" data-desk-line="304"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="304"><code>class mydic:
     def __init__(self):
         self.dirc_use={}
         self.index=1
@@ -328,9 +330,9 @@ print(md["3"])
 # None
 # 123456789
 </code></pre></div>
-<p>__delitem__方法在对对象的组成部分使用__del__语句的时候被调用，需删除与key相关联的值。</p>
-<p>举例如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class mynumlist:
+<p data-desk-line="350">执行 <code>del obj[key]</code> 时会调用对象相应的 <code>__delitem__</code> 方法，用来删除与 <code>key</code> 相关联的值。</p>
+<p data-desk-line="352">举例如下：</p>
+<div class="code-block" data-desk-line="354"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="354"><code>class mynumlist:
     def __init__(self):
         self.list_use=[]
     def __iter__(self):
@@ -344,10 +346,8 @@ print(md["3"])
     def __getitem__(self, item):
         if isinstance(item,int):
             return self.list_use[item]
-        elif isinstance(item,slice):
-            start=item.start
-            stop=item.stop
-            return self.list_use[start:stop]
+        elif isinstance(item, slice):
+            return self.list_use[item]  # 同时保留 start、stop、step
         else:
             return "error"
     def __setitem__(self, key, value):
@@ -380,7 +380,7 @@ print(mn[8:11])
 # [50, 55, 114514]
 # [50, 55, 65]
 </code></pre></div>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class mydic:
+<div class="code-block" data-desk-line="404"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="404"><code>class mydic:
     def __init__(self):
         self.dirc_use={}
         self.index=1
@@ -432,16 +432,15 @@ print(md["3"])
 # 123456789
 # None
 </code></pre></div>
-</li>
-<li>
-<p>__slots__：</p>
-<p>__slots__是一个类属性，可以赋值为字符串、可迭代对象或由实例使用的变量名构成的字符串序列。</p>
-<p>__slots__允许显式声明数据成员，为已声明的变量保留空间，限制能够添加的属性名（也就是禁止为每个实例创建__dict__和__weakref__）。</p>
-<p>通过阻止每个实例创建自己的__dict__而使用__slots__，在大量创建实例时，可以显著地节省内存空间并提升属性的查找速度。</p>
-<p>——本质上，__dict__是哈希表结构，动态占用内存，开销大，而__slots__能够在编译时期使解释器确定属性，分配固定的空间存储已知的属性。</p>
-<p>__slots__仅对当前类实例起作用，不会对继承的派生类起作用，需要派生类定义自己的__slots__。</p>
-<p>例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class test:
+<ul data-desk-line="458">
+<li>__slots__：</li>
+</ul>
+<p data-desk-line="460">默认情况下每个实例都会配一个 __dict__ 字典保存动态属性，实例很多时这部分字典会占用不少内存。在类中定义 __slots__ 类属性，可以显式限定允许使用的实例属性名（可赋值为字符串或由属性名构成的字符串序列/可迭代对象）。</p>
+<p data-desk-line="462">创建类时，Python 会为 <code>__slots__</code> 声明的属性生成描述符，在实例中<strong>为这些属性预留槽位</strong>。大量创建实例时，这样做有机会节省内存。</p>
+<p data-desk-line="464">如果基类没有提供实例字典，并且没有在 <code>__slots__</code> 中显式列出 <code>__dict__</code>，那么实例<strong>通常不能随意添加未声明的属性</strong>。对弱引用的支持也取决于基类或者是否声明了 <code>__weakref__</code>。</p>
+<p data-desk-line="466">子类会继承基类的槽位。子类如果没有声明自己的 <code>__slots__</code>，通常还会多出一个实例字典。</p>
+<p data-desk-line="468">例子如下：</p>
+<div class="code-block" data-desk-line="470"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="470"><code>class test:
     __slots__ = ("a","b","c")
     def __init__(self):
         self.a=1
@@ -459,15 +458,15 @@ t=test()
 #     ^^^^^^
 # AttributeError: 'test' object has no attribute 'd'
 </code></pre></div>
-<p>可以看到，只有abc的属性名可以使用，其他的属性名使用均错误。</p>
-</li>
-<li>
-<p>__getattr__()，__setattr__()，__delattr__()：</p>
-<p>__getattr__方法用于处理访问不存在属性的方法，可以输出相关的异常信息。</p>
-<p>__setattr__方法用于设置属性值的时候，每设置一次属性的值都要进入一次该方法，注意该方法不要递归调用，也不要在该方法种再次直接设置属性值，否则可能会造成死循环。</p>
-<p>__delattr__方法用于删除属性值的时候，也要注意避开死循环。</p>
-<p>使用的举例如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>class test:
+<p data-desk-line="490">从运行报错可以看到，在这个没有实例字典的例子里，可以直接赋值的是 __slots__ 里声明的 a、b、c 三个属性名，给未声明的 d 赋值会直接触发 AttributeError。</p>
+<ul data-desk-line="492">
+<li>__getattr__()，__setattr__()，__delattr__()：</li>
+</ul>
+<p data-desk-line="494">__getattr__ <strong>只在按正常路径找不到某个属性时才会触发</strong>，常用来返回默认结果、做动态转发或统一提示异常；如果属性本身已经存在，则不会走进该方法。</p>
+<p data-desk-line="496"><code>__setattr__</code> 会在给属性赋值时被调用。在这个方法中再次直接写 <code>self.属性名 = 值</code> 会触发递归，可以调用 <code>object.__setattr__</code>，或像下例一样直接修改实例字典。</p>
+<p data-desk-line="498">执行“del 实例.属性名”时会调用 __delattr__，和 __setattr__ 一样不能在方法内直接写“del self.属性名”，需要改用 object.__delattr__ 或直接操作 __dict__ 来避开递归死循环（删除前也最好确认键是否存在，以免误把值为 False 或空值当成不存在）。</p>
+<p data-desk-line="500">使用的举例如下：</p>
+<div class="code-block" data-desk-line="502"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="502"><code>class test:
     def __init__(self):
         self.i=1
     def __getattr__(self, item):
@@ -479,7 +478,7 @@ t=test()
         print("Finish!")
     def __delattr__(self, item):
         print("Deling...")
-        if self.__dict__.get(item):
+        if item in self.__dict__:  # 即使值为 0、False 或 None，属性也存在
             del self.__dict__[item]
             print("Successful!")
         else:
@@ -507,27 +506,27 @@ del t.z
 # Successful!
 # Deling...
 # Failed!
-</code></pre></div>
-</li>
-</ul>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python进阶——类(四)常用内置方法"}],["$","p",null,{"className":"article-deck","children":"用对象显示、调用、迭代和下标访问等场景，介绍特殊方法及属性管理"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-07-23","children":"2023-07-23"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,758"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",11," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-七常用内置方法","text":"（七）常用内置方法","level":3},{"id":"section-1-简介","text":"1. 简介：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python进阶——类(四)常用内置方法"]}],["$","p",null,{"className":"article-deck","children":"用对象显示、调用、迭代和下标访问等场景，介绍特殊方法及属性管理"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-07-23","children":"2023-07-23"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,109"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",13," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-七常用内置方法","text":"（七）常用内置方法","level":3},{"id":"section-1-简介","text":"1. 简介：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-special-methods","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python进阶——类(四)常用内置方法 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用对象显示、调用、迭代和下标访问等场景，介绍特殊方法及属性管理。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-special-methods/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python进阶——类(三)方法重写、多态"]}],["$","$Lf",null,{"href":"/blog/python-modules-packages/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python进阶——模块化(二)模块和包"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-special-methods"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python进阶——类(四)常用内置方法 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用对象显示、调用、迭代和下标访问等场景，介绍特殊方法及属性管理。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-special-methods/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python进阶——类(三)方法重写、多态"]}],["$","$L10",null,{"href":"/blog/python-modules-packages/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"python进阶——模块化(二)模块和包"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-special-methods"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

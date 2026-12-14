@@ -1,42 +1,45 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}],["$","p",null,{"className":"article-deck","children":"用两个会话的读取与更新时序，区分快照可见性、写入冲突和锁范围，避免把事务隔离理解成所有操作共用同一份历史数据"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,416"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","MySQL",{"href":"/blog/#tag=MySQL","children":"MySQL"}],["$","$L10","事务",{"href":"/blog/#tag=%E4%BA%8B%E5%8A%A1","children":"事务"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-并发事务中的读取可见性与修改冲突","text":"并发事务中的读取可见性与修改冲突","level":2},{"id":"section-rc与rr中普通一致性读的快照选择","text":"RC与RR中普通一致性读的快照选择","level":2},{"id":"section-undo版本链与read-view的可见性判断","text":"undo版本链与Read View的可见性判断","level":2},{"id":"section-当前记录的修改与任务领取条件","text":"当前记录的修改与任务领取条件","level":2},{"id":"section-幻读间隙锁与具体查询范围","text":"幻读、间隙锁与具体查询范围","level":2},{"id":"section-面试问答隔离级别与mvcc锁的关系","text":"面试问答：隔离级别与MVCC、锁的关系","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[2," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","aria-current":"page","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L12","$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"]}],["$","p",null,{"className":"article-deck","children":"用两个会话的读取与更新时序，区分快照可见性、写入冲突和锁范围，避免把事务隔离理解成所有操作共用同一份历史数据"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,387"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","MySQL",{"href":"/blog/#tag=MySQL","children":"MySQL"}],["$","$L11","事务",{"href":"/blog/#tag=%E4%BA%8B%E5%8A%A1","children":"事务"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-并发事务中的读取可见性与修改冲突","text":"并发事务中的读取可见性与修改冲突","level":2},{"id":"section-rc与rr中普通一致性读的快照选择","text":"RC与RR中普通一致性读的快照选择","level":2},{"id":"section-undo版本链与read-view的可见性判断","text":"undo版本链与Read View的可见性判断","level":2},{"id":"section-当前记录的修改与任务领取条件","text":"当前记录的修改与任务领取条件","level":2},{"id":"section-幻读间隙锁与具体查询范围","text":"幻读、间隙锁与具体查询范围","level":2},{"id":"section-面试问答隔离级别与mvcc锁的关系","text":"面试问答：隔离级别与MVCC、锁的关系","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[2," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","aria-current":"page","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]}],"$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s07-transactions","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用两个会话的读取与更新时序，区分快照可见性、写入冲突和锁范围，避免把事务隔离理解成所有操作共用同一份历史数据。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-transactions/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s07-07-explain",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
-13:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
-14:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
-15:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
-16:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
-28:T2d09,<span id="section-事务同时执行时要分别解决哪些问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-并发事务中的读取可见性与修改冲突">并发事务中的读取可见性与修改冲突</h2>
-<p>假设两个工作者都要领取同一条待处理任务。普通查询都读到了<code>pending</code>，并不表示两者都获得了执行权。这里同时存在两个问题：<strong>每次读取可以看见哪些数据，以及相互冲突的修改怎样协调。</strong></p>
-<p>事务把一组数据库操作组织为一个提交或回滚的单位。<strong>隔离级别约束并发时可以观察到的行为，MVCC与锁参与实现这些约束</strong>；故障恢复所用的日志则负责保存恢复数据所需的信息。理解事务时，需要分别看清这几项职责。</p>
-<p>本文按MySQL8.4的InnoDB讲解。其他数据库也使用RC、RR等名称，但具体实现与保证需要分别查证。</p>
-<span id="section-rc与rr的普通查询怎样选择快照" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-rc与rr中普通一致性读的快照选择">RC与RR中普通一致性读的快照选择</h2>
-<p><strong>MVCC（多版本并发控制）</strong>让读取能够根据可见性规则访问某个版本的数据。它可以减少普通快照读取与写入之间的相互阻塞；涉及修改冲突或锁定读取时，仍需要相应的锁机制。</p>
-<p>在InnoDB的<strong>读已提交（READ COMMITTED，RC）</strong>下，每次一致性读建立自己的新快照；在<strong>可重复读（REPEATABLE READ，RR）</strong>下，同一事务中的一致性读通常沿用首次这类读取建立的快照。不能简单说“执行BEGIN就必然建立快照”，还要区分显式一致性快照等情形。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-consistent-read.html" rel="noopener noreferrer">一致性非锁定读</a></p>
-<p>假设账户余额初始为100，A只进行普通查询，没有自行修改数据：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用两个会话的读取与更新时序，区分快照可见性、写入冲突和锁范围，避免把事务隔离理解成所有操作共用同一份历史数据。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-transactions/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s07-07-explain",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
+14:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
+15:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
+16:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
+17:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
+2a:T3d8b,<span id="section-事务同时执行时要分别解决哪些问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-并发事务中的读取可见性与修改冲突" data-desk-line="2">并发事务中的读取可见性与修改冲突</h2>
+<p data-desk-line="4">在任务队列或抢单业务里，经常出现一种并发事故：两个后台工作者同时去数据库查询同一条待处理任务，各自发出的普通查询都读到了状态是 <code>pending</code>，结果两边同时以为自己拿到了执行权，把同一个任务重复跑了两遍。</p>
+<p data-desk-line="6">普通查询读到了待处理状态，并不代表操作者就安全地独占了这条记录。把这件事拆开来看，并发环境下其实一直存在两个需要分别解决的问题：<strong>每一次读取能够看见哪个时间点的数据，以及多个事务对同一条记录发起相互冲突的修改时该怎样协调</strong>。</p>
+<p data-desk-line="8">数据库用事务把一组读写操作打包成一个要么一起提交、要么一起回滚的逻辑单位。在这背后，几项核心机制各管各的边界：<strong>事务隔离级别</strong>规定的是并发执行时外部允许观察到哪些数据状态，<strong>MVCC（多版本并发控制）与锁</strong>共同参与把这些隔离约束落实下来，而故障恢复用的重做与回滚日志则负责保存恢复和撤回所需的数据。看并发问题时，先把“可见性规则”和“修改互斥锁”分清，就不会把所有问题都混为一谈。</p>
+<p data-desk-line="10">为了把快照时机和加锁范围讲准确，本文的机制说明以 MySQL8.4 的 InnoDB 存储引擎为准。其他关系型数据库虽然也常见 RC、RR 这类隔离级别名称，但底层的多版本实现与锁表现未必一致，跨库使用时需要分别查证。</p>
+<span id="section-rc与rr的普通查询怎样选择快照" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-rc与rr中普通一致性读的快照选择" data-desk-line="12">RC与RR中普通一致性读的快照选择</h2>
+<p data-desk-line="14">先看第一个问题：并发时读取能看见哪一版数据？这主要靠 <strong>MVCC（多版本并发控制）</strong> 来解决。它让普通的查询能够按当前规则去读某一时刻的历史版本，这样读操作和写操作之间就不必互相阻塞；不过一旦涉及修改同一行、或者显式发起锁定读取时，单靠看历史版本就不够了，依然需要相应的锁机制来协调冲突。</p>
+<p data-desk-line="16">在InnoDB的<strong>读已提交（READ COMMITTED，RC）</strong>下，每次一致性读建立自己的新快照；在<strong>可重复读（REPEATABLE READ，RR）</strong>下，同一事务中的一致性读通常沿用首次这类读取建立的快照。不能简单说“执行BEGIN就必然建立快照”，还要区分显式一致性快照等情形。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-consistent-read.html" rel="noopener noreferrer">一致性非锁定读</a></p>
+<p data-desk-line="18">为了把 RC 和 RR 在普通查询下的差异看透，下面先用两条并发事务走一遍时间线。假设一条账户记录的初始余额为 100，会话 A 全程只做普通 SELECT 查询，自己不改任何数据，而会话 B 在中途修改并提交：</p>
 
 
 
@@ -77,58 +80,63 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>时刻</th><th>会话A</th><th>会话B</th><th align="right">A在RC下</th><th align="right">A在RR下</th></tr></thead><tbody><tr><td>t0</td><td>开始事务</td><td></td><td align="right">尚未查询</td><td align="right">尚未查询</td></tr><tr><td>t1</td><td>第一次查询余额</td><td></td><td align="right">100</td><td align="right">100</td></tr><tr><td>t2</td><td></td><td>更新余额为80并提交</td><td align="right"></td><td align="right"></td></tr><tr><td>t3</td><td>再次普通查询</td><td></td><td align="right">80</td><td align="right">100</td></tr></tbody></table>
-<p>RC第二次查询使用较新的快照，能看见B已提交的80；RR沿用此前快照，仍看到100。这个时间线限定了“普通一致性读”和“A没有自己修改”，不能直接推广到所有SQL。</p>
-<span id="section-旧版本怎样保留下来读取又怎样找到它" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-undo版本链与read-view的可见性判断">undo版本链与Read View的可见性判断</h2>
-<p>前面的100和80需要有实际的存储依据。InnoDB的聚簇索引记录带有最后修改事务等内部信息；更新产生的undo记录保留恢复旧版本所需的信息，记录中的回滚指针把这些信息关联起来。<strong>快照是判断版本可见性的依据，并不是在第一次SELECT时把整个数据库复制一份。</strong></p>
-<p>把余额的变化简化为一条版本链：当前记录为80，沿undo可以重建更新前的100。A的RR快照建立在B提交之前，那么B产生的80对这份快照不可见，读取需要继续寻找可见的旧版本，最终得到100。RC下A第二次查询建立新快照，B已经提交，因此80可以被这次查询看到。</p>
-<p>实现中的<strong>Read View（读视图）</strong>描述创建视图时的事务可见性边界，包括当时仍活跃的事务等信息。判断不能只比较数据的业务时间戳，也不能仅以“事务ID比较小”推出该版本已提交；创建视图时仍未结束的事务需要单独考虑。本文先用这套可见性关系理解读取结果，不把具体源码字段名当作所有数据库通用接口。</p>
-<p>undo同时承担事务回滚和多版本读取所需的信息保存，但两种用途的保留要求不同。已提交事务的旧版本也可能仍被长事务使用，不能提交后立刻全部清除。<strong>长期不结束的快照读取可能延迟旧版本清理</strong>；排查历史版本积压时，需要检查长事务，而不只看当前还有多少写入。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-multi-versioning.html" rel="noopener noreferrer">InnoDB多版本机制与undo保留</a></p>
-<span id="section-当前修改为什么不能照搬旧快照" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-当前记录的修改与任务领取条件">当前记录的修改与任务领取条件</h2>
-<p>如果A接着执行更新，数据库需要协调当前记录上的写入冲突，不能允许它只凭旧快照绕过别人已经完成的修改。锁定读和DML的行为，也不能直接套用前面普通SELECT的快照规则。</p>
-<p>例如A的快照里某些行还不存在，但B已经插入并提交，A后续的UPDATE在相应条件下仍可能影响这些当前行。A自己的修改又会对后续读取可见。因此，混合普通快照读取与修改时，不能期待所有观察始终等同于某个完全静止的历史数据库。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-consistent-read.html" rel="noopener noreferrer">一致性读与DML的区别</a></p>
-<p>领取任务时，一个常见做法是条件更新：</p>
-<div class="code-block"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">UPDATE</span> task
+<table data-desk-line="20"><thead><tr><th>时刻</th><th>会话A</th><th>会话B</th><th align="right">A在RC下</th><th align="right">A在RR下</th></tr></thead><tbody><tr><td>t0</td><td>开始事务</td><td></td><td align="right">尚未查询</td><td align="right">尚未查询</td></tr><tr><td>t1</td><td>第一次查询余额</td><td></td><td align="right">100</td><td align="right">100</td></tr><tr><td>t2</td><td></td><td>更新余额为80并提交</td><td align="right"></td><td align="right"></td></tr><tr><td>t3</td><td>再次普通查询</td><td></td><td align="right">80</td><td align="right">100</td></tr></tbody></table>
+<p data-desk-line="27">对照上面这张时间线就能看出两者的分水岭：在 RC 下，会话 A 第二次查询时会重新取一份最新快照，因此能够看见会话 B 刚刚提交的 80；而在 RR 下，会话 A 沿用了第一次查询时建立的旧快照，所以即使 B 已经提交，A 再次普通查询时看到的依然是 100。</p>
+<p data-desk-line="29">不过一定要留心这个结论的适用前提：它限定在“普通一致性读”，并且要求“会话 A 自己没有修改过数据”，不能直接把这套结果套用到锁定读或修改语句上。</p>
+<span id="section-旧版本怎样保留下来读取又怎样找到它" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-undo版本链与read-view的可见性判断" data-desk-line="31">undo版本链与Read View的可见性判断</h2>
+<p data-desk-line="33">刚才看到的 100 和 80 在引擎内部并不是凭空变出来的。InnoDB 的聚簇索引行记录里藏着最近一次修改它的事务等内部标记；每次数据被更新时，引擎都会生成对应的 undo 日志，用来保留恢复更新前旧版本所需的信息，再由行记录上的回滚指针把新旧版本串成一条版本链。</p>
+<p data-desk-line="35">因此，<strong>所谓建立快照，本质上只是定下一份判断“哪个版本允许被看见”的边界规则，而不是在第一次执行 SELECT 时把整座数据库真的拷贝一份出来</strong>。</p>
+<p data-desk-line="37">当前记录里的余额是 80。沿着回滚指针，InnoDB 可以用 undo 日志重建出修改前的旧版本 100。</p>
+<p data-desk-line="39">在 RR 下，会话 A 第一次查询时 B 还没有提交，所以 B 写入的 80 对这份快照不可见。A 再次查询时会沿版本链查找，读到可见的旧版本 100。换成 RC，A 第二次查询时会重新建立快照，这时 B 已经提交，A 就能读到 80。</p>
+<p data-desk-line="41">引擎内部用来记录这份快照边界的结构，就是 <strong>Read View（读视图）</strong>。它记录了生成快照那一刻有哪些事务还在活跃尚未提交等边界信息。所以判断一个版本能不能看，既不能光看记录上的业务时间字段，也不能简单以为“某条记录的事务 ID 更小，就说明它已经提交了”——哪怕事务 ID 很小，只要在建立 Read View 的那一刻它还没有结束，它的修改一样不能直接看见。这里先借这套可见性规则理解查询行为，不把特定版本的源码内部字段当成所有数据库的通用接口。</p>
+<p data-desk-line="43">undo同时承担事务回滚和多版本读取所需的信息保存，但两种用途的保留要求不同。已提交事务的旧版本也可能仍被长事务使用，不能提交后立刻全部清除。<strong>长期不结束的快照读取可能延迟旧版本清理</strong>；排查历史版本积压时，需要检查长事务，而不只看当前还有多少写入。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-multi-versioning.html" rel="noopener noreferrer">InnoDB多版本机制与undo保留</a></p>
+<span id="section-当前修改为什么不能照搬旧快照" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-当前记录的修改与任务领取条件" data-desk-line="45">当前记录的修改与任务领取条件</h2>
+<p data-desk-line="47">看完“只读不改”的一致性快照读，再看第二个核心问题：当会话 A 紧接着要发起修改，或者用加锁方式读取数据时，情况会怎样变化？</p>
+<p data-desk-line="49">一旦进入更新（DML）或锁定读，数据库面对的是已经发生的写入冲突，不能允许事务 A 拿着一份旧历史快照，去覆盖或者绕开事务 B 刚刚已经提交的修改。此时引擎采取的是读取最新已提交状态的“当前读”配合相应行锁，因此不能把前面普通 SELECT 的快照规则直接套过来。</p>
+<p data-desk-line="51">例如A的快照里某些行还不存在，但B已经插入并提交，A后续的UPDATE在相应条件下仍可能影响这些当前行。A自己的修改又会对后续读取可见。因此，混合普通快照读取与修改时，不能期待所有观察始终等同于某个完全静止的历史数据库。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-consistent-read.html" rel="noopener noreferrer">一致性读与DML的区别</a></p>
+<p data-desk-line="53">回到文章开头那个“两个工作者同时抢同一条待处理任务”的问题：既然普通一致性读看到任务还处于待处理状态，并不能阻止对方也同时看见，工程里更稳妥的做法是把判断和修改合在一起，直接使用一条条件更新语句来领取任务：</p>
+<div class="code-block" data-desk-line="55"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="55"><code class="hljs language-sql"><span class="hljs-keyword">UPDATE</span> task
 <span class="hljs-keyword">SET</span> status <span class="hljs-operator">=</span> <span class="hljs-string">'running'</span>, worker_id <span class="hljs-operator">=</span> :worker
 <span class="hljs-keyword">WHERE</span> id <span class="hljs-operator">=</span> :task_id <span class="hljs-keyword">AND</span> status <span class="hljs-operator">=</span> <span class="hljs-string">'pending'</span>;
 </code></pre></div>
-<p>这条语句把<strong>“任务仍待处理”作为修改条件</strong>。执行后，调用方再根据<strong>实际受影响行数</strong>判断是否领取成功，从而把状态判断与状态修改放在同一次数据库操作中完成。长任务还要考虑工作者崩溃、租约和重复执行，见<a href="/blog/backend-agent-s01-recovery/">Agent恢复中的多实例接管</a>。</p>
-<h2 id="section-幻读间隙锁与具体查询范围">幻读、间隙锁与具体查询范围</h2>
-<p><strong>幻读</strong>讨论的是同一查询条件下，符合条件的记录集合因并发插入或删除而变化。需要先明确读取方式：RR中的普通一致性读使用快照；范围锁定读取则可能通过记录锁与间隙相关锁限制并发插入。</p>
-<p>InnoDB在RR下的范围搜索可能使用next-key lock，它结合记录锁及其前方间隙；精确命中唯一索引记录的条件与范围搜索不同。RC通常减少相应间隙锁使用，但仍有外键检查、重复键检查等例外。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html" rel="noopener noreferrer">InnoDB隔离级别与锁范围</a></p>
-<p>因此，分析RR中的幻读时，需要说明具体的读取方式：<strong>普通一致性读通过快照维持结果稳定，范围锁定读则可能通过锁限制并发插入</strong>。索引、查询条件与执行计划变化，都可能影响实际锁范围和竞争程度。</p>
-<p>死锁则来自多个事务循环等待彼此持有的资源。数据库检测并回滚一个事务后，业务仍需决定是否可以重试整个事务。统一访问顺序、缩短事务和减少锁范围有助于降低冲突；业务仍需要保留死锁发生后的失败处理与重试路径。</p>
-<h2 id="section-面试问答隔离级别与mvcc锁的关系">面试问答：隔离级别与MVCC、锁的关系</h2>
-<p><span id="q-FQ-doxcnsmCVEvjUPprLK06S4ptyAd" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnsmCVEvjUPprLK06S4ptyAd"></a></p>
-<blockquote>
+<p data-desk-line="61">这条语句把<strong>“任务仍待处理”作为修改条件</strong>。执行后，调用方再根据<strong>实际受影响行数</strong>判断是否领取成功，从而把状态判断与状态修改放在同一次数据库操作中完成。长任务还要考虑工作者崩溃、租约和重复执行，见<a href="/blog/backend-agent-s01-recovery/">Agent恢复中的多实例接管</a>。</p>
+<h2 id="section-幻读间隙锁与具体查询范围" data-desk-line="63">幻读、间隙锁与具体查询范围</h2>
+<p data-desk-line="65">除了同一行记录上的余额或状态冲突，并发事务里还常讨论<strong>幻读</strong>——也就是在同一个事务里先后用相同的条件查询两次，结果符合条件的记录集合因为别的事务并发插入或删除了数据而发生变化。要说清会不会发生幻读，同样得先分清使用的是哪一种读取方式：在 RR 下，普通一致性读靠复用快照保持结果稳定；而如果是范围锁定读，则会通过记录锁和间隙相关锁来限制其他事务在范围内插入新行。</p>
+<p data-desk-line="67">InnoDB在RR下的范围搜索可能使用next-key lock，它结合记录锁及其前方间隙；精确命中唯一索引记录的条件与范围搜索不同。RC通常减少相应间隙锁使用，但仍有外键检查、重复键检查等例外。<a href="https://dev.mysql.com/doc/refman/8.4/en/innodb-transaction-isolation-levels.html" rel="noopener noreferrer">InnoDB隔离级别与锁范围</a></p>
+<p data-desk-line="69">所以，讨论 RR 隔离级别下会不会看到预期外的新行，必须把读取方式交代清楚：<strong>普通一致性读依靠快照维持结果集合稳定，范围锁定读则通过加锁限制范围内的并发插入</strong>。此外，表上有没有合适索引、查询条件怎么写，以及优化器最终选出的执行计划，都会直接改变实际加锁的范围大小和并发冲突程度。</p>
+<p data-desk-line="71">只要引入了锁，并发事务之间就可能出现死锁——也就是两个或更多事务各自握着一部分锁，同时又在等对方手里持有的锁。数据库检测到死锁循环后，通常会主动选一个事务回滚以解开僵局，但被回滚的业务代码接下来能不能整体重试、该怎样收尾，还是得由应用程序自己决定。平时尽量让多笔事务按统一的顺序访问资源、缩短事务持有锁的时间、缩小锁范围，都可以减少冲突概率；但即便如此，业务代码里依然要保留死锁报错后的失败处理与可重试路径。</p>
+<h2 id="section-面试问答隔离级别与mvcc锁的关系" data-desk-line="73">面试问答：隔离级别与MVCC、锁的关系</h2>
+<p data-desk-line="75"><span id="q-FQ-doxcnsmCVEvjUPprLK06S4ptyAd" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnsmCVEvjUPprLK06S4ptyAd"></a></p>
+<blockquote data-desk-line="77">
 <p>MySQL 事务的隔离级别有哪些</p>
 </blockquote>
-<p><strong>回答：</strong> InnoDB支持读未提交、读已提交、可重复读和串行化。读未提交允许观察到未提交修改；读已提交的普通一致性读每次使用新快照；可重复读的普通一致性读通常复用同一事务首次一致性读的快照；串行化施加更强约束，具体读锁行为还与事务和autocommit设置有关。</p>
-<p>区别应结合并发时序说明。例如A先读100，B更新为80并提交，A再普通查询：在本文前提下RC读80，RR仍读100。但A自己的修改、锁定读和DML不能简单套用这个结果。隔离级别决定可观察行为，MVCC和锁分别参与版本可见性与冲突协调。</p>
-<p>选择级别要根据业务不变量和负载验证。即使使用RR，先查余额再在应用里计算新值、随后覆盖写回，也不能仅凭级别名称断言不会丢失业务更新。应采用合适的原子条件更新、锁定或版本校验，并检查失败分支。</p>
-<p><strong>延伸追问（自拟）：隔离越强是否越好？</strong> 更强的约束通常会影响并发、等待或重试成本。应先明确哪些并发现象会破坏业务，再选择数据库机制，不能只按名称排序。</p>
-<p>原问ID：<code>FQ-doxcnsmCVEvjUPprLK06S4ptyAd</code>。出处：<a href="https://www.nowcoder.com/discuss/920033557844688896" rel="noopener noreferrer">原始面经</a>。</p>
-<p><span id="q-FQ-doxcnZb59XiNpJQVG1qsBZk4IMp" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnZb59XiNpJQVG1qsBZk4IMp"></a></p>
-<blockquote>
+<p data-desk-line="79"><strong>回答：</strong> InnoDB支持读未提交、读已提交、可重复读和串行化。读未提交允许观察到未提交修改；读已提交的普通一致性读每次使用新快照；可重复读的普通一致性读通常复用同一事务首次一致性读的快照；串行化施加更强约束，具体读锁行为还与事务和autocommit设置有关。</p>
+<p data-desk-line="81">区别应结合并发时序说明。例如A先读100，B更新为80并提交，A再普通查询：在本文前提下RC读80，RR仍读100。但A自己的修改、锁定读和DML不能简单套用这个结果。隔离级别决定可观察行为，MVCC和锁分别参与版本可见性与冲突协调。</p>
+<p data-desk-line="83">选择级别要根据业务不变量和负载验证。即使使用RR，先查余额再在应用里计算新值、随后覆盖写回，也不能仅凭级别名称断言不会丢失业务更新。应采用合适的原子条件更新、锁定或版本校验，并检查失败分支。</p>
+<p data-desk-line="85"><strong>延伸追问（自拟）：隔离越强是否越好？</strong> 更强的约束通常会影响并发、等待或重试成本。应先明确哪些并发现象会破坏业务，再选择数据库机制，不能只按名称排序。</p>
+<p data-desk-line="87">原问ID：<code>FQ-doxcnsmCVEvjUPprLK06S4ptyAd</code>。出处：<a href="https://www.nowcoder.com/discuss/920033557844688896" rel="noopener noreferrer">原始面经</a>。</p>
+<p data-desk-line="89"><span id="q-FQ-doxcnZb59XiNpJQVG1qsBZk4IMp" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnZb59XiNpJQVG1qsBZk4IMp"></a></p>
+<blockquote data-desk-line="91">
 <p>MySQL 隔离级别、幻读和间隙锁有什么关系？</p>
 </blockquote>
-<p><strong>回答：</strong> 隔离级别规定并发读写的观察与约束；幻读是符合某条件的记录集合发生变化的一类现象；间隙锁是InnoDB控制索引记录之间插入的一种机制。三者分别是语义、现象和实现手段。</p>
-<p>在RR下，普通一致性读依靠快照维持相应结果的稳定；锁定范围读取可能使用next-key lock控制并发插入。精确唯一键查询与范围查询的锁范围不同，RC的间隙锁策略也与RR不同。因此分析是否会出现预期外记录，必须给出隔离级别、读取类型、索引、条件和事务时序。</p>
-<p>例如要独占处理一个数值范围内的任务，不能只重复普通SELECT并认为已经阻止别人插入；需要设计锁定或状态领取协议。即使阻止插入，也仍要处理其他事务持锁导致的等待和死锁。</p>
-<p><strong>延伸追问（自拟）：普通SELECT没有读到新行，是否证明新行无法插入？</strong> 不证明。它可能只是根据旧快照看不见；限制插入需要相应的并发控制机制。</p>
-<p>原问ID：<code>FQ-doxcnZb59XiNpJQVG1qsBZk4IMp</code>。出处：<a href="https://www.nowcoder.com/discuss/922660519729696768" rel="noopener noreferrer">原始面经</a>。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-recovery",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s01-recovery/","data-reading-start":"true","children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s07-transactions"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="93"><strong>回答：</strong> 隔离级别规定并发读写的观察与约束；幻读是符合某条件的记录集合发生变化的一类现象；间隙锁是InnoDB控制索引记录之间插入的一种机制。三者分别是语义、现象和实现手段。</p>
+<p data-desk-line="95">在RR下，普通一致性读依靠快照维持相应结果的稳定；锁定范围读取可能使用next-key lock控制并发插入。精确唯一键查询与范围查询的锁范围不同，RC的间隙锁策略也与RR不同。因此分析是否会出现预期外记录，必须给出隔离级别、读取类型、索引、条件和事务时序。</p>
+<p data-desk-line="97">例如要独占处理一个数值范围内的任务，不能只重复普通SELECT并认为已经阻止别人插入；需要设计锁定或状态领取协议。即使阻止插入，也仍要处理其他事务持锁导致的等待和死锁。</p>
+<p data-desk-line="99"><strong>延伸追问（自拟）：普通SELECT没有读到新行，是否证明新行无法插入？</strong> 不证明。它可能只是根据旧快照看不见；限制插入需要相应的并发控制机制。</p>
+<p data-desk-line="101">原问ID：<code>FQ-doxcnZb59XiNpJQVG1qsBZk4IMp</code>。出处：<a href="https://www.nowcoder.com/discuss/922660519729696768" rel="noopener noreferrer">原始面经</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"]}],["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s01-recovery",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s01-recovery/","data-reading-start":"true","children":"Agent基础02｜Agent中断恢复：检查点、请求幂等与外部结果核对"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s07-transactions"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

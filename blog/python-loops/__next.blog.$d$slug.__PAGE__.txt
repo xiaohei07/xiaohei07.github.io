@@ -1,62 +1,63 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T1ded,<span id="一循环语句" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一循环语句">（一）循环语句</h3>
-<p>程序在一般情况下是按顺序执行的，而循环语句允许我们执行一个代码块多次。</p>
-<p>Python中的循环允许嵌套。</p>
-<span id="二循环结构类型" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二循环结构类型">（二）循环结构类型</h3>
-<p>Python中提供了以下两种基础循环结构，注意，Python中没有do-while循环：</p>
-<ul>
+14:T2b74,<span id="一循环语句" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一循环语句" data-desk-line="2">（一）循环语句</h3>
+<p data-desk-line="4">平时写代码常常需要把同一套操作反复执行很多次——比如逐个打印名单里的每个名字，或者不断累加直到满足某个条件为止。如果靠复制粘贴代码不仅写起来繁琐，数据个数一变就得改代码。这时就需要靠循环语句，让同一段代码块按规则自动重复执行。</p>
+<p data-desk-line="6">Python中的循环允许嵌套。</p>
+<span id="二循环结构类型" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二循环结构类型" data-desk-line="8">（二）循环结构类型</h3>
+<p data-desk-line="10">Python提供了两种基础循环结构（注意，Python中没有单独的do-while先执行后判断循环）：一种用来按顺序遍历现成的序列或可迭代对象，另一种用来在条件满足时持续重复执行：</p>
+<ul data-desk-line="12">
 <li>for...in...</li>
 <li>while</li>
 </ul>
-<span id="1-for循环" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-for循环">1. for循环：</h4>
-<span id="1语句格式" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1语句格式">（1）语句格式：</h5>
-<p>for iterating_var in sequence:
+<span id="1-for循环" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-for循环" data-desk-line="15">1. for循环：</h4>
+<span id="1语句格式" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-1语句格式" data-desk-line="17">（1）语句格式：</h5>
+<p data-desk-line="19">for iterating_var in sequence:
 statements(s)</p>
-<p>iterating_val就是迭代变量，可以是一个变量或者一个索引，sequence则是一个序列，也就是循环体，而statement(s)对应了一个循环语句块，对应了循环执行内容。</p>
-<p>其逻辑为：将一个序列对应的表达式列表的第一项分配给迭代变量，然后执行循环语句块，完成后将表达式列表的下一项再分配给迭代变量，再次执行循环语句块，直到序列被完成。
-注意，迭代变量可以是序列的索引，利用索引和偏移量遍历序列。</p>
-<p>简单的例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>str = "love everyone"
-for char in str:
+<p data-desk-line="22">iterating_var就是迭代变量，用来接收每次遍历取出的值（也可以用来接收range产生的索引）；sequence是要遍历的序列或可迭代对象；statement(s)才是循环体代码块，对应每次循环要执行的操作。</p>
+<p data-desk-line="24">它的实际执行顺序是：先从序列里取出第一项赋给迭代变量并执行一遍循环体，接着取出下一项重新赋值给迭代变量再执行一遍循环体，如此依次推进，直到序列所有元素遍历结束（如果序列本身为空，循环体一次也不会进入）。
+当需要按位置遍历时，也可以让迭代变量遍历索引（比如配合range），再通过下标去访问序列元素。</p>
+<p data-desk-line="27">简单的例子如下：</p>
+<div class="code-block" data-desk-line="29"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="29"><code>message = "love everyone"
+for char in message:
     print(char,end=",")
 print()
 list1 = ["1","2","3",]
 for i in list1:
     print(i,end=",")
 </code></pre></div>
-<span id="2range" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2range">（2）range()：</h5>
-<p>range是一个函数，它返回的是一个可迭代对象，在for in循环中使用于创建数字序列。</p>
-<p>函数格式：<em><strong>range(stop)</strong></em>和<em><strong>range(start, stop[, step])</strong></em></p>
-<p>start表示计数初值，不输入默认为0，stop表示计数终值，必须指定，且不包括stop计数终值本身（因为实际上结束值表示的是下标），[,step]是指从初值到终值的步长，可以省略，默认值就是1。</p>
-<p>参数对应：一个参数——stop；两个参数——start和stop；三个参数——start，stop和step。</p>
-<p>注意事项：</p>
-<ul>
-<li>range()函数仅适用于整数，且所有参数都必须是整数类型。</li>
+<span id="2range" class="legacy-anchor" aria-hidden="true"></span><h5 id="section-2range" data-desk-line="39">（2）range()：</h5>
+<p data-desk-line="41">在for...in循环里，如果我们只是想按固定次数重复执行，或者按位置生成一串等差整数下标而不必手写整个列表，最常用的工具就是range()——它会返回一个惰性的可迭代整数序列对象。</p>
+<p data-desk-line="43">函数格式：<em><strong>range(stop)</strong></em>和<em><strong>range(start, stop[, step])</strong></em></p>
+<p data-desk-line="45"><code>start</code> 是起点，默认值为 0。<code>stop</code> 是终止边界，必须提供，结果不包含 <code>stop</code>。<code>step</code> 是步长，默认为 1。</p>
+<p data-desk-line="47">参数对应：一个参数——stop；两个参数——start和stop；三个参数——start，stop和step。</p>
+<p data-desk-line="49">注意事项：</p>
+<ul data-desk-line="51">
+<li><code>range()</code> 的参数应为整数或实现了 <code>__index__()</code> 的对象。</li>
 <li>range()函数的对应区间是左闭右开</li>
 <li>如果初值为0，步长为1，都可以省略，但不能只省略初值不省略步长。</li>
-<li>步长值可以为正数或负数，不得为零，初值必须能够通过步长值指向对方（不能越离越远）。</li>
+<li>步长可以为正数或负数，不能为零。方向相反时得到空的 <code>range</code>，例如 <code>list(range(1, 5, -1))</code> 的结果是 <code>[]</code>。</li>
 <li>用户可以按索引访问range()中的项目。</li>
 </ul>
-<p>简单的例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>for i in range(6):
+<p data-desk-line="57">简单的例子如下：</p>
+<div class="code-block" data-desk-line="59"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="59"><code>for i in range(6):
     print(i,end=' ')
 print()
 for i in range(3,8):
@@ -75,21 +76,22 @@ list2 = ["鸡", "你", "太", "美"]
 for index in range(len(list2)):
    print (list2[index],end=" ")
 </code></pre></div>
-<span id="2-while循环" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-while循环">2. while循环：</h4>
-<h5 id="section-1语句格式-1">（1）语句格式：</h5>
-<p><em><strong>while condition：</strong></em>
+<span id="2-while循环" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-while循环" data-desk-line="80">2. while循环：</h4>
+<h5 id="section-1语句格式-1" data-desk-line="82">（1）语句格式：</h5>
+<p data-desk-line="84"><em><strong>while condition：</strong></em>
 <em><strong>statements(s)</strong></em></p>
-<p>condition是判断条件，使用一个条件表达式来完成判断是否结束循环。</p>
-<p>判断条件为假时结束循环。</p>
-<p>while循环和for...in循环的不同之处在于while循环要先将循环变量初始化或者直接使用while True死循环，不能直接在表达式中定义变量。</p>
-<p>简单的例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>i =0
+<p data-desk-line="87">condition是循环条件（真假判断规则与条件分支相同）：每次准备进入循环体之前都会先求值判断一次，一轮执行完后再回到这里重新判断。正因如此，循环体内部通常需要改变影响条件的变量，否则条件始终为真就会一直运行下去，就像下面代码里的第二个循环必须主动跳出才能结束那样。</p>
+<p data-desk-line="89">条件为真时执行循环体，<strong>一旦条件为假就结束循环</strong>。</p>
+<p data-desk-line="91">与for...in自动从序列取元素不同，while循环通常需要先在循环外初始化判断变量（或者直接用while True配合break控制退出），条件表达式里不能用常规赋值语句来定义新变量。</p>
+<p data-desk-line="93">简单的例子如下：</p>
+<div class="code-block" data-desk-line="95"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="95"><code>i =0
 while i&#x3C;=10:
     print(i)
     i=i+1
-while i>2:
+while i > 2:
     print("enter the while1")
-while i&#x3C;2:
+    break  # i 仍然是 11，不主动退出就会一直循环
+while i &#x3C; 2:  # 条件不成立，跳过
     print("enter the while2")
 #运行结果：
 # 0
@@ -104,31 +106,30 @@ while i&#x3C;2:
 # 9
 # 10
 # enter the while1
-# enter the while1
-# enter the while1
-# ......
 
 j = 1
 while True:
     print(j)
-    j=j+1
+    if j == 5:
+        break
+    j += 1
 # 运行结果：
 # 1
 # 2
 # 3
 # 4
 # 5
-# ......
 </code></pre></div>
-<span id="3-循环和else配合使用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-循环和else配合使用">3. 循环和else配合使用：</h4>
-<p>for/while可以和else组合使用。</p>
-<p>格式：</p>
-<p><em><strong>循环语句</strong></em></p>
-<p><em><strong>else:</strong></em></p>
-<p>​	<em><strong>代码块</strong></em></p>
-<p>循环语句就是普通的for和while语句，而else中的语句会在循环正常执行完（即循环不是通过break跳出而中断的）的情况下执行.</p>
-<p>简单例子如下：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>for i in range(1,3):
+<span id="3-循环和else配合使用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-循环和else配合使用" data-desk-line="133">3. 循环和else配合使用：</h4>
+<p data-desk-line="135">在查找某样东西是否出现在序列里时，很多人会写一个标志位变量来判断“是不是中途找到并跳出了”；其实Python把for/while和else直接搭在一起就能完成这件事：</p>
+<p data-desk-line="137">格式：</p>
+<p data-desk-line="139"><em><strong>循环语句</strong></em></p>
+<p data-desk-line="141"><em><strong>else:</strong></em></p>
+<p data-desk-line="143">​	<em><strong>代码块</strong></em></p>
+<p data-desk-line="145">循环后的 <strong>else 在循环正常结束时执行</strong>。对 for 来说，就是迭代器已经耗尽。对 while 来说，就是循环条件为假。即使循环体一次也没运行，也可能走到 else。</p>
+<p data-desk-line="147">如果在这一层循环里执行了 break，就会跳过对应的 else。查找元素时，找到就 break，这样 else 里正好可以处理遍历完仍未找到的情况。</p>
+<p data-desk-line="149">简单例子如下：</p>
+<div class="code-block" data-desk-line="151"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="151"><code>for i in range(1,3):
     print(i)
 else:
     print("再多看一眼就会爆炸")
@@ -144,12 +145,12 @@ else:
 # 运行结果：
 # 1
 </code></pre></div>
-<span id="三breakcontinue和pass" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三breakcontinue和pass">（三）break，continue和pass</h3>
-<span id="1-break" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-break">1. break：</h4>
-<p>break说明的是退出循环，执行下一命令。</p>
-<p>对于嵌套循环，break退出的是当前代码块的循环，不会全部退出。</p>
-<p>例子：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>for i in "哎呦你干嘛":
+<span id="三breakcontinue和pass" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三breakcontinue和pass" data-desk-line="169">（三）break，continue和pass</h3>
+<span id="1-break" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-break" data-desk-line="171">1. break：</h4>
+<p data-desk-line="173">当循环途中已经达成目标（比如找到了目标字符），不想再继续剩下轮次时，就可以用break直接终止当前这层循环——不仅本轮剩下的语句不再运行，后续未遍历的元素以及配合使用的收尾分支也会一并跳过，直接去执行循环体后面的下一条语句。</p>
+<p data-desk-line="175">在嵌套循环里，break只会退出<strong>它所在的那一层循环</strong>，不会连带跳出外层循环。</p>
+<p data-desk-line="177">例子：</p>
+<div class="code-block" data-desk-line="179"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="179"><code>for i in "哎呦你干嘛":
     print(i)
     if(i=="干"):
         break
@@ -180,11 +181,11 @@ for i in range(1,8):
 # 2
 # 3
 </code></pre></div>
-<span id="2-continue" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-continue">2. continue：</h4>
-<p>立刻跳出本次循环，剩余语句也不执行，直接开始下一轮循环。</p>
-<p>嵌套循环逻辑同break。</p>
-<p>例子：</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>for i in "哎呦你干嘛":
+<span id="2-continue" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-continue" data-desk-line="212">2. continue：</h4>
+<p data-desk-line="214">如果遇到某个元素只想“略过这一项、后面几项照常处理”，就用continue——它会<strong>跳过本轮循环剩余的语句</strong>，直接回到循环开头进入下一轮遍历（或重新检查循环条件），但不会退出整个循环。</p>
+<p data-desk-line="216">在嵌套循环中，continue同样只作用于它所在的当前这一层循环。</p>
+<p data-desk-line="218">例子：</p>
+<div class="code-block" data-desk-line="220"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="220"><code>for i in "哎呦你干嘛":
     if(i=="干"):
         continue
     print(i)
@@ -204,27 +205,29 @@ for i in range(1,5):
 # 1
 # 2
 </code></pre></div>
-<span id="3-pass" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-pass">3. pass：</h4>
-<p>空语句，为了保持程序结构的完整性，不做任何事情，只用于占位。</p>
-<p>python3已经不需要必须使用空语句了，不举例子</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python基础——循环"}],["$","p",null,{"className":"article-deck","children":"结合遍历与计数示例，说明两类循环、循环中的 else，以及跳出和跳过操作"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-07-11","children":"2023-07-11"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,168"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一循环语句","text":"（一）循环语句","level":3},{"id":"section-二循环结构类型","text":"（二）循环结构类型","level":3},{"id":"section-1-for循环","text":"1. for循环：","level":4},{"id":"section-1语句格式","text":"（1）语句格式：","level":5},{"id":"section-2range","text":"（2）range()：","level":5},{"id":"section-2-while循环","text":"2. while循环：","level":4},{"id":"section-1语句格式-1","text":"（1）语句格式：","level":5},{"id":"section-3-循环和else配合使用","text":"3. 循环和else配合使用：","level":4},{"id":"section-三breakcontinue和pass","text":"（三）break，continue和pass","level":3},{"id":"section-1-break","text":"1. break：","level":4},{"id":"section-2-continue","text":"2. continue：","level":4},{"id":"section-3-pass","text":"3. pass：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<span id="3-pass" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-pass" data-desk-line="242">3. pass：</h4>
+<p data-desk-line="244">pass是空语句，什么都不做，仅用来维持语法结构完整（比如先占住循环体位置，后续再补逻辑）。</p>
+<p data-desk-line="246">在需要写出合法缩进代码块、但暂时还没有具体实现时，可以用pass占个位置（Python 3中语法上仍不能留空代码块，通常用pass占位）。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python基础——循环"]}],["$","p",null,{"className":"article-deck","children":"结合遍历与计数示例，说明两类循环、循环中的 else，以及跳出和跳过操作"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-07-11","children":"2023-07-11"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,765"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一循环语句","text":"（一）循环语句","level":3},{"id":"section-二循环结构类型","text":"（二）循环结构类型","level":3},{"id":"section-1-for循环","text":"1. for循环：","level":4},{"id":"section-1语句格式","text":"（1）语句格式：","level":5},{"id":"section-2range","text":"（2）range()：","level":5},{"id":"section-2-while循环","text":"2. while循环：","level":4},{"id":"section-1语句格式-1","text":"（1）语句格式：","level":5},{"id":"section-3-循环和else配合使用","text":"3. 循环和else配合使用：","level":4},{"id":"section-三breakcontinue和pass","text":"（三）break，continue和pass","level":3},{"id":"section-1-break","text":"1. break：","level":4},{"id":"section-2-continue","text":"2. continue：","level":4},{"id":"section-3-pass","text":"3. pass：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-loops","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——循环 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"结合遍历与计数示例，说明两类循环、循环中的 else，以及跳出和跳过操作。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-loops/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-functions-2/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——函数(二)"]}],["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"C++ 类型转换：四种转换符"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-loops"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——循环 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"结合遍历与计数示例，说明两类循环、循环中的 else，以及跳出和跳过操作。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-loops/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-functions-2/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——函数(二)"]}],["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"C++ 类型转换：四种转换符"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-loops"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

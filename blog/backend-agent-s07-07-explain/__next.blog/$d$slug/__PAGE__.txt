@@ -1,42 +1,45 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-20:"ViewportBoundary"
-21:I[887,[],"$20"]
-22:"MetadataBoundary"
-23:I[887,[],"$22"]
-24:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+22:"ViewportBoundary"
+23:I[7884,[],"$22"]
+24:"MetadataBoundary"
+25:I[7884,[],"$24"]
+26:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}],["$","p",null,{"className":"article-deck","children":"用隔离实例中的真实计划比较索引前后，区分估算行数、实际执行、覆盖索引和排序，再说明慢查询优化的完整路径"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,693"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","MySQL",{"href":"/blog/#tag=MySQL","children":"MySQL"}],["$","$L10","索引",{"href":"/blog/#tag=%E7%B4%A2%E5%BC%95","children":"索引"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-查询优化前的耗时定位与材料准备","text":"查询优化前的耗时定位与材料准备","level":2},{"id":"section-先建立能够手工核对结果的表","text":"先建立能够手工核对结果的表","level":2},{"id":"section-联合索引对等值筛选排序与覆盖访问的作用","text":"联合索引对等值筛选、排序与覆盖访问的作用","level":2},{"id":"section-rows与filtered的估算值及analyze的运行统计","text":"rows与filtered的估算值及ANALYZE的运行统计","level":2},{"id":"section-key_len与using-index的含义","text":"key_len与Using index的含义","level":2},{"id":"section-连接查询的中间结果与循环成本","text":"连接查询的中间结果与循环成本","level":2},{"id":"section-面试问答explain的主要字段与分析顺序","text":"面试问答：EXPLAIN的主要字段与分析顺序","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[7," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":"$L12"}],"$L13","$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined","$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"]}],["$","p",null,{"className":"article-deck","children":"用隔离实例中的真实计划比较索引前后，区分估算行数、实际执行、覆盖索引和排序，再说明慢查询优化的完整路径"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,491"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","MySQL",{"href":"/blog/#tag=MySQL","children":"MySQL"}],["$","$L11","索引",{"href":"/blog/#tag=%E7%B4%A2%E5%BC%95","children":"索引"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-查询优化前的耗时定位与材料准备","text":"查询优化前的耗时定位与材料准备","level":2},{"id":"section-先建立能够手工核对结果的表","text":"先建立能够手工核对结果的表","level":2},{"id":"section-联合索引对等值筛选排序与覆盖访问的作用","text":"联合索引对等值筛选、排序与覆盖访问的作用","level":2},{"id":"section-rows与filtered的估算值及analyze的运行统计","text":"rows与filtered的估算值及ANALYZE的运行统计","level":2},{"id":"section-key_len与using-index的含义","text":"key_len与Using index的含义","level":2},{"id":"section-连接查询的中间结果与循环成本","text":"连接查询的中间结果与循环成本","level":2},{"id":"section-面试问答explain的主要字段与分析顺序","text":"面试问答：EXPLAIN的主要字段与分析顺序","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/database-cache/","children":"数据库与缓存"}],["$","span",null,{"children":[7," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s07-index-query",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}]}],["$","li","backend-agent-s07-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}]}],["$","li","backend-agent-s07-cache-consistency",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-cache-consistency/","children":"数据库与缓存03｜数据库与缓存的一致性：更新顺序、旧值回填与失效处理"}]}],["$","li","backend-agent-s07-sql-semantics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-sql-semantics/","children":"数据库与缓存04｜SQL查询结果的含义：JOIN、NULL、排名与稳定分页"}]}],["$","li","backend-agent-s07-logs-recovery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-logs-recovery/","children":"数据库与缓存05｜数据库故障恢复：redo、undo、binlog与提交结果"}]}],["$","li","backend-agent-s07-redis-durability",{"children":"$L13"}],"$L14","$L15","$L16","$L17","$L18"]}]]}]]}],"$undefined",null,"$L19","$undefined","$L1a","$L1b","$L1c"]}],"$L1d"]}]]}],["$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s07-07-explain","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用隔离实例中的真实计划比较索引前后，区分估算行数、实际执行、覆盖索引和排序，再说明慢查询优化的完整路径。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-07-explain/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"ujNik9gtf2OWvA9nvhsIm"}
-28:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-2a:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2b:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]
-13:["$","li","backend-agent-s07-07-explain",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-07-explain/","aria-current":"page","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
-14:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
-15:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
-16:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
-17:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
-29:T28d2,<span id="section-优化前先确定慢在哪里" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-查询优化前的耗时定位与材料准备">查询优化前的耗时定位与材料准备</h2>
-<p>一个接口响应慢，可能耗时在连接池排队、锁等待、查询执行、结果传输或应用处理。<strong>EXPLAIN用于查看SQL的执行计划</strong>，帮助分析数据库准备怎样访问数据；接口调用链中其他部分的耗时，则需要结合对应的观测数据定位。</p>
-<p>先保留完整SQL、参数、表结构、索引、数据库版本和实际耗时。查询条件中的租户、时间范围与返回列都可能影响计划；把真实查询改成<code>SELECT * FROM table</code>再分析，已经不是同一个问题。</p>
-<p>本篇实验使用<strong>独立的MySQL8.0.35实例和6行任务数据</strong>，便于手工核对查询结果与访问方式。这个规模适合观察执行计划的变化，线上吞吐则需要结合实际数据与负载另行评估。</p>
-<h2 id="section-先建立能够手工核对结果的表">先建立能够手工核对结果的表</h2>
-<p>以下SQL在独立教学数据库中执行，表名要确认属于实验。真实业务库不要直接复制DROP或初始化语句。</p>
-<div class="code-block"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">CREATE TABLE</span> jobs (
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用隔离实例中的真实计划比较索引前后，区分估算行数、实际执行、覆盖索引和排序，再说明慢查询优化的完整路径。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s07-07-explain/"}]]}]}],null]}],null]}],"p":"$@27","v":null,"s":"$7"}},"a":"$@28","u":"$@29","b":"MZK1n_8nIDUkrOvp35qJe"}
+2a:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2c:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2d:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","children":"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"}]
+14:["$","li","backend-agent-s07-07-explain",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-07-explain/","aria-current":"page","children":"数据库与缓存07｜MySQL执行计划分析：六行数据的EXPLAIN与索引实验"}]}]
+15:["$","li","backend-agent-s07-08-two-sessions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","children":"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"}]}]
+16:["$","li","backend-agent-s07-09-redis-encoding",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-09-redis-encoding/","children":"数据库与缓存09｜Redis的内存组织：紧凑编码、跳表与容量估算"}]}]
+17:["$","li","backend-agent-s07-10-cache-protection",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-10-cache-protection/","children":"数据库与缓存10｜缓存失效后的数据库保护：穿透、击穿、雪崩与回源合并"}]}]
+18:["$","li","backend-agent-s07-11-multilevel-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s07-11-multilevel-cache/","children":"数据库与缓存11｜本地缓存与Redis的协同：版本、失效通知和断线恢复"}]}]
+2b:T35db,<span id="section-优化前先确定慢在哪里" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-查询优化前的耗时定位与材料准备" data-desk-line="2">查询优化前的耗时定位与材料准备</h2>
+<p data-desk-line="4">线上接口突然变慢时，第一反应多半会去怀疑 SQL 没走索引。但一次请求耗时的去向有很多：连接池排队、事务锁等待、数据库执行查询、结果网络传输，甚至应用层自己的组装处理，都可能拉长总时间。</p>
+<p data-desk-line="6">在需要判断数据库本身准备怎样查数据时，<strong>EXPLAIN 用来查看一条 SQL 的执行计划</strong>，帮助我们看清优化器打算走全表扫描还是走索引、要不要额外排序；至于调用链上其他阶段的耗时，则需要结合各自的监控与日志观测来分段定位。</p>
+<p data-desk-line="8">先保留原 SQL、实际传入的参数、表结构、索引、数据库版本和实测耗时。哪怕只改了租户、时间范围或 SELECT 后面列出的字段，优化器也可能选择不同的执行计划。比如把原查询简化成 <code>SELECT * FROM table</code>，原本只读索引就能拿到的字段，现在可能还需要回表。用这份结果就很难解释原查询为什么慢了。</p>
+<p data-desk-line="10">为了方便把逻辑结果和计划字段对照清楚，本篇实验采用<strong>独立的 MySQL8.0.35 实例和 6 行任务数据</strong>。这个极小的数据规模，只用来手工核对“查询返回哪几行”以及“加索引前后执行计划字段怎么变”；至于线上真实吞吐和性能收益，不能拿这几行小表做结论，必须放到真实数据分布与并发负载下另行评估。</p>
+<h2 id="section-先建立能够手工核对结果的表" data-desk-line="12">先建立能够手工核对结果的表</h2>
+<p data-desk-line="14">下面这组建表和查询语句只在独立的实验数据库里执行，动手前请先确认表名和库名都属于测试环境，切勿直接把建表或初始化脚本复制到真实业务库里执行：</p>
+<div class="code-block" data-desk-line="16"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="16"><code class="hljs language-sql"><span class="hljs-keyword">CREATE TABLE</span> jobs (
     id <span class="hljs-type">INT</span> <span class="hljs-keyword">PRIMARY KEY</span>,
     tenant_id <span class="hljs-type">INT</span> <span class="hljs-keyword">NOT NULL</span>,
     status <span class="hljs-type">VARCHAR</span>(<span class="hljs-number">12</span>) <span class="hljs-keyword">NOT NULL</span>,
@@ -57,15 +60,15 @@ EXPLAIN <span class="hljs-keyword">SELECT</span> id, created_at
 <span class="hljs-keyword">ORDER</span> <span class="hljs-keyword">BY</span> created_at <span class="hljs-keyword">DESC</span>, id <span class="hljs-keyword">DESC</span>
 LIMIT <span class="hljs-number">2</span>;
 </code></pre></div>
-<p>符合条件的是1、2、5，按时间倒序应返回5、2。id作为第二排序键，让相同时间下也有明确顺序。先确认结果语义，再比较访问方式，避免得到一个更快但返回错数据的查询。</p>
-<p>本轮索引前的计划显示<code>type=ALL</code>，估算<code>rows=6</code>，Extra包含<code>Using where; Using filesort</code>。这说明计划扫描表并筛选，再完成相应排序。<strong>filesort是额外排序机制的标记，不表示一定把数据写到了磁盘。</strong></p>
-<span id="section-联合索引怎样同时服务筛选与排序" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-联合索引对等值筛选排序与覆盖访问的作用">联合索引对等值筛选、排序与覆盖访问的作用</h2>
-<p>增加索引：</p>
-<div class="code-block"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-sql"><span class="hljs-keyword">CREATE</span> INDEX ix_jobs
+<p data-desk-line="39">对照前面插入的那几行数据手工核对一遍：满足租户和状态条件的记录编号是 1、2、5，按时间倒序取两条应当返回 5、2。这里把 id 加为第二排序键，是为了让时间相同的记录也有确定的先后次序。优化前先确认逻辑结果正确，再去比较执行计划里的访问方式，才能避免调出一个跑得更快、返回数据却错了的查询。</p>
+<p data-desk-line="41">在还没有建联合索引之前，这轮实测跑出来的执行计划显示 <code>type=ALL</code>，估算 <code>rows=6</code>，Extra 列带着 <code>Using where; Using filesort</code>。这说明优化器目前打算做全表扫描并按条件过滤，然后再对结果执行额外排序。顺便澄清一个常见的字面误会：<strong>filesort 只是表示执行期间触发了额外排序步骤，并不代表就一定要把数据写到磁盘临时文件里</strong>。</p>
+<span id="section-联合索引怎样同时服务筛选与排序" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-联合索引对等值筛选排序与覆盖访问的作用" data-desk-line="43">联合索引对等值筛选、排序与覆盖访问的作用</h2>
+<p data-desk-line="45">增加索引：</p>
+<div class="code-block" data-desk-line="47"><div class="code-toolbar"><span>sql</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="47"><code class="hljs language-sql"><span class="hljs-keyword">CREATE</span> INDEX ix_jobs
 <span class="hljs-keyword">ON</span> jobs(tenant_id, status, created_at, id);
 </code></pre></div>
-<p>前两列对应等值条件。对于选定的租户和状态，后续created_at、id形成所需顺序，反向扫描可以得到倒序结果。返回列都在相应索引记录中，计划还可以利用覆盖访问。</p>
-<p>这次实验得到的计划对比如下：</p>
+<p data-desk-line="52">来看这个新加的联合索引怎样和查询对应起来：前两列刚好匹配查询里的等值筛选条件；当租户和状态固定下来之后，紧跟在后面的 created_at 与 id 本身就构成了要求的有序序列，索引只需反向扫描就能拿到倒序结果。同时由于查询要返回的列都已经包含在索引记录里，执行计划还可以直接利用覆盖访问而无需回表。</p>
+<p data-desk-line="54">这次实验得到的计划对比如下：</p>
 
 
 
@@ -101,41 +104,42 @@ LIMIT <span class="hljs-number">2</span>;
 
 
 
-<table><thead><tr><th>字段</th><th>索引前</th><th>索引后</th></tr></thead><tbody><tr><td>type</td><td>ALL</td><td>ref</td></tr><tr><td>key</td><td>NULL</td><td>ix_jobs</td></tr><tr><td>rows估算</td><td>6</td><td>3</td></tr><tr><td>filtered估算</td><td>16.67</td><td>100.00</td></tr><tr><td>Extra</td><td>Using where; Using filesort</td><td>Backward index scan; Using index</td></tr></tbody></table>
-<p>这张表是特定版本与六行数据上的结果。数据量、统计信息和分布变化后，优化器可能作出不同选择；小表选择全扫描也可能合理，不能把计划字段当成固定答案。</p>
-<span id="section-rowsfiltered和actual-rows怎样区别" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-rows与filtered的估算值及analyze的运行统计">rows与filtered的估算值及ANALYZE的运行统计</h2>
-<p>传统EXPLAIN中的<strong>rows是优化器预计要检查的行数</strong>，filtered是表条件过滤后预计保留的百分比。例如rows=1000、filtered=10，估计向后续阶段提供100行；它不是已经实测扫描了1000行。<a href="https://dev.mysql.com/doc/refman/8.4/en/explain-output.html" rel="noopener noreferrer">EXPLAIN字段</a></p>
-<p>EXPLAIN ANALYZE会实际执行支持的语句并给出运行统计，应先确认语句和环境适合执行。本实验对同一SELECT得到覆盖索引反向查找、实际返回2行、loops=1。LIMIT允许找到所需行后停止，因此估算候选3行与实际产出2行并不冲突。<a href="https://dev.mysql.com/doc/refman/8.0/en/explain.html" rel="noopener noreferrer">MySQL8.0 EXPLAIN与ANALYZE</a></p>
-<p>多层循环连接中的rows和time还要结合loops理解，不能把每个节点的平均值直接当成整条查询的总量。一次运行的微秒级差异也受缓存与计时扰动影响，本篇不据此计算“性能提升多少倍”。</p>
-<span id="section-key_len和覆盖索引不能只看数字" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-key_len与using-index的含义">key_len与Using index的含义</h2>
-<p>key_len受字段类型、字符集、可空性和实际使用的键部分影响。它可以辅助判断联合索引使用情况，但需要结合访问条件和执行计划，不能只用“长度最大就最好”判断。</p>
-<p><strong>Using index通常表示可以从索引取得所需列</strong>，它不等于用了某个索引就必然出现，也不等于所有MVCC场景都永远无需额外检查。具体索引与可见性关系见<a href="/blog/backend-agent-s07-index-query/">索引基础</a>。</p>
-<p>如果返回正文大字段，索引可能无法覆盖，需要回表；如果时间字段套函数，优化器是否可转换要按版本与表达式判断。改成半开时间区间往往更利于表达边界，但仍要保持时区和日期语义。</p>
-<span id="section-连接查询怎样继续分析" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-连接查询的中间结果与循环成本">连接查询的中间结果与循环成本</h2>
-<p>两个表连接时，先确认连接条件和期望基数，再看驱动侧筛选能否减少后续工作。若每行都触发大量被连接表扫描，即使单次查找看起来不贵，总循环成本也可能很高。</p>
-<p>有索引不代表选择性高。一个状态字段只有两个值，查询命中大多数行时，索引收益可能有限；联合索引应围绕实际过滤、排序和返回列设计。增加索引还会增加写入和空间成本，所以需要比较读写负载，而不是给每列都建索引。</p>
-<p>最后还要复查返回行数、锁等待和接口耗时。执行计划改善是优化证据的一部分，不能取代业务正确性与完整请求链的验证。</p>
-<span id="section-面试问答explain关注哪些字段" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试问答explain的主要字段与分析顺序">面试问答：EXPLAIN的主要字段与分析顺序</h2>
-<p><span id="q-FQ-doxcncW6HvvlDZkbtu2eGRGAtUe" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcncW6HvvlDZkbtu2eGRGAtUe"></a></p>
-<blockquote>
+<table data-desk-line="56"><thead><tr><th>字段</th><th>索引前</th><th>索引后</th></tr></thead><tbody><tr><td>type</td><td>ALL</td><td>ref</td></tr><tr><td>key</td><td>NULL</td><td>ix_jobs</td></tr><tr><td>rows估算</td><td>6</td><td>3</td></tr><tr><td>filtered估算</td><td>16.67</td><td>100.00</td></tr><tr><td>Extra</td><td>Using where; Using filesort</td><td>Backward index scan; Using index</td></tr></tbody></table>
+<p data-desk-line="64">需要强调的是，上面那张对照表记录的只是这一个数据库版本、在这六行实验数据上跑出来的计划结果。一旦表的数据量放大、统计信息更新或者字段分布改变，优化器完全可能挑出别的执行路径；另外表非常小时，优化器直接选全表扫描也完全合理，不能把某组 EXPLAIN 字段值当成放之四海而皆准的固定答案。</p>
+<span id="section-rowsfiltered和actual-rows怎样区别" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-rows与filtered的估算值及analyze的运行统计" data-desk-line="66">rows与filtered的估算值及ANALYZE的运行统计</h2>
+<p data-desk-line="68">传统EXPLAIN中的<strong>rows是优化器预计要检查的行数</strong>，filtered是表条件过滤后预计保留的百分比。例如rows=1000、filtered=10，估计向后续阶段提供100行；它不是已经实测扫描了1000行。<a href="https://dev.mysql.com/doc/refman/8.4/en/explain-output.html" rel="noopener noreferrer">EXPLAIN字段</a></p>
+<p data-desk-line="70">EXPLAIN ANALYZE会实际执行支持的语句并给出运行统计，应先确认语句和环境适合执行。本实验对同一SELECT得到覆盖索引反向查找、实际返回2行、loops=1。LIMIT允许找到所需行后停止，因此估算候选3行与实际产出2行并不冲突。<a href="https://dev.mysql.com/doc/refman/8.0/en/explain.html" rel="noopener noreferrer">MySQL8.0 EXPLAIN与ANALYZE</a></p>
+<p data-desk-line="72">查看 EXPLAIN ANALYZE 这类实际运行统计时，如果遇到多层嵌套循环连接，每个节点的 rows 和 time 必须结合 loops 次数一起算，不能把单次平均值直接当作整条查询的总耗时或总行数。另外，小表上单次运行的微秒级波动会受缓存状态和计时扰动影响，本篇也不据此推算“性能提升了多少倍”。</p>
+<span id="section-key_len和覆盖索引不能只看数字" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-key_len与using-index的含义" data-desk-line="74">key_len与Using index的含义</h2>
+<p data-desk-line="76">另一个常用来读计划的字段是 key_len。它的字节数受字段类型、字符集编码、是否允许为 NULL 以及本次实际用到联合索引的前几列影响。因此 key_len 能帮我们验证联合索引实际用上了多少前缀，但必须对照具体的访问条件和完整计划来看，不能简单觉得“长度越大就越好”。</p>
+<p data-desk-line="78"><strong>Using index通常表示可以从索引取得所需列</strong>，它不等于用了某个索引就必然出现，也不等于所有MVCC场景都永远无需额外检查。具体索引与可见性关系见<a href="/blog/backend-agent-s07-index-query/">索引基础</a>。</p>
+<p data-desk-line="80">此外还要留意两个会影响计划的写法细节：第一，如果查询里还附带返回一个很大的正文文本字段，索引通常难以全部覆盖，就还是得回表取数；第二，如果过滤条件里在时间字段外面套了函数，优化器能不能改写或利用索引，需要按具体版本和表达式来核对。平时把范围过滤改写成半开时间区间更利于清晰表达边界，但改写前后一定要核对时区和日期包含语义有没有变。</p>
+<span id="section-连接查询怎样继续分析" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-连接查询的中间结果与循环成本" data-desk-line="82">连接查询的中间结果与循环成本</h2>
+<p data-desk-line="84">当查询从单表扩展到多表连接时，看执行计划要先把驱动顺序和连接基数理顺：先确认连接条件有没有写对、每边预期留下多少行，再检查外层驱动表的过滤条件能不能把进入内层查找的行数压下来。否则只要外层送出的每一行都触发内层大量扫描，就算单次内层查找看起来代价不高，乘上总循环次数后整条查询依然会慢下来。</p>
+<p data-desk-line="86">还要注意，表上建了索引并不代表查询筛选就有高选择性。比如一个状态字段拢共只有两个取值，某次查询刚好命中表里大多数行时，顺着二级索引回表的成本甚至可能高于直接全表扫；联合索引应当围绕真实查询的高频过滤、排序和覆盖列来设计。同时每一条新索引都会带来磁盘占用和写入维护开销，需要结合读写比例做取舍，而不是给每一列都单独建一个索引。</p>
+<p data-desk-line="88">调完索引并看到执行计划变好看之后，最后别忘了回头复查三件事：查询返回的行数和顺序有没有变、线上并发下有没有引发新的锁等待，以及整条接口的端到端耗时有没有真正降下来。EXPLAIN 的计划改善只是排查链条里的一份证据，不能取代业务正确性与完整请求链路的验证。</p>
+<span id="section-面试问答explain关注哪些字段" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试问答explain的主要字段与分析顺序" data-desk-line="90">面试问答：EXPLAIN的主要字段与分析顺序</h2>
+<p data-desk-line="92"><span id="q-FQ-doxcncW6HvvlDZkbtu2eGRGAtUe" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcncW6HvvlDZkbtu2eGRGAtUe"></a></p>
+<blockquote data-desk-line="94">
 <p>4、sql优化，说说explain需要关注哪些参数？</p>
 </blockquote>
-<p><strong>回答：</strong> 先核对SQL、参数、表结构和版本，再关注访问类型type、可能与实际选择的索引possible_keys/key、key_len、估算rows和filtered，以及Extra中的排序、临时表、覆盖访问等信息。连接查询还要看各表顺序、连接条件和预计中间结果。</p>
-<p>本例只用主键时扫描6行并排序，增加匹配等值筛选和排序的联合索引后，计划改为ref访问及覆盖反向扫描。rows仍是估算；使用EXPLAIN ANALYZE可以观察实际行数与循环，但它会执行查询，且小数据时间不能代表线上吞吐。</p>
-<p><strong>延伸追问（自拟）：看到ALL就一定要强制索引吗？</strong> 不一定。表很小或大多数行都要读取时，全扫描可能合理。先比较估算、实际工作量和查询目的，再考虑统计信息与索引设计。</p>
-<p>原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>，实验的原始计划与输出见<a href="/media/backend-agent-series/mysql-results.json">MySQL实验结果</a>。</p>18:["$","$L28",null,{"html":"$29","zoomImages":false}]
-19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-redis-durability/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-index-query",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-index-query/","data-reading-start":"true","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-1a:["$","$L2a",null,{"contentId":"backend-agent-s07-07-explain"}]
-1b:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1c:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1e:["$","$L2b",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
-27:true
+<p data-desk-line="96"><strong>回答：</strong> 先核对SQL、参数、表结构和版本，再关注访问类型type、可能与实际选择的索引possible_keys/key、key_len、估算rows和filtered，以及Extra中的排序、临时表、覆盖访问等信息。连接查询还要看各表顺序、连接条件和预计中间结果。</p>
+<p data-desk-line="98">本例只用主键时扫描6行并排序，增加匹配等值筛选和排序的联合索引后，计划改为ref访问及覆盖反向扫描。rows仍是估算；使用EXPLAIN ANALYZE可以观察实际行数与循环，但它会执行查询，且小数据时间不能代表线上吞吐。</p>
+<p data-desk-line="100"><strong>延伸追问（自拟）：看到ALL就一定要强制索引吗？</strong> 不一定。表很小或大多数行都要读取时，全扫描可能合理。先比较估算、实际工作量和查询目的，再考虑统计信息与索引设计。</p>
+<p data-desk-line="102">原问见<a href="/media/backend-agent-series/questions.json">逐题映射</a>，实验的原始计划与输出见<a href="/media/backend-agent-series/mysql-results.json">MySQL实验结果</a>。</p>19:["$","$L2a",null,{"html":"$2b","zoomImages":false}]
+1a:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-redis-durability/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"数据库与缓存06｜Redis数据的保存与恢复：数据类型、RDB、AOF与复制"]}],["$","$L10",null,{"href":"/blog/backend-agent-s07-08-two-sessions/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"数据库与缓存08｜MySQL双会话实验：RC与RR快照、锁冲突及读取结果"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-index-query",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-index-query/","data-reading-start":"true","children":"数据库与缓存01｜MySQL索引的查询优化：B+树、回表与联合索引"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+1b:["$","$L2c",null,{"contentId":"backend-agent-s07-07-explain"}]
+1c:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1d:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1f:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+20:["$","$L2d",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2e"}]}]
+29:true
 7:300
-2c:null
+2e:null
 7:C
-26:0
+28:0
 9:"$undefined"
 5:"$undefined"
-25:"$undefined"
-1f:"$undefined"
+27:"$undefined"
+21:"$undefined"

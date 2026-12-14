@@ -1,0 +1,1 @@
+{"id":"ct-paper-btb3d","topic":"RESEARCH","plots":[{"title":"3D Haar子带变换关系","type":"flow","nodes":["2×2×2体素块","3D Haar变换","1低频+7高频","空间减半通道变8"],"caption":"空间三轴各减半而通道增至8，变换前后总系数数保持对应。","at":21},{"title":"两种压缩配置的token组织","type":"compare","nodes":["16×16×8用18维","8×8×8合并为72维","两者LoRA配置也不同"],"caption":"高压缩在报告F1领先，低压缩CT合成FID更优，且配置并非单变量。","at":64}],"split":0}

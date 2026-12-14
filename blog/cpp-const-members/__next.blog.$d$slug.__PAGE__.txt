@@ -1,31 +1,32 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T249d,<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念">（一）概念:</h3>
-<p>类的常成员包括常数据成员，常成员函数，常对象。</p>
-<p>下面每一部分分别介绍一个内容。文中的代码故意保留了标为“错误”的语句，用来展示限制；这些代码块不能直接作为完整的可编译示例。</p>
-<span id="二常数据成员" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二常数据成员">（二）常数据成员：</h3>
-<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念">1. 概念：</h4>
-<p>常数据成员使用 <code>const</code> 限定。本文的 <code>const int</code> 成员在初始化后不能再修改，初始化与后续赋值需要分开理解。</p>
-<p>形式为：<em><strong>const 类型 数据成员名;</strong></em></p>
-<span id="2-特点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-特点">2. 特点：</h4>
-<ul>
+14:T29c3,<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念" data-desk-line="2">（一）概念:</h3>
+<p data-desk-line="4">写类的时候常会遇到几种需要保护只读状态的场景：某个字段一经初始化就不该再变，一个负责查询或打印的函数不该意外改动对象内部数据，或者外部拿到的整个对象都只允许读、不允许改。为此，C++ 允许把 const 用在类的三个位置——<strong>常数据成员、常成员函数和常对象</strong>，分别约束单个成员初始化后只读、限制成员函数修改当前对象状态，以及将整份对象声明为只读。</p>
+<p data-desk-line="6"><strong>需要提前说明的是，后文示例为了直观演示编译器会在哪些位置拦截错误写入，故意保留了几行标为“错误”的语句，因此这些代码段不能直接原样拿去整体编译运行。</strong></p>
+<span id="二常数据成员" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二常数据成员" data-desk-line="8">（二）常数据成员：</h3>
+<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念" data-desk-line="10">1. 概念：</h4>
+<p data-desk-line="12">常数据成员使用 <code>const</code> 限定。本文的 <code>const int</code> 成员<strong>必须在初始化阶段完成定值，初始化后不能再修改</strong>，初始化与后续赋值需要分开理解。</p>
+<p data-desk-line="14">形式为：<em><strong>const 类型 数据成员名;</strong></em></p>
+<span id="2-特点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-特点" data-desk-line="16">2. 特点：</h4>
+<ul data-desk-line="18">
 <li>
 <p>不同对象的相同常数据成员可以不同，但对于单个对象来说，常数据成员在初始化后是不可变的。</p>
 </li>
@@ -36,8 +37,8 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <p>对于任何函数，无论是成员函数、友元函数还是类外函数，均不允许修改其值，只能读取。</p>
 </li>
 </ul>
-<span id="3-代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-代码实现">3. 代码实现：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include &#x3C;iostream>
+<span id="3-代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-代码实现" data-desk-line="23">3. 代码实现：</h4>
+<div class="code-block" data-desk-line="25"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="25"><code>#include &#x3C;iostream>
 using namespace std;
 class Simple
 {
@@ -81,26 +82,26 @@ public:
 int main()
 {
 	Simple ss;
-	Simple s(1, 2);//在构造函数处对常数据成员赋值
+    Simple s(1, 2); // 构造时用初始化列表给常数据成员设定初值
 	ss.showXY();
 	return 0;
 }
 </code></pre></div>
-<span id="三常成员函数" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三常成员函数">（三）常成员函数：</h3>
-<h4 id="section-1-概念-1">1. 概念：</h4>
-<p>在普通非静态成员函数的参数列表后加上 <code>const</code>，就把它声明为常成员函数。在类 <code>Simple</code> 的这种成员函数中，<code>this</code> 的类型是 <code>const Simple*</code>，即指向常对象的指针；这决定了通过当前对象访问成员时的限制。</p>
-<p>形式：<code>返回类型 成员函数名(参数表) const { 成员函数体 }</code>。</p>
-<p>写在返回类型位置的 <code>const</code> 修饰的是返回类型，不会把函数变成常成员函数。例如下面代码中的 <code>const void Simple_thisuse(...)</code> 没有达到修饰当前对象的目的，<code>const</code> 应放在参数列表后。</p>
-<h4 id="section-2-特点-1">2. 特点：</h4>
-<ul>
+<span id="三常成员函数" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三常成员函数" data-desk-line="76">（三）常成员函数：</h3>
+<h4 id="section-1-概念-1" data-desk-line="78">1. 概念：</h4>
+<p data-desk-line="80">在普通非静态成员函数的参数列表后加上 <code>const</code>，就把它声明为常成员函数。在类 <code>Simple</code> 的这种成员函数中，<code>this</code> 的类型是 <code>const Simple*</code>，即指向常对象的指针；这决定了通过当前对象访问成员时的限制。</p>
+<p data-desk-line="82">形式：<code>返回类型 成员函数名(参数表) const { 成员函数体 }</code>。</p>
+<p data-desk-line="84">写在返回类型位置的 <code>const</code> 修饰的是返回类型，不会把函数变成常成员函数。例如下面代码中的 <code>const void Simple_thisuse(...)</code> 没有达到修饰当前对象的目的，<code>const</code> 应放在参数列表后。</p>
+<h4 id="section-2-特点-1" data-desk-line="86">2. 特点：</h4>
+<ul data-desk-line="88">
 <li>通过当前对象不能修改普通非静态数据成员；<code>mutable</code> 成员是例外。指针成员指向的其他对象也不自动随当前对象变成只读。</li>
 <li>通过当前对象只能调用其他 const 非静态成员函数；这不妨碍调用静态成员函数，或操作另外一个允许修改的对象。</li>
 <li>可以被其他不是常成员函数的成员函数调用。</li>
 <li>参数列表后的 <code>const</code> 可以用于区分成员函数重载。需要同时支持常对象和非常对象时，可以按需提供两个版本；只读操作通常可以直接提供 const 版本。</li>
 <li>在类外写实现时<strong>const仍要保留</strong>。</li>
 </ul>
-<h4 id="section-3-代码实现-1">3. 代码实现：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include &#x3C;iostream>
+<h4 id="section-3-代码实现-1" data-desk-line="94">3. 代码实现：</h4>
+<div class="code-block" data-desk-line="96"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="96"><code>#include &#x3C;iostream>
 using namespace std;
 class Simple
 {
@@ -158,12 +159,12 @@ int main()
 	return 0;
 }
 </code></pre></div>
-<span id="四常对象" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四常对象">（四）常对象：</h3>
-<h4 id="section-1-概念-2">1. 概念：</h4>
-<p>在声明对象前加const称该对象为常对象。</p>
-<p>形式：<em><strong>类名 const 对象名[(参数表)]</strong></em> / <em><strong>const 类名 对象名[(参数表)]</strong></em> 两种意义相同。</p>
-<h4 id="section-2-特点-2">2. 特点：</h4>
-<ul>
+<span id="四常对象" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四常对象" data-desk-line="156">（四）常对象：</h3>
+<h4 id="section-1-概念-2" data-desk-line="158">1. 概念：</h4>
+<p data-desk-line="160">在声明对象时加上const（放在类名前或类名后），就得到常对象，<strong>表示该对象的状态在构造完成后对外只读</strong>。</p>
+<p data-desk-line="162">形式：<em><strong>类名 const 对象名[(参数表)]</strong></em> / <em><strong>const 类名 对象名[(参数表)]</strong></em> 两种意义相同。</p>
+<h4 id="section-2-特点-2" data-desk-line="164">2. 特点：</h4>
+<ul data-desk-line="166">
 <li>
 <p>通过常对象调用普通非静态成员函数时，只能选用 const 版本；它的普通非静态数据成员不能通过该对象修改，<code>mutable</code> 成员除外。</p>
 </li>
@@ -174,8 +175,8 @@ int main()
 <p>类里仍可同时定义 const 和非 const 成员函数。把对象声明为 const，不会把非 const 成员函数自动变成 const 版本。</p>
 </li>
 </ul>
-<span id="3代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3代码实现">3.代码实现：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include &#x3C;iostream>
+<span id="3代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3代码实现" data-desk-line="171">3.代码实现：</h4>
+<div class="code-block" data-desk-line="173"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="173"><code>#include &#x3C;iostream>
 using namespace std;
 class Simple
 {
@@ -233,25 +234,27 @@ int main()
 	return 0;
 }
 </code></pre></div>
-<p>本次修订依据 <a href="https://eel.is/c++draft/class.base.init" rel="noopener noreferrer">C++ 成员初始化规则</a>、<a href="https://eel.is/c++draft/expr.prim.this" rel="noopener noreferrer">this 的类型规则</a>、<a href="https://eel.is/c++draft/dcl.type.cv" rel="noopener noreferrer">const 限定规则</a> 和 <a href="https://gcc.gnu.org/projects/cxx-status.html#cxx11" rel="noopener noreferrer">GCC 的 C++11 特性记录</a>。保留原代码及故意标错的语句，本次仅修订说明，未重新编译或运行。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——常成员"}],["$","p",null,{"className":"article-deck","children":"分别介绍常数据成员、常成员函数和常对象，结合代码讨论初始化与成员访问"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-17","children":"2023-03-17"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,447"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一概念","text":"（一）概念:","level":3},{"id":"section-二常数据成员","text":"（二）常数据成员：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-特点","text":"2. 特点：","level":4},{"id":"section-3-代码实现","text":"3. 代码实现：","level":4},{"id":"section-三常成员函数","text":"（三）常成员函数：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-特点-1","text":"2. 特点：","level":4},{"id":"section-3-代码实现-1","text":"3. 代码实现：","level":4},{"id":"section-四常对象","text":"（四）常对象：","level":3},{"id":"section-1-概念-2","text":"1. 概念：","level":4},{"id":"section-2-特点-2","text":"2. 特点：","level":4},{"id":"section-3代码实现","text":"3.代码实现：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="233">本次修订依据 <a href="https://eel.is/c++draft/class.base.init" rel="noopener noreferrer">C++ 成员初始化规则</a>、<a href="https://eel.is/c++draft/expr.prim.this" rel="noopener noreferrer">this 的类型规则</a>、<a href="https://eel.is/c++draft/dcl.type.cv" rel="noopener noreferrer">const 限定规则</a> 和 <a href="https://gcc.gnu.org/projects/cxx-status.html#cxx11" rel="noopener noreferrer">GCC 的 C++11 特性记录</a>。保留原代码及故意标错的语句，本次仅修订说明，未重新编译或运行。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——常成员"]}],["$","p",null,{"className":"article-deck","children":"分别介绍常数据成员、常成员函数和常对象，结合代码讨论初始化与成员访问"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-17","children":"2023-03-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,630"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一概念","text":"（一）概念:","level":3},{"id":"section-二常数据成员","text":"（二）常数据成员：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-特点","text":"2. 特点：","level":4},{"id":"section-3-代码实现","text":"3. 代码实现：","level":4},{"id":"section-三常成员函数","text":"（三）常成员函数：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-特点-1","text":"2. 特点：","level":4},{"id":"section-3-代码实现-1","text":"3. 代码实现：","level":4},{"id":"section-四常对象","text":"（四）常对象：","level":3},{"id":"section-1-概念-2","text":"1. 概念：","level":4},{"id":"section-2-特点-2","text":"2. 特点：","level":4},{"id":"section-3代码实现","text":"3.代码实现：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-const-members","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——常成员 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"分别介绍常数据成员、常成员函数和常对象，结合代码讨论初始化与成员访问。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-const-members/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-input-output/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——输入和输出详解"]}],["$","$Lf",null,{"href":"/blog/cpp-copy-constructors/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——复制构造函数(含深浅拷贝)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-const-members"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——常成员 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"分别介绍常数据成员、常成员函数和常对象，结合代码讨论初始化与成员访问。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-const-members/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-input-output/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——输入和输出详解"]}],["$","$L10",null,{"href":"/blog/cpp-copy-constructors/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——复制构造函数(含深浅拷贝)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-const-members"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10","$a:0:1:d:r:props:children:0:props:children:1:props:headings:11","$a:0:1:d:r:props:children:0:props:children:1:props:headings:12"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

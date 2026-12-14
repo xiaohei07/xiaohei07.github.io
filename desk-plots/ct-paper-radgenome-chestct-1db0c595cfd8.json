@@ -1,0 +1,1 @@
+{"id":"ct-paper-radgenome-chestct","topic":"RESEARCH","plots":[{"title":"GPT-4抽样与GPT-2扩增分工","type":"flow","nodes":["GPT-4标2500份报告","8:2划分15926句训练","GPT-2扩增至全集","验证集另有人工核查"],"caption":"94.56%仅评价句子区域归属预测，训练全集仍依赖自动分割与实体流水线。","at":41}],"split":0}

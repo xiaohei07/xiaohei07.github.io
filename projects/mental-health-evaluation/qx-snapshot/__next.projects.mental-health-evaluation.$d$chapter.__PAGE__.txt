@@ -1,0 +1,64 @@
+2:"$Sreact.fragment"
+3:I[2457,[],""]
+4:I[6653,[],""]
+d:"static/chunks/7628-37e7d1a8f90a1806.js"
+e:"static/chunks/6226-8309c937cc21cee7.js"
+f:"static/chunks/app/projects/mental-health-evaluation/%5Bchapter%5D/page.reading-local-3ac049d896ffba18.js"
+10:I[5100,["7628","$d","6226","$e","2831","$f"],"TrailDisclosure"]
+11:I[1495,["7628","$d","6226","$e","2831","$f"],"default"]
+12:I[7717,["7628","$d","6226","$e","2831","$f"],"FilterLink"]
+13:I[6455,["7628","$d","6226","$e","2831","$f"],"ArticleToc"]
+14:I[3585,["7628","$d","6226","$e","2831","$f"],"ArticleBody"]
+1b:"ViewportBoundary"
+1c:I[7884,[],"$1b"]
+1d:"MetadataBoundary"
+1e:I[7884,[],"$1d"]
+1f:"$Sreact.suspense"
+6:X
+6:C
+7:X
+15:T1a89,<p data-desk-line="2">青心护航里有一个心理自评模块。用户选好问卷，逐题作答，提交后可以查看各项评估结果。过一段时间再打开这份记录，除了当时的分数，还可以回看自己答了哪些题、每一题选了什么。</p>
+<p data-desk-line="4">这两次打开问卷，页面要找的数据其实有区别。填写时，页面从当前的问卷目录里读取题目和选项；等到回看时，用户想看到的是当时那一版问卷。假如这期间改过题目，直接按题号去当前目录查，查到的题号可能没错，显示的文字却已经换了。</p>
+<p data-desk-line="6">这就对应了两种不同的保存需求。一份问卷填到一半，用户临时切到站内其他页面，回来还想接着原来的进度填；整份问卷提交以后，哪怕目录又改了几次，历史记录也应该能还原当时的选择。前一个问题关系到前端怎样管理草稿，后一个问题则决定了后端提交时要存下哪些信息。</p>
+<h2 id="section-切换页面后草稿还在吗" data-desk-line="8">切换页面后，草稿还在吗</h2>
+<p data-desk-line="10">前端的评估组件 <code>Scales.vue</code> 用 <code>stage</code> 区分<strong>目录、介绍、题目和回看</strong>四个阶段。进入题目页后，<code>current</code> 记录当前题目的位置，选好的答案保存在 Vue 状态管理库 Pinia 的 <code>answers</code> 里。界面显示的已答数量 <code>count</code> 可以直接从 <code>answers</code> 算出来。</p>
+<p data-desk-line="12">用户从题目页切到站内别的页面再回来，Pinia 还保留着这份草稿，页面可以根据 <code>current</code> 和 <code>answers</code> 恢复进度。这里有个容易混淆的地方。<strong>切换站内路由和刷新浏览器，对内存里的草稿有不同的影响。</strong> 刷新页面或关闭标签页后，这份尚未提交的草稿就会丢失。</p>
+<p data-desk-line="14">选完一道题，页面会更新 <code>answers</code>，已答数量 <code>count</code> 也跟着变化。等到用户在回看页确认提交，浏览器才会把整份答案发给后端。等待服务器校验和保存的过程中，页面用 <code>busy</code> 标记提交状态，避免重复提交。</p>
+<h2 id="section-多版本独立计分与整数校验" data-desk-line="16">多版本独立计分与整数校验</h2>
+<p data-desk-line="18">服务端需要处理几种不同的量表组合：常用简版组合 <code>COMMON_CORE</code> 当前包含四份完整量表，共33题；综合版本当前包含五份量表，共38题；各个分类也支持单独测试；另外还有一组16题的组合，只作为历史兼容保留。</p>
+<p data-desk-line="20">这几份量表各有自己的选项、时间范围和计分规则。哪怕它们放在同一份问卷里，<strong>每份量表也要独立计分</strong>，报告中没有把各项结果加成一个“总健康分”。回看早期的 16 题版本时，仍按原来的规则解释结果，不会替用户补答后来新增的题目。用户填写的可选背景信息也不参与计分。</p>
+<p data-desk-line="22">收到答案后，Python 后端会先核对问卷版本，再检查题号集合是否与这个版本一致，最后逐项检查答案的类型和取值范围。</p>
+<p data-desk-line="24">为什么还要单独检查类型？在 Python 里，布尔类型 <code>bool</code> 是整数类型 <code>int</code> 的子类。即使传进来的 <code>answer</code> 是 <code>True</code>，<code>isinstance(answer, int)</code> 仍会返回 <code>True</code>。如果数值 <code>1</code> 恰好在选项范围内，单看范围也拦不住这个值。因此，后端会<strong>显式排除布尔值</strong>，只接受范围内的整数，再按各份量表的规则计分。</p>
+<h2 id="section-回看历史记录时题目从哪里来" data-desk-line="26">回看历史记录时，题目从哪里来</h2>
+<p data-desk-line="28">假设有两版问卷 A 和 B。下面用虚构的题目和选项说明题号与答案之间的关系。</p>
+<p data-desk-line="30">在 A 版里，题号 <code>q1</code> 问的是“最近入睡是否规律”。用户选了“比较规律”，这个选项在 A 版里用数值 <code>2</code> 表示。提交后，如果数据库只保存 <code>q1</code> 和 <code>2</code>，回看页就得再查一次问卷目录，才能把刚才那句话显示出来。</p>
+<p data-desk-line="32">后来目录更新到 B 版。<code>q1</code> 这个编号保留了下来，题目却换成了“白天精力如何”，选项 <code>2</code> 也对应了新的含义。这时再拿旧记录里的 <code>q1</code> 和 <code>2</code> 去查 B 版，程序仍然能找到一道题和一个选项；可用户当初回答的是入睡情况，页面展示出来的却是白天的精力。</p>
+<p data-desk-line="34">为此，青心护航新版本在提交时会把回看需要的内容一并保存下来。这份<strong>快照（snapshot）</strong>记录了当次作答所用的题目和选项信息，后续目录更新时，历史记录仍能按提交时的内容展示：</p>
+<ul data-desk-line="36">
+<li><strong><code>responses</code> 快照</strong>：保留提交当下的题文、选项等含义，回看时直接读快照，不再依赖后来改版的目录；</li>
+<li><strong>组合报告各 <code>section</code></strong>：分别保存各自的版本号和计算结果，保证每段结果都可追溯；</li>
+<li><strong>可选背景标签</strong>：用户填写的可选背景信息，也保留当次提交时的标签文字。</li>
+</ul>
+<p data-desk-line="40">早期有些记录还没有快照。对于这部分缺快照的旧记录，只有<strong>目录 ID 和版本号都一致</strong>时，才用对应的目录补齐题目和选项文字；只要有一项对不上，页面就保留原始题号和数值。这样做虽然少显示了几行文字说明，却避免了把 B 版的题干和选项套到 A 版的回答上。</p>
+<h2 id="section-目录改版与重复提交" data-desk-line="42">目录改版与重复提交</h2>
+<p data-desk-line="44">回到前面的例子，目录从 A 版换成 B 版以后，再打开原先那份报告，<code>q1</code> 还会显示入睡情况吗？目录变更后的读取测试检查了两条路径。有快照时按当时的内容显示，缺少快照时再根据目录 ID 和版本号决定能否补全题文。</p>
+<p data-desk-line="46">还有一种情况，用户提交后没等到响应，浏览器又发了一次相同的请求。测试中，使用<strong>同一个请求键</strong>重放提交，原有结果没有被改写，服务端也没有重新计分。这里验证的是同一请求的重放，换一个请求键就超出了这次测试的范围。</p>c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page project-writing-detail","data-project-page":"qx-snapshot","children":[["$","header",null,{"className":"article-heading","children":[["$","$L10",null,{"children":[["$","$L11",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L11",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L11",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L12",null,{"className":"trail-current","href":"/projects/","children":["Web 应用",["$","span",null,{"children":1}]]}],["$","$L11",null,{"className":"trail-parent","href":"/projects/mental-health-evaluation/","children":"青心护航"}]]}],["$","h1",null,{"tabIndex":-1,"children":["青心护航：问卷草稿与历史快照"]}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["系列第 ",1," 篇"]}],["$","span",null,{"children":["阅读约 ",5," 分钟"]}],false]}]]}],["$","$L13",null,{"headings":[{"id":"section-切换页面后草稿还在吗","text":"切换页面后，草稿还在吗","level":2},{"id":"section-多版本独立计分与整数校验","text":"多版本独立计分与整数校验","level":2},{"id":"section-回看历史记录时题目从哪里来","text":"回看历史记录时，题目从哪里来","level":2},{"id":"section-目录改版与重复提交","text":"目录改版与重复提交","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"青心护航系列文章","children":[["$","div",null,{"children":[["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"青心护航 · 项目总览"}],["$","span",null,{"children":["1 / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"青心护航系列目录"}],["$","ol",null,{"children":[["$","li","qx-snapshot",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-snapshot/","data-reading-start":"true","aria-current":"page","children":"问卷草稿与历史快照"}]}],["$","li","qx-run",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-run/","data-reading-start":"true","children":"一次对话回复的调度与取消"}]}],["$","li","qx-rebind",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-rebind/","data-reading-start":"true","children":"旧报告续聊的错位与修复"}]}],["$","li","qx-tools",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-tools/","data-reading-start":"true","children":"对话中的检索、方法卡与只读工具"}]}],["$","li","qx-groups",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-groups/","data-reading-start":"true","children":"用并查集整理历史记录"}]}]]}]]}]]}],false,["$","$L14",null,{"html":"$15"}],"$L16","$L17"]}],"$L18"]}]]}],null,"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+a:[["children",{"s":{"n":"chapter","t":"d","k":"qx-snapshot","s":["qx-01"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":"mental-health-evaluation","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"projects","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"青心护航：问卷草稿与历史快照 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"07xiaohei 的学习笔记、医学影像研究记录与交互式技术实践。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"MZK1n_8nIDUkrOvp35qJe"}
+23:I[7884,[],"OutletBoundary"]
+16:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":["$undefined",["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-run/","data-reading-start":"true","children":[["$","small",null,{"children":"下一篇"}],["$","strong",null,{"children":"一次对话回复的调度与取消"}]]}]]}]
+17:["$","div",null,{"className":"related-note","children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"返回青心护航项目总览"}]}]
+18:["$","$L13",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
+19:["$","$L23",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+22:true
+7:300
+24:null
+7:C
+21:0
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+20:"$undefined"
+1a:"$undefined"

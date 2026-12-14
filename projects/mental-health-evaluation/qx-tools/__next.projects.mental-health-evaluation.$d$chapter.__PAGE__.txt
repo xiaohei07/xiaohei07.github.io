@@ -1,0 +1,59 @@
+2:"$Sreact.fragment"
+3:I[2457,[],""]
+4:I[6653,[],""]
+d:"static/chunks/7628-37e7d1a8f90a1806.js"
+e:"static/chunks/6226-8309c937cc21cee7.js"
+f:"static/chunks/app/projects/mental-health-evaluation/%5Bchapter%5D/page.reading-local-3ac049d896ffba18.js"
+10:I[5100,["7628","$d","6226","$e","2831","$f"],"TrailDisclosure"]
+11:I[1495,["7628","$d","6226","$e","2831","$f"],"default"]
+12:I[7717,["7628","$d","6226","$e","2831","$f"],"FilterLink"]
+13:I[6455,["7628","$d","6226","$e","2831","$f"],"ArticleToc"]
+14:I[3585,["7628","$d","6226","$e","2831","$f"],"ArticleBody"]
+1b:"ViewportBoundary"
+1c:I[7884,[],"$1b"]
+1d:"MetadataBoundary"
+1e:I[7884,[],"$1d"]
+1f:"$Sreact.suspense"
+6:X
+6:C
+7:X
+15:T1338,<p data-desk-line="2">用户在青心护航里做完心理自评，看到报告后，可以围绕评估结果或近期的困扰继续提问。有人想知道报告中的一段说明是什么意思，也有人只是想聊聊最近发生的事。哪怕在同一段对话里，用户希望得到的回应也会变化。</p>
+<p data-desk-line="4">比如，用户起初说“现在只想找人聊聊，暂时不想听建议”，聊了几轮又说“想把思路理清楚”。这时，即使能检索到同一批资料，两次回复的侧重点也应该有所区别。</p>
+<p data-desk-line="6">在青心护航里，<strong>检索</strong>决定能参考哪些资料，<strong>方法卡</strong>为这轮交流提供提示。要把这两件事接进对话，还要明确一个问题，模型能通过哪些工具取得这些信息？</p>
+<h2 id="section-七条原创说明的受控检索" data-desk-line="8">七条原创说明的受控检索</h2>
+<p data-desk-line="10">系统默认用 BM25 做文本检索。这是一种按查询词和文档的匹配程度给文档打分的算法，评分时会考虑词频、词在文档集合中有多常见，以及文档长度。这里参与排序的只有 <strong>7 条已发布的原创说明</strong>，每次检索<strong>至多返回 3 个片段</strong>，同时保留来源信息。</p>
+<p data-desk-line="12">一份资料能不能进入索引，先看它有没有发布许可。等到用户提问时，BM25 才在允许检索的范围内排序。这样一来，即使内部教材实验中有与问题高度相关的内容，网站也只会从已发布的说明中返回片段。私有教材和内部评测数据都留在实验环境。公开说明用于介绍一般背景，未经过专业审校。</p>
+<h2 id="section-方法卡如何跟随用户意愿变化" data-desk-line="14">方法卡如何跟随用户意愿变化</h2>
+<p data-desk-line="16">系统把四种交流提示分别保存在本地 JSON 文件中，称为<strong>方法卡</strong>。<code>listening</code> 对应倾听，<code>thought_map</code> 对应梳理想法，另外两张是 <code>small_experiment</code> 和 <code>report_reading</code>。这些卡片只提供交流提示，不能当作临床规程或专业治疗。</p>
+<p data-desk-line="18">选择哪张卡，由 <code>select_practice</code> 根据当前输入和最近 <strong>12 条用户消息</strong>（角色为 <code>user</code>）判断。回到开头那段合成对话，用户明确说暂时不想听建议时，函数先选 <code>listening</code>。几轮之后，用户主动提出想把思路理清楚，函数便根据这条新消息切换到 <code>thought_map</code>。</p>
+<p data-desk-line="20">此前，用户设置过的表情偏好也会影响选择。这个设置能反映用户喜欢怎样的表达方式，却很难说明他这一次想聊什么。现在，<strong>表情偏好和方法卡选择已经分开</strong>，以前的表情设置不会再影响这次切换。</p>
+<h2 id="section-网站与-mcp-如何调用同一组工具" data-desk-line="22">网站与 MCP 如何调用同一组工具</h2>
+<p data-desk-line="24">从检索资料到取得方法卡，网站只开放三个固定的只读工具，分别用于<strong>查看目录、检索公开知识、读取方法卡</strong>。每个工具都有对应的函数和允许传入的参数。这里没有可以任意读取文件、执行命令或查询记忆的工具。</p>
+<p data-desk-line="26">网页里发起对话时，编排图按既定顺序直接调用进程内函数。另一个入口用来验证 MCP（Model Context Protocol，模型上下文协议）的互操作性。测试时，用官方 MCP SDK（软件开发工具包）建立客户端和服务端，通过 <code>stdio</code>（标准输入输出）交换消息。</p>
+<p data-desk-line="28">两个入口共用同一套工具函数和参数白名单。网站日常运行时直接调用函数，不需要把每次请求再发给 MCP 服务端。</p>
+<h2 id="section-一轮对话里谁决定调用顺序" data-desk-line="30">一轮对话里，谁决定调用顺序</h2>
+<p data-desk-line="32">再看开头的例子。用户提出想梳理想法，变化的是当前消息和方法卡。假如这时又问到报告中的一段说明，检索范围仍然只有那 7 条已发布的资料。两件事可以分别检查。</p>
+<ul data-desk-line="34">
+<li><strong>资料来源。</strong> 对照返回片段和来源，检查内容是否来自已发布的说明。来源明确也不能单独说明回答质量。</li>
+<li><strong>交流提示。</strong> 比较两轮消息选中的卡片，检查用户表达的新意愿有没有影响选择。卡片的切换本身不能说明用户的实际改善情况。</li>
+<li><strong>工具调用。</strong> 查看编排图中实际执行的步骤。网站由图控制调用顺序，模型无法自行反复调用工具或临时增加新的读写权限。</li>
+</ul>c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page project-writing-detail","data-project-page":"qx-tools","children":[["$","header",null,{"className":"article-heading","children":[["$","$L10",null,{"children":[["$","$L11",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L11",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L11",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L12",null,{"className":"trail-current","href":"/projects/","children":["Web 应用",["$","span",null,{"children":1}]]}],["$","$L11",null,{"className":"trail-parent","href":"/projects/mental-health-evaluation/","children":"青心护航"}]]}],["$","h1",null,{"tabIndex":-1,"children":["青心护航：对话中的检索、方法卡与只读工具"]}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["系列第 ",4," 篇"]}],["$","span",null,{"children":["阅读约 ",4," 分钟"]}],false]}]]}],["$","$L13",null,{"headings":[{"id":"section-七条原创说明的受控检索","text":"七条原创说明的受控检索","level":2},{"id":"section-方法卡如何跟随用户意愿变化","text":"方法卡如何跟随用户意愿变化","level":2},{"id":"section-网站与-mcp-如何调用同一组工具","text":"网站与 MCP 如何调用同一组工具","level":2},{"id":"section-一轮对话里谁决定调用顺序","text":"一轮对话里，谁决定调用顺序","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"青心护航系列文章","children":[["$","div",null,{"children":[["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"青心护航 · 项目总览"}],["$","span",null,{"children":["4 / ",5," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"青心护航系列目录"}],["$","ol",null,{"children":[["$","li","qx-snapshot",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-snapshot/","data-reading-start":"true","children":"问卷草稿与历史快照"}]}],["$","li","qx-run",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-run/","data-reading-start":"true","children":"一次对话回复的调度与取消"}]}],["$","li","qx-rebind",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-rebind/","data-reading-start":"true","children":"旧报告续聊的错位与修复"}]}],["$","li","qx-tools",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-tools/","data-reading-start":"true","aria-current":"page","children":"对话中的检索、方法卡与只读工具"}]}],["$","li","qx-groups",{"children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-groups/","data-reading-start":"true","children":"用并查集整理历史记录"}]}]]}]]}]]}],false,["$","$L14",null,{"html":"$15"}],"$L16","$L17"]}],"$L18"]}]]}],null,"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+a:[["children",{"s":{"n":"chapter","t":"d","k":"qx-tools","s":["qx-01"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
+8:[["children",{"s":"mental-health-evaluation","h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"projects","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"青心护航：对话中的检索、方法卡与只读工具 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"07xiaohei 的学习笔记、医学影像研究记录与交互式技术实践。"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"MZK1n_8nIDUkrOvp35qJe"}
+23:I[7884,[],"OutletBoundary"]
+16:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-rebind/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"旧报告续聊的错位与修复"}]]}],["$","$L11",null,{"href":"/projects/mental-health-evaluation/qx-groups/","data-reading-start":"true","children":[["$","small",null,{"children":"下一篇"}],["$","strong",null,{"children":"用并查集整理历史记录"}]]}]]}]
+17:["$","div",null,{"className":"related-note","children":["$","$L11",null,{"href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"返回青心护航项目总览"}]}]
+18:["$","$L13",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
+19:["$","$L23",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@24"}]}]
+22:true
+7:300
+24:null
+7:C
+21:0
+b:"$undefined"
+9:"$undefined"
+5:"$undefined"
+20:"$undefined"
+1a:"$undefined"

@@ -1,34 +1,36 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T21cf,<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念">（一）概念:</h3>
-<p>类成员冠以static声明时，称为静态成员。静态成员用于解决类内数据共享的问题，既能够避免使用全局变量，又能够让同类的多个对象数据共享。</p>
-<p>如果使用全局变量对封装的类来说并不安全，因为其他的类外函数能共享、修改全局变量，同时容易发生名字的冲突问题。</p>
-<p>静态成员包括静态数据成员和静态成员函数。</p>
-<p>下面分别介绍。</p>
-<span id="二静态数据成员" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二静态数据成员">（二）静态数据成员：</h3>
-<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念">1. 概念：</h4>
-<p>c++类中声明数据成员时, 加上static关键字声明的成员成为静态数据成员。</p>
-<p>普通非 <code>inline</code> 静态数据成员的形式：<em><strong>类内：static 数据类型 变量名;</strong></em> 声明</p>
-<p>​			<em><strong>类外：数据类型 类名::变量名=值;</strong></em>  / <em><strong>数据类型 类名::变量名;</strong></em> 定义和初始化</p>
-<span id="2-特点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-特点">2. 特点：</h4>
-<ol>
+14:T2770,<span id="一概念" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概念" data-desk-line="2">（一）概念:</h3>
+<p data-desk-line="4">每个 Point 对象都有自己的坐标 x 和 y。假如还需要一个计数器，让构造函数和其他成员函数都能访问同一份计数，应该把它放在哪里？</p>
+<p data-desk-line="6">如果直接给每个点加一个普通成员变量，每个对象就会各自保存一份。把计数器声明为<strong>静态数据成员</strong>，就可以让同一个类的对象共同使用它。至于这个数表示创建过的对象总数，还是当前仍存活的对象数，还得看哪些操作会更新它。</p>
+<p data-desk-line="8">有人会想到直接建一个全局变量来计数，但全局变量暴露在类外，任何函数都能随意改动，破坏类的封装性，也容易和其他模块重名冲突；把共享状态收进类的 static 成员里，就能兼顾“全局共享”和类访问权限控制。</p>
+<p data-desk-line="10">静态成员包括静态数据成员和静态成员函数。</p>
+<p data-desk-line="12">不同于随每个对象一起创建和销毁的普通成员，静态成员的生命周期独立于单个对象；即使还没有实例化出任何对象，静态成员也往往已经可以按权限通过类名访问。</p>
+<span id="二静态数据成员" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二静态数据成员" data-desk-line="14">（二）静态数据成员：</h3>
+<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念" data-desk-line="16">1. 概念：</h4>
+<p data-desk-line="18">在 C++ 类定义内声明数据成员时加上 static，就声明了一个静态数据成员；对于常见的普通非 inline 静态成员，类体内的写法通常还只是声明，需要再配合类外定义（除非使用内联静态成员写法）。</p>
+<p data-desk-line="20">普通非 <code>inline</code> 静态数据成员的形式：<em><strong>类内：static 数据类型 变量名;</strong></em> 声明</p>
+<p data-desk-line="22">​			<em><strong>类外：数据类型 类名::变量名=值;</strong></em>  / <em><strong>数据类型 类名::变量名;</strong></em> 定义和初始化</p>
+<span id="2-特点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-特点" data-desk-line="24">2. 特点：</h4>
+<ol data-desk-line="26">
 <li>静态数据成员遵守 <code>public</code>、<code>protected</code>、<code>private</code> 访问规则。普通非 <code>inline</code> 静态成员的类内声明通常不是定义，需要定义时写在命名空间作用域中。类外定义可以不写显式初值，例如 <code>int Point::pointcounter;</code>，静态存储期的整数会零初始化。非 <code>volatile</code> 的 <code>const</code> 整数或枚举静态成员可以在类内给出常量初值；如果发生 odr-use（例如取地址），仍需类外定义，并且不重复初值。从 C++17 起，<code>inline static int count = 0;</code> 可以直接在类内定义和初始化。</li>
 <li>本文未使用 <code>thread_local</code> 的静态数据成员只有一份存储，由同类对象共享。它具有静态存储期，独立于各个对象；即使尚未创建该类对象，也可以按访问权限使用。它仍是类的成员，具有类作用域和成员访问控制。</li>
 <li>可以通过对象访问静态数据成员，也可以通过<strong>类名::静态数据成员</strong>的方法去访问。</li>
@@ -36,9 +38,9 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <li>常成员函数可以修改非 <code>const</code> 静态数据成员，因为它们不属于 <code>this</code> 所指对象的子对象；声明为 <code>const</code> 的静态数据成员仍不能修改。</li>
 <li><code>sizeof</code> 计算对象大小时不会把静态数据成员算进去，但类对象大小也不等于非静态成员大小的简单求和，还需要考虑对齐、填充和基类等因素。</li>
 </ol>
-<p>静态成员的声明、定义和类内初始化条件见 <a href="https://eel.is/c++draft/class.static.data" rel="noopener noreferrer">C++ 标准草案</a>，C++17 的 <code>inline</code> 变量见 <a href="https://gcc.gnu.org/projects/cxx-status.html#cxx17" rel="noopener noreferrer">GCC 标准支持表</a>，对象大小规则见 <a href="https://eel.is/c++draft/expr.sizeof#2" rel="noopener noreferrer"><code>sizeof</code></a>。</p>
-<span id="3-代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-代码实现">3. 代码实现：</h4>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<p data-desk-line="33">静态成员的声明、定义和类内初始化条件见 <a href="https://eel.is/c++draft/class.static.data" rel="noopener noreferrer">C++ 标准草案</a>，C++17 的 <code>inline</code> 变量见 <a href="https://gcc.gnu.org/projects/cxx-status.html#cxx17" rel="noopener noreferrer">GCC 标准支持表</a>，对象大小规则见 <a href="https://eel.is/c++draft/expr.sizeof#2" rel="noopener noreferrer"><code>sizeof</code></a>。</p>
+<span id="3-代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-代码实现" data-desk-line="35">3. 代码实现：</h4>
+<div class="code-block" data-desk-line="37"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="37"><code>#include&#x3C;iostream>
 using namespace std;
 class Point
 {
@@ -92,23 +94,23 @@ int main()
 	return 0;
 }
 </code></pre></div>
-<span id="三静态成员函数" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三静态成员函数">（三）静态成员函数：</h3>
-<h4 id="section-1-概念-1">1. 概念：</h4>
-<p>静态成员函数是指用static修饰的成员函数。</p>
-<p>静态成员函数可以组织与类相关、但不依赖某个特定对象的操作，例如处理静态数据成员。</p>
-<p>形式：<em><strong>static 返回类型 函数名( 参数表) { 函数体 }</strong></em></p>
-<span id="2特点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2特点">2.特点：</h4>
-<ol>
+<span id="三静态成员函数" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三静态成员函数" data-desk-line="93">（三）静态成员函数：</h3>
+<h4 id="section-1-概念-1" data-desk-line="95">1. 概念：</h4>
+<p data-desk-line="97">在类内用 static 修饰的成员函数称为静态成员函数，它属于整个类且不绑定具体对象。</p>
+<p data-desk-line="99">静态成员函数可以组织与类相关、但不依赖某个特定对象的操作，例如处理静态数据成员。</p>
+<p data-desk-line="101">形式：<em><strong>static 返回类型 函数名( 参数表) { 函数体 }</strong></em></p>
+<span id="2特点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2特点" data-desk-line="103">2.特点：</h4>
+<ol data-desk-line="105">
 <li>静态成员函数没有 <code>this</code> 指针，不会隐式关联某个对象；它仍是类的成员函数，遵守类作用域和访问控制。</li>
 <li>静态成员函数可以直接使用可访问的静态成员。访问非静态成员时，需要明确给出对象、引用或指针，因为函数本身没有 <code>this</code>。</li>
 <li>静态成员函数的实现可以在类体内，也可以在类体外。</li>
 <li>静态成员函数的调用可以通过类，也可以通过对象，且<strong>无需对象就可以调用静态成员函数</strong>。</li>
 <li>例如，静态成员函数内部可以用 <code>obj.x</code> 或 <code>ptr->x</code> 访问对象的非静态成员；作为本类成员函数，它也可以这样访问本类对象的私有成员。</li>
 </ol>
-<p>以上 <code>this</code> 限制见 <a href="https://eel.is/c++draft/class.static.mfct" rel="noopener noreferrer">静态成员函数规则</a>。</p>
-<span id="3代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3代码实现">3.代码实现：</h4>
-<p>下面保留原文用于对比的代码，其中 <code>this->x = this->y = 0;</code> 是刻意展示的错误语句，整段照抄会编译失败。紧接着的 <code>p.x = p.y = 0;</code> 则通过明确的对象访问成员。这里还直接修改了计数器，后续数值仅用于观察静态变量的变化，不能再当作准确的存活对象数。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+<p data-desk-line="111">以上 <code>this</code> 限制见 <a href="https://eel.is/c++draft/class.static.mfct" rel="noopener noreferrer">静态成员函数规则</a>。</p>
+<span id="3代码实现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3代码实现" data-desk-line="113">3.代码实现：</h4>
+<p data-desk-line="115">下面保留原文用于对比的代码，其中 <code>this->x = this->y = 0;</code> 是刻意展示的错误语句，整段照抄会编译失败。紧接着的 <code>p.x = p.y = 0;</code> 则通过明确的对象访问成员。这里还直接修改了计数器，后续数值仅用于观察静态变量的变化，不能再当作准确的存活对象数。</p>
+<div class="code-block" data-desk-line="117"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="117"><code>#include&#x3C;iostream>
 using namespace std;
 class Point
 {
@@ -116,13 +118,13 @@ private:
 	double x, y;
 public:
 	static int pointcounter;
-	static void addpointconuter() //类内声明
+	static void addpointcounter() //类内定义
 	{
 		pointcounter++;//允许对静态数据成员进行操作
 		//x++; //不允许直接调用默认成员。
 		return;
 	}//静态成员函数
-	static void delpointconuter();
+	static void delpointcounter();
 	Point()
 	{
 		x = 0;
@@ -153,7 +155,7 @@ public:
 		pointcounter--;
 	}
 } p;
-void Point::delpointconuter() //类外声明
+void Point::delpointcounter() //类外定义
 {
 	this->x = this->y = 0;//错误，根本没有this指针。
 	p.x = p.y = 0;
@@ -166,9 +168,9 @@ int main()
 	Point* p2 = new Point(2, 2);
 	Point* p3 = new Point(3, 3);
 	cout &#x3C;&#x3C; "现存点数:" &#x3C;&#x3C; Point::pointcounter &#x3C;&#x3C; endl;
-	Point::addpointconuter();
+	Point::addpointcounter();
 	cout &#x3C;&#x3C; "现存点数:" &#x3C;&#x3C; Point::pointcounter &#x3C;&#x3C; endl;
-	Point::delpointconuter();
+	Point::delpointcounter();
 	cout &#x3C;&#x3C; "现存点数:" &#x3C;&#x3C; Point::pointcounter &#x3C;&#x3C; endl;
 	delete p1;
 	delete p2;
@@ -177,25 +179,27 @@ int main()
 	cout &#x3C;&#x3C; "现存点数:" &#x3C;&#x3C; Point::pointcounter &#x3C;&#x3C; endl;
 	return 0;
 }
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——静态成员"}],["$","p",null,{"className":"article-deck","children":"围绕同类对象的数据共享，介绍静态数据成员、静态成员函数及其访问方式"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-17","children":"2023-03-17"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,468"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一概念","text":"（一）概念:","level":3},{"id":"section-二静态数据成员","text":"（二）静态数据成员：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-特点","text":"2. 特点：","level":4},{"id":"section-3-代码实现","text":"3. 代码实现：","level":4},{"id":"section-三静态成员函数","text":"（三）静态成员函数：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2特点","text":"2.特点：","level":4},{"id":"section-3代码实现","text":"3.代码实现：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——静态成员"]}],["$","p",null,{"className":"article-deck","children":"一个类里，有些数据要由每个对象分别保存，有些数据只需要在整个类中保留一份。后一种情况可以用静态数据成员来处理。下面也会介绍静态成员函数能直接访问哪些成员"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-17","children":"2023-03-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,720"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一概念","text":"（一）概念:","level":3},{"id":"section-二静态数据成员","text":"（二）静态数据成员：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-特点","text":"2. 特点：","level":4},{"id":"section-3-代码实现","text":"3. 代码实现：","level":4},{"id":"section-三静态成员函数","text":"（三）静态成员函数：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2特点","text":"2.特点：","level":4},{"id":"section-3代码实现","text":"3.代码实现：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-static-members","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——静态成员 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"围绕同类对象的数据共享，介绍静态数据成员、静态成员函数及其访问方式。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-static-members/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-friends/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——友元"]}],["$","$Lf",null,{"href":"/blog/cpp-constructors/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——构造函数"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-static-members"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——静态成员 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"一个类里，有些数据要由每个对象分别保存，有些数据只需要在整个类中保留一份。后一种情况可以用静态数据成员来处理。下面也会介绍静态成员函数能直接访问哪些成员。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-static-members/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-friends/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——友元"]}],["$","$L10",null,{"href":"/blog/cpp-constructors/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——构造函数"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-static-members"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

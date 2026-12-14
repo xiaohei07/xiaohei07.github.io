@@ -1,46 +1,49 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1c:"ViewportBoundary"
-1d:I[887,[],"$1c"]
-1e:"MetadataBoundary"
-1f:I[887,[],"$1e"]
-20:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1e:"ViewportBoundary"
+1f:I[7884,[],"$1e"]
+20:"MetadataBoundary"
+21:I[7884,[],"$20"]
+22:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}],["$","p",null,{"className":"article-deck","children":"从词项匹配和向量距离分别推导检索机制，用小算例说明评分与近似搜索的代价，再接回混合检索"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,110"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","RAG",{"href":"/blog/#tag=RAG","children":"RAG"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-词项匹配与向量相似度两种检索依据","text":"词项匹配与向量相似度两种检索依据","level":2},{"id":"section-bm25的词项区分度词频饱和与长度归一化","text":"BM25的词项区分度、词频饱和与长度归一化","level":2},{"id":"section-余弦相似度与编码器归一化的使用条件","text":"余弦相似度与编码器、归一化的使用条件","level":2},{"id":"section-ann近似搜索与hnswivfpq索引方法","text":"ANN近似搜索与HNSW、IVF、PQ索引方法","level":2},{"id":"section-检索融合查询改写与最终证据选择","text":"检索融合、查询改写与最终证据选择","level":2},{"id":"section-面试问答bm25的计算原理与ann的分类","text":"面试问答：BM25的计算原理与ANN的分类","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/context-memory-rag/","children":"上下文、记忆与RAG"}],["$","span",null,{"children":[3," / ",8," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s02-context-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-context-memory/","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}]}],["$","li","backend-agent-s02-rag-evidence",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-rag-evidence/","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}]}],["$","li","backend-agent-s02-retrieval",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-retrieval/","aria-current":"page","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}]}],["$","li","backend-agent-s02-knowledge-choice",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","children":"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"}]}],["$","li","backend-agent-s02-05-ingestion-incremental",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}]}],["$","li","backend-agent-s02-06-reranker-training",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}]}],"$L12","$L13"]}]]}]]}],"$undefined","$L14","$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#agent","children":["Agent",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"]}],["$","p",null,{"className":"article-deck","children":"从词项匹配和向量距离分别推导检索机制，用小算例说明评分与近似搜索的代价，再接回混合检索"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,244"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",10," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","RAG",{"href":"/blog/#tag=RAG","children":"RAG"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-词项匹配与向量相似度两种检索依据","text":"词项匹配与向量相似度两种检索依据","level":2},{"id":"section-bm25的词项区分度词频饱和与长度归一化","text":"BM25的词项区分度、词频饱和与长度归一化","level":2},{"id":"section-余弦相似度与编码器归一化的使用条件","text":"余弦相似度与编码器、归一化的使用条件","level":2},{"id":"section-ann近似搜索与hnswivfpq索引方法","text":"ANN近似搜索与HNSW、IVF、PQ索引方法","level":2},{"id":"section-检索融合查询改写与最终证据选择","text":"检索融合、查询改写与最终证据选择","level":2},{"id":"section-面试问答bm25的计算原理与ann的分类","text":"面试问答：BM25的计算原理与ANN的分类","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/context-memory-rag/","children":"上下文、记忆与RAG"}],["$","span",null,{"children":[3," / ",8," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s02-context-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-context-memory/","children":"上下文与RAG01｜上下文与记忆管理：信息选择、压缩、更新与删除"}]}],["$","li","backend-agent-s02-rag-evidence",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-rag-evidence/","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}]}],["$","li","backend-agent-s02-retrieval",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-retrieval/","aria-current":"page","children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻"}]}],["$","li","backend-agent-s02-knowledge-choice",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","children":"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"}]}],["$","li","backend-agent-s02-05-ingestion-incremental",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-05-ingestion-incremental/","children":"上下文与RAG05｜文档解析与增量索引：片段标识、版本切换与删除传播"}]}],["$","li","backend-agent-s02-06-reranker-training",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-06-reranker-training/","children":"上下文与RAG06｜Reranker训练与评价：交叉编码器、难负例与排序损失"}]}],"$L13","$L14"]}]]}]]}],"$undefined",null,"$L15","$undefined","$L16","$L17","$L18"]}],"$L19"]}]]}],["$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s02-retrieval","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从词项匹配和向量距离分别推导检索机制，用小算例说明评分与近似搜索的代价，再接回混合检索。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s02-retrieval/"}]]}]}],null]}],null]}],"p":"$@21","v":null,"s":"$7"}},"a":"$@22","u":"$@23","b":"ujNik9gtf2OWvA9nvhsIm"}
-24:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-26:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-27:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s02-07-hyde-multihop-graph",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"}]}]
-13:["$","li","backend-agent-s02-08-memory-conflicts",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","children":"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"}]}]
-25:T301b,<span id="section-先明确查找依据是词项还是向量" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-词项匹配与向量相似度两种检索依据">词项匹配与向量相似度两种检索依据</h2>
-<p>在<a href="/blog/backend-agent-s02-rag-evidence/">RAG流程</a>中，两路检索都在找候选资料，但比较依据不同。查询“错误码E104”时，精确出现E104通常很重要；查询“上传后一直没有结果”时，相关文档可能使用“异步处理超时”这样的表述。</p>
-<p><strong>倒排索引</strong>从词项定位包含它的文档。比如“超时→文档A、C”，“上传→文档B、C”，查询时可以先找对应列表，再根据词频、文档长度和字段等信息排序。词项怎样产生取决于分词器，所以应先检查“E104”有没有被正确保留，再讨论打分参数。</p>
-<p><strong>向量检索</strong>先将查询和资料编码成数值向量，再按距离或相似度寻找接近的内容。它可以利用训练中学到的语义关系找到不同表述的内容，<strong>日期、部门和权限条件则通过额外过滤约束</strong>。</p>
-<span id="section-bm25为什么不只数关键词出现次数" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-bm25的词项区分度词频饱和与长度归一化">BM25的词项区分度、词频饱和与长度归一化</h2>
-<p><strong>BM25</strong>综合词项区分度、词频和长度影响。下面使用一种常见教学形式，忽略查询词重复和额外字段权重：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"上下文与RAG03｜检索基础：倒排索引、BM25与向量近似最近邻 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从词项匹配和向量距离分别推导检索机制，用小算例说明评分与近似搜索的代价，再接回混合检索。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s02-retrieval/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"MZK1n_8nIDUkrOvp35qJe"}
+26:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+28:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+29:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s02-07-hyde-multihop-graph",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-07-hyde-multihop-graph/","children":"上下文与RAG07｜复杂问题检索：HyDE、多跳证据与GraphRAG"}]}]
+14:["$","li","backend-agent-s02-08-memory-conflicts",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s02-08-memory-conflicts/","children":"上下文与RAG08｜Agent记忆冲突处理：作用域、来源、版本与并发更新"}]}]
+27:T4211,<span id="section-先明确查找依据是词项还是向量" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-词项匹配与向量相似度两种检索依据" data-desk-line="2">词项匹配与向量相似度两种检索依据</h2>
+<p data-desk-line="4">在 <a href="/blog/backend-agent-s02-rag-evidence/">RAG流程</a> 中，同一个资料库往往要用不同的方式查找内容。用户可能直接搜索“错误码 E104”，也可能只说“上传后一直没有结果”。前一种查询提供了很具体的线索，优先查找含有 E104 的文档通常很有效。后一种情况就不一样了，答案所在的段落可能写着“异步处理超时”，连“上传”两个字都没有。</p>
+<p data-desk-line="6">这两种需求分别对应了关键词检索和向量检索擅长处理的问题。两边都会返回一组候选资料，但它们依据什么给文档打分，又可能在哪一步漏掉本来相关的内容？</p>
+<p data-desk-line="8">先看精确匹配这一路。<strong>倒排索引</strong>的做法是先按词项建立倒查表，直接从词项定位到包含它的文档集合，比如“超时 → 文档 A、C”，“上传 → 文档 B、C”。检索时不用从头扫遍全部文件，先取出对应列表，再结合词频、文档长度和字段权重进行排序。需要注意，词项列表取决于入库和查询使用的分词器——如果“E104”在分词阶段被拆散或过滤掉了，后续打分参数调得再细也没法靠关键词找回来，因此排查漏召回要先确认分词结果。</p>
+<p data-desk-line="10">当提问换了说法、字面重合不上时，就要靠<strong>向量检索</strong>补位。它会用编码模型把查询和文档分别映射成数值向量，再按向量距离或相似度挑选语义相近的片段，从而把“上传后一直没有结果”和“异步处理超时”联系起来。不过向量相似度只衡量文本语义接不接近，<strong>至于日期、部门和读取权限这类硬性边界，仍然要靠额外的元数据过滤条件来约束</strong>。</p>
+<span id="section-bm25为什么不只数关键词出现次数" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-bm25的词项区分度词频饱和与长度归一化" data-desk-line="12">BM25的词项区分度、词频饱和与长度归一化</h2>
+<p data-desk-line="14">倒排索引找出候选列表之后，需要一个规则来排先后顺序，最经典的就是 <strong>BM25</strong> 算法。它同时考虑词项在全库里的区分度、在当前文档里出现的频率，以及文档本身的长短。下面先给出一种常见的教学公式形式（这里忽略了查询词重复出现和不同字段加权的展开项）：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">score</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>q</mi><mo separator="true">,</mo><mi>d</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mrow><mi>t</mi><mo>∈</mo><mi>q</mi></mrow></munder><mi mathvariant="normal">IDF</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mfrac><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>t</mi><mo separator="true">,</mo><mi>d</mi><mo stretchy="false">)</mo><mo stretchy="false">(</mo><msub><mi>k</mi><mn>1</mn></msub><mo>+</mo><mn>1</mn><mo stretchy="false">)</mo></mrow><mrow><mi>f</mi><mo stretchy="false">(</mo><mi>t</mi><mo separator="true">,</mo><mi>d</mi><mo stretchy="false">)</mo><mo>+</mo><msub><mi>k</mi><mn>1</mn></msub><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>b</mi><mo>+</mo><mi>b</mi><mi mathvariant="normal">∣</mi><mi>d</mi><mi mathvariant="normal">∣</mi><mi mathvariant="normal">/</mi><mi mathvariant="normal">avgdl</mi><mo>⁡</mo><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\operatorname{score}(q,d)=\sum_{t\in q}
 \operatorname{IDF}(t)
 \frac{f(t,d)(k_1+1)}
 {f(t,d)+k_1(1-b+b|d|/\operatorname{avgdl})}</annotation></semantics></math></span>
-<p><code>f(t,d)</code>是词t在文档d中的频次，<code>|d|</code>是文档长度，<code>avgdl</code>是平均长度；<code>k₁</code>控制词频饱和，<code>b</code>控制长度归一化。不同实现对整体常数、查询权重和长度编码的处理可能不同。对照产品输出时，需要先确认它采用的具体公式和参数。</p>
-<p>IDF衡量词项在文档集合中的区分度。以Lucene9.12.1公开的平滑形式为例：</p>
+<p data-desk-line="23">公式里，<code>f(t,d)</code> 表示词项 t 在文档 d 中出现的次数，<code>|d|</code> 是当前文档长度，<code>avgdl</code> 是整个文档集合的平均长度；两个可调参数中，<code>k₁</code> 用来控制词频增加时的饱和速度，<code>b</code> 用来控制文档长度归一化的力度。工程上不同搜索引擎在全局常数、查询侧权重和长度压缩编码上会有差异，拿产品实际排序结果做对照前，要先核对它采用的具体公式和参数。</p>
+<p data-desk-line="25">其中 IDF（逆文档频率）用来衡量一个词项在整套文档里有多“稀缺”：越是到处都出现的常见词，区分不同文档的能力越弱；只在少数文章里出现的词，权重就更高。以搜索引擎 Lucene 9.12.1 公开采用的平滑公式为例：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">IDF</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo><mo>=</mo><mi>ln</mi><mo>⁡</mo><mrow><mo fence="true">(</mo><mn>1</mn><mo>+</mo><mfrac><mrow><mi>N</mi><mo>−</mo><msub><mi>n</mi><mi>t</mi></msub><mo>+</mo><mn>0.5</mn></mrow><mrow><msub><mi>n</mi><mi>t</mi></msub><mo>+</mo><mn>0.5</mn></mrow></mfrac><mo fence="true">)</mo></mrow></mrow><annotation encoding="application/x-tex">\operatorname{IDF}(t)=\ln\left(1+\frac{N-n_t+0.5}{n_t+0.5}\right)</annotation></semantics></math></span>
-<p>N为参与统计的文档数，nₜ为包含该词的文档数。<a href="https://lucene.apache.org/core/9_12_1/core/org/apache/lucene/search/similarities/BM25Similarity.html" rel="noopener noreferrer">Lucene的参数和IDF定义</a></p>
-<p>用一个单词查询演示词频项：设IDF=1、k₁=1.2、b=0.75、平均长度100。</p>
+<p data-desk-line="31">N为参与统计的文档数，nₜ为包含该词的文档数。<a href="https://lucene.apache.org/core/9_12_1/core/org/apache/lucene/search/similarities/BM25Similarity.html" rel="noopener noreferrer">Lucene的参数和IDF定义</a></p>
+<p data-desk-line="33">为了看清词频和文档长度是怎么共同影响最终排名的，下面用一个单词查询带入具体数字算一遍，设定 IDF = 1、k₁ = 1.2、b = 0.75、平均长度 100：</p>
 
 
 
@@ -70,52 +73,54 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>文档</th><th align="right">长度</th><th align="right">词频</th><th align="right">教学得分</th></tr></thead><tbody><tr><td>A</td><td align="right">100</td><td align="right">1</td><td align="right">2.2/2.2=1</td></tr><tr><td>B</td><td align="right">100</td><td align="right">3</td><td align="right">6.6/4.2≈1.5714</td></tr><tr><td>C</td><td align="right">300</td><td align="right">3</td><td align="right">6.6/6=1.1</td></tr></tbody></table>
-<p>B的词频是A的3倍，但得分没有变成3倍，这体现了<strong>词频增加时，得分的边际增量逐渐减小</strong>。C虽然也出现3次，却明显更长，长度归一化降低了这一优势。若把b设为0，长度影响被移除，B和C在本例中得到相同分数。</p>
-<p>这个算例也说明，重复堆积关键词不应该无限增加相关性。但正确文档如果完全没有查询词，BM25仍可能找不到，需要同义词处理、查询改写或其他检索通道。</p>
-<span id="section-向量相似度需要什么前提" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-余弦相似度与编码器归一化的使用条件">余弦相似度与编码器、归一化的使用条件</h2>
-<p>常用余弦相似度为：</p>
+<table data-desk-line="35"><thead><tr><th>文档</th><th align="right">长度</th><th align="right">词频</th><th align="right">教学得分</th></tr></thead><tbody><tr><td>A</td><td align="right">100</td><td align="right">1</td><td align="right">2.2/2.2=1</td></tr><tr><td>B</td><td align="right">100</td><td align="right">3</td><td align="right">6.6/4.2≈1.5714</td></tr><tr><td>C</td><td align="right">300</td><td align="right">3</td><td align="right">6.6/6=1.1</td></tr></tbody></table>
+<p data-desk-line="41">对照表里的结果就能看清设计意图：文档 B 的词频是 A 的 3 倍，但得分并没有变成 3 倍，这正体现了<strong>词频继续往上堆时，得分的边际增量会逐渐减小</strong>。文档 C 虽然同样出现了 3 次，但它的篇幅长得多，长度归一化把这个优势拉低了；只有把参数 b 设为 0、完全关闭长度影响时，B 和 C 在这个例子里才会得到相同分数。</p>
+<p data-desk-line="43">这个算例同时说明，单纯靠重复堆砌关键词没法无限刷高相关性；反过来，如果正确文档里压根没有出现查询词，BM25 依然召回不出来，这时就得借助同义词扩展、查询改写或者向量检索通道来补救。</p>
+<span id="section-向量相似度需要什么前提" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-余弦相似度与编码器归一化的使用条件" data-desk-line="45">余弦相似度与编码器、归一化的使用条件</h2>
+<p data-desk-line="47">常用余弦相似度为：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>cos</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>q</mi><mo separator="true">,</mo><mi>d</mi><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>q</mi><mo>⋅</mo><mi>d</mi></mrow><mrow><mi mathvariant="normal">∥</mi><mi>q</mi><mi mathvariant="normal">∥</mi><mi mathvariant="normal">∥</mi><mi>d</mi><mi mathvariant="normal">∥</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\cos(q,d)=\frac{q\cdot d}{\|q\|\|d\|}</annotation></semantics></math></span>
-<p>它比较方向。教学查询q=(1,0)，候选A=(1,0)、B=(0.8,0.6)、C=(0,1)，三个候选长度都为1，相似度依次是1、0.8、0。若采用内积而不归一化，向量长度也会影响排序。</p>
-<p><strong>距离度量必须与模型的训练和使用契约匹配。</strong> 文档和查询使用不兼容的编码器、漏掉模型要求的查询前缀，或混用不同版本的向量，都可能让相似度失去预期含义。零向量的余弦分母为0，也需要实现明确处理。</p>
-<span id="section-annhnswivf分别是什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ann近似搜索与hnswivfpq索引方法">ANN近似搜索与HNSW、IVF、PQ索引方法</h2>
-<p>最直接的精确搜索会对所有向量计算距离，可以作为近似检索召回率的对照，但数据很大时需要大量比较。<strong>ANN（Approximate Nearest Neighbor，近似最近邻）</strong>允许遗漏真正最近的向量，通过减少候选访问或近似距离计算等方式降低搜索开销。这里的逐个比较是精确搜索的一种直接实现，适合用来建立近似检索的对照；实际也可以使用其他精确索引方法。</p>
-<p><strong>HNSW</strong>是ANN的一种图索引。它建立多层近邻图，上层较稀疏，先帮助导航到底层附近，再在底层展开候选搜索。查询探索范围较小时更省工作，但可能错过更好的候选；图连接也占用内存。<a href="https://arxiv.org/abs/1603.09320" rel="noopener noreferrer">HNSW原论文</a></p>
-<p>例如教学数据在一条数轴上有0、1、4、5、9、10，查询为4.2。若某种分区搜索只访问了包含9、10的区域，就不会找出真正最近的4。增加探索范围可以改善候选覆盖，却增加距离计算。因此，漏召回还可能来自<strong>搜索范围和索引访问路径</strong>，排查时需要把这些因素与Embedding表示质量分开。</p>
-<p><strong>IVF</strong>先把向量分配到粗聚类对应的列表，查询时只搜索若干列表；<strong>PQ</strong>把向量分成多个子空间，用码本编号近似表示，减少存储，同时引入距离近似误差。分区与压缩可以组合，也要分别评价代价。<a href="https://github.com/facebookresearch/faiss/wiki/Faiss-indexes" rel="noopener noreferrer">Faiss索引分类与参数</a></p>
-<p>比较方案时固定数据、距离度量和查询集，用精确TopK检查近似TopK的召回，再看延迟、内存、建索引时间和更新成本。只比较QPS，而两种方案的召回水平差很多，结论就不完整。</p>
-<span id="section-两路结果怎样接回rag" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-检索融合查询改写与最终证据选择">检索融合、查询改写与最终证据选择</h2>
-<p>关键词与向量分数通常不能直接相加。可以在验证集上做分数校准与加权，也可以使用前文的<a href="/blog/backend-agent-s02-rag-evidence/">RRF名次融合</a>。融合后再重排，最终传入模型的证据数还要受上下文预算约束。</p>
-<p>查询改写应保留实体、否定和时间。把“不得报销的项目”改成“可报销项目”，即使召回更多，也改变了问题。HyDE等方法使用生成内容辅助检索时，生成文本是检索线索，最终答案仍需要真实资料支撑。</p>
-<h2 id="section-面试问答bm25的计算原理与ann的分类">面试问答：BM25的计算原理与ANN的分类</h2>
-<p><span id="q-FQ-doxcnPh476ieMNS96DCXKtFoJyg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnPh476ieMNS96DCXKtFoJyg"></a></p>
-<blockquote>
+<p data-desk-line="53">从公式可以看出，余弦相似度比较的是两个向量之间的<strong>方向</strong>是否一致。拿一个二维教学例子来看：查询向量 q = (1,0)，候选文档分别有 A = (1,0)、B = (0.8,0.6)、C = (0,1)，三个候选向量的模长都是 1，算出来的余弦相似度依次为 1、0.8 和 0。如果系统直接拿未归一化的点积（内积）来做排序，向量的绝对长度也会掺和进来影响排名。</p>
+<p data-desk-line="55">比较两个向量之前，先确认它们能不能放在一起计算。<strong>距离度量的计算方式必须和编码模型的训练及使用约定保持一致</strong>。文档入库和在线查询使用了不兼容的编码模型、漏掉了模型要求的查询前缀，或者库里混存着不同版本的旧向量，都可能让算出的相似度失去预期的含义。另外，工程实现里还要明确处理零向量的情况，避免余弦公式分母为 0 导致异常。</p>
+<span id="section-annhnswivf分别是什么" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ann近似搜索与hnswivfpq索引方法" data-desk-line="57">ANN近似搜索与HNSW、IVF、PQ索引方法</h2>
+<p data-desk-line="59">向量库规模做大之后，逐个比较所有向量的精确搜索虽然能保证找出最近邻（也常被用来做召回率基准对照），但每次查询都要扫全库，开销会随数据量快速上升。为此工程上普遍采用 <strong>ANN（Approximate Nearest Neighbor，近似最近邻）</strong>搜索：允许以可控的微小遗漏风险为代价，通过减少需要访问的候选区域或做向量距离近似计算，换取更快的响应速度。逐个遍历只是精确搜索最直接的一种做法，用来当基准对照很方便；实际系统里也可以选用其他精确索引方案。</p>
+<p data-desk-line="61"><strong>HNSW</strong>是ANN的一种图索引。它建立多层近邻图，上层较稀疏，先帮助导航到底层附近，再在底层展开候选搜索。查询探索范围较小时更省工作，但可能错过更好的候选；图连接也占用内存。<a href="https://arxiv.org/abs/1603.09320" rel="noopener noreferrer">HNSW原论文</a></p>
+<p data-desk-line="63">假设数轴上有 0、1、4、5、9、10 这几个点，查询点在 4.2。如果搜索只访问了包含 9、10 的区域，就算把访问过的点按距离排得完全正确，仍然会漏掉真正的最近邻 4。</p>
+<p data-desk-line="65">扩大搜索范围通常有助于找到更多相关候选，代价是要多做一些距离计算。排查漏召回时，可以先用同一批向量做精确搜索，看看目标文档能不能排在前面，再拿近似搜索的结果和它比较。</p>
+<p data-desk-line="67"><strong>IVF</strong>先把向量分配到粗聚类对应的列表，查询时只搜索若干列表；<strong>PQ</strong>把向量分成多个子空间，用码本编号近似表示，减少存储，同时引入距离近似误差。分区与压缩可以组合，也要分别评价代价。<a href="https://github.com/facebookresearch/faiss/wiki/Faiss-indexes" rel="noopener noreferrer">Faiss索引分类与参数</a></p>
+<p data-desk-line="69">因此横向对比不同 ANN 方案时，必须固定同一份数据集、同一种距离度量和同一批查询集：先拿精确 TopK 结果当真值核对近似 TopK 的召回率，再去对比查询延迟、内存占用、构建索引耗时和增量更新成本。如果两种方案的召回率原本就相差很大，只盯着 QPS（每秒查询率）比谁更快，得出来的结论是不完整的。</p>
+<span id="section-两路结果怎样接回rag" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-检索融合查询改写与最终证据选择" data-desk-line="71">检索融合、查询改写与最终证据选择</h2>
+<p data-desk-line="73">关键词与向量分数通常不能直接相加。可以在验证集上做分数校准与加权，也可以使用前文的<a href="/blog/backend-agent-s02-rag-evidence/">RRF名次融合</a>。融合后再重排，最终传入模型的证据数还要受上下文预算约束。</p>
+<p data-desk-line="75">走到融合和查询改写环节时，<strong>查询改写必须保留原始提问里的核心实体、否定条件和时间限制</strong>。假如用户问的是“不得报销的项目”，改写成了“可报销项目”，就算召回的文档条数变多了，也已经把原问题改偏了。同样，采用 HyDE 等方法先让模型生成一段假设回答再去辅助检索时，生成文本只能充当找线索的桥梁，最终组织答案依然要以检索到的真实原文为准。</p>
+<h2 id="section-面试问答bm25的计算原理与ann的分类" data-desk-line="77">面试问答：BM25的计算原理与ANN的分类</h2>
+<p data-desk-line="79"><span id="q-FQ-doxcnPh476ieMNS96DCXKtFoJyg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnPh476ieMNS96DCXKtFoJyg"></a></p>
+<blockquote data-desk-line="81">
 <p>讲一下 BM25 的计算原理。</p>
 </blockquote>
-<p><strong>回答：</strong> BM25按查询词对文档累积分数，主要考虑逆文档频率、经过饱和处理的词频，以及文档长度归一化。稀有词通常更有区分度，词频增加的边际收益会降低，较长文档也不会只靠包含更多词就无条件占优。</p>
-<p>词频项中的k₁影响增长和饱和速度，b影响长度修正；IDF的平滑形式要以具体实现为准。教学例中，长度100的文档词频从1增到3，分数从1增到约1.5714；同样词频3但长度300，分数降到1.1。这个变化来自已固定的k₁、b和平均长度，不是通用业务分数。</p>
-<p>优化时先检查分词、字段与查询条件，再调整参数。BM25无法单独解决完全不同措辞的语义匹配，也不能判断文档事实是否最新。可以与向量检索融合，但应分别测召回和最终回答质量。</p>
-<p>原问ID：<code>FQ-doxcnPh476ieMNS96DCXKtFoJyg</code>。原记录没有公开URL，出处保留在<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>
-<p><span id="q-FQ-doxcnq1pzbvYOtXR0Xqu69xSfUb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnq1pzbvYOtXR0Xqu69xSfUb"></a></p>
-<blockquote>
+<p data-desk-line="83"><strong>回答：</strong> BM25 会把查询里的每个词在当前文档上的贡献加总起来，核心考量三个要素：词项的逆文档频率（IDF）、经过饱和抑制处理的词频，以及文档长度归一化。具体来说，在全库里越稀有的词区分度越高；同一词在文档里出现多次时，带来的得分增量会逐步放缓；较长的文档也不会仅仅因为字数多、词出现次数多就占尽便宜。</p>
+<p data-desk-line="85">公式参数里，k₁ 决定词频收益增长与趋于饱和的快慢，b 决定文档长度修正的强弱；IDF 的平滑写法则要看具体检索引擎实现。回到前面的教学算例，长度 100 的文档词频从 1 涨到 3 时，得分只从 1 涨到约 1.5714；同样词频 3 但篇幅拉长到 300 的文档，得分就降到了 1.1。这些数值变化是在固定 k₁、b 和平均长度后算出来的，用来说明参数作用，并不代表通用业务分数。</p>
+<p data-desk-line="87">优化 BM25 效果时，应当先排查分词器有没有把关键编号切碎、查询命中了哪些字段以及过滤条件是否正确，再去微调参数。BM25 本身无法单独解决用词完全不同的同义语义匹配，也不能自己判断文档内容是否过期，实际中常和向量检索配合融合，并在评测时把召回指标与最终回答质量分开观察。</p>
+<p data-desk-line="89">原问ID：<code>FQ-doxcnPh476ieMNS96DCXKtFoJyg</code>。原记录没有公开URL，出处保留在<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>
+<p data-desk-line="91"><span id="q-FQ-doxcnq1pzbvYOtXR0Xqu69xSfUb" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnq1pzbvYOtXR0Xqu69xSfUb"></a></p>
+<blockquote data-desk-line="93">
 <p>3.HNSW算法和ANN算法的区别</p>
 </blockquote>
-<p><strong>回答：</strong> ANN是近似最近邻搜索这一问题和方法类别，HNSW是解决它的一种分层图索引，<strong>ANN是方法类别，HNSW是其中的一种具体实现</strong>。HNSW通过上层导航和底层候选探索减少需要比较的向量。</p>
-<p>除HNSW外，还可以使用IVF分区、PQ压缩或组合索引。选择时要看召回目标、数据规模、内存、更新与过滤需求。HNSW的查询复杂度和效果受数据分布、建图及搜索参数影响，不能对任意输入承诺固定的对数时间或完整召回。</p>
-<p><strong>延伸追问（自拟）：ANN Recall@K和业务相关文档召回率相同吗？</strong> 不同。前者通常以同一向量度量的精确近邻为真值，后者以业务相关性标注为依据。精确向量近邻本身也可能不是正确业务证据。</p>
-<p>原问ID：<code>FQ-doxcnq1pzbvYOtXR0Xqu69xSfUb</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/abaa08ded8ec4f8ba8bbdb6a9877d8c3" rel="noopener noreferrer">原始面经</a>。</p>14:["$","$L24",null,{"html":"$25","zoomImages":false}]
-15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-rag-evidence/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-rag-evidence",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s02-rag-evidence/","data-reading-start":"true","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
-16:["$","$L26",null,{"contentId":"backend-agent-s02-retrieval"}]
-17:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-18:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1a:["$","$L27",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
-23:true
+<p data-desk-line="95"><strong>回答：</strong> 两者的关系是问题类别与具体实现的关系：<strong>ANN（近似最近邻）指的是允许一定近似误差来换取检索速度的方法大类，而 HNSW 是实现 ANN 的一种多层近邻图索引算法</strong>。HNSW 通过在稀疏上层先快速逼近目标区域、再到稠密底层细找候选的方式，大幅减少每次查询需要计算的向量距离次数。</p>
+<p data-desk-line="97">除了 HNSW 之外，ANN 还可以采用 IVF 粗聚类分区、PQ 乘积量化压缩，或者把几种方式组合起来使用。选型时需要综合权衡目标召回率、数据总量、可用内存、实时更新频率以及元数据过滤要求。此外，HNSW 的实际检索耗时与召回表现都依赖向量分布、建图参数和查询探索范围，无法对任意数据分布都保持稳定的对数时间复杂度或完整召回。</p>
+<p data-desk-line="99"><strong>延伸追问（自拟）：ANN Recall@K 和业务相关文档召回率相同吗？</strong> 不相同。ANN Recall@K 衡量的是在当前距离度量下，近似搜索有没有找齐原本精确搜索排在前列的向量近邻；而业务相关文档召回率则是拿人工标注的业务真值文档来做分母。哪怕向量空间里的精确近邻全部找齐了，如果编码模型本身没学对业务含义或过滤没做好，找出来的依然可能是不满足业务条件的文档。</p>
+<p data-desk-line="101">原问ID：<code>FQ-doxcnq1pzbvYOtXR0Xqu69xSfUb</code>。出处：<a href="https://www.nowcoder.com/feed/main/detail/abaa08ded8ec4f8ba8bbdb6a9877d8c3" rel="noopener noreferrer">原始面经</a>。</p>15:["$","$L26",null,{"html":"$27","zoomImages":false}]
+16:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-rag-evidence/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"]}],["$","$L10",null,{"href":"/blog/backend-agent-s02-knowledge-choice/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"上下文与RAG04｜知识供给方案选择：长上下文、RAG、图检索与微调"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s02-rag-evidence",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s02-rag-evidence/","data-reading-start":"true","children":"上下文与RAG02｜RAG回答流程：资料索引、检索融合、重排与引用核对"}],["$","span",null,{"children":"Agent"}]]}]]}]]}]]}]
+17:["$","$L28",null,{"contentId":"backend-agent-s02-retrieval"}]
+18:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+19:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1b:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+25:true
 7:300
-28:null
+2a:null
 7:C
-22:0
+24:0
 9:"$undefined"
 5:"$undefined"
-21:"$undefined"
-1b:"$undefined"
+23:"$undefined"
+1d:"$undefined"

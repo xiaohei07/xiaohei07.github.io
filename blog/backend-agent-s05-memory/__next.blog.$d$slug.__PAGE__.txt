@@ -1,78 +1,84 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1d:"ViewportBoundary"
-1e:I[887,[],"$1d"]
-1f:"MetadataBoundary"
-20:I[887,[],"$1f"]
-21:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1f:"ViewportBoundary"
+20:I[7884,[],"$1f"]
+21:"MetadataBoundary"
+22:I[7884,[],"$21"]
+23:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#computing","children":["计算机基础",["$","span",null,{"children":10}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}],["$","p",null,{"className":"article-deck","children":"用地址拆分算例解释虚拟地址到物理页的映射，再区分缺页、程序对象释放、进程内存和系统限制"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,595"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","操作系统",{"href":"/blog/#tag=%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F","children":"操作系统"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-虚拟地址物理页与访问权限","text":"虚拟地址、物理页与访问权限","level":2},{"id":"section-用一个地址算出页号和页内偏移","text":"用一个地址算出页号和页内偏移","level":2},{"id":"section-多级页表的按需分配与存储开销","text":"多级页表的按需分配与存储开销","level":2},{"id":"section-缺页异常中的按需分配写时复制与非法访问","text":"缺页异常中的按需分配、写时复制与非法访问","level":2},{"id":"section-对象回收分配器复用与进程内存统计","text":"对象回收、分配器复用与进程内存统计","level":2},{"id":"section-面试问答虚拟内存与物理内存","text":"面试问答：虚拟内存与物理内存","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[4," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-memory/","aria-current":"page","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-06-tls/","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]}],["$","li","backend-agent-s05-07-congestion",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]}],"$L12","$L13","$L14"]}]]}]]}],"$undefined","$L15","$undefined","$L16","$L17","$L18"]}],"$L19"]}]]}],["$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#computing","children":["计算机基础",["$","span",null,{"children":10}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"]}],["$","p",null,{"className":"article-deck","children":"用地址拆分算例解释虚拟地址到物理页的映射，再区分缺页、程序对象释放、进程内存和系统限制"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,371"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","操作系统",{"href":"/blog/#tag=%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F","children":"操作系统"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-虚拟地址物理页与访问权限","text":"虚拟地址、物理页与访问权限","level":2},{"id":"section-用一个地址算出页号和页内偏移","text":"用一个地址算出页号和页内偏移","level":2},{"id":"section-多级页表的按需分配与存储开销","text":"多级页表的按需分配与存储开销","level":2},{"id":"section-缺页异常中的按需分配写时复制与非法访问","text":"缺页异常中的按需分配、写时复制与非法访问","level":2},{"id":"section-对象回收分配器复用与进程内存统计","text":"对象回收、分配器复用与进程内存统计","level":2},{"id":"section-面试问答虚拟内存与物理内存","text":"面试问答：虚拟内存与物理内存","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[4," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-memory/","aria-current":"page","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-06-tls/","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]}],["$","li","backend-agent-s05-07-congestion",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]}],"$L13","$L14","$L15"]}]]}]]}],"$undefined",null,"$L16","$undefined","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b","$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s05-memory","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用地址拆分算例解释虚拟地址到物理页的映射，再区分缺页、程序对象释放、进程内存和系统限制。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-memory/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"ujNik9gtf2OWvA9nvhsIm"}
-25:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-27:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-28:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
-13:["$","li","backend-agent-s05-09-ipc",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
-14:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
-26:T1dd4,<span id="section-一个地址为什么不能直接当作内存条上的位置" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-虚拟地址物理页与访问权限">虚拟地址、物理页与访问权限</h2>
-<p>程序使用指针或访问数组时，CPU通常先处理进程中的<strong>虚拟地址</strong>。操作系统维护映射与访问权限，硬件的内存管理单元（MMU）据此找到物理内存中的位置。</p>
-<p>不同进程可以使用相同数值的虚拟地址，却映射到不同的物理页；也可以通过受控共享映射访问同一物理页。这样既能隔离进程，又能按需要共享数据。<strong>虚拟内存提供地址组织、进程隔离、共享与访问权限管理</strong>，交换到磁盘则是其中可能使用的一种机制。</p>
-<p>页表保存虚拟页到物理页框的映射及相关状态。Linux把页表组织为层次结构，具体层级和页大小由架构决定，实际排查时需要先确认目标机器的架构和配置。<a href="https://docs.kernel.org/mm/page_tables.html" rel="noopener noreferrer">Linux页表说明</a></p>
-<h2 id="section-用一个地址算出页号和页内偏移">用一个地址算出页号和页内偏移</h2>
-<p>教学设定页大小为4096字节，即4KiB。虚拟地址<code>0x12345</code>可以拆成：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用地址拆分算例解释虚拟地址到物理页的映射，再区分缺页、程序对象释放、进程内存和系统限制。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-memory/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"MZK1n_8nIDUkrOvp35qJe"}
+27:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+29:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2a:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
+14:["$","li","backend-agent-s05-09-ipc",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
+15:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
+28:T2ab2,<span id="section-一个地址为什么不能直接当作内存条上的位置" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-虚拟地址物理页与访问权限" data-desk-line="2">虚拟地址、物理页与访问权限</h2>
+<p data-desk-line="4">给程序申请一块很大的内存，再打开系统监视器，有时会发现进程的常驻内存只增加了一点。等到逐页写入数据，数字才慢慢上升。等程序处理完数据，把队列清空了，这个数字又不一定马上降下来。那申请到的空间和实际占用的物理内存之间是什么关系？</p>
+<p data-desk-line="6">在常见的现代操作系统中，程序用指针或数组下标访问数据时，通常使用进程中的<strong>虚拟地址</strong>。操作系统管理地址映射和访问权限，内存管理单元（MMU）在 CPU 访存时根据映射把虚拟地址转换成物理地址。</p>
+<p data-desk-line="8">正因为多了一层映射，两个不同进程就算拿着完全相同数值的虚拟地址，也可以被分别映射到互不相干的物理页上；只要操作系统允许，它们也可以通过受控的共享映射指向同一份物理页。这样一来，系统既能把各进程彼此隔离开，又能按需要共享代码段或数据。概括地说，<strong>虚拟内存核心解决的是地址组织、进程隔离、受控共享与访问权限管理</strong>；至于把暂时不用的页面交换到磁盘，只是这套体系下可能用到的一种机制，而不是虚拟内存的全部含义。</p>
+<p data-desk-line="10">页表保存虚拟页到物理页框的映射及相关状态。Linux把页表组织为层次结构，具体层级和页大小由架构决定，实际排查时需要先确认目标机器的架构和配置。<a href="https://docs.kernel.org/mm/page_tables.html" rel="noopener noreferrer">Linux页表说明</a></p>
+<h2 id="section-用一个地址算出页号和页内偏移" data-desk-line="12">用一个地址算出页号和页内偏移</h2>
+<p data-desk-line="14">既然要映射，为什么不按单个字节一对一记录，而要按“页”来划分？如果每个字节都单独登记一条映射，页表本身的体积就会超过内存容量。按固定大小的页来管理之后，映射只需要记录“哪一个虚拟页对应哪一个物理页框”，页内部的相对位置不用跟着改变。</p>
+<p data-desk-line="16">下面的教学示例把页大小设为 4096 字节（即 4KiB），来看虚拟地址 <code>0x12345</code> 怎样拆成页号和页内偏移：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0</mn><mi>x</mi><mn>12345</mn><mo>=</mo><mn>0</mn><mi>x</mi><mn>12</mn><mo>×</mo><mn>4096</mn><mo>+</mo><mn>0</mn><mi>x</mi><mn>345</mn></mrow><annotation encoding="application/x-tex">0x12345=0x12\times4096+0x345</annotation></semantics></math></span>
-<p>所以虚拟页号是<code>0x12</code>，页内偏移是<code>0x345</code>。若页表把虚拟页<code>0x12</code>映射到物理页框<code>0xAB</code>，且访问权限允许，那么对应物理地址是：</p>
+<p data-desk-line="22">所以虚拟页号是<code>0x12</code>，页内偏移是<code>0x345</code>。若页表把虚拟页<code>0x12</code>映射到物理页框<code>0xAB</code>，且访问权限允许，那么对应物理地址是：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mn>0</mn><mi>x</mi><mi>A</mi><mi>B</mi><mo>×</mo><mn>4096</mn><mo>+</mo><mn>0</mn><mi>x</mi><mn>345</mn><mo>=</mo><mn>0</mn><mi>x</mi><mi>A</mi><mi>B</mi><mn>345</mn></mrow><annotation encoding="application/x-tex">0xAB\times4096+0x345=0xAB345</annotation></semantics></math></span>
-<p><strong>地址转换改变页框位置，页内偏移保持不变。</strong> 这只演示单次地址转换，不包含CPU缓存层次、设备内存或真实硬件时序。</p>
-<p><strong>TLB缓存虚拟页到物理页框的地址翻译结果</strong>。未命中时需要查询页表，目标数据仍可能已经在物理内存中。CPU数据缓存保存的则是数据内容，所以地址翻译与数据读取需要分别理解。</p>
-<span id="section-多级页表为什么能节省稀疏地址空间" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多级页表的按需分配与存储开销">多级页表的按需分配与存储开销</h2>
-<p>假设一个教学系统有32位虚拟地址、4KiB页，每个页表项4字节。单级页表需要<code>2²⁰</code>个表项，合计4MiB，即使程序只使用很少的地址范围，也要面对整张表的组织成本。</p>
-<p>若将20位页号拆成两级各10位，顶级表指向下级表，只为实际使用的区域分配下级表。假设仅有两个下级表需要存在，总表项存储为顶级4KiB加两个下级4KiB，共12KiB。这里不计算其他管理结构，也不对应现代64位系统的完整布局。</p>
-<p>代价是TLB未命中后可能需要多次访问页表。大页可以降低某些翻译开销，却也可能增加内部碎片和分配管理难度，仍要结合工作负载判断。</p>
-<span id="section-缺页为什么既可能正常也可能是错误" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缺页异常中的按需分配写时复制与非法访问">缺页异常中的按需分配、写时复制与非法访问</h2>
-<p>CPU访问某页时，发现映射尚未就绪或访问条件不满足，会触发异常交给内核处理。可能情况包括首次访问按需分配的页面、文件映射尚未载入、写时复制需要建立私有页，或者地址和权限本身非法。</p>
-<p>合法情况处理完成后，程序通常可以重试访问；非法访问则可能导致进程收到错误信号。<strong>缺页后的处理取决于异常原因</strong>：有的需要分配页面，有的需要读取文件，还有的涉及权限或非法地址检查。</p>
-<p>写时复制（Copy-on-Write）可以先让多个映射共享只读内容，真正写入时再复制需要修改的页。它节省尚未被修改的数据副本，但大量写入仍可能带来分配和复制成本。</p>
-<span id="section-对象释放了进程内存为什么没有立即下降" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-对象回收分配器复用与进程内存统计">对象回收、分配器复用与进程内存统计</h2>
-<p>程序对象不再使用、语言运行时回收对象、分配器归还内存给操作系统，是不同层次的动作。分配器可能保留空闲块供后续复用，运行时也可能暂时保留已经申请的区域。</p>
-<p>排查时可以把问题拆开：对象是否仍被引用？是否有无界缓存或任务队列？线程数量是否增长？是否有原生库或内存映射？系统统计的驻留内存是否包含共享页？容器的内存统计口径又是什么？</p>
-<p>例如任务队列持续积压，每个任务都引用上传文件，即使处理函数内部没有泄漏，排队对象也会让内存增长。此时需要检查任务生命周期和背压。队列清空后，如果RSS仍未下降，还需要继续查看对象引用和分配器是否保留了可复用空间。</p>
-<p>判断OOM（内存不足导致分配或进程运行失败）时，还应读取当时的系统、容器限制与错误记录，将内存统计和实际失败位置对应起来。</p>
-<h2 id="section-面试问答虚拟内存与物理内存">面试问答：虚拟内存与物理内存</h2>
-<p><span id="q-FQ-doxcnNibBOknDLwQ6432CZfpTGO" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnNibBOknDLwQ6432CZfpTGO"></a></p>
-<blockquote>
+<p data-desk-line="28"><strong>地址转换改变页框位置，页内偏移保持不变。</strong> 这只演示单次地址转换，不包含CPU缓存层次、设备内存或真实硬件时序。</p>
+<p data-desk-line="30">如果每次读写数据都得先查页表，地址转换本身就会增加不少开销。<strong>TLB（转译后备缓冲器）缓存虚拟页到物理页框的地址翻译结果</strong>。如果 TLB 没命中，还需要查询页表。此时，目标数据仍然可能已经在物理内存中。</p>
+<p data-desk-line="32">这里可以把两种缓存放在一起看。TLB 缓存的是地址怎么转换，CPU 数据缓存保存的则是相应地址上的数据内容。查不到地址翻译记录，和查不到要读取的数据，含义不同。</p>
+<span id="section-多级页表为什么能节省稀疏地址空间" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-多级页表的按需分配与存储开销" data-desk-line="34">多级页表的按需分配与存储开销</h2>
+<p data-desk-line="36">上面看清了单次映射，再看页表本身要占多少空间。假设一个教学系统采用 32 位虚拟地址、4KiB 大小的页，每个页表项占 4 字节。如果只用一张平坦的单级页表把所有虚拟页都排进去，整张表就需要 <code>2²⁰</code> 个表项，合计占掉 4MiB；哪怕一个小程序只用到其中很小一段地址，也得面对整张表的组织成本。</p>
+<p data-desk-line="38">若将20位页号拆成两级各10位，顶级表指向下级表，只为实际使用的区域分配下级表。假设仅有两个下级表需要存在，总表项存储为顶级4KiB加两个下级4KiB，共12KiB。这里不计算其他管理结构，也不对应现代64位系统的完整布局。</p>
+<p data-desk-line="40">不过拆成多级页表也有代价：TLB未命中后可能需要多次访问页表。另外，大页虽然可以降低某些翻译开销，却也可能增加内部碎片和分配管理难度，仍要结合工作负载来判断。</p>
+<span id="section-缺页为什么既可能正常也可能是错误" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-缺页异常中的按需分配写时复制与非法访问" data-desk-line="42">缺页异常中的按需分配、写时复制与非法访问</h2>
+<p data-desk-line="44">理解了页表映射，再看一个经常被误当成“程序出错”的机制：<strong>缺页异常（Page Fault）</strong>。进程申请了一段虚拟地址空间，并不意味着操作系统立刻把对应物理页都分配好并放进常驻内存里。当 CPU 真正访问某一页、却发现页表映射还没有就绪或访问权限不满足时，就会触发缺页异常并交给内核处理。触发的原因通常有几类：可能是这页按需分配、这是第一次实际访问；可能是文件映射的内容还没有载入物理内存；可能是写时复制需要拆出一份私有页；当然，也可能是程序越界或权限本身非法。</p>
+<p data-desk-line="46">合法情况处理完成后，程序通常可以重试访问；非法访问则可能导致进程收到错误信号。<strong>缺页后的处理取决于异常原因</strong>：有的需要分配页面，有的需要读取文件，还有的涉及权限或非法地址检查。</p>
+<p data-desk-line="48">写时复制（Copy-on-Write）可以先让多个映射共享只读内容，真正写入时再复制需要修改的页。它节省尚未被修改的数据副本，但大量写入仍可能带来分配和复制成本。</p>
+<span id="section-对象释放了进程内存为什么没有立即下降" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-对象回收分配器复用与进程内存统计" data-desk-line="50">对象回收、分配器复用与进程内存统计</h2>
+<p data-desk-line="52">把页表映射、常驻内存和缺页理顺之后，就能回过头解释开头那个常见的排查困惑了：为什么业务里对象明明不再用了，进程占用的物理内存却没立刻降下来？这是因为<strong>程序里的对象不再使用、语言运行时回收对象、以及内存分配器把页面归还给操作系统，是三个不同层次的动作</strong>。即使对象已经被释放，内存分配器仍可能把空闲块留在进程里供后续复用，运行时也可能暂时保留已经向系统申请过来的内存区域，不会马上退还给内核。</p>
+<p data-desk-line="54">排查时可以把问题拆开：对象是否仍被引用？是否有无界缓存或任务队列？线程数量是否增长？是否有原生库或内存映射？系统统计的驻留内存是否包含共享页？容器的内存统计口径又是什么？</p>
+<p data-desk-line="56">举个例子：如果任务队列持续积压，每个排队任务都引用着上传文件，哪怕处理函数本身没有任何泄漏，光是队列里攒着的对象就会把内存撑大，这时要查的是任务生命周期和背压机制。而等队列清空之后，如果进程的<strong>常驻内存（RSS，实际留在物理内存里的页面总量）</strong>依然没有下降，就要顺着前面几层继续往下查：是不是还有隐藏引用没断，或者语言运行时与分配器把已释放的空间留在进程里准备复用，而没有归还给操作系统。</p>
+<p data-desk-line="58">判断OOM（内存不足导致分配或进程运行失败）时，还应读取当时的系统、容器限制与错误记录，将内存统计和实际失败位置对应起来。</p>
+<h2 id="section-面试问答虚拟内存与物理内存" data-desk-line="60">面试问答：虚拟内存与物理内存</h2>
+<p data-desk-line="62"><span id="q-FQ-doxcnNibBOknDLwQ6432CZfpTGO" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnNibBOknDLwQ6432CZfpTGO"></a></p>
+<blockquote data-desk-line="64">
 <p>虚拟内存和物理内存</p>
 </blockquote>
-<p><strong>回答：</strong> 虚拟内存提供进程使用的地址空间，物理内存是实际保存数据的内存资源。MMU结合页表将虚拟页映射到物理页框，并检查访问权限；TLB缓存近期翻译。不同进程可以映射到不同页面，也可以按规则共享页面。</p>
-<p>以4KiB页为例，地址的低12位是页内偏移，其余位用于定位虚拟页。页表改变页框，偏移保留。多级页表按需建立下级结构，适合稀疏地址空间；实际层级、地址位数和大页支持由架构与配置决定。</p>
-<p>访问触发缺页时，可能是合法的按需分配或文件载入，也可能是非法访问。虚拟内存支持隔离、共享、按需使用和权限管理，交换到磁盘只是可能使用的机制之一。不能把虚拟地址空间大小、RSS和可分配物理内存直接等同。</p>
-<p><strong>延伸追问（自拟）：TLB未命中是否意味着缺页？</strong> 不意味着。映射可能已经存在于页表中，硬件查询后即可填入TLB。只有映射状态或权限等条件需要异常处理时，才进入相应缺页处理路径。</p>
-<p>原问ID：<code>FQ-doxcnNibBOknDLwQ6432CZfpTGO</code>。出处：<a href="https://www.nowcoder.com/discuss/353158183189422080" rel="noopener noreferrer">原始面经</a>。</p>15:["$","$L25",null,{"html":"$26","zoomImages":false}]
-16:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-streaming/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-09-ipc",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-09-ipc/","data-reading-start":"true","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-io-scheduling",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-io-scheduling/","data-reading-start":"true","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-05-dns",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
-17:["$","$L27",null,{"contentId":"backend-agent-s05-memory"}]
-18:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-19:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-1a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1b:["$","$L28",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
-24:true
+<p data-desk-line="66"><strong>回答：</strong> 虚拟内存提供进程使用的地址空间，物理内存是实际保存数据的内存资源。MMU结合页表将虚拟页映射到物理页框，并检查访问权限；TLB缓存近期翻译。不同进程可以映射到不同页面，也可以按规则共享页面。</p>
+<p data-desk-line="68">以4KiB页为例，地址的低12位是页内偏移，其余位用于定位虚拟页。页表改变页框，偏移保留。多级页表按需建立下级结构，适合稀疏地址空间；实际层级、地址位数和大页支持由架构与配置决定。</p>
+<p data-desk-line="70">访问触发缺页时，可能是合法的按需分配或文件载入，也可能是非法访问。虚拟内存支持隔离、共享、按需使用和权限管理，交换到磁盘只是可能使用的机制之一。不能把虚拟地址空间大小、RSS和可分配物理内存直接等同。</p>
+<p data-desk-line="72"><strong>延伸追问（自拟）：TLB未命中是否意味着缺页？</strong> 不意味着。映射可能已经存在于页表中，硬件查询后即可填入TLB。只有映射状态或权限等条件需要异常处理时，才进入相应缺页处理路径。</p>
+<p data-desk-line="74">原问ID：<code>FQ-doxcnNibBOknDLwQ6432CZfpTGO</code>。出处：<a href="https://www.nowcoder.com/discuss/353158183189422080" rel="noopener noreferrer">原始面经</a>。</p>16:["$","$L27",null,{"html":"$28","zoomImages":false}]
+17:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-streaming/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"]}],["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-09-ipc",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-09-ipc/","data-reading-start":"true","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-io-scheduling",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-io-scheduling/","data-reading-start":"true","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-05-dns",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
+18:["$","$L29",null,{"contentId":"backend-agent-s05-memory"}]
+19:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1a:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1c:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
+26:true
 7:300
-29:null
+2b:null
 7:C
-23:0
+25:0
 9:"$undefined"
 5:"$undefined"
-22:"$undefined"
-1c:"$undefined"
+24:"$undefined"
+1e:"$undefined"

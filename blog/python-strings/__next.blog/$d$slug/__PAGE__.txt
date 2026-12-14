@@ -1,31 +1,32 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T1982,<span id="一概述" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概述">（一）概述：</h3>
-<p>字符串类型，也是文本序列类型，是Python中最常用的类型，在Python中是str类型。</p>
-<p>在Python3.x版本中，字符串全部是由Unicode国际码构成的，是一个不可变序列，其存储位数全部为16位，不再有8位的ASCII码存储了。</p>
-<p>但是如果需要在网络上传输或者保存到磁盘，这个序列需要变成以字节为单位的bytes。对于Python来说，bytes类型的数据只需要在字符串前面加上b前缀即可。</p>
-<p>Unicode表示的str通过encode()方法可以编码为指定bytes，而bytes变为str可以统decode()方法转换。</p>
-<p>注意：python中没有字符类型，单个字符默认为字符串类型。</p>
-<p>格式化内容请参考<a href="/blog/python-input-output/">python基础——输入和输出详解</a></p>
-<p>本文无字符串函数讲解（太多了），可能以后会再补充博客进行单独说明~</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = "我"
+14:T2007,<span id="一概述" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一概述" data-desk-line="2">（一）概述：</h3>
+<p data-desk-line="4">无论是接收用户输入、拼接文件路径，还是保存一段日志文本，平时写代码打交道最多的就是字符串。在Python中，这种用来存放文本的序列类型叫做str，而且它是<strong>不可变</strong>的——当你把两个字符串拼接到一起并重新赋给原变量名时，改变的是变量名指向的绑定，原来的字符串对象本身并不会被就地改动。</p>
+<p data-desk-line="6">Python 3 的 <code>str</code> 是不可变的 Unicode 码点序列。CPython 会依据字符串中最大的码点，为该字符串中的每个码点分配 1、2 或 4 个字节。</p>
+<p data-desk-line="8">不过字符在内存里按文本处理，真正要通过网络发送或写入磁盘文件时，底层传递的则是以字节为单位的bytes序列；如果字面量里全都是ASCII字符，可以直接在引号前面加上b前缀写成字节串，但像中文这类字符就需要先经过编码才能变成bytes。</p>
+<p data-desk-line="10">想把Unicode表示的str转成字节串，可以调用encode()按指定编码进行转换；反过来要把收到的bytes还原成文本，则调用decode()解码回str。</p>
+<p data-desk-line="12">另外要注意，不像C或Java那样单独划分字符类型，python里没有专门的字符型，哪怕里面只写了一个字母，它的类型依然是字符串（下面代码里的结果也能看出来）。</p>
+<p data-desk-line="14">格式化内容请参考<a href="/blog/python-input-output/">python基础——输入和输出详解</a></p>
+<p data-desk-line="16">由于str自带的常用方法非常多，本篇先聚焦在字符串的创建形式、原始字符串、转义字符以及基础切片操作（具体内置方法后续会单独成篇整理）；先看下面这组对比str和bytes类型的例子：</p>
+<div class="code-block" data-desk-line="18"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="18"><code>a = "我"
 b = "我".encode()
 c = "a"
 d = b"a"
@@ -39,13 +40,13 @@ print(d," ",type(d))
 # a   &#x3C;class 'str'>
 # b'a'   &#x3C;class 'bytes'>
 </code></pre></div>
-<span id="二形式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二形式">（二）形式：</h3>
-<ol>
+<span id="二形式" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二形式" data-desk-line="34">（二）形式：</h3>
+<ol data-desk-line="36">
 <li>单引号，形式为 <em><strong>'字符串内容 '</strong></em>，单引号内允许含有双引号。</li>
 <li>双引号，形式为 <em><strong>"字符串内容 "</strong></em>，双引号内允许含有单引号。</li>
-<li>三引号且均为单/双引号，此为长字符串，形式为 <em><strong>'''字符串内容 "'</strong></em>或者是<em><strong>"""字符串内容 """</strong></em>，此内容可以跨越多行，而且允许字符串包含换行符、制表符、单双引号（不会冲突）以及其他特殊字符，所有的空白字符也将包含在该字符串中。</li>
+<li>三引号字符串可以写成 <code>'''字符串内容'''</code> 或 <code>"""字符串内容"""</code>。其中可以包含换行符、制表符及单个引号。遇到与开头相同的连续三个引号时，需要转义或换用另一种引号。</li>
 </ol>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = '1'
+<div class="code-block" data-desk-line="40"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="40"><code>a = '1'
 b = "1"
 c = """1 
 2
@@ -71,12 +72,12 @@ print("name,d:",d)
 # 3 ''
 # 4
 </code></pre></div>
-<span id="三原始字符串" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三原始字符串">（三）原始字符串：</h3>
-<p>在字符串或者长字符串的开头加上r/R前缀，字符串将会变为原始字符串。</p>
-<p>在原始字符串中，反斜杠不再是转义字符，所有内容均保持不变。</p>
-<p>但如果出现引号，反斜杠仍然会对引号进行转义，这会导致如果是结尾处出现反斜杠，会将后面的引号转义，导致没有结束引号而产生错误，且这个反斜杠没有办法转义自己，无法断开与后面引号的练习。</p>
-<p>解决方法：利用字符串拼接，将最后一个\放到另一个非原始字符串中然后进行拼接即可。</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = r"\n\n\n\n\n"
+<span id="三原始字符串" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-三原始字符串" data-desk-line="68">（三）原始字符串：</h3>
+<p data-desk-line="70">写Windows文件路径（比如路径里带着反斜杠和字母组合）或者正则表达式时，反斜杠很容易被误当成换行、制表符等转义标记。如果想让字符串里的反斜杠按字面原样保留，只需要在字符串或长字符串开头加上r/R前缀，把它变成原始字符串。</p>
+<p data-desk-line="72">在原始字符串中，像换行、制表符这类常见转义组合不会再被解析，反斜杠和后面的字符基本都会按原样保存下来。</p>
+<p data-desk-line="74">引号前的反斜杠仍会影响字符串字面量在哪里结束。因此原始字符串<strong>末尾不能有奇数个反斜杠</strong>，否则收尾引号会被转义，代码无法通过语法检查。</p>
+<p data-desk-line="76">遇到路径末尾确实需要带反斜杠的情况，解决办法是把前面的主路径写成原始字符串，再把最后一个\放进另一段普通字符串中拼接起来（如代码中的最后一行写法）：</p>
+<div class="code-block" data-desk-line="78"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="78"><code>a = r"\n\n\n\n\n"
 b = R"abcd\t"
 c = r'\\aaa'
 d = r"D:\pycharmwork"+"\\"
@@ -90,47 +91,46 @@ print(d)
 # \\aaa
 # D:\pycharmwork\
 </code></pre></div>
-<span id="四转义字符" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四转义字符">（四）转义字符：</h3>
-<div class="code-block"><div class="code-toolbar"><span>python3</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-python3">   \n  ：换行
+<span id="四转义字符" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-四转义字符" data-desk-line="94">（四）转义字符：</h3>
+<div class="code-block" data-desk-line="96"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="96"><code class="hljs language-text">   \n  ：换行
    \\  ：反斜杠符号
    \'  ：单引号
    \"  ：双引号
-   \000：空
+   \000：空字符 NUL（码点为 0）
    \a  ：响铃
    \b  ：退格
    \v  ：纵向制表符
    \t  ：横向制表符
    \r  ：回车
    \f  ：换页
-   \oyy：八进制数，yy代表的字符，例如：\o12代表换行
-   \xyy：十六进制数，yy代表的字符，例如：\x0a代表换行
-   \other：其它的字符以普通格式输出
+   \ooo：一到三位八进制数，例如 \012 表示换行
+   \xhh：恰好两位十六进制数，例如 \x0a 表示换行
+   要表示反斜杠本身，可以写成 \\ 或使用合适的原始字符串。
 </code></pre></div>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = "\\"
+<div class="code-block" data-desk-line="113"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="113"><code>a = "\\"
 b = "1\n2\n3" 
 c = "\"我\'"
-d = "wi\000n"    #\000相当于空格了
+d = "wi\000n"    # \000 是 NUL，和空格不同
 e = "1\t2\t3\t"  #\t在制表
-f = "1111\b\b\b" #\b将后面三个1退格而消失了
+f = "1111\b\b\b" # \b 是退格符，终端如何显示取决于具体环境
 g = "\012 \x24"  # \012相当于换行 \x24对于ASCII码对应的是$
-h = "\v\v\v"     #就是纵向制表
-i = "\r\r\r"     #\r表示回车确定，无显示。
-print("显示值:"+a,b,c,d,e,f,g,h,i,sep="\n显示值：")
+h = "\v\v\v"     # 纵向制表符
+i = "\r\r\r"     # \r 是回车符，终端通常把光标移回行首
+for value in (a, b, c, d, e, f, g, h, i):
+    print(repr(value))
 # 输出结果：
-# 显示值:\
-# 显示值：1
-# 2
-# 3
-# 显示值："我'
-# 显示值：wi n
-# 显示值：1	2	3	
-# 显示值：1
-# 显示值：
-#  $
-# 显示值：
+# '\\'
+# '1\n2\n3'
+# '"我\''
+# 'wi\x00n'
+# '1\t2\t3\t'
+# '1111\x08\x08\x08'
+# '\n $'
+# '\x0b\x0b\x0b'
+# '\r\r\r'
 </code></pre></div>
-<span id="五字符串操作" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五字符串操作">（五）字符串操作：</h3>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>+        字符串连接   
+<span id="五字符串操作" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-五字符串操作" data-desk-line="137">（五）字符串操作：</h3>
+<div class="code-block" data-desk-line="139"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="139"><code>+        字符串连接   
 *        重复输出字符串   
 []       通过索引获取字符串中字符
 [x:y]    截取字符串中的一部分，遵循左闭右开原则.
@@ -139,7 +139,7 @@ not in   成员运算符-如果字符串中不包含给定的字符返回True
 r/R      原始字符串
 %        格式化字符串
 </code></pre></div>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>a = "I"+" "+"Love"+"the world"+"!"
+<div class="code-block" data-desk-line="150"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="150"><code>a = "I"+" "+"Love"+"the world"+"!"
 b = "帅" * 8
 c = a[2]
 d = a[0:6]
@@ -161,25 +161,27 @@ print(a,b,c,d,e,f,sep="\n")
 # I Love
 # 666
 # 1
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"python基础——数据类型(三)字符串"}],["$","p",null,{"className":"article-deck","children":"介绍字符串的引号写法、原始字符串与转义字符，并列举索引、切片等操作"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-03-19","children":"2023-03-19"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,111"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",4," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一概述","text":"（一）概述：","level":3},{"id":"section-二形式","text":"（二）形式：","level":3},{"id":"section-三原始字符串","text":"（三）原始字符串：","level":3},{"id":"section-四转义字符","text":"（四）转义字符：","level":3},{"id":"section-五字符串操作","text":"（五）字符串操作：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["python基础——数据类型(三)字符串"]}],["$","p",null,{"className":"article-deck","children":"介绍字符串的引号写法、原始字符串与转义字符，并列举索引、切片等操作"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-03-19","children":"2023-03-19"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,423"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Python",{"href":"/blog/#tag=Python","children":"Python"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一概述","text":"（一）概述：","level":3},{"id":"section-二形式","text":"（二）形式：","level":3},{"id":"section-三原始字符串","text":"（三）原始字符串：","level":3},{"id":"section-四转义字符","text":"（四）转义字符：","level":3},{"id":"section-五字符串操作","text":"（五）字符串操作：","level":3}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"python-strings","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型(三)字符串 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍字符串的引号写法、原始字符串与转义字符，并列举索引、切片等操作。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-strings/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/python-numbers/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——数据类型(二)数字型"]}],["$","$Lf",null,{"href":"/blog/cpp-member-classes/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——成员类"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$Lf",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$Lf",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$Lf",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"python-strings"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"python基础——数据类型(三)字符串 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"介绍字符串的引号写法、原始字符串与转义字符，并列举索引、切片等操作。"}],["$","link","2",{"rel":"canonical","href":"/blog/python-strings/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/python-numbers/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"python基础——数据类型(二)数字型"]}],["$","$L10",null,{"href":"/blog/cpp-member-classes/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——成员类"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","python-os",{"children":[["$","$L10",null,{"href":"/blog/python-os/","data-reading-start":"true","children":"python标准库——os模块常用方法"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-class-decorators",{"children":[["$","$L10",null,{"href":"/blog/python-class-decorators/","data-reading-start":"true","children":"python进阶——类(五)类装饰器"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","python-method-reuse-polymorphism",{"children":[["$","$L10",null,{"href":"/blog/python-method-reuse-polymorphism/","data-reading-start":"true","children":"python进阶——类(三)方法重写、多态"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"python-strings"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

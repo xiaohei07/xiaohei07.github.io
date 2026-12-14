@@ -1,92 +1,97 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}],["$","p",null,{"className":"article-deck","children":"从轨迹概率和期望回报推导梯度，再用两动作环境核对基线、优势与更新方向"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,398"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","强化学习",{"href":"/blog/#tag=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0","children":"强化学习"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-策略优化的期望回报目标","text":"策略优化的期望回报目标","level":2},{"id":"section-使用log导数技巧改写期望梯度","text":"使用log导数技巧改写期望梯度","level":2},{"id":"section-reward-to-go与当前动作之后的奖励","text":"reward-to-go与当前动作之后的奖励","level":2},{"id":"section-状态基线的零期望贡献与方差降低","text":"状态基线的零期望贡献与方差降低","level":2},{"id":"section-用两个动作核对梯度方向","text":"用两个动作核对梯度方向","level":2},{"id":"section-ppogrpo与dpo的训练信号及更新方式","text":"PPO、GRPO与DPO的训练信号及更新方式","level":2},{"id":"section-面试追问几种策略与偏好优化方法的区别","text":"面试追问：几种策略与偏好优化方法的区别","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/reinforcement-learning/","children":"强化学习与偏好优化"}],["$","span",null,{"children":[4," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s10-returns-ppo",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-returns-ppo/","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}]}],["$","li","backend-agent-s10-dpo",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-dpo/","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}]}],["$","li","backend-agent-s10-grpo-agent",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-grpo-agent/","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}]}],["$","li","backend-agent-s10-04-policy-gradient",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","aria-current":"page","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}]}],"$L12"]}]]}]]}],"$undefined","$L13","$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"]}],["$","p",null,{"className":"article-deck","children":"从轨迹概率和期望回报推导梯度，再用两动作环境核对基线、优势与更新方向"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,453"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","强化学习",{"href":"/blog/#tag=%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0","children":"强化学习"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-策略优化的期望回报目标","text":"策略优化的期望回报目标","level":2},{"id":"section-使用log导数技巧改写期望梯度","text":"使用log导数技巧改写期望梯度","level":2},{"id":"section-reward-to-go与当前动作之后的奖励","text":"reward-to-go与当前动作之后的奖励","level":2},{"id":"section-状态基线的零期望贡献与方差降低","text":"状态基线的零期望贡献与方差降低","level":2},{"id":"section-用两个动作核对梯度方向","text":"用两个动作核对梯度方向","level":2},{"id":"section-ppogrpo与dpo的训练信号及更新方式","text":"PPO、GRPO与DPO的训练信号及更新方式","level":2},{"id":"section-面试追问几种策略与偏好优化方法的区别","text":"面试追问：几种策略与偏好优化方法的区别","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/reinforcement-learning/","children":"强化学习与偏好优化"}],["$","span",null,{"children":[4," / ",7," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s10-returns-ppo",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-returns-ppo/","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}]}],["$","li","backend-agent-s10-dpo",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-dpo/","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}]}],["$","li","backend-agent-s10-grpo-agent",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-grpo-agent/","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}]}],["$","li","backend-agent-s10-04-policy-gradient",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-04-policy-gradient/","aria-current":"page","children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线"}]}],["$","li","backend-agent-s10-05-off-policy-importance",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","children":"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"}]}],["$","li","backend-agent-s10-06-grpo-variants",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-06-grpo-variants/","children":"强化学习06｜GRPO、DAPO与Dr.GRPO：裁剪范围和平均方式的目标差异"}]}],"$L13"]}]]}]]}],"$undefined",null,"$L14","$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s10-04-policy-gradient","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从轨迹概率和期望回报推导梯度，再用两动作环境核对基线、优势与更新方向。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s10-04-policy-gradient/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-25:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-26:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s10-07-async-rollout-frameworks",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","children":"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"}]}]
-24:T2d90,<span id="section-目标是提高平均回报而非给某个动作贴固定标签" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-策略优化的期望回报目标">策略优化的期望回报目标</h2>
-<p>监督学习常给定正确答案，直接提高它的预测概率。强化学习中，同一个动作是否好，可能取决于状态和后续结果。策略<code>πθ(a|s)</code>根据状态s给动作a分配概率，训练希望提高按这个策略执行时的期望回报。</p>
-<p>为把推导写清楚，先考虑有限回合、无折扣的情况。<strong>轨迹τ</strong>包含状态、动作和环境反馈，其概率为：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"强化学习04｜策略梯度推导：轨迹回报、log概率梯度与基线 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从轨迹概率和期望回报推导梯度，再用两动作环境核对基线、优势与更新方向。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s10-04-policy-gradient/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+27:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+28:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s10-07-async-rollout-frameworks",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s10-07-async-rollout-frameworks/","children":"强化学习07｜异步Rollout与训练框架：采样器、队列和训练器的协作"}]}]
+26:T3da6,<span id="section-目标是提高平均回报而非给某个动作贴固定标签" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-策略优化的期望回报目标" data-desk-line="2">策略优化的期望回报目标</h2>
+<p data-desk-line="4">假设训练一个 Agent，每次任务结束后，环境只返回成功或失败。我们希望训练以后它能更经常地选中有利于完成任务的动作。可是成功与失败只是两个离散的结果，程序里负责判断任务是否成功的那段逻辑也没法直接对模型参数求导。梯度从哪里来？</p>
+<p data-desk-line="6">先看模型能改变的部分。在状态 s 下，策略 <code>πθ(a|s)</code> 给动作 a 分配选择概率。参数变化后，各个动作被选中的概率会变，整条任务轨迹出现的概率也就跟着变。<strong>策略梯度要计算的，是这些变化对期望回报的影响。</strong></p>
+<p data-desk-line="8">想从单个动作的选择概率过渡到整段交互过程，得先写出整条路径的概率形式。为把推导写清楚，这里先考虑有限回合、且暂不加入时间折扣的情况。把状态、动作和环境反馈串成一条<strong>轨迹 τ</strong>，整条走出来的概率可以写为：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>p</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><mi>τ</mi><mo stretchy="false">)</mo><mo>=</mo><mi>p</mi><mo stretchy="false">(</mo><msub><mi>s</mi><mn>0</mn></msub><mo stretchy="false">)</mo><munderover><mo>∏</mo><mrow><mi>t</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>T</mi><mo>−</mo><mn>1</mn></mrow></munderover><msub><mi>π</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>a</mi><mi>t</mi></msub><mi mathvariant="normal">∣</mi><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false">)</mo><mi>P</mi><mo stretchy="false">(</mo><msub><mi>s</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mi mathvariant="normal">∣</mi><msub><mi>s</mi><mi>t</mi></msub><mo separator="true">,</mo><msub><mi>a</mi><mi>t</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">p_\theta(\tau)=p(s_0)\prod_{t=0}^{T-1}
 \pi_\theta(a_t|s_t)P(s_{t+1}|s_t,a_t)</annotation></semantics></math></span>
-<p>这里假设初始分布与环境转移不依赖θ。轨迹总奖励记为R(τ)，目标为<code>J(θ)=E[R(τ)]</code>。加入折扣时要对应调整回报和加权约定，不能无说明地省略γ。</p>
-<span id="section-log导数技巧怎样把梯度写成可采样的形式" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-使用log导数技巧改写期望梯度">使用log导数技巧改写期望梯度</h2>
-<p>先对期望求导，再使用<code>∇p=p∇log p</code>：</p>
+<p data-desk-line="15">这条乘法连乘式建立在一个核心环境假设上：初始状态分布和每一步的环境转移概率都不依赖于策略参数 θ。把整条轨迹累计拿到的总奖励记为 R(τ)，策略优化的期望目标就是<code>J(θ)=E[R(τ)]</code>。如果后续任务需要引入折扣因子，对应的回报定义与时间加权约定也要一起调整，不能不加说明地省略 γ。</p>
+<span id="section-log导数技巧怎样把梯度写成可采样的形式" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-使用log导数技巧改写期望梯度" data-desk-line="17">使用log导数技巧改写期望梯度</h2>
+<p data-desk-line="19">目标写成期望之后，直接求导会碰到难点：积分里的采样分布本身随着参数变化，奖励规则又未必可微。为了让梯度能回到期望里面靠采样估算，先对期望求导，再套用对数导数恒等式<code>∇p=p∇log p</code>：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="normal">∇</mi><mi>θ</mi></msub><mi>J</mi><mo>=</mo><mo>∫</mo><msub><mi mathvariant="normal">∇</mi><mi>θ</mi></msub><msub><mi>p</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><mi>τ</mi><mo stretchy="false">)</mo><mi>R</mi><mo stretchy="false">(</mo><mi>τ</mi><mo stretchy="false">)</mo><mi>d</mi><mi>τ</mi><mo>=</mo><msub><mi mathvariant="double-struck">E</mi><mrow><mi>τ</mi><mo>∼</mo><msub><mi>p</mi><mi>θ</mi></msub></mrow></msub><mrow><mo fence="true">[</mo><mi>R</mi><mo stretchy="false">(</mo><mi>τ</mi><mo stretchy="false">)</mo><msub><mi mathvariant="normal">∇</mi><mi>θ</mi></msub><mi>log</mi><mo>⁡</mo><msub><mi>p</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><mi>τ</mi><mo stretchy="false">)</mo><mo fence="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">\nabla_\theta J
 =\int \nabla_\theta p_\theta(\tau)R(\tau)d\tau
 =\mathbb E_{\tau\sim p_\theta}
 \left[R(\tau)\nabla_\theta\log p_\theta(\tau)\right]</annotation></semantics></math></span>
-<p>环境转移与θ无关，轨迹log概率里只有策略项参与求导：</p>
+<p data-desk-line="28">由于前面已经假定环境转移与策略参数 θ 无关，把连乘式的轨迹概率取对数变成累加后，环境项求导全部归零，轨迹 log 概率里就只剩策略那一项参与求导：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="normal">∇</mi><mi>θ</mi></msub><mi>J</mi><mo>=</mo><mi mathvariant="double-struck">E</mi><mrow><mo fence="true">[</mo><munder><mo>∑</mo><mi>t</mi></munder><msub><mi mathvariant="normal">∇</mi><mi>θ</mi></msub><mi>log</mi><mo>⁡</mo><msub><mi>π</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>a</mi><mi>t</mi></msub><mi mathvariant="normal">∣</mi><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false">)</mo><mi>R</mi><mo stretchy="false">(</mo><mi>τ</mi><mo stretchy="false">)</mo><mo fence="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">\nabla_\theta J
 =\mathbb E\left[
 \sum_t\nabla_\theta\log\pi_\theta(a_t|s_t)R(\tau)
 \right]</annotation></semantics></math></span>
-<p><strong>奖励不必对模型参数可微，梯度通过动作概率计算。</strong>这也是规则评分、游戏得分和工具执行结果可以参与训练的原因。<a href="https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html" rel="noopener noreferrer">策略梯度推导</a></p>
-<p>实际使用采样轨迹近似期望，因此估计会有方差。不是每一批更新都必然提高真实总体回报。</p>
-<span id="section-为什么可以只使用当前动作之后的奖励" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-reward-to-go与当前动作之后的奖励">reward-to-go与当前动作之后的奖励</h2>
-<p>当前动作无法改变已经发生的奖励。在期望中，把过去奖励乘在当前策略log概率梯度上，相关贡献为0。因此可以用从t开始的<strong>reward-to-go（从当前动作开始累计的后续奖励）</strong>替代整段轨迹奖励：</p>
+<p data-desk-line="37"><strong>奖励不必对模型参数可微，梯度通过动作概率计算。</strong>这也是规则评分、游戏得分和工具执行结果可以参与训练的原因。<a href="https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html" rel="noopener noreferrer">策略梯度推导</a></p>
+<p data-desk-line="39">真落到训练代码里时，期望符号不可能枚举全部轨迹去算，只能用一批实际采样的轨迹求平均来近似，因此每一次梯度估计都会带有采样方差。也正因如此，并不是每一小批更新都必然让真实的总体期望回报上升。</p>
+<span id="section-为什么可以只使用当前动作之后的奖励" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-reward-to-go与当前动作之后的奖励" data-desk-line="41">reward-to-go与当前动作之后的奖励</h2>
+<p data-desk-line="43">采样方差偏高的一个直观原因，是整条轨迹的总奖励里混进了无关的过去波动。从因果关系看，当前做出的动作根本没法改变在它之前已经拿到手的奖励；在数学期望上，把过去奖励乘在当前动作的 log 概率梯度上，相关贡献正好为 0。因此可以用从当前时刻 t 开始往后累计的 <strong>reward-to-go（从当前动作开始累计的后续奖励）</strong>，去替代整段轨迹奖励：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>G</mi><mi>t</mi></msub><mo>=</mo><munderover><mo>∑</mo><mrow><mi>k</mi><mo>=</mo><mi>t</mi></mrow><mrow><mi>T</mi><mo>−</mo><mn>1</mn></mrow></munderover><msub><mi>r</mi><mi>k</mi></msub><mo separator="true">,</mo><mspace width="2em"></mspace><mi mathvariant="normal">∇</mi><mi>J</mi><mo>=</mo><mi mathvariant="double-struck">E</mi><mrow><mo fence="true">[</mo><munder><mo>∑</mo><mi>t</mi></munder><mi mathvariant="normal">∇</mi><mi>log</mi><mo>⁡</mo><msub><mi>π</mi><mi>θ</mi></msub><mo stretchy="false">(</mo><msub><mi>a</mi><mi>t</mi></msub><mi mathvariant="normal">∣</mi><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false">)</mo><msub><mi>G</mi><mi>t</mi></msub><mo fence="true">]</mo></mrow></mrow><annotation encoding="application/x-tex">G_t=\sum_{k=t}^{T-1}r_k,\qquad
 \nabla J=\mathbb E\left[\sum_t\nabla\log\pi_\theta(a_t|s_t)G_t\right]</annotation></semantics></math></span>
-<p>这样减少与当前动作无关的噪声。对于终局才给奖励的文本任务，很多Token仍共享同一个最终结果，信用分配依然困难；公式不会自动告诉模型哪一步是关键原因。</p>
-<span id="section-为什么减去基线不会改变期望梯度" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-状态基线的零期望贡献与方差降低">状态基线的零期望贡献与方差降低</h2>
-<p>选择只依赖状态、不依赖当前采样动作的基线b(s)，有：</p>
+<p data-desk-line="50">把历史奖励剥离出去后，确实减少了与当前动作无关的噪声波动。不过在只有到整段结尾才给一次奖励的文本生成任务里，前面许多 Token 到头来还是共享同一个最终分数，信用分配依然困难；上面这条公式并不会自动替模型分清到底哪一步才是关键原因。</p>
+<span id="section-为什么减去基线不会改变期望梯度" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-状态基线的零期望贡献与方差降低" data-desk-line="52">状态基线的零期望贡献与方差降低</h2>
+<p data-desk-line="54">即便去掉了历史奖励，如果整个任务给出的回报大多偏正或偏大，每一次采样还是会把所有动作的概率都往高里推，方差依然下不来。想把“比平时更好才推高”的相对参照引出来，同时又不改变真实期望梯度，可以选择一个只依赖当前状态、而不依赖当前具体采样动作的基线 b(s)，看看它在期望里的贡献：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi mathvariant="double-struck">E</mi><mrow><mi>a</mi><mo>∼</mo><mi>π</mi></mrow></msub><mo stretchy="false">[</mo><mi mathvariant="normal">∇</mi><mi>log</mi><mo>⁡</mo><mi>π</mi><mo stretchy="false">(</mo><mi>a</mi><mi mathvariant="normal">∣</mi><mi>s</mi><mo stretchy="false">)</mo><mi>b</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo><mo>=</mo><mi>b</mi><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">)</mo><mi mathvariant="normal">∇</mi><munder><mo>∑</mo><mi>a</mi></munder><mi>π</mi><mo stretchy="false">(</mo><mi>a</mi><mi mathvariant="normal">∣</mi><mi>s</mi><mo stretchy="false">)</mo><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\mathbb E_{a\sim\pi}
 [\nabla\log\pi(a|s)b(s)]
 =b(s)\nabla\sum_a\pi(a|s)=0</annotation></semantics></math></span>
-<p>所以可使用<code>G_t-b(s_t)</code>。适当基线可以降低方差，常用价值函数估计作为基线，形成优势估计。</p>
-<p><strong>“不依赖动作”是关键条件。</strong>任意减去一个随动作变化的数，一般会改变期望梯度。实现时通常把优势作为固定训练信号，不让策略损失通过优势估计器随意反向传播；价值模型使用自己的损失训练。</p>
-<h2 id="section-用两个动作核对梯度方向">用两个动作核对梯度方向</h2>
-<p>设一步环境中A奖励2，B奖励0，<code>p=π(A)=sigmoid(θ)</code>。真实期望回报为<code>J=2p</code>，直接求导：</p>
+<p data-desk-line="62">在上述条件下，从回报中减去一个只依赖当前状态的基线，也就是改用 <code>G_t-b(s_t)</code>，不会改变策略梯度的期望。选择合适的基线还有助于降低采样方差。实践中常用估计的状态价值作基线。这样相减得到的，就是对这次动作优势的一个估计。</p>
+<p data-desk-line="64"><strong>“不依赖当前动作”是整个推导里的关键条件。</strong>如果随意减去一个会跟着动作变化的数值，上面把基线提到求导号外面的等式就不再成立，一般也会直接改变期望梯度。因此在实现时，通常会把算出来的优势固定为常量训练信号，不让策略损失通过优势估计器随意反向传播；充当基线的价值模型则靠自己的损失函数单独训练。</p>
+<h2 id="section-用两个动作核对梯度方向" data-desk-line="66">用两个动作核对梯度方向</h2>
+<p data-desk-line="68">把上面的推导放进一个能手算出真值的小例子里，就能验证更新方向和基线到底对不对。设一步环境中选动作 A 奖励 2，选动作 B 奖励 0，选中前者的概率定义为<code>p=π(A)=sigmoid(θ)</code>，那么真实期望回报就是<code>J=2p</code>，对参数直接求导得到：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>J</mi></mrow><mrow><mi>d</mi><mi>θ</mi></mrow></mfrac><mo>=</mo><mn>2</mn><mi>p</mi><mo stretchy="false">(</mo><mn>1</mn><mo>−</mo><mi>p</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\frac{dJ}{d\theta}=2p(1-p)</annotation></semantics></math></span>
-<p>θ=0时p=0.5，梯度为0.5，梯度上升会提高A的概率。</p>
-<p>用基线b=1，采到A时优势1、log概率梯度0.5，乘积0.5；采到B时优势-1、log概率梯度-0.5，乘积也为0.5。两者平均仍是0.5。这个小例子可以同时检查更新符号、奖励与基线的关系。</p>
-<p>真实任务中的价值估计存在误差，不会像这个已知环境一样把方差完全消掉。</p>
-<span id="section-ppogrpo与dpo怎样接到这条主线上" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ppogrpo与dpo的训练信号及更新方式">PPO、GRPO与DPO的训练信号及更新方式</h2>
-<p>PPO使用旧策略数据构造概率比，并通过裁剪代理目标限制过大的更新，优势通常结合价值估计得到，详见<a href="/blog/backend-agent-s10-returns-ppo/">PPO</a>。裁剪是优化稳定性的处理，不保证每一步都满足严格的全局KL上界。<a href="https://arxiv.org/abs/1707.06347" rel="noopener noreferrer">PPO论文</a></p>
-<p>GRPO对同一提示生成多个输出，用组内奖励形成相对优势，再进行相应策略更新，详见<a href="/blog/backend-agent-s10-grpo-agent/">原始GRPO</a>。其组内统计和长度归约会影响目标。</p>
-<p>DPO从偏好对直接构造相对于参考策略的训练目标，常见离线训练不需要每步在线rollout，也不等同于把REINFORCE公式直接换一个奖励，详见<a href="/blog/backend-agent-s10-dpo/">DPO</a>。</p>
-<p>两动作算例可以用于检查梯度方向与基线作用；应用到语言模型时，还需要结合采样、奖励和具体更新目标验证。</p>
-<span id="section-面试追问几种优化方法怎样区分" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问几种策略与偏好优化方法的区别">面试追问：几种策略与偏好优化方法的区别</h2>
-<p><span id="q-FQ-doxcnf2AwdDZ70wok1zaESTuncg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnf2AwdDZ70wok1zaESTuncg"></a></p>
-<blockquote>
+<p data-desk-line="74">代入具体数值验证真值：当 θ=0 时概率 p=0.5，真实导数梯度算出来为 0.5，做梯度上升时确实会顺势提高更好动作 A 的选择概率。</p>
+<p data-desk-line="76">再看带基线的采样估计是否一致：取状态基线 b=1（正好等于期望均值）。采到 A 时优势为 1、对应 log 概率梯度是 0.5，乘积为 0.5；采到 B 时优势为 -1、对应 log 概率梯度是 -0.5，乘积同样为 0.5。两种结果各自按一半概率取平均，算出的期望梯度仍是 0.5，与真实导数完全对得上。这个小例子正好能帮我们同时核对更新符号、奖励数值与基线之间的配合关系。</p>
+<p data-desk-line="78">当然要注意，在这个已知收益表的小环境里基线正好设在精确期望上；而在真实任务中，价值估计本身存在误差，因此能够压低方差，却不会像这个教学环境一样把采样方差完全消掉。</p>
+<span id="section-ppogrpo与dpo怎样接到这条主线上" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-ppogrpo与dpo的训练信号及更新方式" data-desk-line="80">PPO、GRPO与DPO的训练信号及更新方式</h2>
+<p data-desk-line="82">PPO使用旧策略数据构造概率比，并通过裁剪代理目标限制过大的更新，优势通常结合价值估计得到，详见<a href="/blog/backend-agent-s10-returns-ppo/">PPO</a>。裁剪是优化稳定性的处理，不保证每一步都满足严格的全局KL上界。<a href="https://arxiv.org/abs/1707.06347" rel="noopener noreferrer">PPO论文</a></p>
+<p data-desk-line="84">GRPO对同一提示生成多个输出，用组内奖励形成相对优势，再进行相应策略更新，详见<a href="/blog/backend-agent-s10-grpo-agent/">原始GRPO</a>。其组内统计和长度归约会影响目标。</p>
+<p data-desk-line="86">DPO从偏好对直接构造相对于参考策略的训练目标，常见离线训练不需要每步在线rollout，也不等同于把REINFORCE公式直接换一个奖励，详见<a href="/blog/backend-agent-s10-dpo/">DPO</a>。</p>
+<p data-desk-line="88">回顾下来，两动作算例适合用来检验策略梯度的方向与基线到底起了什么作用；但真正把这些更新思路应用到大语言模型时，依然需要结合具体的采样分布、奖励来源与对应的更新目标去做实测验证。</p>
+<span id="section-面试追问几种优化方法怎样区分" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问几种策略与偏好优化方法的区别" data-desk-line="90">面试追问：几种策略与偏好优化方法的区别</h2>
+<p data-desk-line="92"><span id="q-FQ-doxcnf2AwdDZ70wok1zaESTuncg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnf2AwdDZ70wok1zaESTuncg"></a></p>
+<blockquote data-desk-line="94">
 <p>PPO、GRPO、DPO等算法原理。</p>
 </blockquote>
-<p><strong>回答：</strong>PPO通过当前与旧策略概率比及裁剪代理目标做策略优化，通常使用Critic构造优势；GRPO以同题多输出的相对奖励形成优势，减少单独价值模型需求，但要关注组内零方差与归一化；DPO使用偏好数据，优化相对参考策略的chosen/rejected对数概率关系，常见离线形式不依赖在线环境采样。三者的数据来源、训练信号和系统成本不同，不能只按算法缩写互相替换。</p>
-<p><strong>自拟追问：奖励不可微为什么还能训练？</strong>使用log导数技巧后，梯度通过策略给动作的概率计算，奖励作为采样结果提供权重。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>13:["$","$L23",null,{"html":"$24","zoomImages":false}]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s10-returns-ppo",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-returns-ppo/","data-reading-start":"true","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-grpo-agent",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-dpo",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s10-dpo/","data-reading-start":"true","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-15:["$","$L25",null,{"contentId":"backend-agent-s10-04-policy-gradient"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L26",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
-22:true
+<p data-desk-line="96"><strong>回答：</strong>这三类方法在优化起点和数据流上各有分工：PPO 通过当前策略与旧策略的概率比及裁剪代理目标来做策略优化，常见实现里会用 Critic 估计来构造优势；GRPO 针对同一提示采样多个输出，用组内相对奖励标准化形成优势，减少了对单独价值模型的依赖，但需要关注组内零方差与长度归一化规则；DPO 则直接使用成对偏好数据，优化胜出与落败回答（chosen/rejected）相对于参考策略的对数概率关系，常见离线形式不依赖在线环境采样。</p>
+<p data-desk-line="98">三者在样本来源、训练信号与系统成本上并不相同，不能只按算法缩写直接互相替换。</p>
+<p data-desk-line="100"><strong>自拟追问：奖励不可微为什么还能训练？</strong>套用 log 导数技巧之后，参数梯度不需要穿透环境奖励函数去求导，它直接通过策略给动作分配的概率来计算，采样拿到的奖励只是作为一个标量权重乘在外面，用来决定这一步应该放大还是压低对应概率。</p>
+<p data-desk-line="102">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>14:["$","$L25",null,{"html":"$26","zoomImages":false}]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"]}],["$","$L10",null,{"href":"/blog/backend-agent-s10-05-off-policy-importance/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"强化学习05｜On-policy、Off-policy与重要性采样：旧轨迹的分布修正"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s10-returns-ppo",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-returns-ppo/","data-reading-start":"true","children":"强化学习01｜奖励到策略更新的过程：回报、优势、Critic与PPO"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-grpo-agent",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-grpo-agent/","data-reading-start":"true","children":"强化学习03｜GRPO与Agent轨迹：组内奖励、策略更新及训练数据流"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s10-dpo",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s10-dpo/","data-reading-start":"true","children":"强化学习02｜DPO偏好优化：成对回答的训练目标与PPO对照"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+16:["$","$L27",null,{"contentId":"backend-agent-s10-04-policy-gradient"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L28",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]
+24:true
 7:300
-27:null
+29:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

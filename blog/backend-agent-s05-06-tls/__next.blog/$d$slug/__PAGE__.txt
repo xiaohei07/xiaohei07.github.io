@@ -1,54 +1,58 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1f:"ViewportBoundary"
-20:I[887,[],"$1f"]
-21:"MetadataBoundary"
-22:I[887,[],"$21"]
-23:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#computing","children":["计算机基础",["$","span",null,{"children":10}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}],["$","p",null,{"className":"article-deck","children":"把密钥协商、证书身份和握手证明分开，沿TLS1.3首次握手解释验证顺序及常见失败"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,790"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","计算机网络",{"href":"/blog/#tag=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C","children":"计算机网络"}],["$","$L10","Web安全",{"href":"/blog/#tag=Web%E5%AE%89%E5%85%A8","children":"Web安全"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-加密通道中的服务身份与密钥职责","text":"加密通道中的服务身份与密钥职责","level":2},{"id":"section-tls13首次握手的参数协商身份与完整性验证","text":"TLS1.3首次握手的参数协商、身份与完整性验证","level":2},{"id":"section-证书链可信与名称匹配需要分别验证","text":"证书链可信与名称匹配需要分别验证","level":2},{"id":"section-连接失败名称不符与证书链错误的定位","text":"连接失败、名称不符与证书链错误的定位","level":2},{"id":"section-https抵御错误dns目标的前提与保护范围","text":"HTTPS抵御错误DNS目标的前提与保护范围","level":2},{"id":"section-会话恢复与0-rtt早期数据的重放风险","text":"会话恢复与0-RTT早期数据的重放风险","level":2},{"id":"section-面试问答tls握手流程","text":"面试问答：TLS握手流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[6," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-memory/","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":"$L12"}],"$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined","$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#computing","children":["计算机基础",["$","span",null,{"children":10}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"]}],["$","p",null,{"className":"article-deck","children":"把密钥协商、证书身份和握手证明分开，沿TLS1.3首次握手解释验证顺序及常见失败"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,942"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","计算机网络",{"href":"/blog/#tag=%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C","children":"计算机网络"}],["$","$L11","Web安全",{"href":"/blog/#tag=Web%E5%AE%89%E5%85%A8","children":"Web安全"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-加密通道中的服务身份与密钥职责","text":"加密通道中的服务身份与密钥职责","level":2},{"id":"section-tls13首次握手的参数协商身份与完整性验证","text":"TLS1.3首次握手的参数协商、身份与完整性验证","level":2},{"id":"section-证书链可信与名称匹配需要分别验证","text":"证书链可信与名称匹配需要分别验证","level":2},{"id":"section-连接失败名称不符与证书链错误的定位","text":"连接失败、名称不符与证书链错误的定位","level":2},{"id":"section-https抵御错误dns目标的前提与保护范围","text":"HTTPS抵御错误DNS目标的前提与保护范围","level":2},{"id":"section-会话恢复与0-rtt早期数据的重放风险","text":"会话恢复与0-RTT早期数据的重放风险","level":2},{"id":"section-面试问答tls握手流程","text":"面试问答：TLS握手流程","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/network-operating-systems/","children":"网络、操作系统与Linux"}],["$","span",null,{"children":[6," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s05-request-tcp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-request-tcp/","children":"网络与操作系统01｜HTTPS请求过程：TCP连接、TLS保护与业务结果"}]}],["$","li","backend-agent-s05-io-scheduling",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-io-scheduling/","children":"网络与操作系统02｜并发与I/O等待：进程、线程、协程及多路复用"}]}],["$","li","backend-agent-s05-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-streaming/","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}]}],["$","li","backend-agent-s05-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-memory/","children":"网络与操作系统04｜虚拟内存基础：地址映射、页表、缺页与内存排查"}]}],["$","li","backend-agent-s05-05-dns",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}]}],["$","li","backend-agent-s05-06-tls",{"children":"$L13"}],"$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s05-06-tls","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"把密钥协商、证书身份和握手证明分开，沿TLS1.3首次握手解释验证顺序及常见失败。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-06-tls/"}]]}]}],null]}],null]}],"p":"$@24","v":null,"s":"$7"}},"a":"$@25","u":"$@26","b":"ujNik9gtf2OWvA9nvhsIm"}
-27:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-29:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s05-06-tls/","aria-current":"page","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]
-13:["$","li","backend-agent-s05-07-congestion",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]}]
-14:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
-15:["$","li","backend-agent-s05-09-ipc",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
-16:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
-28:T200a,<span id="section-加密连接还需要确认连接的是谁" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-加密通道中的服务身份与密钥职责">加密通道中的服务身份与密钥职责</h2>
-<p>DNS给出服务器地址后，客户端可以向这个地址建立连接。但如果地址被错误配置，或者网络中的攻击者把请求引到自己的服务器，仅有“这条连接加密了”还不足以确认目标。</p>
-<p><strong>TLS</strong>同时处理机密性、完整性以及相应模式下的身份认证。HTTPS把HTTP运行在TLS保护的连接上。本篇讨论常见的<strong>TLS1.3首次握手、服务器证书认证</strong>，不把它与旧版RSA密钥交换或PSK恢复流程混写。</p>
-<p>先区分三个对象：证书把服务身份与公钥联系起来；私钥由服务端持有，用来完成相应证明；会话流量密钥用于保护本次连接的数据。<strong>私钥由服务端保管，证书提供可验证的身份与公钥信息，网页数据则由本次连接的流量密钥保护。</strong></p>
-<span id="section-一次tls13握手怎样建立保护" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-tls13首次握手的参数协商身份与完整性验证">TLS1.3首次握手的参数协商、身份与完整性验证</h2>
-<p>客户端发送ClientHello，带上支持的协议与密码参数以及密钥共享信息。服务端通过ServerHello选择参数并给出自己的密钥共享。以常见的临时ECDHE为例，双方各自计算共享秘密，再通过密钥派生过程得到握手阶段和应用阶段的不同密钥。</p>
-<p>之后，服务端发送加密的握手内容，其中包括证书、CertificateVerify和Finished。客户端验证后发送自己的Finished，双方再使用相应应用流量密钥保护HTTP数据。这里略去可选客户端认证与HelloRetryRequest分支，保留它们可能导致消息顺序增加的条件。<a href="https://www.rfc-editor.org/rfc/rfc8446.html#section-2" rel="noopener noreferrer">TLS1.3握手结构</a></p>
-<p><strong>CertificateVerify</strong>证明对端能够使用证书对应的私钥，并把证明绑定到本次握手记录；<strong>Finished</strong>核对握手完整性及派生出的密钥。因此，服务端还需要使用私钥完成与本次握手绑定的证明，公开证书本身只提供验证所需的信息。</p>
-<h2 id="section-证书链可信与名称匹配需要分别验证">证书链可信与名称匹配需要分别验证</h2>
-<p>假设浏览器访问<code>https://notes.example.test</code>，收到一张SAN中仅包含<code>shop.example.test</code>的证书。即使证书由受信任CA签发，仍然不能用它证明对方是<code>notes.example.test</code>。</p>
-<p>客户端通常需要检查：</p>
-<ol>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"把密钥协商、证书身份和握手证明分开，沿TLS1.3首次握手解释验证顺序及常见失败。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s05-06-tls/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s05-06-tls/","aria-current":"page","children":"网络与操作系统06｜TLS1.3握手与HTTPS身份验证：密钥、证书链及主机名"}]
+14:["$","li","backend-agent-s05-07-congestion",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-07-congestion/","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}]}]
+15:["$","li","backend-agent-s05-08-http-quic",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-08-http-quic/","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}]}]
+16:["$","li","backend-agent-s05-09-ipc",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-09-ipc/","children":"网络与操作系统09｜进程间通信：管道、消息、共享内存与同步协议"}]}]
+17:["$","li","backend-agent-s05-10-linux-diagnostics",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s05-10-linux-diagnostics/","children":"网络与操作系统10｜Linux容器排查：资源配额、连接状态与请求等待"}]}]
+2a:T318f,<span id="section-加密连接还需要确认连接的是谁" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-加密通道中的服务身份与密钥职责" data-desk-line="2">加密通道中的服务身份与密钥职责</h2>
+<p data-desk-line="4">浏览器打开一个 HTTPS 地址，明明能连上服务器，却提示证书名称不匹配。服务器已经给出了证书，浏览器为什么还要拿地址栏里的域名再核对一次？</p>
+<p data-desk-line="6">客户端从 DNS 查到一个地址，知道了连接应该发往哪里。可如果这个地址配置错了，客户端联系到的可能是另一台服务器。即使和对方协商出了可用于加密的密钥，仍然需要确认对方有没有资格代表我们想访问的服务。</p>
+<p data-desk-line="8"><strong>TLS（传输层安全协议）</strong>同时负责通信内容的机密性、完整性，以及相应模式下的身份认证；日常说的 HTTPS，本质上就是把 HTTP 协议运行在受 TLS 保护的连接之上。因为不同协议版本的握手步骤差异较大，下面先以目前常见的 <strong>TLS1.3 首次握手、服务器证书认证</strong> 为主线把过程理顺（不和旧版 RSA 密钥交换或基于 PSK 的会话恢复流程混在一起），后面再对照这套流程定位几类常见的连接与证书报错。</p>
+<p data-desk-line="10">在展开具体握手消息之前，先把后面会反复用到的三个对象分清，免得把“证明身份的凭据”和“加密网页数据的密钥”混为一谈：<strong>证书</strong>相当于公开的身份说明文件，把服务名称与对应的公钥绑定在一起，供客户端检查；<strong>私钥</strong>只由服务端自己保管，绝不对外发送，用来向客户端证明“我确实就是这份证书对应的所有者”；至于真正用来加密、解密这次连接里网页数据的，则是双方在握手过程中临时算出来的<strong>会话流量密钥</strong>。</p>
+<span id="section-一次tls13握手怎样建立保护" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-tls13首次握手的参数协商身份与完整性验证" data-desk-line="12">TLS1.3首次握手的参数协商、身份与完整性验证</h2>
+<p data-desk-line="14">连接刚建立好底层 TCP 通路时，客户端和服务端还不知道彼此支持哪些加密算法，也没有共享密钥。于是客户端先发出 ClientHello，列出自己支持的协议版本、密码套件参数，以及用于密钥协商的公开密钥共享信息；服务端收到后回复 ServerHello，从里面选定双方都支持的参数，并附上自己的密钥共享信息。</p>
+<p data-desk-line="16">以目前常用的临时 ECDHE（基于椭圆曲线的临时密钥交换）为例，拿到对方的密钥共享信息后，双方就能各自在本地算出相同的共享秘密，而不需要把这个秘密直接放到网络上传输。接着，双方再通过密钥派生过程，从这份共享秘密衍生出握手阶段密钥和后续应用阶段密钥，确保连证书和认证消息本身也能被加密保护。</p>
+<p data-desk-line="18">之后，服务端发送加密的握手内容，其中包括证书、CertificateVerify和Finished。客户端验证后发送自己的Finished，双方再使用相应应用流量密钥保护HTTP数据。这里略去可选客户端认证与HelloRetryRequest分支，保留它们可能导致消息顺序增加的条件。<a href="https://www.rfc-editor.org/rfc/rfc8446.html#section-2" rel="noopener noreferrer">TLS1.3握手结构</a></p>
+<p data-desk-line="20">为什么光发一张证书还不够？因为证书本来就是公开信息，任何拦截流量的节点都能转发一份给你。所以服务端还必须接着发送 <strong>CertificateVerify</strong>：它用证书对应的私钥对前面的握手记录做签名，证明自己确实掌握私钥，并且把这份证明绑定在当前这一次握手上，防止别人拿旧消息来冒充。紧接着的 <strong>Finished</strong> 消息则会核对整段握手消息的完整性以及双方派生出的密钥是否一致——只有这几步都通过，客户端才算把加密通道和对方私钥的持有关系一起确认下来。</p>
+<h2 id="section-证书链可信与名称匹配需要分别验证" data-desk-line="22">证书链可信与名称匹配需要分别验证</h2>
+<p data-desk-line="24">假设浏览器正准备访问 <code>https://notes.example.test</code>，服务端却发来一张证书，里面用来列出合法域名的 SAN（主体备用名称）字段只写了 <code>shop.example.test</code>。哪怕这张证书确实由受信任的 CA（证书颁发机构）正规签发、也没有过期，而且服务端也证明了自己持有对应私钥，客户端依然不能用它来确认对端就是 <code>notes.example.test</code>——因为“证书是不是正规签发的”和“证书是不是发给目标主机的”，本来就是两项需要分别核对的条件。</p>
+<p data-desk-line="26">客户端通常需要检查：</p>
+<ol data-desk-line="28">
 <li>证书是否在有效期内，使用目的和算法等是否符合策略。</li>
 <li>能否沿中间证书建立到本地信任锚的有效路径；签名和约束是否成立。</li>
 <li><strong>参考身份与证书身份是否匹配</strong>。参考身份来自用户请求的目标或受信任配置，不能拿服务器自己声称的名称替换。</li>
 <li>按客户端策略处理撤销、证书透明度等要求，再结合握手中的私钥证明。</li>
 </ol>
-<p><strong>DNS名称按SAN中的dNSName进行身份匹配</strong>，应遵循当前服务身份验证规则。直接通过IP访问时，需要按IP身份规则核对证书；把DNS名填入Host头不自动改变TLS客户端的验证目标。<a href="https://www.rfc-editor.org/rfc/rfc9525.html" rel="noopener noreferrer">服务身份匹配规范</a></p>
-<p><strong>SNI</strong>帮助服务器在握手中选择要使用的站点配置和证书，主机名校验则由客户端判断证书是否适用于目标，二者有联系但职责不同。服务器选定证书以后，客户端还会继续验证证书链和其他条件。</p>
-<span id="section-三种失败怎样沿验证路径定位" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-连接失败名称不符与证书链错误的定位">连接失败、名称不符与证书链错误的定位</h2>
+<p data-desk-line="33"><strong>DNS名称按SAN中的dNSName进行身份匹配</strong>，应遵循当前服务身份验证规则。直接通过IP访问时，需要按IP身份规则核对证书；把DNS名填入Host头不自动改变TLS客户端的验证目标。<a href="https://www.rfc-editor.org/rfc/rfc9525.html" rel="noopener noreferrer">服务身份匹配规范</a></p>
+<p data-desk-line="35">说到主机名，排查时还常会把 <strong>SNI（服务器名称指示）</strong> 和客户端的证书名称校验混在一起。当一台服务器或网关的同一个 IP 后面托管了多个不同域名时，服务端在建立连接之初还不知道客户端想找哪一个站点，也就不知道该递哪张证书出去；于是客户端会在 ClientHello 里通过 SNI 带上自己想访问的域名，方便服务端挑出对应的站点配置和证书。但 SNI 只负责“帮服务端选证书”，至于发回来的证书到底符不符合目标身份，依然要由客户端按自己的目标主机名逐项检查证书链和 SAN，并不会因为服务端选对了、或者服务端自己声称是什么名称就直接放行。</p>
+<span id="section-三种失败怎样沿验证路径定位" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-连接失败名称不符与证书链错误的定位" data-desk-line="37">连接失败、名称不符与证书链错误的定位</h2>
 
 
 
@@ -74,35 +78,36 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>情况</th><th>可能停在哪一层</th><th>需要核对的证据</th></tr></thead><tbody><tr><td>TCP端口无法建立连接</td><td>TLS之前</td><td>路由、防火墙、监听端口、连接错误</td></tr><tr><td>能取得证书，但提示名称不符</td><td>身份匹配</td><td>URL主机名、SNI、SAN、代理转发目标</td></tr><tr><td>名称正确，但证书链验证失败</td><td>信任路径</td><td>中间证书是否缺失、信任根、期限与系统时间</td></tr></tbody></table>
-<p>一个教学部署中，新证书只在服务器上配置了叶证书，客户端缺少中间证书，可能无法建立信任链。补齐服务端应发送的中间链可以解决这类问题；把所有客户端设置成“忽略证书错误”会同时放弃身份验证，错误性质已经改变。</p>
-<p>另一个例子是连接开发机IP，但证书只覆盖测试域名。应该使用与证书匹配的名称和解析，或给测试环境配置适当身份，而不是认为“同一台机器就无需名称匹配”。证书认证的是约定身份，客户端仍应按请求的目标身份完成匹配。</p>
-<span id="section-https对dns劫持的保护有什么范围" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-https抵御错误dns目标的前提与保护范围">HTTPS抵御错误DNS目标的前提与保护范围</h2>
-<p>攻击者把DNS结果改成自己的地址，但无法提供目标名称的可信证书和相应私钥证明时，正常验证的客户端应拒绝建立被认证的HTTPS连接。这里成立的前提包括客户端没有跳过验证、信任库没有被恶意改变、目标身份来源可信。</p>
-<p><strong>HTTPS保护连接上的通信与身份关系，业务权限仍由应用检查</strong>。服务端本身被入侵，或客户端在加密前泄露内容，也需要在相应端点处理。登录之后能否读取另一个用户的报告，仍然是应用授权问题。</p>
-<span id="section-恢复连接与0-rtt为何需要单独讨论" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-会话恢复与0-rtt早期数据的重放风险">会话恢复与0-RTT早期数据的重放风险</h2>
-<p>会话恢复可以减少再次连接的成本，TLS1.3还允许特定条件下发送早期数据。但<strong>0-RTT早期数据可能被重放</strong>，应用需要把重复接收同一份早期数据纳入处理条件。扣款、创建订单等操作应根据协议及应用策略禁用早期执行，或落实去重和幂等。恢复握手也不等于每次都重新发送完整证书链。<a href="https://www.rfc-editor.org/rfc/rfc8446.html#section-8" rel="noopener noreferrer">TLS1.3早期数据与重放</a></p>
-<h2 id="section-面试问答tls握手流程">面试问答：TLS握手流程</h2>
-<p><span id="q-FQ-doxcnIF8rYO887n6y7Scm8MWXyg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnIF8rYO887n6y7Scm8MWXyg"></a></p>
-<blockquote>
+<table data-desk-line="39"><thead><tr><th>情况</th><th>可能停在哪一层</th><th>需要核对的证据</th></tr></thead><tbody><tr><td>TCP端口无法建立连接</td><td>TLS之前</td><td>路由、防火墙、监听端口、连接错误</td></tr><tr><td>能取得证书，但提示名称不符</td><td>身份匹配</td><td>URL主机名、SNI、SAN、代理转发目标</td></tr><tr><td>名称正确，但证书链验证失败</td><td>信任路径</td><td>中间证书是否缺失、信任根、期限与系统时间</td></tr></tbody></table>
+<p data-desk-line="45">对照上面这张表里的第三行，实际部署新证书时最常遇到的一种情况，是本地测试或个别浏览器能通过、换到另一台客户端却报证书链验证失败。比如在一次教学部署中，服务端只配了站点自己的叶证书，没有把中间证书一起发出来；如果某台客户端本地恰好没有缓存这张中间证书，就无法从叶证书一路追回到受信任的根证书。这种情况下，只要把服务端应当下发的中间证书链补齐就能解决；千万不要图省事把所有客户端改成“忽略证书错误”，因为一旦关掉校验，就等于把整套身份验证机制都撤掉了，问题已经不再只是链路不完整。</p>
+<p data-desk-line="47">对照表里的第二行，另一个常见问题是直接拿开发机的 IP 地址去连服务，而服务端拿出的证书却只写着测试域名。这时虽然确实连到了同一台机器，也拿到了合法证书，但客户端要核对的“参考身份”是请求里的 IP 地址，证书里的 SAN 却只有域名，两者对不上就会报错。正确的处理方式是改用与证书一致的测试域名并配合相应解析，或者为测试环境签发包含对应 IP 身份的证书，而不是觉得“反正都在同一台机器上，不用管名称匹配”。证书验证的始终是约定的服务身份，客户端必须按自己实际请求的目标来核对。</p>
+<span id="section-https对dns劫持的保护有什么范围" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-https抵御错误dns目标的前提与保护范围" data-desk-line="49">HTTPS抵御错误DNS目标的前提与保护范围</h2>
+<p data-desk-line="51">回到文章开头那个问题：如果 DNS 解析结果把客户端引到了错误的服务器，甚至被攻击者篡改到了他自己的地址，只要对方拿不出目标主机名对应的可信证书，也做不出对应的私钥签名证明，正常执行校验的客户端就会在握手阶段拒绝建立这条经过认证的 HTTPS 连接。当然，这层保护并不是无条件生效的，它至少依赖三个前提：客户端没有跳过证书验证、本地信任库没有被恶意篡改，以及客户端一开始要访问的目标身份来源本身是可信的。</p>
+<p data-desk-line="53">同时也要分清安全边界：<strong>HTTPS 保护的是传输通道上的通信内容以及对端服务身份，业务层面的操作权限仍然要靠应用自己检查</strong>。打个比方，用户和服务端之间就算建立了完全可信的 HTTPS 连接，登录后能不能查看另一个用户的报告，依然取决于应用层的身份授权校验；至于服务端本身被入侵，或者数据在客户端送进加密通道之前就已经泄露，也属于各自端点上的安全问题，不能指望传输层加密一并代劳。</p>
+<span id="section-恢复连接与0-rtt为何需要单独讨论" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-会话恢复与0-rtt早期数据的重放风险" data-desk-line="55">会话恢复与0-RTT早期数据的重放风险</h2>
+<p data-desk-line="57">会话恢复可以减少再次连接的成本，TLS1.3还允许特定条件下发送早期数据。但<strong>0-RTT早期数据可能被重放</strong>，应用需要把重复接收同一份早期数据纳入处理条件。扣款、创建订单等操作应根据协议及应用策略禁用早期执行，或落实去重和幂等。恢复握手也不等于每次都重新发送完整证书链。<a href="https://www.rfc-editor.org/rfc/rfc8446.html#section-8" rel="noopener noreferrer">TLS1.3早期数据与重放</a></p>
+<h2 id="section-面试问答tls握手流程" data-desk-line="59">面试问答：TLS握手流程</h2>
+<p data-desk-line="61"><span id="q-FQ-doxcnIF8rYO887n6y7Scm8MWXyg" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnIF8rYO887n6y7Scm8MWXyg"></a></p>
+<blockquote data-desk-line="63">
 <p>TLS 握手流程。</p>
 </blockquote>
-<p><strong>回答：</strong> 以TLS1.3首次服务器证书认证为例，客户端和服务端先交换Hello消息及密钥共享，协商参数并派生握手密钥；服务端发送证书、CertificateVerify和Finished；客户端检查信任链、目标身份及握手证明，完成自己的Finished，之后使用应用流量密钥保护数据。</p>
-<p>密钥交换、身份验证和握手完整性是互相配合的环节。证书链可信仍需核对目标主机名，持有公开证书也不等于持有私钥。恢复、客户端认证及HelloRetryRequest会改变具体消息路径，因此要先说明版本和模式。</p>
-<p><strong>延伸追问（自拟）：证书过期后，数据加密算法一定不能算了吗？</strong> 加密运算未必失效，但对端已经不满足客户端认可的身份有效性条件。不能用“仍能加密”代替“应该信任”。</p>
-<p>原问与出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>17:["$","$L27",null,{"html":"$28","zoomImages":false}]
-18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s05-07-congestion/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-05-dns",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-07-congestion",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-07-congestion/","data-reading-start":"true","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-08-http-quic",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-08-http-quic/","data-reading-start":"true","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
-19:["$","$L29",null,{"contentId":"backend-agent-s05-06-tls"}]
-1a:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1b:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1d:["$","$L2a",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-26:true
+<p data-desk-line="65"><strong>回答：</strong> 以TLS1.3首次服务器证书认证为例，客户端和服务端先交换Hello消息及密钥共享，协商参数并派生握手密钥；服务端发送证书、CertificateVerify和Finished；客户端检查信任链、目标身份及握手证明，完成自己的Finished，之后使用应用流量密钥保护数据。</p>
+<p data-desk-line="67">密钥交换、身份验证和握手完整性是互相配合的环节。证书链可信仍需核对目标主机名，持有公开证书也不等于持有私钥。恢复、客户端认证及HelloRetryRequest会改变具体消息路径，因此要先说明版本和模式。</p>
+<p data-desk-line="69"><strong>延伸追问（自拟）：证书过期后，数据加密算法一定不能算了吗？</strong> 加密运算未必失效，但对端已经不满足客户端认可的身份有效性条件。不能用“仍能加密”代替“应该信任”。</p>
+<p data-desk-line="71">原问与出处见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"]}],["$","$L10",null,{"href":"/blog/backend-agent-s05-07-congestion/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s05-05-dns",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-05-dns/","data-reading-start":"true","children":"网络与操作系统05｜DNS解析与缓存：递归查询、TTL及地址切换"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-07-congestion",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-07-congestion/","data-reading-start":"true","children":"网络与操作系统07｜TCP发送控制：接收窗口、拥塞窗口与重传"}],["$","span",null,{"children":"计算机基础"}]]}],["$","li","backend-agent-s05-08-http-quic",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-08-http-quic/","data-reading-start":"true","children":"网络与操作系统08｜HTTP版本与多路复用：HTTP/2队头阻塞及QUIC流传输"}],["$","span",null,{"children":"计算机基础"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s05-06-tls"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2b:null
+2d:null
 7:C
-25:0
+27:0
 9:"$undefined"
 5:"$undefined"
-24:"$undefined"
-1e:"$undefined"
+26:"$undefined"
+20:"$undefined"

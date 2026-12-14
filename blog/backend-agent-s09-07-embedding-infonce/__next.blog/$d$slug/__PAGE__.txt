@@ -1,86 +1,92 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-21:"ViewportBoundary"
-22:I[887,[],"$21"]
-23:"MetadataBoundary"
-24:I[887,[],"$23"]
-25:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+23:"ViewportBoundary"
+24:I[7884,[],"$23"]
+25:"MetadataBoundary"
+26:I[7884,[],"$25"]
+27:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}],["$","p",null,{"className":"article-deck","children":"从检索向量解释正负样本和温度，再推导InfoNCE的分数梯度及常见训练偏差"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,333"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","大模型",{"href":"/blog/#tag=%E5%A4%A7%E6%A8%A1%E5%9E%8B","children":"大模型"}],["$","$L10","模型训练",{"href":"/blog/#tag=%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83","children":"模型训练"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-embedding的检索空间与训练目标","text":"Embedding的检索空间与训练目标","level":2},{"id":"section-infonce的候选分类目标与概率计算","text":"InfoNCE的候选分类目标与概率计算","level":2},{"id":"section-温度对softmax分布与分数梯度的影响","text":"温度对softmax分布与分数梯度的影响","level":2},{"id":"section-批内负例的计算复用与假负例问题","text":"批内负例的计算复用与假负例问题","level":2},{"id":"section-查询编码文档向量与检索配置的一致性","text":"查询编码、文档向量与检索配置的一致性","level":2},{"id":"section-表示质量的检索评价与任务回归","text":"表示质量的检索评价与任务回归","level":2},{"id":"section-面试追问infonce的性质与限制","text":"面试追问：InfoNCE的性质与限制","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[7," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],["$","li","backend-agent-s09-06-parallel-memory",{"children":"$L12"}],"$L13","$L14","$L15","$L16","$L17","$L18"]}]]}]]}],"$undefined","$L19","$undefined","$L1a","$L1b","$L1c"]}],"$L1d"]}]]}],["$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#ai","children":["人工智能",["$","span",null,{"children":25}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"]}],["$","p",null,{"className":"article-deck","children":"从检索向量解释正负样本和温度，再推导InfoNCE的分数梯度及常见训练偏差"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,380"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",7," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","大模型",{"href":"/blog/#tag=%E5%A4%A7%E6%A8%A1%E5%9E%8B","children":"大模型"}],["$","$L11","模型训练",{"href":"/blog/#tag=%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83","children":"模型训练"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-embedding的检索空间与训练目标","text":"Embedding的检索空间与训练目标","level":2},{"id":"section-infonce的候选分类目标与概率计算","text":"InfoNCE的候选分类目标与概率计算","level":2},{"id":"section-温度对softmax分布与分数梯度的影响","text":"温度对softmax分布与分数梯度的影响","level":2},{"id":"section-批内负例的计算复用与假负例问题","text":"批内负例的计算复用与假负例问题","level":2},{"id":"section-查询编码文档向量与检索配置的一致性","text":"查询编码、文档向量与检索配置的一致性","level":2},{"id":"section-表示质量的检索评价与任务回归","text":"表示质量的检索评价与任务回归","level":2},{"id":"section-面试追问infonce的性质与限制","text":"面试追问：InfoNCE的性质与限制","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/llm-multimodal/","children":"大模型基础与多模态"}],["$","span",null,{"children":[7," / ",12," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s09-token-attention",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-token-attention/","children":"大模型与多模态01｜从文本到下一Token预测：Token、QKV与注意力算例"}]}],["$","li","backend-agent-s09-kv-cache",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-kv-cache/","children":"大模型与多模态02｜LLM生成中的缓存复用：Prefill、Decode与KV显存估算"}]}],["$","li","backend-agent-s09-training-lora",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-training-lora/","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}]}],["$","li","backend-agent-s09-04-rope-context",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-04-rope-context/","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}]}],["$","li","backend-agent-s09-05-quantization",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-05-quantization/","children":"大模型与多模态05｜模型量化的存储收益、数值误差与推理速度"}]}],"$L13","$L14","$L15","$L16","$L17","$L18","$L19"]}]]}]]}],"$undefined",null,"$L1a","$undefined","$L1b","$L1c","$L1d"]}],"$L1e"]}]]}],["$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s09-07-embedding-infonce","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从检索向量解释正负样本和温度，再推导InfoNCE的分数梯度及常见训练偏差。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-07-embedding-infonce/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"ujNik9gtf2OWvA9nvhsIm"}
-29:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-2b:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-2c:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","$Lf",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]
-13:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","aria-current":"page","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
-14:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
-15:["$","li","backend-agent-s09-09-moe",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-09-moe/","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
-16:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-10-diffusion/","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
-17:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
-18:["$","li","backend-agent-s09-12-vla",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
-2a:T1fc4,<span id="section-embedding为什么能用来检索" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-embedding的检索空间与训练目标">Embedding的检索空间与训练目标</h2>
-<p><strong>Embedding</strong>把文本、图像等对象表示成固定维度的数值向量。向量接近应当对应什么关系，由训练目标决定：语义检索关心能否回答问题，商品推荐关心偏好或交互，不能把所有Embedding都当作同一种“相似”。</p>
-<p>例如问题“忘记密码怎么办”与文档“通过绑定邮箱重置密码”字面不同，却应在检索空间中接近。这需要训练信号告诉模型它们相关，而“修改头像”则通常不应排在前面。</p>
-<p>一种常见方法是<strong>对比学习</strong>：给定锚点q，提升正例d⁺的相对得分，同时区分候选中的负例。InfoNCE是相关的代表损失，最初在Contrastive Predictive Coding工作中提出。<a href="https://arxiv.org/html/1807.03748v2" rel="noopener noreferrer">CPC与InfoNCE论文</a></p>
-<span id="section-infonce怎样把相似度变成训练目标" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-infonce的候选分类目标与概率计算">InfoNCE的候选分类目标与概率计算</h2>
-<p>设一个问题对应N个候选，其中一个为正例，得分为<code>s(q,d)</code>，温度为τ>0：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从检索向量解释正负样本和温度，再推导InfoNCE的分数梯度及常见训练偏差。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s09-07-embedding-infonce/"}]]}]}],null]}],null]}],"p":"$@28","v":null,"s":"$7"}},"a":"$@29","u":"$@2a","b":"MZK1n_8nIDUkrOvp35qJe"}
+2b:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2d:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2e:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s09-06-parallel-memory",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}]}]
+14:["$","li","backend-agent-s09-07-embedding-infonce",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-07-embedding-infonce/","aria-current":"page","children":"大模型与多模态07｜Embedding与InfoNCE：相似向量的对比学习过程"}]}]
+15:["$","li","backend-agent-s09-08-clip-vlm",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","children":"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"}]}]
+16:["$","li","backend-agent-s09-09-moe",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-09-moe/","children":"大模型与多模态09｜MoE的专家路由：激活参数、负载均衡与通信开销"}]}]
+17:["$","li","backend-agent-s09-10-diffusion",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-10-diffusion/","children":"大模型与多模态10｜扩散模型的图像生成：加噪、去噪与条件控制"}]}]
+18:["$","li","backend-agent-s09-11-asr-streaming",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-11-asr-streaming/","children":"大模型与多模态11｜ASR语音转写：流式结果、稳定前缀与错误率评价"}]}]
+19:["$","li","backend-agent-s09-12-vla",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s09-12-vla/","children":"大模型与多模态12｜VLA的动作生成：视觉语言表示、训练数据与闭环控制"}]}]
+2c:T2f90,<span id="section-embedding为什么能用来检索" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-embedding的检索空间与训练目标" data-desk-line="2">Embedding的检索空间与训练目标</h2>
+<p data-desk-line="4">在帮助中心搜索“忘记密码怎么办”，你可能希望看到一篇叫“通过绑定邮箱重置密码”的文档。两句话都提到了密码，但如果库里还有“如何设置密码强度”和“如何修改登录密码”，单看这个关键词就很难区分哪篇能解决当前的问题。</p>
+<p data-desk-line="6">向量检索提供了另一种比较方法。<strong>Embedding（嵌入）把文本、图像等对象表示成固定维度的数值向量</strong>。接下来就可以计算查询向量和各篇文档向量的相似度。</p>
+<p data-desk-line="8">两个向量靠得近，具体表示什么关系？这和训练目标及样本选择有关。搜索时，我们希望能回答问题的文档排在前面。做商品推荐时，两个商品经常被同一批用户购买，也可能成为它们在向量空间中接近的理由。先从搜索的例子看起，训练时怎样让合适的文档得分更高？</p>
+<p data-desk-line="10">回到刚才的密码搜索例子：虽然“忘记密码怎么办”和“通过绑定邮箱重置密码”字面几乎没有重合，但训练信号需要明确把它们标成正例、拉近两者的距离；与此同时，像“修改头像”这类无关文档则充当负例，应当在排序时被压到后面。</p>
+<p data-desk-line="12">一种常见方法是<strong>对比学习</strong>：给定锚点q，提升正例d⁺的相对得分，同时区分候选中的负例。InfoNCE是相关的代表损失，最初在Contrastive Predictive Coding工作中提出。<a href="https://arxiv.org/html/1807.03748v2" rel="noopener noreferrer">CPC与InfoNCE论文</a></p>
+<span id="section-infonce怎样把相似度变成训练目标" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-infonce的候选分类目标与概率计算" data-desk-line="14">InfoNCE的候选分类目标与概率计算</h2>
+<p data-desk-line="16">要把这种“拉近正例、推远负例”的要求写进损失函数里，就来看对比学习最常用的形式。假设当前问题对应 N 个候选文档，其中只有一个是正例、其余是负例，用 <code>s(q,d)</code> 表示问题和候选之间的匹配得分，并设定一个大于零的温度参数 τ>0：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="script">L</mi><mo>=</mo><mo>−</mo><mi>log</mi><mo>⁡</mo><mfrac><mrow><mi>exp</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">(</mo><mi>q</mi><mo separator="true">,</mo><msup><mi>d</mi><mo>+</mo></msup><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mi>τ</mi><mo stretchy="false">)</mo></mrow><mrow><munderover><mo>∑</mo><mrow><mi>j</mi><mo>=</mo><mn>1</mn></mrow><mi>N</mi></munderover><mi>exp</mi><mo>⁡</mo><mo stretchy="false">(</mo><mi>s</mi><mo stretchy="false">(</mo><mi>q</mi><mo separator="true">,</mo><msub><mi>d</mi><mi>j</mi></msub><mo stretchy="false">)</mo><mi mathvariant="normal">/</mi><mi>τ</mi><mo stretchy="false">)</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">\mathcal L=-\log
 \frac{\exp(s(q,d^+)/\tau)}
 {\sum_{j=1}^{N}\exp(s(q,d_j)/\tau)}</annotation></semantics></math></span>
-<p>分母包含正例。这个式子相当于在候选中识别正确文档的交叉熵。<strong>它优化的是正例相对于这批候选的位置，不直接保证整个语料库上的绝对相似度。</strong></p>
-<p>若两个候选的相似度分别为0.8与0.2，τ=0.2，正例概率为：</p>
+<p data-desk-line="24">式子的分母里也包含正例本身，本质上相当于在当前这批候选中把正确文档挑出来的多分类交叉熵。需要看清它的边界：<strong>公式优化的是正例在这一小批候选里的相对排序位置，并不直接规定整个语料库上每一对向量的具体距离阈值。</strong></p>
+<p data-desk-line="26">代进一组数字感受一下温度系数怎么影响概率与损失：假设两个候选（一个正例、一个负例）的原始相似度分别是 0.8 和 0.2，取 τ=0.2 时算出的正例概率和损失分别为：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>p</mi><mo>+</mo></msub><mo>=</mo><mfrac><msup><mi>e</mi><mn>4</mn></msup><mrow><msup><mi>e</mi><mn>4</mn></msup><mo>+</mo><msup><mi>e</mi><mn>1</mn></msup></mrow></mfrac><mo>≈</mo><mn>0.9526</mn><mo separator="true">,</mo><mspace width="2em"></mspace><mi mathvariant="script">L</mi><mo>≈</mo><mn>0.0486</mn></mrow><annotation encoding="application/x-tex">p_+=\frac{e^4}{e^4+e^1}\approx0.9526,\qquad
 \mathcal L\approx0.0486</annotation></semantics></math></span>
-<p>若τ=1，概率约0.6457，损失约0.4375。温度较低时分布更尖锐，但不能只根据损失变小判断模型更好，因为目标的尺度也变了。</p>
-<span id="section-温度怎样影响梯度" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-温度对softmax分布与分数梯度的影响">温度对softmax分布与分数梯度的影响</h2>
-<p>对候选j的原始分数求导：</p>
+<p data-desk-line="33">把温度调到 τ=1，同一组得分对应的正例概率约为 0.6457，损失约为 0.4375。两次计算用的向量和相似度都没有变，单是降低温度，就能让这组得分对应的分布更集中、损失更小。因此，比较两次训练的结果时，还要确认计算损失用的温度是否相同。</p>
+<span id="section-温度怎样影响梯度" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-温度对softmax分布与分数梯度的影响" data-desk-line="35">温度对softmax分布与分数梯度的影响</h2>
+<p data-desk-line="37">对候选j的原始分数求导：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mi mathvariant="normal">∂</mi><mi mathvariant="script">L</mi></mrow><mrow><mi mathvariant="normal">∂</mi><msub><mi>s</mi><mi>j</mi></msub></mrow></mfrac><mo>=</mo><mfrac><mrow><msub><mi>p</mi><mi>j</mi></msub><mo>−</mo><msub><mi>y</mi><mi>j</mi></msub></mrow><mi>τ</mi></mfrac></mrow><annotation encoding="application/x-tex">\frac{\partial\mathcal L}{\partial s_j}
 =\frac{p_j-y_j}{\tau}</annotation></semantics></math></span>
-<p>正例的<code>y=1</code>，其余为0。温度既改变softmax分布，也通过<code>1/τ</code>缩放梯度。高分负例会获得较强的纠正信号；温度过低时，训练可能过分关注少数困难或误标样本。</p>
-<p>如果使用余弦相似度，通常先把向量归一化。若直接使用未归一化点积，向量模长也会影响得分，需要区分模型是在学习方向关系，还是主要通过增大范数改变损失。</p>
-<span id="section-批内负例为什么便宜又有什么问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-批内负例的计算复用与假负例问题">批内负例的计算复用与假负例问题</h2>
-<p>一个batch中有B组问题与正例，可以把其他组的文档作为当前问题的负例，得到B×B得分矩阵。这样同一批编码结果被多次使用，不必为每个问题单独收集一批随机负例。</p>
-<p>但其他问题的正例也可能回答当前问题，形成<strong>假负例</strong>。例如“找回密码”和“重置密码”对应的文档可能都正确，把其中一个强行压低会伤害表示。</p>
-<p>难负例能帮助模型区分相似主题中的关键条件，但需要排除重复内容、同义答案和权限或版本差异。负例分布也会改变学习目标，增加数量并非始终有益。</p>
-<p>InfoNCE与互信息下界的联系需要特定采样假设。实际检索中加入人工难负例、存在多个正例或采样分布变化时，不应不加条件地把损失值解释成准确的互信息估计。</p>
-<span id="section-模型训练好了查询和文档为什么还要配套" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-查询编码文档向量与检索配置的一致性">查询编码、文档向量与检索配置的一致性</h2>
-<p>双编码器可以分别为查询和文档使用不同的编码入口或前缀，但两边必须按训练约定使用。只更新查询编码器，却继续检索旧模型生成的文档向量，可能使两个空间失配。</p>
-<p>向量归一化、距离函数和索引设置也要一致。使用点积训练，检索时改成其他距离而不验证，会改变排序关系。ANN近似检索还会带来额外召回误差，应与模型表示质量分开评价。</p>
-<span id="section-怎样验证表示质量" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-表示质量的检索评价与任务回归">表示质量的检索评价与任务回归</h2>
-<p>可以固定一组查询与完整相关文档集合，检查Recall@K、MRR和领域边界案例；同时观察不同查询长度、同义表达和易混概念。训练损失下降，只说明更适合训练候选，不等于新问题检索一定改善。</p>
-<p>前面的两候选算例说明了softmax与梯度关系。实际训练和检索实验还应记录<strong>数据切分、负例构造、模型版本与检索设置</strong>，使结果能够在相同条件下比较。</p>
-<h2 id="section-面试追问infonce的性质与限制">面试追问：InfoNCE的性质与限制</h2>
-<p><span id="q-FQ-doxcnpmRk22SkCZZHMuSFzNdXle" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnpmRk22SkCZZHMuSFzNdXle"></a></p>
-<blockquote>
+<p data-desk-line="44">正例取 <code>y=1</code>，其余候选取 0。温度会改变 softmax 输出的概率，还通过 <code>1/τ</code> 缩放分数梯度。两项都随温度变化，所以降低温度后，各个样本的梯度不一定都变大。</p>
+<p data-desk-line="46">例如，一个负例的得分本来就很低，温度降低后，它分到的概率可能更接近零。相反，得分很高的负例可能得到较强的纠正信号。如果这些高分负例里恰好有标错的样本，模型也可能过度关注它们。</p>
+<p data-desk-line="48">另外也要注意相似度本身的计算约定：如果系统选用余弦相似度，通常会在计算点积前先把向量做单位归一化；假如直接拿未归一化的向量点积算得分，向量的模长大小也会直接影响得分。此时必须分清模型学到的究竟是向量方向之间的语义关系，还是单纯靠放大向量范数来拉低损失。</p>
+<span id="section-批内负例为什么便宜又有什么问题" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-批内负例的计算复用与假负例问题" data-desk-line="50">批内负例的计算复用与假负例问题</h2>
+<p data-desk-line="52">训练时一个现实问题是：如果每个问题都专门去全库里采样一批随机负例并单独编码，计算成本会非常高。工程上常用的节省办法是批内负例：假设一个 batch 里原本就有 B 组配对好的问题和正例文档，直接把另外那些问题的正例文档顺带当作当前问题的负例，就能一次性算出一张 B×B 的得分矩阵。这样同一批向量编码结果可以被复用多次，省去额外采样与编码开销。</p>
+<p data-desk-line="54">可批内负例的方便之处，也恰恰带来了<strong>假负例</strong>的隐患：同一批次里其他问题对应的正例，照样可能正好回答当前这个问题。就像前面搜索账号问题的例子，假如批里同时出现“找回密码”和“重置密码”两条相似提问，它们各自配对的文档可能都算正确答案；批内负例若把其中一篇误当作反例压低得分，反而会破坏正常的语义空间。</p>
+<p data-desk-line="56">如果再主动加入难负例（字面或话题和问题很接近、却不符合条件限制的文档），虽然能逼着模型辨别关键差异，但构建时必须先把完全重复的内容、同义等价答案以及因权限或版本不同而造成误判的文档排查掉。同时记住，负例的来源分布直接改写了模型的学习目标，并不是堆多负例数量就一定更好。</p>
+<p data-desk-line="58">在理论解释上还要注意前提：InfoNCE 损失和互信息下界之间的数学联系，是建立在特定理想采样假设之上的。一旦你在实际检索训练里手动加入了高难度负例、一个问题允许多个正例，或者改变了样本采样分布，就不能不加条件地把训练损失直接解释成准确的互信息估计。</p>
+<span id="section-模型训练好了查询和文档为什么还要配套" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-查询编码文档向量与检索配置的一致性" data-desk-line="60">查询编码、文档向量与检索配置的一致性</h2>
+<p data-desk-line="62">模型训完上线到检索阶段，一致性同样不能忽视。双编码器架构允许查询侧和文档侧使用不同的编码入口或前缀提示，但两边必须严格按训练时的约定来配对；如果线上只升级更新了查询编码器，却继续拿它去检索旧模型版本提前算好的文档向量库，两边的向量空间就会直接失配。</p>
+<p data-desk-line="64">除了编码器版本，向量归一化、距离计算函数和索引设置也必须前后对齐。比如模型训练时按内积优化，检索时却在没有重新验证的情况下换成了另一种距离度量，排序结果就会发生变化；同时，索引侧采用 ANN 近似最近邻搜索本身也会引入额外漏召回误差，评价时要把索引近似误差和模型表示质量拆开看。</p>
+<span id="section-怎样验证表示质量" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-表示质量的检索评价与任务回归" data-desk-line="66">表示质量的检索评价与任务回归</h2>
+<p data-desk-line="68">因此验收向量表示质量时，应当固定一套基准查询集和完整相关的真值文档集合，重点检查 Recall@K、MRR 以及领域易混边界样例；同时按不同查询长度、同义转述和易混淆概念拆开观察。训练集的损失一路往下降，只说明模型越来越贴合训练候选，并不等于面对全新提问时线上检索就会改善。</p>
+<p data-desk-line="70">上文用两候选的小算例拆解了 softmax 概率与梯度缩放之间的联系；落到真实训练和检索实验里，则必须完整记录<strong>数据切分边界、负例构造方法、编码模型版本以及索引检索配置</strong>，只有条件对齐了，不同版本之间的效果对比才成立。</p>
+<h2 id="section-面试追问infonce的性质与限制" data-desk-line="72">面试追问：InfoNCE的性质与限制</h2>
+<p data-desk-line="74"><span id="q-FQ-doxcnpmRk22SkCZZHMuSFzNdXle" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnpmRk22SkCZZHMuSFzNdXle"></a></p>
+<blockquote data-desk-line="76">
 <p>谈谈你对 infoNCE 损失的理解，它具备哪些特性？</p>
 </blockquote>
-<p><strong>回答：</strong>InfoNCE在正负候选之间建立相对分类目标，通过softmax提升正例得分、降低竞争负例的相对得分。温度控制分布与梯度尺度，负例数量和质量决定训练难度，批内负例可提高计算利用率。它在特定采样假设下与互信息下界有关，实际应用需要重点检查假负例、采样偏差和训练与检索配置是否一致，最终通过下游检索评价。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>19:["$","$L29",null,{"html":"$2a","zoomImages":false}]
-1a:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-06-parallel-memory",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","data-reading-start":"true","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-training-lora",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-training-lora/","data-reading-start":"true","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-04-rope-context",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s09-04-rope-context/","data-reading-start":"true","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
-1b:["$","$L2b",null,{"contentId":"backend-agent-s09-07-embedding-infonce"}]
-1c:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1d:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
-1e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
-28:true
+<p data-desk-line="78"><strong>回答：</strong> InfoNCE 本质上是在一个正例和若干竞争负例之间建立相对分类目标，借由 softmax 分布拉高正例的相对得分、压低其余竞争负例。它的几个核心特点是：温度参数同时调控概率分布尖锐度和反向梯度缩放尺度；负例的数量与困难程度直接决定训练难度；采用批内负例能复用同一批编码结果提高算力利用率。此外它在理想采样假设下对应互信息下界，但工程落地时必须重点排查批内假负例、采样偏差以及训练与检索两端的编码器及度量一致性，最终效果仍要靠下游检索指标来验收。</p>
+<p data-desk-line="80">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>1a:["$","$L2b",null,{"html":"$2c","zoomImages":false}]
+1b:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"]}],["$","$L10",null,{"href":"/blog/backend-agent-s09-08-clip-vlm/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"大模型与多模态08｜CLIP与视觉语言模型：图文对齐、视觉Token与回答生成"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s09-06-parallel-memory",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-06-parallel-memory/","data-reading-start":"true","children":"大模型与多模态06｜大模型并行与显存估算：权重、梯度、优化器和激活的存储"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-training-lora",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-training-lora/","data-reading-start":"true","children":"大模型与多模态03｜模型参数训练：交叉熵、反向传播与LoRA低秩适配"}],["$","span",null,{"children":"人工智能"}]]}],["$","li","backend-agent-s09-04-rope-context",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s09-04-rope-context/","data-reading-start":"true","children":"大模型与多模态04｜RoPE与长上下文：旋转位置编码的相对距离表示"}],["$","span",null,{"children":"人工智能"}]]}]]}]]}]]}]
+1c:["$","$L2d",null,{"contentId":"backend-agent-s09-07-embedding-infonce"}]
+1d:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1e:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6"]}]
+1f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+20:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+21:["$","$L2e",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+2a:true
 7:300
-2d:null
+2f:null
 7:C
-27:0
+29:0
 9:"$undefined"
 5:"$undefined"
-26:"$undefined"
-20:"$undefined"
+28:"$undefined"
+22:"$undefined"

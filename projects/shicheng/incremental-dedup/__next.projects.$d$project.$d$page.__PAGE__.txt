@@ -1,38 +1,41 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-d:"static/chunks/5587-bf231f55b3fd3ee7.js"
-e:"static/chunks/8612-b99ba8072dd9edd6.js"
-f:"static/chunks/182-3013bbb685a41e87.js"
-10:"static/chunks/app/projects/%5Bproject%5D/%5Bpage%5D/page.project-writing-aa53fa2ba92f4505.js"
-11:I[3498,["5587","$d","8612","$e","182","$f","4067","$10"],"default"]
-12:I[6279,["5587","$d","8612","$e","182","$f","4067","$10"],"FilterLink"]
-13:I[5128,["5587","$d","8612","$e","182","$f","4067","$10"],"ArticleToc"]
-1e:"ViewportBoundary"
-1f:I[887,[],"$1e"]
-20:"MetadataBoundary"
-21:I[887,[],"$20"]
-22:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+d:"static/chunks/7628-37e7d1a8f90a1806.js"
+e:"static/chunks/6226-8309c937cc21cee7.js"
+f:"static/chunks/6284-d96320dc5f08f567.js"
+10:"static/chunks/app/projects/%5Bproject%5D/%5Bpage%5D/page.project-writing-7af6573136684846.js"
+11:I[5100,["7628","$d","6226","$e","6284","$f","4067","$10"],"TrailDisclosure"]
+12:I[1495,["7628","$d","6226","$e","6284","$f","4067","$10"],"default"]
+13:I[7717,["7628","$d","6226","$e","6284","$f","4067","$10"],"FilterLink"]
+14:I[6455,["7628","$d","6226","$e","6284","$f","4067","$10"],"ArticleToc"]
+20:"ViewportBoundary"
+21:I[7884,[],"$20"]
+22:"MetadataBoundary"
+23:I[7884,[],"$22"]
+24:"$Sreact.suspense"
 6:X
 6:C
 7:X
-c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page showcase-detail","data-project-page":"shicheng-incremental-dedup","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$L11",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L11",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L11",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L12",null,{"className":"trail-current","href":"/projects/","children":["个人工具",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"增量处理、活动归并与人工决定保留"}],["$","p",null,{"className":"article-deck","children":"区分消息、上下文、活动与批次身份，说明重叠扫描、批次回执和游标推进，并解释忽略后重入的修复。"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["1,465"," 字"]}],["$","span",null,{"children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span","去重",{"children":"去重"}],["$","span","增量处理",{"children":"增量处理"}],["$","span","幂等性",{"children":"幂等性"}]]}],false]}],["$","$L13",null,{"headings":[{"id":"section-一不同处理对象的身份","text":"一、不同处理对象的身份","level":2},{"id":"section-二增量游标与重叠扫描","text":"二、增量游标与重叠扫描","level":2},{"id":"section-21-一批材料的状态保存","text":"2.1 一批材料的状态保存","level":3},{"id":"section-三忽略决定的保留","text":"三、忽略决定的保留","level":2},{"id":"section-31-缺企业综合活动的重入修复","text":"3.1 缺企业综合活动的重入修复","level":3},{"id":"section-四检查范围与持续改进","text":"四、检查范围与持续改进","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[false,["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"项目内阅读","children":[["$","div",null,{"children":[["$","$L11",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"系列文章与阅读路线"}],["$","$L11",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}],["$","span",null,{"children":[11," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"本项目全部文章"}],[["$","section","architecture",{"children":[["$","strong",null,{"children":"整体架构"}],["$","ol",null,{"children":[["$","li","shicheng-architecture",{"value":1,"children":["$","$L11",null,{"href":"/projects/shicheng/architecture/","data-reading-start":"true","children":"拾程的整体架构与两条材料处理路径"}]}]]}]]}],["$","section","modules",{"children":[["$","strong",null,{"children":"模块构建"}],["$","ol",null,{"children":[["$","li","shicheng-material-intake",{"value":2,"children":["$","$L11",null,{"href":"/projects/shicheng/material-intake/","data-reading-start":"true","children":"微信记录、网页与图片的材料整理"}]}],["$","li","shicheng-model-extraction",{"value":3,"children":["$","$L11",null,{"href":"/projects/shicheng/model-extraction/","data-reading-start":"true","children":"模型提取、结果校验与调用预算"}]}],["$","li","shicheng-review-workflow",{"value":4,"children":["$","$L11",null,{"href":"/projects/shicheng/review-workflow/","data-reading-start":"true","children":"候选确认、批量处理与状态恢复"}]}],["$","li","shicheng-job-queue",{"value":5,"children":["$","$L11",null,{"href":"/projects/shicheng/job-queue/","data-reading-start":"true","children":"串行任务队列与失败恢复"}]}],["$","li","shicheng-mail-reminders",{"value":6,"children":["$","$L11",null,{"href":"/projects/shicheng/mail-reminders/","data-reading-start":"true","children":"邮件提醒的账本、提交与结果处理"}]}],["$","li","shicheng-backup-export",{"value":7,"children":["$","$L11",null,{"href":"/projects/shicheng/backup-export/","data-reading-start":"true","children":"数据备份、状态恢复与日历导出"}]}]]}]]}],["$","section","knowledge",{"children":[["$","strong",null,{"children":"关键知识"}],["$","ol",null,{"children":[["$","li","shicheng-sqlite-transactions",{"value":8,"children":["$","$L11",null,{"href":"/projects/shicheng/sqlite-transactions/","data-reading-start":"true","children":"SQLite短事务与并发写入"}]}],"$L14"]}]]}],"$L15"]]}]]}],"$L16","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page showcase-detail","data-project-page":"shicheng-incremental-dedup","children":[["$","header",null,{"className":"article-heading","children":[["$","$L11",null,{"children":[["$","$L12",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L12",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L12",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L13",null,{"className":"trail-current","href":"/projects/","children":["个人工具",["$","span",null,{"children":1}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["增量处理、活动归并与人工决定保留"]}],["$","p",null,{"className":"article-deck","children":"区分消息、上下文、活动与批次身份，说明重叠扫描、批次回执和游标推进，并解释忽略后重入的修复。"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["2,257"," 字"]}],["$","span",null,{"children":["阅读约 ",7," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span","去重",{"children":"去重"}],["$","span","增量处理",{"children":"增量处理"}],["$","span","幂等性",{"children":"幂等性"}]]}],false]}],["$","$L14",null,{"headings":[{"id":"section-一不同处理对象的身份","text":"一、不同处理对象的身份","level":2},{"id":"section-二增量游标与重叠扫描","text":"二、增量游标与重叠扫描","level":2},{"id":"section-21-一批材料的状态保存","text":"2.1 一批材料的状态保存","level":3},{"id":"section-三忽略决定的保留","text":"三、忽略决定的保留","level":2},{"id":"section-31-缺企业综合活动的重入修复","text":"3.1 缺企业综合活动的重入修复","level":3},{"id":"section-四检查范围与持续改进","text":"四、检查范围与持续改进","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content showcase-body","children":[false,["$","nav",null,{"className":"series-reading project-article-navigation","aria-label":"项目内阅读","children":[["$","div",null,{"children":[["$","$L12",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"系列文章与阅读路线"}],["$","$L12",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}],["$","span",null,{"children":[11," / ",11," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":"本项目文章目录"}],[["$","section","architecture",{"children":[["$","strong",null,{"children":"整体架构"}],["$","ol",null,{"children":[["$","li","shicheng-architecture",{"value":1,"children":["$","$L12",null,{"href":"/projects/shicheng/architecture/","data-reading-start":"true","children":"拾程的整体架构与两条材料处理路径"}]}]]}]]}],["$","section","modules",{"children":[["$","strong",null,{"children":"模块构建"}],["$","ol",null,{"children":[["$","li","shicheng-material-intake",{"value":2,"children":["$","$L12",null,{"href":"/projects/shicheng/material-intake/","data-reading-start":"true","children":"微信记录、网页与图片的材料整理"}]}],["$","li","shicheng-model-extraction",{"value":3,"children":["$","$L12",null,{"href":"/projects/shicheng/model-extraction/","data-reading-start":"true","children":"模型提取、结果校验与调用预算"}]}],["$","li","shicheng-review-workflow",{"value":4,"children":["$","$L12",null,{"href":"/projects/shicheng/review-workflow/","data-reading-start":"true","children":"候选确认、批量处理与状态恢复"}]}],["$","li","shicheng-job-queue",{"value":5,"children":["$","$L12",null,{"href":"/projects/shicheng/job-queue/","data-reading-start":"true","children":"串行任务队列与失败恢复"}]}],["$","li","shicheng-mail-reminders",{"value":6,"children":["$","$L12",null,{"href":"/projects/shicheng/mail-reminders/","data-reading-start":"true","children":"邮件提醒的账本、提交与结果处理"}]}],["$","li","shicheng-backup-export",{"value":7,"children":["$","$L12",null,{"href":"/projects/shicheng/backup-export/","data-reading-start":"true","children":"数据备份、状态恢复与日历导出"}]}]]}]]}],["$","section","knowledge",{"children":[["$","strong",null,{"children":"关键知识"}],["$","ol",null,{"children":[["$","li","shicheng-sqlite-transactions",{"value":8,"children":["$","$L12",null,{"href":"/projects/shicheng/sqlite-transactions/","data-reading-start":"true","children":"SQLite短事务与并发写入"}]}],"$L15"]}]]}],"$L16"]]}]]}],"$L17","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c","$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
 a:[["children",{"s":{"n":"page","t":"d","k":"incremental-dedup","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$6","s":"$7"},"c":"$Qc"}]]
 8:[["children",{"s":{"n":"project","t":"d","k":"shicheng","s":["mental-health-evaluation"]},"h":196704,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"projects","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"增量处理、活动归并与人工决定保留 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分消息、上下文、活动与批次身份，说明重叠扫描、批次回执和游标推进，并解释忽略后重入的修复。"}],["$","link","2",{"rel":"canonical","href":"/projects/shicheng/incremental-dedup/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"ujNik9gtf2OWvA9nvhsIm"}
-26:"ProjectLegacyAnchors"
-27:I[1103,["5587","$d","8612","$e","182","$f","4067","$10"],"$26"]
-28:I[4711,["5587","$d","8612","$e","182","$f","4067","$10"],"ArticleBody"]
-2a:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","li","shicheng-calendar-format",{"value":9,"children":["$","$L11",null,{"href":"/projects/shicheng/calendar-format/","data-reading-start":"true","children":"ICS日历文件的身份、时间与文本规则"}]}]
-15:["$","section","improvements",{"children":[["$","strong",null,{"children":"问题与优化"}],["$","ol",null,{"children":[["$","li","shicheng-date-correction",{"value":10,"children":["$","$L11",null,{"href":"/projects/shicheng/date-correction/","data-reading-start":"true","children":"招聘通知的日期校正与时间依据"}]}],["$","li","shicheng-incremental-dedup",{"value":11,"children":["$","$L11",null,{"href":"/projects/shicheng/incremental-dedup/","data-reading-start":"true","aria-current":"page","children":"增量处理、活动归并与人工决定保留"}]}]]}]]}]
-16:["$","$L27",null,{"mappings":[]}]
-29:T1946,<p>拾程会反复处理选定范围内的微信群通知。同一场宣讲被多个群转发时，需要把来源关联到同一事项；同一家公司下周再办一场活动时，则需要保留新的候选。另外，用户已经忽略的通知再次出现时，也应继续保留之前的决定。</p>
-<p>本项目因此分别识别<strong>消息、材料、活动和人工决定</strong>，再通过增量游标记录处理进度。每一层根据自己的业务含义判断重复，处理结果也分别保存。</p>
-<span id="section-一四层身份避免一种去重规则承担全部职责" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-一不同处理对象的身份">一、不同处理对象的身份</h2>
-<p>哈希可以把一组输入转换成固定长度的摘要，便于比较。摘要使用哪些字段，需要先明确当前比较的对象。</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"增量处理、活动归并与人工决定保留 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"区分消息、上下文、活动与批次身份，说明重叠扫描、批次回执和游标推进，并解释忽略后重入的修复。"}],["$","link","2",{"rel":"canonical","href":"/projects/shicheng/incremental-dedup/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"MZK1n_8nIDUkrOvp35qJe"}
+28:"ProjectLegacyAnchors"
+29:I[5898,["7628","$d","6226","$e","6284","$f","4067","$10"],"$28"]
+2a:I[3585,["7628","$d","6226","$e","6284","$f","4067","$10"],"ArticleBody"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+15:["$","li","shicheng-calendar-format",{"value":9,"children":["$","$L12",null,{"href":"/projects/shicheng/calendar-format/","data-reading-start":"true","children":"ICS日历文件的身份、时间与文本规则"}]}]
+16:["$","section","improvements",{"children":[["$","strong",null,{"children":"问题与优化"}],["$","ol",null,{"children":[["$","li","shicheng-date-correction",{"value":10,"children":["$","$L12",null,{"href":"/projects/shicheng/date-correction/","data-reading-start":"true","children":"招聘通知的日期校正与时间依据"}]}],["$","li","shicheng-incremental-dedup",{"value":11,"children":["$","$L12",null,{"href":"/projects/shicheng/incremental-dedup/","data-reading-start":"true","aria-current":"page","children":"增量处理、活动归并与人工决定保留"}]}]]}]]}]
+17:["$","$L29",null,{"mappings":[]}]
+2b:T2536,<p data-desk-line="2">同时关注几个校招群时，早上在 A 群看到一场宣讲会，中午又在 B 群和 C 群收到了同一份通知。对拾程来说，这是三条不同的消息。可要是在待确认列表里把这场宣讲会列上三次，用户就得重复核对时间和地点。</p>
+<p data-desk-line="4">那能不能按公司名合并？同一家企业下周再开一场宣讲会，显然还得保留这个新场次。再往前想一步，如果我昨天已经忽略了一场活动，今天换了个群转发，拾程怎样才能认出这就是昨天处理过的那一场？</p>
+<p data-desk-line="6">为了把这几件事分别处理清楚，项目按<strong>消息、材料、活动和人工决定</strong>四个层次来识别对象，再配合增量游标记录推进位置。每一层各自按自己的业务含义判断算不算重复，处理结果也分开保存。</p>
+<span id="section-一四层身份避免一种去重规则承担全部职责" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-一不同处理对象的身份" data-desk-line="8">一、不同处理对象的身份</h2>
+<p data-desk-line="10">在进入下面这几层的具体比较之前，先交代一下这里用到的哈希思路：哈希能把一组输入压缩成固定长度的摘要，方便快速比对两份东西一不一样；至于到底把哪些字段放进哈希里，则要先看当前比较的是消息、材料、活动还是人工决定。</p>
 
 
 
@@ -63,13 +66,13 @@ a:[["children",{"s":{"n":"page","t":"d","k":"incremental-dedup","s":[]},"h":6563
 
 
 
-<table><thead><tr><th>层次</th><th>主要比较内容</th><th>使用目的</th></tr></thead><tbody><tr><td>消息身份</td><td>群、稳定消息编号和创建时间</td><td>重叠扫描时识别已经处理的消息</td></tr><tr><td>材料身份</td><td>规范化文字、链接、原消息日期、缺失部分和图片哈希</td><td>复用相同材料的提取结果</td></tr><tr><td>活动身份</td><td>企业、标题或类型、日期、地点、城市、届别和场次等</td><td>把同一活动的多个来源关联起来</td></tr><tr><td>人工决定匹配</td><td>同场身份及必要的严格依据</td><td>继续保留已忽略等处理决定</td></tr></tbody></table>
-<p>例如，同一场宣讲在两个群中分别有自己的消息编号。第二次转发属于<strong>新消息</strong>，但归并后可以成为<strong>已有活动的新来源</strong>。同一家公司下一周的宣讲有不同日期和场次，则保留为另一个事项。</p>
-<p>材料身份包含原消息日期，因为“明天见”在不同日期对应的实际时间不同。活动归并使用可解释规则；没有日期时，往往还需要严格标题和共同来源等依据。企业别名、模糊场次或来源缺失，仍可能影响判断。</p>
-<span id="section-二进度只在提交成功后前移" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-二增量游标与重叠扫描">二、增量游标与重叠扫描</h2>
-<p><strong>游标记录已经处理到的位置。</strong>假设当前<code>through=10:00</code>，下一批从09:50开始扫描，预留十分钟重叠区间。重叠区间中已经出现的消息a按身份跳过，新消息b和c继续处理。</p>
-<p>这段重叠帮助覆盖短时间内的同步延迟，同时需要消息去重避免重复提取。更早才同步到本机的迟到消息，仍可能落在扫描窗口之外；本机尚未同步的微信历史也要先由相应工具取得。</p>
-<h3 id="section-21-一批材料的状态保存">2.1 一批材料的状态保存</h3>
+<table data-desk-line="12"><thead><tr><th>层次</th><th>主要比较内容</th><th>使用目的</th></tr></thead><tbody><tr><td>消息身份</td><td>群、稳定消息编号和创建时间</td><td>重叠扫描时识别已经处理的消息</td></tr><tr><td>材料身份</td><td>规范化文字、链接、原消息日期、缺失部分和图片哈希</td><td>复用相同材料的提取结果</td></tr><tr><td>活动身份</td><td>企业、标题或类型、日期、地点、城市、届别和场次等</td><td>把同一活动的多个来源关联起来</td></tr><tr><td>人工决定匹配</td><td>同场身份及必要的严格依据</td><td>继续保留已忽略等处理决定</td></tr></tbody></table>
+<p data-desk-line="19">顺着上面这张表回到最初那个群转发场景：同一场宣讲在两个群里转发，各自都会有独立的群聊上下文和稳定消息编号。第二次转发到达时，在消息层确实算一条<strong>新消息</strong>；但经过提取和活动归并之后，它会挂到原先那场宣讲下面，成为<strong>已有活动的新来源</strong>。反过来，同一家公司下一周再办宣讲时，因为日期和场次都不同，活动身份对不上，就会保留成另一项独立的候选。</p>
+<p data-desk-line="21">另外有两点细节值得留心：第一，材料身份里特意放进了原消息日期，因为“明天见”这句话发在不同日期对应的实际时间完全不同，不能把前一天发过的提取结果直接复用给后一天的同类短语；第二，活动归并使用的是可解释的规则，一旦通知缺少明确日期，往往还需要结合严格标题和共同来源等依据才能合并，遇到企业别名、模糊场次或来源缺失时，判断结果仍可能受到影响。</p>
+<span id="section-二进度只在提交成功后前移" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-二增量游标与重叠扫描" data-desk-line="23">二、增量游标与重叠扫描</h2>
+<p data-desk-line="25">搞清楚每层的身份之后，再看平时增量扫描怎么接续上一次的位置。<strong>游标记录的是已经处理到的时间位置</strong>。假设当前游标停在 <code>through=10:00</code>，下一批扫描不会严格从整点接着往后切，而是从 09:50 开始扫，特意留出十分钟的重叠区间。在重叠区间里，之前已经处理过的消息 a 会按消息身份直接跳过，这段时间新同步进来的消息 b 和消息 c 则继续往下处理。</p>
+<p data-desk-line="27">特意留出这十分钟重叠，主要是为了覆盖短时间内的微信同步延迟，再靠消息身份去重防止重复提取。不过这里也有明确边界：如果更早之前的消息过了很久才同步到电脑上，它仍可能落在这个扫描窗口外面；至于本机尚未同步过来的微信聊天历史，依然需要先由上游导出工具取得。</p>
+<h3 id="section-21-一批材料的状态保存" data-desk-line="29">2.1 一批材料的状态保存</h3>
 
 
 
@@ -105,31 +108,32 @@ a:[["children",{"s":{"n":"page","t":"d","k":"incremental-dedup","s":[]},"h":6563
 
 
 
-<table><thead><tr><th>阶段</th><th>保存的状态</th><th>恢复时的作用</th></tr></thead><tbody><tr><td>开始批次</td><td><code>pending</code>批次及起止窗口</td><td>找到尚未完成的批次</td></tr><tr><td>导出记录</td><td>新消息及稳定编号</td><td>继续使用已经选择的范围</td></tr><tr><td>提取材料</td><td>材料、图片分组缓存及完成状态</td><td>复用已成功部分，继续处理失败部分</td></tr><tr><td>提交结果</td><td>逐项发送，先在内存收集回执</td><td>服务端按身份处理可能重复到达的结果</td></tr><tr><td>全部返回成功</td><td>保存回执、合并<code>seen</code>、推进<code>through</code>、清除<code>pending</code></td><td>下一批从新的位置开始</td></tr></tbody></table>
-<p><strong>只有全部提交成功返回后，游标才前移。</strong>如果b已经被服务器保存，但本机在收到回执前断线，本机仍可能在下一次重交b。此时服务端的去重规则保护业务结果，游标与缓存则负责本机重试和恢复。</p>
-<p>本机状态和服务器写入分开提交，因此允许出现请求重放，模型调用也可能因失败恢复而重复。相关通用机制可以参考<a href="/blog/backend-agent-s02-05-ingestion-incremental/">文档解析与增量索引</a>，拾程在此基础上使用自己的消息和活动身份。</p>
-<span id="section-三忽略记录本身也是需要保存的数据" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-三忽略决定的保留">三、忽略决定的保留</h2>
-<p>用户忽略一项通知后，项目会保存相应处理状态。后续来源匹配到同一事项时，仍保留原决定；需要重新处理时，则由用户执行恢复操作。</p>
-<p>这样做的原因很直接：如果忽略后完全删除记录，下次转发到来时就缺少了判断“这件事已经处理过”的依据。</p>
-<h3 id="section-31-缺企业综合活动的重入修复">3.1 缺企业综合活动的重入修复</h3>
-<p>历史上，缺少企业信息的综合活动曾在被忽略后重新进入待确认区。2026年10月21日，在内存数据库副本中重放50条已忽略候选，原规则抑制了43条，仍有7条重新出现。</p>
-<p>修复补充了<strong>严格标题、时间、地点、类型、岗位或届别，以及足够长的原文依据</strong>匹配。同一组50条再次回放后，全部保持了忽略状态。</p>
-<p>这组结果验证了该遗漏分支的修正。测试使用的是已忽略候选的副本回放；当次在线增量实际新增消息为0。后续遇到新的通知写法，仍需继续观察误合并和漏合并。</p>
-<span id="section-四优化的目标是少重复劳动同时保留新变化" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-四检查范围与持续改进">四、检查范围与持续改进</h2>
-<p>消息去重减少重复扫描，材料缓存减少重复提取，活动归并保存多来源，人工决定匹配保留用户的处理结果。各层使用的字段明确后，就可以分别检查失败发生在哪里。</p>
-<p>测试材料应同时包含<strong>同场转发、同企业不同日期、缺企业综合活动和明确改期</strong>。既要看重复事项是否被合并，也要看新活动和有效变更是否被保留下来。当前50条回放说明一个具体分支得到了改善，整体去重效果仍需要更多真实通知持续验证。</p>17:["$","$L28",null,{"html":"$29","zoomImages":true}]
-18:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L11",null,{"href":"/projects/shicheng/date-correction/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"招聘通知的日期校正与时间依据"}]]}],false]}]
-19:["$","div",null,{"className":"related-note","children":[["$","$L11",null,{"href":"/projects/","children":"返回全部项目"}],["$","$L11",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"返回系列目录"}],["$","$L11",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}]]}]
-1a:["$","$L13",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1c:["$","$L2a",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2b"}]}]
-25:true
+<table data-desk-line="31"><thead><tr><th>阶段</th><th>保存的状态</th><th>恢复时的作用</th></tr></thead><tbody><tr><td>开始批次</td><td><code>pending</code>批次及起止窗口</td><td>找到尚未完成的批次</td></tr><tr><td>导出记录</td><td>新消息及稳定编号</td><td>继续使用已经选择的范围</td></tr><tr><td>提取材料</td><td>材料、图片分组缓存及完成状态</td><td>复用已成功部分，继续处理失败部分</td></tr><tr><td>提交结果</td><td>逐项发送，先在内存收集回执</td><td>服务端按身份处理可能重复到达的结果</td></tr><tr><td>全部返回成功</td><td>保存回执、合并<code>seen</code>、推进<code>through</code>、清除<code>pending</code></td><td>下一批从新的位置开始</td></tr></tbody></table>
+<p data-desk-line="39">把这一整批的提交和状态保存放到一起看，游标更新遵循一条很保守的原则：<strong>只有全部结果都提交成功并返回之后，游标才往前推进</strong>。设想这样一种断线情形：消息 b 其实已经被云服务器校验保存了，但本机在收到确认回执前刚好断网。因为游标没有前移，本机下一次重跑时仍可能把消息 b 再提交一遍；此时服务端的去重规则会保护业务数据不重复落库，本机的游标和缓存则负责让中断的批次继续重试和恢复。</p>
+<p data-desk-line="41">本机状态和服务器写入分开提交，因此允许出现请求重放，模型调用也可能因失败恢复而重复。相关通用机制可以参考<a href="/blog/backend-agent-s02-05-ingestion-incremental/">文档解析与增量索引</a>，拾程在此基础上使用自己的消息和活动身份。</p>
+<span id="section-三忽略记录本身也是需要保存的数据" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-三忽略决定的保留" data-desk-line="43">三、忽略决定的保留</h2>
+<p data-desk-line="45">处理完增量重入，再来看人工决定的保留。用户在界面上忽略一条通知后，拾程会把这条处理状态留在数据库里；之后就算别的群又转发了同一场活动，只要能匹配到同一事项，就会继续保持原有的忽略决定；如果用户事后改变主意想重新处理，则主动在页面上执行恢复操作即可。</p>
+<p data-desk-line="47">把忽略状态留下来、不直接删行，理由很直接：如果点一下忽略就把整条记录彻底抹掉，等过两天另一个群再转发同一场通知时，数据库里就找不到任何依据说明“这件事用户已经处理过了”，结果又得让用户再点一次忽略。</p>
+<h3 id="section-31-缺企业综合活动的重入修复" data-desk-line="49">3.1 缺企业综合活动的重入修复</h3>
+<p data-desk-line="51">早期有一类通知容易遗漏。综合招聘活动常常没有单一的企业名称，用户已经忽略过，换一个群转发后，它却可能再次出现在待确认区。2026 年 10 月 21 日的测试在内存数据库副本中回放了 50 条已忽略的历史候选。按原来的规则，43 条保留了忽略状态，另外 7 条又回到了待确认区。</p>
+<p data-desk-line="53">排查原因后，修复版在人工决定匹配里补充了<strong>严格标题、时间、地点、类型、岗位或届别，以及足够长的原文依据</strong>这些联合条件。随后用同一组 50条历史候选再做一次回放，所有样本都留在了已忽略状态，没有再次进入待确认列表。</p>
+<p data-desk-line="55">这次回放能说明修复覆盖了这组历史候选。当次线上增量扫描实际新增的消息数为 0，所以还要等新的通知进来，才能继续观察不同转发方式下是否有误合并或漏合并。</p>
+<span id="section-四优化的目标是少重复劳动同时保留新变化" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-四检查范围与持续改进" data-desk-line="57">四、检查范围与持续改进</h2>
+<p data-desk-line="59">把前面四层的分工收拢起来，它们各自管着不同环节：消息去重减少重复扫描，材料缓存减少重复提取，活动归并把多群来源汇总到同一事项，人工决定匹配则负责保留用户的确认或忽略结果。正因为每一层依赖的字段都很明确，一旦发现漏合或误合，就能很快定位问题出在哪一层。</p>
+<p data-desk-line="61">作为整个拾程系列收尾时的验证建议，构造测试样例时可以同时覆盖四类情况：<strong>同场转发、同企业不同日期、缺企业综合活动和明确改期</strong>，既要检查重复转发有没有合并到位，也要核对新活动和有效改期有没有被正确保留下来。眼下这 50条回放说明一个具体分支得到了改善，至于整体去重在真实环境里的表现，仍需要靠更多日常通知持续观察和验证。</p>18:["$","$L2a",null,{"html":"$2b","zoomImages":true}]
+19:["$","nav",null,{"className":"project-article-neighbors","aria-label":"系列前后篇","children":[["$","$L12",null,{"href":"/projects/shicheng/date-correction/","data-reading-start":"true","children":[["$","small",null,{"children":"上一篇"}],["$","strong",null,{"children":"招聘通知的日期校正与时间依据"}]]}],false]}]
+1a:["$","div",null,{"className":"related-note","children":[["$","$L12",null,{"href":"/projects/","children":"返回全部项目"}],["$","$L12",null,{"href":"/projects/shicheng/series/","data-reading-start":"true","children":"返回系列目录"}],["$","$L12",null,{"href":"/projects/shicheng/","data-reading-start":"true","children":"项目总览"}]]}]
+1b:["$","$L14",null,{"headings":"$c:0:1:d:r:props:children:0:props:children:1:props:headings"}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1d:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","$L2c",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+27:true
 7:300
-2b:null
+2d:null
 7:C
-24:0
+26:0
 b:"$undefined"
 9:"$undefined"
 5:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+25:"$undefined"
+1f:"$undefined"

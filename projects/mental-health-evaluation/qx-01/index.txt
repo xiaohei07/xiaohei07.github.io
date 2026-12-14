@@ -1,0 +1,105 @@
+1:"$Sreact.fragment"
+4:I[2457,[],""]
+5:I[6653,[],""]
+b:I[7884,[],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[7884,[],"$e"]
+11:"MetadataBoundary"
+12:I[7884,[],"$11"]
+14:I[4651,[],"default",1]
+:HL["/_next/static/css/ed72070de5f1647a.css","style"]
+:HL["/_next/static/css/0289c9cfeb5c44a7.css","style"]
+:HL["/_next/static/css/11034df48273f9f5.css","style"]
+6:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":"qx-01","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q9"}]]
+7:[["children",{"s":"mental-health-evaluation","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q8"}]]
+3:[["children",{"s":"projects","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["","projects","mental-health-evaluation","qx-01",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/ed72070de5f1647a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/0289c9cfeb5c44a7.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","2",{"rel":"stylesheet","href":"/_next/static/css/11034df48273f9f5.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],"$L2"]}],"p":false,"v":null},"c":"$Q3"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"MZK1n_8nIDUkrOvp35qJe"}
+6:C
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+13:[["$","title","0",{"children":"青心护航：从旧报告继续聊的错位与修复 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"07xiaohei 的学习笔记、医学影像研究记录与交互式技术实践。"}]]
+16:"static/chunks/7628-37e7d1a8f90a1806.js"
+17:"static/chunks/6226-8309c937cc21cee7.js"
+18:"static/chunks/app/projects/mental-health-evaluation/qx-01/page.reading-local-3ac049d896ffba18.js"
+19:I[1495,["7628","$16","6226","$17","2797","$18"],"default"]
+1a:I[6455,["7628","$16","6226","$17","2797","$18"],"ArticleToc"]
+1b:"LocalIllustrations"
+1c:I[8477,["7628","$16","6226","$17","2797","$18"],"$1b"]
+1d:I[3585,["7628","$16","6226","$17","2797","$18"],"ArticleBody"]
+1e:T1f92,<p data-desk-line="2">在青心护航新版本的评估对话系统里，用户做完心理自评后可以围绕报告继续提问。当他回到历史报告页、从早先保存的报告里点“继续聊”时，系统会<strong>复用原有的聊天会话</strong>来接续对话，并在会话记录上用 <code>submission_id</code> 字段标记当前关联着哪一份评估报告。</p>
+<p data-desk-line="4">这次遇到的问题出在关联没有切回来：如果用户后来又完成过一份新报告，这个会话的 <code>submission_id</code> 就会跟着更新到新报告上；之后他再想接着早先那份旧报告往下聊时，接口虽然把原有会话拉回来了，却没有把 <code>submission_id</code> 改回旧报告，结果后台准备上下文时拿到的依然是新报告。</p>
+<p data-desk-line="6">要修好这个问题，光在点“继续聊”时顺手把绑定字段改回去还不够，还必须同时解决<strong>两件事</strong>：一是切换回旧报告时，怎么拦住之前针对新报告发起、此时还在跑的回复生成任务，避免它稍后返回时把回复和记忆写串；二是如果这个会话本来就已经绑在目标报告上，用户从同一入口重复点“继续聊”时，怎么沿用现有会话而不把正在执行的任务误取消。同时，整个过程还需要做好身份确认和记录归属筛选，防止其他用户读取或改动不属于自己的记录。</p>
+<p data-desk-line="8">修复后的服务端会在事务内先确定请求身份，加锁后在读取报告时按归属筛选记录，再在锁内根据关联是否变化分别处理。在隔离SQLite环境下跑过的四项定向验证中，这组改动由修复前的两项失败变为全部通过（<strong>仅使用16题兼容旧报告的测试输入，未调用真实模型接口，也未验证生产并发</strong>）。下面用合成的<strong>会话C</strong>以及先后两份自评报告<strong>A</strong>、<strong>B</strong>，把错位的原因和锁内处理顺序走一遍。</p>
+<h2 id="section-会话绑定复用时未切回旧报告" data-desk-line="10">会话绑定：复用时未切回旧报告</h2>
+<p data-desk-line="12">复用旧会话C之后，后台为什么还是取到了报告B？这里用合成的<strong>会话C</strong>指代这位用户的聊天会话，用<strong>报告A</strong>和<strong>报告B</strong>区分他先后完成的两份评估。</p>
+<p data-desk-line="14">在后台准备上下文的流程里，用户每发来一条新消息，服务端把问题交给模型生成回复之前，都会先经过一个 <strong><code>prepare</code></strong> 步骤。这个步骤会读取 <code>C.submission_id</code>，再根据它指向的报告编号取出对应的评估快照和相关上下文。</p>
+<p data-desk-line="16">原本的流程是这样走的：用户最先带着报告A开启会话C，这时 <code>C.submission_id</code> 指向报告A；后来他又做完一次评估拿到新报告B，<code>C.submission_id</code> 也跟着更新到了报告B。问题就出在他回到历史报告页、重新点开报告A并点击“继续聊”这一步——<strong>接口确实复用了同一个会话C，让页面打开了原来的聊天记录，却没有把 <code>C.submission_id</code> 从报告B换回报告A</strong>。之后用户顺着界面继续发消息，<code>prepare</code> 依然会按停在B上的 <code>submission_id</code> 去取数据，模型拿到的就还是新报告B的内容。</p>
+<h2 id="section-在途回复锁内筛选与拦截迟到写入" data-desk-line="18">在途回复：锁内筛选与拦截迟到写入</h2>
+<p data-desk-line="20">定位到 <code>C.submission_id</code> 没切回之后，只把绑定字段改回报告A为什么还不够？因为实际切换时还会碰到并发回复、重复点击以及权限归属这几件事。</p>
+<p data-desk-line="22">在这个系统里，一次正在执行的回复生成任务记作一个 <strong>Run</strong>。先看第一种边界：用户上一秒还在基于报告B提问，对应的生成任务还没跑完，紧接着他就回到历史列表从报告A点击了“继续聊”。如果服务端只是把 <code>C.submission_id</code> 改写成A，先前针对报告B发起的那个<strong>在途Run</strong>稍后返回结果时，依然可能把本属于报告B的回复和记忆写进已经切回报告A的会话C里。</p>
+<p data-desk-line="24">再看第二种边界：如果每次点击“继续聊”都一律把在途任务取消，那么当会话C本来就已经绑在报告A上、用户只是退出后从同一入口再点进来时，关联根本没有变化，正在执行的任务就会被误取消。此外，如果服务端不核对记录归属，其他用户也可能越权读取这些记录或修改报告关联。</p>
+<p data-desk-line="26">因此，修复后的服务端改按下面的顺序处理：<strong>先在事务内依据经过认证的用户或服务器会话确定请求身份；进入事务锁后，在读取报告时才按归属筛选记录</strong>（确保其他用户既读不到这些记录、也改不了报告关联）；<strong>随后在锁内判断会话C当前绑定的报告是不是目标报告A</strong>：</p>
+<ul data-desk-line="28">
+<li><strong>当前绑定的不是报告A</strong>（比如还停在B上）：先让会话C在途的Run失效，再把 <code>C.submission_id</code> 切回报告A。这样先前针对B的在途任务即便稍后完成，迟到的回复和记忆也会被拦住、写不进会话；之后的新消息再由 <code>prepare</code> 按新绑定去取报告A。</li>
+<li><strong>当前绑定的本来就是报告A</strong>：同一入口再点一次时直接沿用现在的会话和任务，既不取消正在执行的Run，也不新建会话或重新计算报告。</li>
+</ul>
+<p data-desk-line="31">把修复前后的几种情况放在一起对照，顺序和边界会更清楚：</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table data-desk-line="33"><thead><tr><th>场景与当前绑定状态</th><th>后端的判断与动作</th><th><code>prepare</code> 取到的报告</th><th>额外副作用与边界</th></tr></thead><tbody><tr><td>修复前：原绑在B，从A点“继续聊”</td><td>复用会话C，但未更新 <code>submission_id</code></td><td>仍取报告B</td><td>页面与后台依据的报告错位</td></tr><tr><td>修复后：原绑在B，从A点“继续聊”</td><td>事务内先确定身份；加锁后读报告时按归属筛选，确认关联已变，先让在途Run失效再切回A</td><td>切回报告A</td><td>迟到的B回复与记忆不能写入</td></tr><tr><td>修复后：原已绑在A，再从A点“继续聊”</td><td>事务内先确定身份；加锁后读报告时按归属筛选，确认关联未变化</td><td>保持报告A</td><td>不取消正在执行的任务，不新建会话，不重算报告</td></tr><tr><td>非本人或未授权请求</td><td>身份未通过认证，或加锁读报告时按归属筛选不通过</td><td>拒绝访问</td><td>无法读取记录，也不能修改关联</td></tr></tbody></table>
+<h2 id="section-验证范围隔离sqlite四项测试" data-desk-line="40">验证范围：隔离SQLite四项测试</h2>
+<p data-desk-line="42">这组改动在<strong>隔离SQLite环境</strong>里跑过四项定向测试。<strong>修复前四项里有两项失败，修好之后四项全部通过</strong>：从旧报告A恢复会话后，<code>prepare</code> 确实改用了它对应的16题历史快照（这是为兼容旧报告准备的测试输入）；之前基于报告B发出的迟到回复和记忆都没能提交进去；会话本来就绑在报告A上时重复点开A，正在执行的任务没有被误取消；换作其他用户请求时，既读不到记录，也改不了报告关联。</p>
+<p data-desk-line="44">不过这四项结果只说明当时隔离环境下的表现：<strong>测试时没有调用真实的模型供应商接口，没有使用真实问卷，也没有验证生产并发，因此不能据此推断线上的并发效果。</strong></p>a:["$","article",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":["$L15",["$","h1",null,{"tabIndex":-1,"children":["青心护航：从旧报告继续聊的错位与修复"]}],["$","div",null,{"className":"article-meta","children":[["$","$L19",null,{"href":"/projects/mental-health-evaluation/","children":"青心护航"}],["$","span",null,{"children":"系列第 3 篇"}]]}]]}],["$","$L1a",null,{"headings":[{"id":"section-会话绑定复用时未切回旧报告","text":"会话绑定：复用时未切回旧报告","level":2},{"id":"section-在途回复锁内筛选与拦截迟到写入","text":"在途回复：锁内筛选与拦截迟到写入","level":2},{"id":"section-验证范围隔离sqlite四项测试","text":"验证范围：隔离SQLite四项测试","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","$L1c",null,{"id":"qx-01","count":5}],["$","$L1d",null,{"html":"$1e"}],"$L1f"]}],"$L20"]}]]}]
+1f:["$","nav",null,{"className":"article-continuation","children":["$","$L19",null,{"className":"text-link","href":"/projects/mental-health-evaluation/","data-reading-start":"true","children":"返回青心护航项目总览"}]}]
+20:["$","$L1a",null,{"headings":"$a:props:children:1:props:headings"}]
+21:Tb2c,(()=>{const d={"wallpaper":"banner","layout":"list","cardStyle":"soft","textSize":"normal","hero":true,"carousel":false,"waves":false,"fade":true,"motion":true,"typewriter":true,"progress":true,"petals":false,"dim":28,"blur":0,"cardOpacity":78,"colorMode":"section","customColor":"#32846b","sectionColors":{},"customTheme":"","sectionThemes":{}},enums={"wallpaper":["banner","fullscreen","overlay","none"],"layout":["list","grid"],"cardStyle":["soft","flat"],"textSize":["normal","large"],"colorMode":["section","custom"]},bools=["hero","carousel","waves","fade","motion","typewriter","progress","petals"];let p={};try{p=JSON.parse(localStorage.getItem('07xiaohei-display-v1')||'{}')||{}}catch{}for(const k in enums){const v=enums[k].includes(p[k])?p[k]:d[k];document.documentElement.setAttribute('data-'+k.replace(/[A-Z]/g,c=>'-'+c.toLowerCase()),v)}for(const k of bools)document.documentElement.setAttribute('data-'+k,String(typeof p[k]==='boolean'?p[k]:d[k]));const color=(function(a,b){let c=b.startsWith("/credits")?"about":b.split("/")[1],d=["home","blog","research","projects","about"].includes(c)?c:"home",e=(a.sectionColors&&"object"==typeof a.sectionColors&&!Array.isArray(a.sectionColors)?a.sectionColors:{})[d],f="string"==typeof e&&/^#[\da-f]{6}$/i.test(e)?e.toLowerCase():void 0,g="string"==typeof a.customColor&&/^#[\da-f]{6}$/i.test(a.customColor)?a.customColor.toLowerCase():"#32846b",h=a.sectionThemes&&"object"==typeof a.sectionThemes&&!Array.isArray(a.sectionThemes)?a.sectionThemes:{},i="custom"===a.colorMode?a.customTheme:h[d],j="string"==typeof i&&["home","blog","research","projects","about"].includes(i)?i:void 0;return{section:d,color:"custom"===a.colorMode?g:f??g,customized:"custom"===a.colorMode?!j:!!f,theme:j??d}})(p,location.pathname);document.documentElement.setAttribute('data-custom-palette',String(color.customized));document.documentElement.setAttribute('data-palette-section',color.theme);const palette=(function(a){let b=/^#[\da-f]{6}$/i.test(a)?a:"#32846b",c=[1,3,5].map(a=>Number.parseInt(b.slice(a,a+2),16)),d={};for(let[a,[b,e]]of Object.entries({"light-page":[248,.09],"light-surface":[255,.025],"light-surface-soft":[252,.05],"light-surface-raised":[246,.08],"light-ink":[0,.15],"light-muted":[0,.32],"light-line":[213,.12],"light-accent":[0,.4],"light-accent-strong":[0,.3],"light-accent-soft":[248,.1],"light-on-accent":[255,0],"dark-page":[16,.025],"dark-surface":[26,.045],"dark-surface-soft":[22,.04],"dark-surface-raised":[33,.06],"dark-ink":[255,.12],"dark-muted":[255,.34],"dark-line":[72,.1],"dark-accent":[255,.35],"dark-accent-strong":[255,.22],"dark-accent-soft":[24,.1],"dark-on-accent":[0,.1]}))d[`--palette-${a}`]=`#${c.map(a=>Math.round(b*(1-e)+a*e).toString(16).padStart(2,"0")).join("")}`;return d})(color.color);for(const k in palette)document.documentElement.style.setProperty(k,palette[k])})()2:["$","html",null,{"lang":"zh-CN","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$21"}}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(()=>{let m=\"system\";try{const s=localStorage.getItem(\"07xiaohei-theme\");if(s===\"light\"||s===\"dark\"||s===\"system\")m=s}catch{}const d=m===\"dark\"||(m===\"system\"&&matchMedia(\"(prefers-color-scheme: dark)\").matches);document.documentElement.dataset.theme=d?\"dark\":\"light\";document.documentElement.dataset.themeMode=m;document.documentElement.style.colorScheme=d?\"dark\":\"light\"})()"}}],"$L22"]}],"$L23"]}]
+24:"static/chunks/7012-ae7805bdb1dba052.js"
+25:"static/chunks/app/layout-a0cc6f4ad629b1ad.js"
+26:I[3118,["7628","$16","7012","$24","7177","$25"],"DisplayProvider"]
+27:"NavigationFeedback"
+28:I[6308,["7628","$16","7012","$24","7177","$25"],"$27"]
+29:I[6829,["7628","$16","7012","$24","7177","$25"],"SiteHeader"]
+2a:I[114,["7628","$16","7012","$24","7177","$25"],"SiteFrame"]
+2b:I[4658,["7628","$16","7012","$24","7177","$25"],"ProfileSidebar"]
+2c:I[769,["7628","$16","7012","$24","7177","$25"],"DeskFigures"]
+22:["$","script",null,{"dangerouslySetInnerHTML":{"__html":"document.documentElement.dataset.section=location.pathname.startsWith('/credits')?'about':location.pathname.split('/')[1]||'home'"}}]
+23:["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"跳到正文"}],["$","$L26",null,{"children":[["$","$L28",null,{}],["$","$L29",null,{"tags":["编程语言知识点","Python","C++"],"categoryIds":["foundations","frontend","backend","agent","computing","ai","deployment","algorithms","bugs"],"projectItems":[{"href":"/projects/deepseek-export-plus/","label":"DeepSeek Export Plus"},{"href":"/projects/shicheng/","label":"拾程"},{"href":"/projects/personal-site/","label":"个人主页与博客建设"},{"href":"/projects/mental-health-evaluation/","label":"青心护航"}]}],["$","$L2a",null,{"sidebar":["$","$L2b",null,{"categoryIds":"$23:props:children:1:props:children:1:props:categoryIds"}],"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell standard-page","children":[["$","header",null,{"className":"page-heading","children":[["$","p",null,{"className":"page-kicker","children":"404"}],["$","h1",null,{"children":"这页暂时找不到。"}],["$","p",null,{"children":"链接可能已更新，部分旧笔记仍在整理。"}]]}],["$","$L19",null,{"className":"button button-primary","href":"/blog/","children":"浏览现有笔记"}],["$","$L19",null,{"className":"text-link not-found-home","href":"/","children":"返回首页"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L2c",null,{}],["$","footer",null,{"className":"site-footer shell","children":[["$","p",null,{"children":["07xiaohei ",["$","span",null,{"children":"学习笔记与技术实践"}]]}],["$","div",null,{"className":"footer-links","children":[["$","$L19",null,{"href":"/about/","children":"关于这个站点"}],["$","$L19",null,{"href":"/credits/","children":"插画来源与设计参考"}]]}]]}]]}]]}]
+2d:I[5100,["7628","$16","6226","$17","2797","$18"],"TrailDisclosure"]
+2e:I[7717,["7628","$16","6226","$17","2797","$18"],"FilterLink"]
+15:["$","$L2d",null,{"children":[["$","$L19",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L19",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L19",null,{"href":"/projects/","children":["项目",["$","span",null,{"children":4}]]}],["$","$L2e",null,{"className":"trail-current","href":"/projects/","children":["Web 应用",["$","span",null,{"children":1}]]}],["$","$L19",null,{"className":"trail-parent","href":"/projects/mental-health-evaluation/","children":"青心护航"}]]}]

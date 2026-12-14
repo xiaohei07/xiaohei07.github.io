@@ -1,40 +1,44 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1e:"ViewportBoundary"
-1f:I[887,[],"$1e"]
-20:"MetadataBoundary"
-21:I[887,[],"$20"]
-22:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+21:"ViewportBoundary"
+22:I[7884,[],"$21"]
+23:"MetadataBoundary"
+24:I[7884,[],"$23"]
+25:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"语言与框架03｜Java共享状态：可见性、原子性与happens-before"}],["$","p",null,{"className":"article-deck","children":"用发布标志和两次自增的交错执行，解释volatile保证什么、复合操作为何仍需协调，以及锁和CAS各自保护的范围"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,410"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",5," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","Java",{"href":"/blog/#tag=Java","children":"Java"}],["$","$L10","并发",{"href":"/blog/#tag=%E5%B9%B6%E5%8F%91","children":"并发"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-共享变量的可见性原子性与语言内存模型","text":"共享变量的可见性、原子性与语言内存模型","level":2},{"id":"section-happens-before关系与一次状态发布","text":"happens-before关系与一次状态发布","level":2},{"id":"section-volatile自增中的读改写竞争","text":"volatile自增中的读、改、写竞争","level":2},{"id":"section-synchronized互斥临界区与cas条件更新","text":"synchronized互斥临界区与CAS条件更新","level":2},{"id":"section-面试问答volatile的作用","text":"面试问答：volatile的作用","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/languages-concurrency-frameworks/","children":"编程语言、并发与框架"}],["$","span",null,{"children":[3," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s06-threadpool",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-threadpool/","children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压"}]}],["$","li","backend-agent-s06-python-async",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-python-async/","children":"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"}]}],["$","li","backend-agent-s06-shared-state",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-shared-state/","aria-current":"page","children":"语言与框架03｜Java共享状态：可见性、原子性与happens-before"}]}],["$","li","backend-agent-s06-spring-transactions",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-spring-transactions/","children":"语言与框架04｜Spring声明式事务：代理调用、传播行为与回滚范围"}]}],["$","li","backend-agent-s06-05-maps",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-05-maps/","children":"语言与框架05｜Java哈希映射：HashMap查找扩容与ConcurrentHashMap原子更新"}]}],["$","li","backend-agent-s06-06-fastapi",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-06-fastapi/","children":"语言与框架06｜FastAPI请求处理：路由、依赖、校验与异步执行"}]}],"$L12","$L13","$L14","$L15"]}]]}]]}],"$undefined","$L16","$undefined","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["语言与框架03｜Java共享状态：可见性、原子性与",["$","span","1",{"className":"title-term","children":"happens-before"}],""]}],["$","p",null,{"className":"article-deck","children":"用发布标志和两次自增的交错执行，解释volatile保证什么、复合操作为何仍需协调，以及锁和CAS各自保护的范围"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,405"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",8," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","Java",{"href":"/blog/#tag=Java","children":"Java"}],["$","$L11","并发",{"href":"/blog/#tag=%E5%B9%B6%E5%8F%91","children":"并发"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-共享变量的可见性原子性与语言内存模型","text":"共享变量的可见性、原子性与语言内存模型","level":2},{"id":"section-happens-before关系与一次状态发布","text":"happens-before关系与一次状态发布","level":2},{"id":"section-volatile自增中的读改写竞争","text":"volatile自增中的读、改、写竞争","level":2},{"id":"section-synchronized互斥临界区与cas条件更新","text":"synchronized互斥临界区与CAS条件更新","level":2},{"id":"section-面试问答volatile的作用","text":"面试问答：volatile的作用","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/languages-concurrency-frameworks/","children":"编程语言、并发与框架"}],["$","span",null,{"children":[3," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s06-threadpool",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-threadpool/","children":"语言与框架01｜Java线程池：任务接收、队列扩容与背压"}]}],["$","li","backend-agent-s06-python-async",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-python-async/","children":"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"}]}],["$","li","backend-agent-s06-shared-state",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-shared-state/","aria-current":"page","children":"语言与框架03｜Java共享状态：可见性、原子性与happens-before"}]}],["$","li","backend-agent-s06-spring-transactions",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-spring-transactions/","children":"语言与框架04｜Spring声明式事务：代理调用、传播行为与回滚范围"}]}],["$","li","backend-agent-s06-05-maps",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-05-maps/","children":"语言与框架05｜Java哈希映射：HashMap查找扩容与ConcurrentHashMap原子更新"}]}],["$","li","backend-agent-s06-06-fastapi",{"children":"$L13"}],"$L14","$L15","$L16","$L17"]}]]}]]}],"$undefined",null,"$L18","$undefined","$L19","$L1a","$L1b"]}],"$L1c"]}]]}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s06-shared-state","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"语言与框架03｜Java共享状态：可见性、原子性与happens-before | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用发布标志和两次自增的交错执行，解释volatile保证什么、复合操作为何仍需协调，以及锁和CAS各自保护的范围。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s06-shared-state/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"ujNik9gtf2OWvA9nvhsIm"}
-26:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-28:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-29:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s06-07-jvm",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-07-jvm/","children":"语言与框架07｜JVM内存排查：GC Roots、G1、Java堆与本地内存"}]}]
-13:["$","li","backend-agent-s06-08-spring",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-08-spring/","children":"语言与框架08｜Spring对象与请求处理：IoC、Bean生命周期及MVC"}]}]
-14:["$","li","backend-agent-s06-09-go",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-09-go/","children":"语言与框架09｜Go并发任务的协调：channel、取消、共享状态与资源回收"}]}]
-15:["$","li","backend-agent-s06-10-cpp",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s06-10-cpp/","children":"语言与框架10｜C++资源与并发管理：RAII、所有权和异常路径"}]}]
-27:T1dc2,<span id="section-同一个变量被两个线程使用要检查哪些关系" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-共享变量的可见性原子性与语言内存模型">共享变量的可见性、原子性与语言内存模型</h2>
-<p>线程共享内存以后，正确性不能只看单个函数从上到下的代码。一个线程的写入是否能按要求被另一个线程观察到，是<strong>可见性</strong>问题；几个动作是否作为不可分割的整体发生，是<strong>原子性</strong>问题。编译器和处理器允许怎样调整执行，还要服从语言的<strong>内存模型</strong>。</p>
-<p>本文使用Java21的语言规则。JMM是Java Memory Model的简称，它规定线程之间允许观察到哪些行为，编译器和硬件实现需要满足这些规则。理解时应先看语言保证的可见性与顺序，再结合具体硬件分析。</p>
-<span id="section-happens-before怎样连接生产者与消费者" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-happens-before关系与一次状态发布">happens-before关系与一次状态发布</h2>
-<p><strong>happens-before</strong>规定操作之间的可见性与顺序关系。Java的程序内顺序、同一监视器的解锁与后续加锁、volatile写与后续读等，都能建立相关关系，并通过传递性连接更早和更晚的操作。<a href="https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html#jls-17.4.5" rel="noopener noreferrer">Java21内存模型</a></p>
-<p>下面是一次发布的示意，省略线程启动代码：</p>
-<div class="code-block"><div class="code-toolbar"><span>java</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code class="hljs language-java"><span class="hljs-type">int</span> <span class="hljs-variable">answer</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"语言与框架03｜Java共享状态：可见性、原子性与happens-before | 07xiaohei"}],["$","meta","1",{"name":"description","content":"用发布标志和两次自增的交错执行，解释volatile保证什么、复合操作为何仍需协调，以及锁和CAS各自保护的范围。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s06-shared-state/"}]]}]}],null]}],null]}],"p":"$@26","v":null,"s":"$7"}},"a":"$@27","u":"$@28","b":"MZK1n_8nIDUkrOvp35qJe"}
+29:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2b:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2c:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","$L10",null,{"href":"/blog/backend-agent-s06-06-fastapi/","children":"语言与框架06｜FastAPI请求处理：路由、依赖、校验与异步执行"}]
+14:["$","li","backend-agent-s06-07-jvm",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-07-jvm/","children":"语言与框架07｜JVM内存排查：GC Roots、G1、Java堆与本地内存"}]}]
+15:["$","li","backend-agent-s06-08-spring",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-08-spring/","children":"语言与框架08｜Spring对象与请求处理：IoC、Bean生命周期及MVC"}]}]
+16:["$","li","backend-agent-s06-09-go",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-09-go/","children":"语言与框架09｜Go并发任务的协调：channel、取消、共享状态与资源回收"}]}]
+17:["$","li","backend-agent-s06-10-cpp",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s06-10-cpp/","children":"语言与框架10｜C++资源与并发管理：RAII、所有权和异常路径"}]}]
+2a:T2d26,<span id="section-同一个变量被两个线程使用要检查哪些关系" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-共享变量的可见性原子性与语言内存模型" data-desk-line="2">共享变量的可见性、原子性与语言内存模型</h2>
+<p data-desk-line="4">在多线程服务里，经常会遇到两件让人费解的事：两个线程一起给同一个全局计数器加一，最后总次数却少了几次；或者一个线程先把结果写进变量、接着把就绪标志设为真，另一个线程看见标志后去读结果，拿到手的却还是旧值。出现这些偏差，往往是因为线程共享内存之后，程序的行为已经不能只按单个函数从上到下的书写顺序来推算。</p>
+<p data-desk-line="6">拆开来看，这里混着几个不同层次的并发概念：一个线程对共享变量做的写入，能不能按约定及时被另一个线程观察到，这叫<strong>可见性</strong>问题；包含读和写在内的几个动作，能不能作为不可分割的整体一起完成、不让别的线程插进半途，这叫<strong>原子性</strong>问题；至于编译器和处理器为了优化速度允许怎样重排指令顺序，则要统一服从语言规定的<strong>内存模型</strong>。</p>
+<p data-desk-line="8">为了把保证条件讲准，本文以 Java21 的语言规范为依据。上面提到的内存模型，在 Java 里就是常说的 <strong>JMM（Java Memory Model）</strong>。JMM 并不直接等价于某一款 CPU 的缓存结构，而是从语言层规定清楚：在不同线程读写共享变量时，哪些结果是合法且允许被观察到的，而底层的编译器优化和硬件重排都必须满足这些约束。因此分析并发问题时，先看清语言层保证的可见性与顺序边界，再去对应具体硬件，才不容易推反。</p>
+<span id="section-happens-before怎样连接生产者与消费者" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-happens-before关系与一次状态发布" data-desk-line="10">happens-before关系与一次状态发布</h2>
+<p data-desk-line="12"><strong>happens-before</strong>规定操作之间的可见性与顺序关系。Java的程序内顺序、同一监视器的解锁与后续加锁、volatile写与后续读等，都能建立相关关系，并通过传递性连接更早和更晚的操作。<a href="https://docs.oracle.com/javase/specs/jls/se21/html/jls-17.html#jls-17.4.5" rel="noopener noreferrer">Java21内存模型</a></p>
+<p data-desk-line="14">顺着上面提到的“先写结果、再拉起就绪标志”的场景，下面用一段简化代码来演示一次状态发布（这里省去线程启动的样板代码）：</p>
+<div class="code-block" data-desk-line="16"><div class="code-toolbar"><span>java</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="16"><code class="hljs language-java"><span class="hljs-type">int</span> <span class="hljs-variable">answer</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>;
 <span class="hljs-keyword">volatile</span> <span class="hljs-type">boolean</span> <span class="hljs-variable">ready</span> <span class="hljs-operator">=</span> <span class="hljs-literal">false</span>;
 
 <span class="hljs-comment">// 生产者，仅发布这一次</span>
@@ -46,10 +50,10 @@ ready = <span class="hljs-literal">true</span>;
     use(answer);
 }
 </code></pre></div>
-<p>生产者先写answer，再写volatile标志。消费者观察到这次<code>ready = true</code>后，再读取answer，通过volatile建立的同步关系和程序顺序，可以观察到发布前的42。这里需要明确“一次发布，之后没有别的线程继续改answer”等前提。</p>
-<p>这套规则说明消费者读到ready后可以观察哪些写入；消费者何时获得调度，以及怎样等待通知，还需要其他调度和同步机制。如果要持续传递多条消息，单个布尔标志会丢失次数和顺序信息，更适合使用队列或明确的同步协议。</p>
-<span id="section-volatile自增为什么可能丢失一次更新" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-volatile自增中的读改写竞争">volatile自增中的读、改、写竞争</h2>
-<p>假设<code>volatile int count = 0</code>，两个线程各执行一次<code>count++</code>。自增包含读取、计算和写回：</p>
+<p data-desk-line="30">这里并没有给 answer 单独加 volatile，但消费者在观察到这次 <code>ready = true</code> 之后再去读 answer，依然能够安全拿到前面写进去的 42。原因就在于上面说的几条规则形成了传递链：在生产者线程里，先写 answer、再写 ready 满足程序内顺序；生产者写 ready 与消费者随后读到它的最新值之间，由 volatile 建立了同步关系；到了消费者线程里，先判断条件再去读 answer 同样满足程序内顺序。把这几步接起来，就确立了写入 answer 先于读取 answer 的可见性关系。不过这里一定要留心成立前提：它针对的是“写完一次发布出去、之后没有其他线程再继续并发修改 answer”的场景。</p>
+<p data-desk-line="32">还要把“能看见”和“什么时候轮到你读”分开：happens-before 解决的是消费者读到 ready 之后能看到哪些历史写入，并不负责控制消费者线程何时获得调度，也不自带等待通知机制（如果不加协调，消费者可能一直空转循环检查标志）。另外，如果后续要持续不断地传递多条数据，光靠单个布尔标志会丢失发送次数和先后顺序，这时就应该换成并发队列或更完整的同步协议。</p>
+<span id="section-volatile自增为什么可能丢失一次更新" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-volatile自增中的读改写竞争" data-desk-line="34">volatile自增中的读、改、写竞争</h2>
+<p data-desk-line="36">既然 volatile 能保证前面那次状态发布看得见，那为什么一开始提到的“两个线程同时给共享计数器加一”，哪怕把变量加上了 volatile，结果还是会算少呢？直接拆开一步步看就清楚了。假设共享变量定义成 <code>volatile int count = 0</code>，然后让线程 A 和线程 B 各执行一次 <code>count++</code>。表面上看只是一行自增语句，底层却拆成了“读取当前值、加一计算、把新值写回”三个动作，两个线程可能按下面这个时序交错执行：</p>
 
 
 
@@ -80,36 +84,37 @@ ready = <span class="hljs-literal">true</span>;
 
 
 
-<table><thead><tr><th>时刻</th><th>线程A</th><th>线程B</th></tr></thead><tbody><tr><td>t1</td><td>读取0</td><td></td></tr><tr><td>t2</td><td></td><td>读取0</td></tr><tr><td>t3</td><td>计算1并写回</td><td></td></tr><tr><td>t4</td><td></td><td>计算1并写回</td></tr></tbody></table>
-<p>最终count为1。每次读写都可以满足volatile语义，但<strong>“读—改—写”整体没有因此获得原子性</strong>。另一次调度也可能得到2，因此一次运行成功不能证明没有竞争。</p>
-<p>如果只是一个计数器，可以使用<code>AtomicInteger.incrementAndGet()</code>提供原子更新。如果修改涉及“余额减少”和“可用额度增加”两个字段，需要保护二者共同构成的不变量，分别换成两个原子变量仍可能让其他线程观察到中间状态。</p>
-<span id="section-synchronized与cas分别怎样协调修改" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-synchronized互斥临界区与cas条件更新">synchronized互斥临界区与CAS条件更新</h2>
-<p><strong>synchronized</strong>让同一监视器保护的临界区互斥执行，并提供相应可见性。只有参与者遵守同一保护协议，才能共同维护不变量。若读取方直接绕过锁读取多个字段，就不能自动得到完整一致的快照。</p>
-<p><strong>CAS（Compare-And-Set）</strong>根据当前值是否仍等于预期值，决定是否更新。两个线程同时想把0改成1时，只有其中一个能以“预期0”成功，另一个应重新读取并决定是否重试。具体原子类的内存语义以API为准，不把所有弱CAS或不同访问模式当成相同保证。<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/atomic/package-summary.html" rel="noopener noreferrer">Java21原子类</a></p>
-<p>CAS循环可能在竞争下反复失败；值由A变成B再回到A时，单纯比较值也看不出中间变化，这就是常说的ABA问题。需要关注变化历史时，可以结合版本信息。<strong>算法是否具备无锁或无等待等进展保证，需要单独分析</strong>，CAS本身只提供条件原子更新。</p>
-<p>锁和原子操作都需要限定范围。本机线程锁无法保护另一台机器上的写入；跨实例的业务修改需要数据库条件更新、版本协议或其他协调机制，见<a href="/blog/backend-agent-s07-transactions/">事务领取任务</a>。</p>
-<h2 id="section-面试问答volatile的作用">面试问答：volatile的作用</h2>
-<p><span id="q-FQ-doxcnmQMnNfYkP6oPVFzGGZfenf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnmQMnNfYkP6oPVFzGGZfenf"></a></p>
-<blockquote>
+<table data-desk-line="38"><thead><tr><th>时刻</th><th>线程A</th><th>线程B</th></tr></thead><tbody><tr><td>t1</td><td>读取0</td><td></td></tr><tr><td>t2</td><td></td><td>读取0</td></tr><tr><td>t3</td><td>计算1并写回</td><td></td></tr><tr><td>t4</td><td></td><td>计算1并写回</td></tr></tbody></table>
+<p data-desk-line="45">表中两个线程各执行了一次自增，最后 count 却只有 1。线程 A 和 B 都在对方写回前读到了同一个旧值，各自算出的新值也相同。这里每次单独的读写都符合 volatile 的可见性要求，但 <strong>读、修改和写回合在一起，仍然不是一个原子操作</strong>。如果一个线程写回后，另一个线程才开始读，结果就是 2。只看某一次运行结果，很容易漏掉前一种执行顺序。</p>
+<p data-desk-line="47">如果业务里真的只是一个独立的计数器，把变量换成原子类、调用 <code>AtomicInteger.incrementAndGet()</code> 就可以把读、改、写合并成一次原子更新。但很多业务状态并不只由一个字段构成：比如“账户余额扣减”和“可用额度增加”必须同时成立，两者加起来的总和才是不变量；如果图省事把它们分别拆成两个彼此独立的原子变量，即使每个字段自己的更新都是原子的，中间仍可能出现“余额已经扣了、额度还没加上”的瞬间，让其他线程看到不一致的中间状态。</p>
+<span id="section-synchronized与cas分别怎样协调修改" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-synchronized互斥临界区与cas条件更新" data-desk-line="49">synchronized互斥临界区与CAS条件更新</h2>
+<p data-desk-line="51">要把多个字段的变化打包保护起来，就需要用到互斥锁。<strong>synchronized</strong> 可以确保同一时间只有一个线程能进入由同一个监视器锁保护的临界区，同时在解锁和加锁之间建立起可见性关系。不过这里有个常被忽略的前提：所有修改方和读取方都必须遵守同一把锁的保护协议，共同维护这份不变量。如果写线程老实加了锁，读线程为了省开销却直接绕开锁去读这几个字段，读到的依然可能是改到一半的中间态，没法拿到完整一致的快照。</p>
+<p data-desk-line="53"><strong>CAS（Compare-And-Set）</strong>根据当前值是否仍等于预期值，决定是否更新。两个线程同时想把0改成1时，只有其中一个能以“预期0”成功，另一个应重新读取并决定是否重试。具体原子类的内存语义以API为准，不把所有弱CAS或不同访问模式当成相同保证。<a href="https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/concurrent/atomic/package-summary.html" rel="noopener noreferrer">Java21原子类</a></p>
+<p data-desk-line="55">不过 CAS 也不是没有代价。在高并发竞争下，多个线程同时修改同一个值，失败的一方在重试循环里可能发现预期值已被改写而反复重试；另外，如果一个值先从 A 被改成了 B、随后又被别的线程改回成了 A，单纯拿当前值去比对“是不是还等于 A”，是察觉不到中间已经发生过一轮变化的，这就是常说的 ABA 问题——如果业务上关心这段变化历史，就需要再额外附带版本号或标记戳来区分。最后还要记住，<strong>整个并发算法算不算无锁或无等待，看的是所有线程整体的进展保证，需要单独分析</strong>，CAS 原语本身提供的只是“条件满足时才执行原子更新”。</p>
+<p data-desk-line="57">锁和原子操作都需要限定范围。本机线程锁无法保护另一台机器上的写入；跨实例的业务修改需要数据库条件更新、版本协议或其他协调机制，见<a href="/blog/backend-agent-s07-transactions/">事务领取任务</a>。</p>
+<h2 id="section-面试问答volatile的作用" data-desk-line="59">面试问答：volatile的作用</h2>
+<p data-desk-line="61"><span id="q-FQ-doxcnmQMnNfYkP6oPVFzGGZfenf" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnmQMnNfYkP6oPVFzGGZfenf"></a></p>
+<blockquote data-desk-line="63">
 <p>volatile的作用</p>
 </blockquote>
-<p><strong>回答：</strong> Java中的volatile为该字段的访问提供可见性和有序性相关保证：对volatile字段的写，与同步顺序中后续的读建立同步关系，结合程序顺序和传递性，可以用于安全发布部分状态。它不是互斥锁，不能把任意复合操作变成原子操作。</p>
-<p>例如先写answer=42，再写volatile标志ready=true；读取方观察到这次true后读取answer，在没有后续竞争修改等前提下，可以得到发布的42。但count++包含读取、计算、写回，两个线程可能都读0再写1，所以volatile计数器仍可能丢更新。</p>
-<p>适用场景包括独立状态标志和满足条件的发布协议。原子计数可以用AtomicInteger，多个字段共同约束的更新通常要使用锁或更完整的协议。volatile也不保证调度及时性，不应拿它代替超时、等待通知或跨机器协调。</p>
-<p><strong>延伸追问（自拟）：把引用声明为volatile，里面的集合就线程安全了吗？</strong> 引用读写和对象内部修改是不同操作。volatile可以参与发布引用，但多个线程之后对集合的增删仍要使用合适的并发容器或同步方式。</p>
-<p>原问ID：<code>FQ-doxcnmQMnNfYkP6oPVFzGGZfenf</code>。出处：<a href="https://www.nowcoder.com/discuss/353157498435739648" rel="noopener noreferrer">原始面经</a>。</p>16:["$","$L26",null,{"html":"$27","zoomImages":false}]
-17:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s06-python-async/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s06-spring-transactions/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"语言与框架04｜Spring声明式事务：代理调用、传播行为与回滚范围"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-transactions",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s07-transactions/","data-reading-start":"true","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-18:["$","$L28",null,{"contentId":"backend-agent-s06-shared-state"}]
-19:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1a:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
-25:true
+<p data-desk-line="65"><strong>回答：</strong> Java中的volatile为该字段的访问提供可见性和有序性相关保证：对volatile字段的写，与同步顺序中后续的读建立同步关系，结合程序顺序和传递性，可以用于安全发布部分状态。它不是互斥锁，不能把任意复合操作变成原子操作。</p>
+<p data-desk-line="67">例如先写answer=42，再写volatile标志ready=true；读取方观察到这次true后读取answer，在没有后续竞争修改等前提下，可以得到发布的42。但count++包含读取、计算、写回，两个线程可能都读0再写1，所以volatile计数器仍可能丢更新。</p>
+<p data-desk-line="69">适用场景包括独立状态标志和满足条件的发布协议。原子计数可以用AtomicInteger，多个字段共同约束的更新通常要使用锁或更完整的协议。volatile也不保证调度及时性，不应拿它代替超时、等待通知或跨机器协调。</p>
+<p data-desk-line="71"><strong>延伸追问（自拟）：把引用声明为volatile，里面的集合就线程安全了吗？</strong> 引用读写和对象内部修改是不同操作。volatile可以参与发布引用，但多个线程之后对集合的增删仍要使用合适的并发容器或同步方式。</p>
+<p data-desk-line="73">原问ID：<code>FQ-doxcnmQMnNfYkP6oPVFzGGZfenf</code>。出处：<a href="https://www.nowcoder.com/discuss/353157498435739648" rel="noopener noreferrer">原始面经</a>。</p>18:["$","$L29",null,{"html":"$2a","zoomImages":false}]
+19:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s06-python-async/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"语言与框架02｜Python异步工具调用：协程、Task、并发上限与取消"]}],["$","$L10",null,{"href":"/blog/backend-agent-s06-spring-transactions/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"语言与框架04｜Spring声明式事务：代理调用、传播行为与回滚范围"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],false,["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s07-transactions",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s07-transactions/","data-reading-start":"true","children":"数据库与缓存02｜MySQL并发事务的读取与修改：RC、RR、MVCC与锁"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+1a:["$","$L2b",null,{"contentId":"backend-agent-s06-shared-state"}]
+1b:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1c:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4"]}]
+1d:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1e:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1f:["$","$L2c",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+28:true
 7:300
-2a:null
+2d:null
 7:C
-24:0
+27:0
 9:"$undefined"
 5:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+26:"$undefined"
+20:"$undefined"

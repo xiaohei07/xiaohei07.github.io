@@ -1,37 +1,38 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T4aa2,<span id="一动态联编" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一动态联编">（一）动态联编：</h3>
-<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念">1. 概念：</h4>
-<p>动态联编是根据调用时对象的实际类型，选择相应的虚函数实现，也称晚期联编。这里讲的是语言规定的调用行为；编译器如果能够确定目标，也可能把调用优化为直接调用。</p>
-<p>通过指针或引用调用虚函数时，可以体现这种动态选择。显式写出类名的限定调用（如 <code>p->Base::fun()</code>）会抑制虚调用。</p>
-<span id="2-使用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-使用">2. 使用：</h4>
-<p>可以通过基类指针或引用调用虚函数，调用目标由对象的实际类型决定。派生类可以重写虚函数，也可以直接继承基类已有的实现；没有重写时，会使用继承的版本。这里的基类转换还要满足可访问、无歧义等条件。</p>
-<span id="3-优点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-优点">3. 优点：</h4>
-<p>调用方可以使用统一的基类接口处理不同派生类对象。虚调用可能增加间接调用等开销，具体影响还取决于实现和编译器优化。</p>
-<span id="二虚函数" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二虚函数">（二）虚函数：</h3>
-<h4 id="section-1-概念-1">1. 概念：</h4>
-<p><strong>虚函数</strong>是在类中使用 <code>virtual</code> 声明的非静态成员函数。派生类对它进行重写后，通过基类接口调用时可以执行派生类版本。</p>
-<p><code>virtual</code> 写在类内的成员声明中；在类外给出函数定义时不再重复写。</p>
-<p>派生类中符合重写条件的函数仍然是虚函数，即使省略 <code>virtual</code>。仅仅函数名相同还不够，参数列表、成员函数的 cv 限定和引用限定等也必须符合重写规则。C++11 起可以使用 <code>override</code> 让编译器检查。</p>
-<p>普通虚函数不要求每一层派生类都重写，继承的实现可以继续使用。</p>
-<ul>
+14:T50aa,<span id="一动态联编" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-一动态联编" data-desk-line="2">（一）动态联编：</h3>
+<span id="1-概念" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-1-概念" data-desk-line="4">1. 概念：</h4>
+<p data-desk-line="6">上一篇的末尾已经看到，即使基类指针已经指向派生类对象，调用普通非虚函数时依然只会按指针静态类型调用基类版本；当通过基类指针或引用访问派生类对象时，如果需要按<strong>调用时对象的实际类型</strong>来决定执行哪份函数实现，就要用到动态联编（也称晚期联编）。这里讲的是语言规定的调用行为；编译器如果能够静态确定唯一目标，也可能把调用优化为直接调用。</p>
+<p data-desk-line="8">通过指针或引用调用虚函数时，可以体现这种动态选择。显式写出类名的限定调用（如 <code>p->Base::fun()</code>）会抑制虚调用。</p>
+<span id="2-使用" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-使用" data-desk-line="10">2. 使用：</h4>
+<p data-desk-line="12">可以通过基类指针或引用调用虚函数，<strong>调用目标由对象的实际类型决定</strong>。派生类可以重写虚函数，也可以直接继承基类已有的实现；没有重写时，会使用继承的版本。这里的基类转换还要满足可访问、无歧义等条件。</p>
+<span id="3-优点" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-优点" data-desk-line="14">3. 优点：</h4>
+<p data-desk-line="16">调用方可以使用统一的基类接口处理不同派生类对象。虚调用可能增加间接调用等开销，具体影响还取决于实现和编译器优化。</p>
+<span id="二虚函数" class="legacy-anchor" aria-hidden="true"></span><h3 id="section-二虚函数" data-desk-line="18">（二）虚函数：</h3>
+<h4 id="section-1-概念-1" data-desk-line="20">1. 概念：</h4>
+<p data-desk-line="22"><strong>虚函数</strong>是在类中使用 <code>virtual</code> 声明的非静态成员函数。派生类对它进行重写后，通过基类接口调用时可以执行派生类版本。</p>
+<p data-desk-line="24"><code>virtual</code> 写在类内的成员声明中；在类外给出函数定义时不再重复写。</p>
+<p data-desk-line="26">派生类中<strong>符合重写条件的函数仍然是虚函数</strong>，即使省略 <code>virtual</code>。仅仅函数名相同还不够，参数列表、成员函数的 cv 限定和引用限定等也必须符合重写规则。C++11 起可以使用 <code>override</code> 让编译器检查。</p>
+<p data-desk-line="28">普通虚函数不要求每一层派生类都重写，继承的实现可以继续使用。</p>
+<ul data-desk-line="30">
 <li>
 <p>虚函数重写：派生类声明与基类虚函数对应的成员函数。函数名、参数列表及成员函数的限定条件需要匹配；返回类型通常相同，也可以满足协变返回类型的规则。析构函数的重写由析构函数自身的规则确定。</p>
 <p>协变返回类型：重写函数可以返回更具体的类类型指针或引用。例如基类函数返回 <code>Person*</code>，派生类函数返回 <code>Student*</code>，且 <code>Student</code> 公开、无歧义地派生自 <code>Person</code>。这仍然是重写；返回类型还须满足对应的指针/引用类别及 cv 限定要求。</p>
@@ -42,24 +43,24 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <li>
 <p>隐藏：不局限于虚函数，但需要和虚函数概念结合理解。</p>
 <p>隐藏是指派生类的函数屏蔽了与其同名的基类函数。</p>
-<p>如果派生类的函数与基类的函数同名，但是参数不同。此时，不论是否为虚函数，基类的函数将被隐藏（注意不是重载，重载是在同一个类中发生）。</p>
-<p>如果派生类的函数与基类的函数同名，并且参数也相同，但是基类函数没有virtual 关键字。此时，基类的函数被隐藏（注意不是重写，重写有virtual关键字）。</p>
 </li>
 </ul>
-<p>——在参数及其他限定条件可比较的简单情形下，可以这样区分；下面的 <code>virtual</code> 指基类函数是否为虚函数：</p>
-<ol>
+<p data-desk-line="44">派生类只要声明了同名函数，从派生类作用域查找这个名字时，<strong>通常就看不到基类中的同名函数</strong>，哪怕参数完全不同。要让基类的其他重载也参与匹配，可以像上一篇那样在派生类中用 using 引入它们。</p>
+<p data-desk-line="46">如果参数等条件都匹配，还要看基类函数是否具有虚特性。基类函数非虚时，派生类的同名函数会隐藏它。基类函数是虚函数时，符合条件的派生类函数会重写它，即使声明中省略了 virtual。</p>
+<p data-desk-line="48">——在参数及其他限定条件可比较的简单情形下，可以这样区分；下面的 <code>virtual</code> 指基类函数是否为虚函数：</p>
+<ol data-desk-line="50">
 <li>签名匹配、基类函数为虚函数：重写；</li>
 <li>签名匹配、基类函数非虚：隐藏；</li>
 <li>参数不同、基类函数为虚函数：隐藏，不构成重写；</li>
 <li>参数不同、基类函数非虚：隐藏。</li>
 </ol>
-<span id="2-限制" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-限制">2. 限制：</h4>
-<ul>
+<span id="2-限制" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-2-限制" data-desk-line="55">2. 限制：</h4>
+<ul data-desk-line="57">
 <li>
 <p>虚函数必须是非静态成员函数。友元非成员函数、全局函数不能声明为虚函数；一个类即使暂时没有派生类，也可以声明虚函数。</p>
 </li>
 <li>
-<p>静态成员函数不能是虚函数，因为静态成员函数不受限于某个对象。</p>
+<p><a href="/blog/cpp-static-members/">静态成员函数</a>不能是虚函数，因为静态成员函数不受限于某个对象。</p>
 </li>
 <li>
 <p>虚函数可以声明为 <code>inline</code>。是否把某一次调用实际展开，由编译器决定，不能单凭 <code>inline</code>、对象调用或指针调用就断言一定内联或一定不内联。</p>
@@ -69,7 +70,7 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <p>C++ 不允许把构造函数声明为虚函数。创建对象时选择构造函数，随后按规则构造基类和成员子对象；构造期间的虚函数调用还有下述限制。</p>
 </li>
 <li>
-<p>析构函数可以是虚函数。需要通过基类指针删除派生类对象时，本文这种普通 <code>delete</code> 用法要求基类有虚析构函数。</p>
+<p>析构函数可以是虚函数。需要通过基类指针删除派生类对象时，本文这种普通 <code>delete</code> 用法<strong>要求基类有虚析构函数</strong>。</p>
 <p>基类析构函数是虚函数时，派生类析构函数也保持虚特性，无须重复写 <code>virtual</code>。通过基类指针删除派生对象，会先执行派生类析构函数，再依次析构其成员和基类。</p>
 <p>构造或析构期间，如果对正在构造或析构的对象调用虚函数，调用的是当前构造函数或析构函数所属类中的最终重写版本，不会分派到更下层的派生类。这个规则不能解释成“虚析构函数仍是静态联编”。</p>
 </li>
@@ -77,24 +78,26 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <p>不建议把赋值运算符重载作为虚函数。</p>
 </li>
 </ul>
-<span id="3-工作原理" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-工作原理">3. 工作原理：</h4>
-<p>常见实现使用虚函数表（vtable）和虚表指针（vptr）完成虚调用：对象保存相关表指针，表中记录该类型的虚函数入口，调用时据此选择实现。派生类重写函数后，对应入口使用重写版本；未重写时可以继续使用继承的实现。</p>
-<p>这是实现层面的理解方式。具体有几个表指针、放在对象的什么位置、表中还有哪些信息，由 ABI（应用二进制接口）及继承结构决定。例如 <a href="https://itanium-cxx-abi.github.io/cxx-abi/abi.html#vtable" rel="noopener noreferrer">Itanium C++ ABI 的虚表布局</a> 就有具体规则。不能把“总在第一个数据成员之前”“每个对象固定多出 8 字节”推广为 C++ 规则。</p>
-<p>虚表、对象中的相关指针以及间接调用可能带来存储和执行开销。对象大小还包含对齐填充，调用也可能被优化；下面用 <code>sizeof</code> 观察当前环境的结果。</p>
-<span id="4-c11-override-ampamp-final" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-c11-override--final">4. C++11 override &#x26;&#x26; final</h4>
-<p>C++11新增了两个关键字override和final。</p>
-<p>被override修饰的虚函数，编译器会检查这个虚函数是否重写。如果没有重写，编译器会报错。</p>
-<p>用final修饰的虚函数无法重写。用final修饰的类无法被继承。final像这个单词的意思一样，这就是最终的版本，不用再更新了。</p>
-<span id="5-表现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5-表现">5. 表现：</h4>
-<ul>
+<span id="3-工作原理" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-3-工作原理" data-desk-line="75">3. 工作原理：</h4>
+<p data-desk-line="77">常见实现使用<strong>虚函数表</strong>（vtable）和<strong>虚表指针</strong>（vptr）完成虚调用：对象保存相关表指针，表中记录该类型的虚函数入口，调用时据此选择实现。派生类重写函数后，对应入口使用重写版本；未重写时可以继续使用继承的实现。</p>
+<p data-desk-line="79">这是实现层面的理解方式。具体有几个表指针、放在对象的什么位置、表中还有哪些信息，由 ABI（应用二进制接口）及继承结构决定。例如 <a href="https://itanium-cxx-abi.github.io/cxx-abi/abi.html#vtable" rel="noopener noreferrer">Itanium C++ ABI 的虚表布局</a> 就有具体规则。不能把“总在第一个数据成员之前”“每个对象固定多出 8 字节”推广为 C++ 规则。</p>
+<p data-desk-line="81">虚表、对象中的相关指针以及间接调用可能带来存储和执行开销。对象大小还包含对齐填充，调用也可能被优化；下面用 <code>sizeof</code> 观察当前环境的结果。</p>
+<span id="4-c11-override-ampamp-final" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-4-c11-override--final" data-desk-line="83">4. C++11 override &#x26;&#x26; final</h4>
+<p data-desk-line="85">想重写基类函数，结果参数类型写错了，或者漏写了函数末尾的 const，代码仍然可能通过编译。C++11 引入了两个有特殊含义的标识符 override 和 final，可以把重写意图或限制直接写进声明。</p>
+<p data-desk-line="87">在派生类成员函数声明末尾加上override后，编译器会检查它是否确实重写了基类的虚函数；如果没有匹配到可重写的基类虚函数，编译器会直接报错。</p>
+<p data-desk-line="89">用 final 修饰虚函数时，禁止后续派生类再重写该函数；用 final 修饰类时，则禁止该类继续被作为基类继承。</p>
+<span id="5-表现" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-5-表现" data-desk-line="91">5. 表现：</h4>
+<ul data-desk-line="93">
 <li>
 <p>通过基类指针调用基类和派生类中的同名虚函数时:</p>
 <ol>
 <li>若该指针指向一个基类的对象，那么被调用的是基类的虚函数；</li>
 <li>若该指针指向派生类对象，调用该派生类中的最终重写版本；如果它没有重写，就使用继承的版本。</li>
 </ol>
-<p>这种机制就是实际上的“多态”——调用哪个虚函数，取决于指针对象指向哪种类型的对象。</p>
 </li>
+</ul>
+<p data-desk-line="98">这种动态分派就是运行时多态的体现——最终执行哪一个虚函数版本，取决于基类指针实际指向哪一种动态类型的对象。</p>
+<ul data-desk-line="100">
 <li>
 <p>通过基类引用调用基类和派生类中的同名虚函数时:</p>
 <ol>
@@ -104,8 +107,8 @@ f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
 <p>调用哪个虚函数，取决于引用绑定的实际对象类型。</p>
 </li>
 </ul>
-<span id="6代码" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-6代码">6.代码：</h4>
-<ul>
+<span id="6代码" class="legacy-anchor" aria-hidden="true"></span><h4 id="section-6代码" data-desk-line="107">6.代码：</h4>
+<ul data-desk-line="109">
 <li>
 <p>一般情况的函数的虚函数重写，发生了动态联编（各种错误也在其中）：</p>
 <div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
@@ -433,25 +436,27 @@ public:
 </code></pre></div>
 </li>
 </ul>
-<p>本次修订依据 <a href="https://eel.is/c++draft/class.virtual" rel="noopener noreferrer">C++ 虚函数规则</a>、<a href="https://eel.is/c++draft/class.cdtor#4" rel="noopener noreferrer">构造和析构期间的调用规则</a>、<a href="https://eel.is/c++draft/expr.delete#3" rel="noopener noreferrer">delete 规则</a> 及 <a href="https://learn.microsoft.com/en-us/cpp/cpp/inline-functions-cpp?view=msvc-170" rel="noopener noreferrer">Microsoft 内联函数文档</a>。代码中的原输出与大小记录没有在本次修订中重新运行；未定义行为示例已禁用。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——多态(二)"}],["$","p",null,{"className":"article-deck","children":"通过基类指针调用的例子讨论动态联编和虚函数，并介绍 override 与 final"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-04-08","children":"2023-04-08"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,644"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",12," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-一动态联编","text":"（一）动态联编：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-使用","text":"2. 使用：","level":4},{"id":"section-3-优点","text":"3. 优点：","level":4},{"id":"section-二虚函数","text":"（二）虚函数：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-限制","text":"2. 限制：","level":4},{"id":"section-3-工作原理","text":"3. 工作原理：","level":4},{"id":"section-4-c11-override--final","text":"4. C++11 override && final","level":4},{"id":"section-5-表现","text":"5. 表现：","level":4},{"id":"section-6代码","text":"6.代码：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+<p data-desk-line="446">本次修订依据 <a href="https://eel.is/c++draft/class.virtual" rel="noopener noreferrer">C++ 虚函数规则</a>、<a href="https://eel.is/c++draft/class.cdtor#4" rel="noopener noreferrer">构造和析构期间的调用规则</a>、<a href="https://eel.is/c++draft/expr.delete#3" rel="noopener noreferrer">delete 规则</a> 及 <a href="https://learn.microsoft.com/en-us/cpp/cpp/inline-functions-cpp?view=msvc-170" rel="noopener noreferrer">Microsoft 内联函数文档</a>。代码中的原输出与大小记录没有在本次修订中重新运行；未定义行为示例已禁用。</p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——多态(二)"]}],["$","p",null,{"className":"article-deck","children":"通过基类指针调用的例子讨论动态联编和虚函数，并介绍 override 与 final"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-04-08","children":"2023-04-08"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"3,855"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",13," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-17","children":"2026-10-17"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-一动态联编","text":"（一）动态联编：","level":3},{"id":"section-1-概念","text":"1. 概念：","level":4},{"id":"section-2-使用","text":"2. 使用：","level":4},{"id":"section-3-优点","text":"3. 优点：","level":4},{"id":"section-二虚函数","text":"（二）虚函数：","level":3},{"id":"section-1-概念-1","text":"1. 概念：","level":4},{"id":"section-2-限制","text":"2. 限制：","level":4},{"id":"section-3-工作原理","text":"3. 工作原理：","level":4},{"id":"section-4-c11-override--final","text":"4. C++11 override && final","level":4},{"id":"section-5-表现","text":"5. 表现：","level":4},{"id":"section-6代码","text":"6.代码：","level":4}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-polymorphism-2","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——多态(二) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过基类指针调用的例子讨论动态联编和虚函数，并介绍 override 与 final。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-polymorphism-2/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-polymorphism-1/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——多态(一)"]}],["$","$Lf",null,{"href":"/blog/cpp-polymorphism-3/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——多态(三)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-polymorphism-2"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10"]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——多态(二) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"通过基类指针调用的例子讨论动态联编和虚函数，并介绍 override 与 final。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-polymorphism-2/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-polymorphism-1/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——多态(一)"]}],["$","$L10",null,{"href":"/blog/cpp-polymorphism-3/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——多态(三)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-polymorphism-2"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5","$a:0:1:d:r:props:children:0:props:children:1:props:headings:6","$a:0:1:d:r:props:children:0:props:children:1:props:headings:7","$a:0:1:d:r:props:children:0:props:children:1:props:headings:8","$a:0:1:d:r:props:children:0:props:children:1:props:headings:9","$a:0:1:d:r:props:children:0:props:children:1:props:headings:10"]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

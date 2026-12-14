@@ -1,49 +1,85 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/app/research/%5Btopic%5D/page-71677a9050be178c.js"
-e:I[3498,["5587","$b","8612","$c","9650","$d"],"default"]
-f:I[6279,["5587","$b","8612","$c","9650","$d"],"FilterLink"]
-10:I[5128,["5587","$b","8612","$c","9650","$d"],"ArticleToc"]
-11:I[4711,["5587","$b","8612","$c","9650","$d"],"ArticleBody"]
-16:"ViewportBoundary"
-17:I[887,[],"$16"]
-18:"MetadataBoundary"
-19:I[887,[],"$18"]
-1a:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/app/research/%5Btopic%5D/page-d1fafeb6906f85d3.js"
+e:I[5100,["7628","$b","6226","$c","9650","$d"],"TrailDisclosure"]
+f:I[1495,["7628","$b","6226","$c","9650","$d"],"default"]
+10:I[7717,["7628","$b","6226","$c","9650","$d"],"FilterLink"]
+11:I[6455,["7628","$b","6226","$c","9650","$d"],"ArticleToc"]
+12:I[3585,["7628","$b","6226","$c","9650","$d"],"ArticleBody"]
+17:"ViewportBoundary"
+18:I[7884,[],"$17"]
+19:"MetadataBoundary"
+1a:I[7884,[],"$19"]
+1b:"$Sreact.suspense"
 6:X
 6:C
 7:X
-12:T1068,<p>3D胸部CT把一次扫描得到的影像组织成具有空间连续关系的体数据，医生通过阅读这些影像，撰写CT报告中的影像所见（Findings）。这里的Findings记录医生从影像中观察得到的现象，以及这些现象可能指向的疾病或异常；报告中的诊断印象（Impression）则进一步概括重点判断。本课题要生成的是<strong>完整的Findings</strong>。</p>
-<p>理解这个任务时，还会遇到mask。它是与CT空间位置对应的标记，可以用来指出某个器官或区域的范围。这样，影像提供视觉信息，mask帮助明确区域，报告则用文字描述观察结果，三者之间的对应关系也就比较清楚了。</p>
-<p>生成Findings时，模型需要保留异常是什么、位于哪里、有哪些属性，以及<strong>对异常的描述是肯定的、否定的，还是不确定的</strong>。这些内容共同组成需要核对的临床事实。除了CT报告要写得通顺，这些临床事实也需要逐项核对，看看有没有什么遗漏或者改变。</p>
-<p>这项研究以<strong>视觉连接器为优化核心</strong>。连接器位于视觉编码器和大语言模型（LLM）之间，需要把密集的空间特征压缩成LLM能够接收的视觉表示特征，也就是视觉token序列。由于能够传入LLM的视觉序列长度有限，所以，应当考虑怎样在这个长度限制下保留与完整Findings有关的信息，并在LLM生成的文本中核对这些信息。</p>
-<span id="section-从任务读到研究过程" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-3d胸部ct报告生成介绍文章的阅读顺序">3D胸部CT报告生成介绍文章的阅读顺序</h2>
-<p>下面3篇文章分别介绍3D胸部CT报告生成的任务、使用的模型输入，以及多种实验方案的比较。才开始了解这个课题时，可以按这个顺序阅读；已经熟悉某一部分的话，也可以直接查看后面的内容。</p>
-<ol>
-<li><a href="/research/ct-report-generation/task-and-clinical-facts/">3D胸部CT报告生成基础：影像、mask、报告与临床事实</a> 先介绍CT、mask和报告的关系，再举几个人工构造的临床事实短句，说明临床事实的组成，以及其中的位置、属性、否定和不确定性分别表示什么。</li>
-<li><a href="/research/ct-report-generation/volume-and-visual-connector/">3D胸部CT的输入处理与视觉连接器</a> 从体素与物理坐标讲起，依次说明重采样、裁剪和mask的空间对齐，再介绍视觉特征转成token序列的过程。报告遗漏信息时，可以沿这条处理过程逐步检查。</li>
-<li><a href="/research/ct-report-generation/rounds-and-evaluation/">CT报告生成的两轮实验设计与事实评价</a> 回顾第一轮实验的实际运行和第二轮实验的方案，说明保持共同实验条件、移除特定模块进行消融，以及核对报告事实各自的作用。</li>
+13:T199f,<p data-desk-line="2">一份胸部 CT 检查会产生许多张切片。医生在影像上看到的同一个结构，往往会连续出现在相邻的几张切片里。写报告时，这些观察需要合在一起描述，读者还得知道说的是哪个部位、观察到了什么，以及这项判断有多确定。</p>
+<p data-desk-line="4">我的研究关注怎样让模型从整份三维胸部 CT 生成报告中的<strong>影像所见（Findings）</strong>。这里先分清报告里常见的两个部分。Findings 记录阅片时观察到的具体表现，诊断印象（Impression）则对重点发现作进一步概括。研究要生成的是完整的 Findings，后面比较模型输出和参考文本时，范围也要相应地限定在这一部分。</p>
+<p data-desk-line="6">举个虚构的例子，参考文本写的是“左肺上叶有一个小结节”，生成文本只把“左”换成了“右”。两句几乎逐字相同，描述的位置却变了。像这样需要逐项核对的现象、位置、属性和断言状态，就是这里说的<strong>临床事实（clinical facts）</strong>。</p>
+<p data-desk-line="8">从影像到描述，中间有一次重要的转换。按空间位置排列的切片（slice）组成三维体数据（volume）。视觉编码器提取出密集的空间特征，<strong>视觉连接器</strong>（visual connector）再把这些特征整理成一组较短的视觉向量，也就是视觉 token，交给大语言模型（LLM）生成文字。可用的 token 数量有限，压缩之后还保留了哪些信息？模型在写到对应部位时，又用到了其中多少？</p>
+<h2 id="section-报告里写了评分程序读到了吗" data-desk-line="10">报告里写了，评分程序读到了吗</h2>
+<p data-desk-line="12">研究中还会用到与影像空间对应的区域标记，通常叫作 mask。器官 mask 可以帮助定位某个部位。要查这个部位的描述有没有遗漏，我们可以从影像、区域标记和报告中分别找到依据，再核对它们能否对应起来。</p>
+<p data-desk-line="14">如果一项自动评价把某条描述记为遗漏，我会<strong>先回到生成文本里找这句话</strong>。正文里确实没有提到，才需要接着排查输入和生成过程。如果原句还在，问题就变成了评分时究竟读到了哪一段，以及用什么规则识别它。</p>
+<p data-desk-line="16">用一个能手算的例子看一下。假设一行标签写着 <code>red red blue gold red blue</code>。按空格分开共有 6 个词，去掉空格后有 21 个字符。评分程序先读前 7 个非空白字符，收到的是 <code>red red b</code>，恰好在第一个 <code>blue</code> 中间停下。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table data-desk-line="18"><thead><tr><th>字符预算</th><th>读到的文本</th><th>前段完整词（去重）</th><th>跨界词</th><th>后段完整词（去重）</th></tr></thead><tbody><tr><td>7个符号</td><td><code>red red b</code></td><td><code>red</code></td><td><code>blue</code></td><td><code>gold</code>、<code>red</code>、<code>blue</code></td></tr><tr><td>10个符号</td><td><code>red red blue</code></td><td><code>red</code>、<code>blue</code></td><td>无</td><td><code>gold</code>、<code>red</code>、<code>blue</code></td></tr></tbody></table>
+<p data-desk-line="23">表里有一处容易忽略的细节。最后一列的三个词，和只在后段出现的词，回答的是两个问题。</p>
+<ul data-desk-line="24">
+<li>预算为 7 时，后段还有 <code>red</code> 和 <code>blue</code>。其中 <code>red</code> 已经完整出现，<code>blue</code> 有一次跨越了边界。扣掉这两类词，只剩下 <code>gold</code> 完全在读取范围之外。预算增加到 10 后，第一个 <code>blue</code> 恢复完整，<code>gold</code> 依然没有读到。</li>
+<li>即使读完全部内容，判断“重复”也要讲清规则。原句有相邻重复词 <code>red red</code>。如果再放入 <code>Dry soon</code> 和 <code>dry  soon</code>，这两句话内部都没有相邻重复词，但忽略大小写和多余空格后，整句相同。</li>
+</ul>
+<p data-desk-line="27">这个例子只确定了评分程序可以看到哪些字。要判断截断有没有改变评分，还得<strong>固定同一批文本和抽取规则</strong>，分别用截断前后的输入复算，再逐条核对哪些判断发生了变化。回到 CT 报告上，换了参考章节、遗漏了否定词、只比较异常名称而忽略位置，都值得这样单独排查。</p>
+<span id="section-从任务读到研究过程" class="legacy-anchor" aria-hidden="true"></span><span id="section-3d胸部ct报告生成介绍文章的阅读顺序" class="legacy-anchor" aria-hidden="true"></span><span id="section-当前阶段" class="legacy-anchor" aria-hidden="true"></span><span id="section-报告生成任务的研究进展" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-研究进展与专题阅读" data-desk-line="29">研究进展与专题阅读</h2>
+<p data-desk-line="31">目前采用第二轮实验方法，各模块均已启用。与第一轮相比，输入覆盖、视觉特征读取、语言适配和训练监督都有调整。要分清某一处调整的作用，需要在其余条件一致时单独比较。下面三篇分别讲清评价对象、信息传递和实验对照，文中的计算例子都用合成数据。</p>
+<p data-desk-line="33">可以按下面的顺序读，也可以从感兴趣的问题开始。</p>
+<ol data-desk-line="35">
+<li><a href="/research/ct-report-generation/task-and-clinical-facts/">临床事实与评价指标</a>　为什么四条记录只有一条能比，一致率却是 100%？</li>
+<li><a href="/research/ct-report-generation/volume-and-visual-connector/">输入处理与视觉连接器</a>　同一位置被多个窗口覆盖时怎样计数？怎样区分信息丢失和下游没有利用信息？</li>
+<li><a href="/research/ct-report-generation/rounds-and-evaluation/">两轮实验与对照设计</a>　同时调整多个环节以后，怎样检查一项改动是否对目标词有额外作用？</li>
 </ol>
-<p>关于相关方法的阅读，可以继续查看<a href="/research/ct-report-generation/paper-reading/">3D胸部CT报告生成论文阅读导读</a>。论文系列从数据与区域监督展开，再介绍报告生成、病例检索、视觉token压缩与评价方法，便于对照不同工作的思路。</p>
-<span id="section-当前阶段" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-报告生成任务的研究进展">报告生成任务的研究进展</h2>
-<p><strong>截至2026年10月18日</strong>，研究采用的是第二轮实验的方法，各个模块均已启用，整个研究仍在进行中。对于完整的实验结果和效果结论，当时还没有完成核验。本文保留这一时间点的进展，后续有经过核对的新结果再继续补充。</p>
-<p>这几篇介绍文章围绕CT报告生成任务定义、模型输入与表示、实验方法的比较展开。其中，涉及历史记录的地方会标明材料日期。后续也会继续沿输入处理、视觉信息保留和事实核对这几个方向积累成果，有效果后再添加文章，现阶段先把研究对象和比较方法介绍清楚。</p>
-<p><a href="/research/">返回研究列表</a></p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page research-detail","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Le",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Le",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Le",null,{"href":"/research/","children":["研究",["$","span",null,{"children":26}]]}],["$","$Lf",null,{"className":"trail-current","href":"/research/#direction-medical-imaging","children":["医学影像处理",["$","span",null,{"children":26}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"3D胸部CT报告生成：研究任务、视觉表示与实验进展"}],["$","p",null,{"className":"article-deck","children":"从CT影像、mask与报告的关系讲起，介绍生成Findings需要保留的临床事实、视觉连接器的作用，以及两轮实验的比较方法"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"className":"status-tag","children":"第二轮 · 进行中"}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-26","children":"2026-10-26"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span","3D CT",{"children":"3D CT"}],["$","span","报告生成",{"children":"报告生成"}],["$","span","临床事实",{"children":"临床事实"}]]}]]}],["$","nav",null,{"className":"topic-series-navigation","aria-label":"主题系列内容","children":[["$","h2",null,{"children":"研究说明"}],["$","ol",null,{"children":[["$","li","ct-task-and-clinical-facts",{"children":[["$","span",null,{"children":1}],["$","$Le",null,{"href":"/research/ct-report-generation/task-and-clinical-facts/","children":"3D胸部CT报告生成基础：影像、mask、报告与临床事实"}]]}],["$","li","ct-volume-and-visual-connector",{"children":[["$","span",null,{"children":2}],["$","$Le",null,{"href":"/research/ct-report-generation/volume-and-visual-connector/","children":"3D胸部CT的输入处理与视觉连接器"}]]}],["$","li","ct-rounds-and-evaluation",{"children":[["$","span",null,{"children":3}],["$","$Le",null,{"href":"/research/ct-report-generation/rounds-and-evaluation/","children":"CT报告生成的两轮实验设计与事实评价"}]]}]]}],[["$","div","ct-paper-reading-overview",{"className":"paper-series-entrance","children":[["$","h2",null,{"children":["$","$Le",null,{"href":"/research/ct-report-generation/paper-reading/","children":"3D胸部CT论文阅读"}]}],["$","p",null,{"children":"先说明CT、mask、报告与临床事实之间的关系，再按数据、区域信息、生成方法、检索和视觉token组织21篇论文随笔，给出阅读顺序与比较方法。"}],["$","$Le",null,{"className":"text-link","href":"/research/ct-report-generation/paper-reading/","children":["查看导读与 ",21," 篇论文笔记"]}]]}]]]}],"$undefined",["$","$L10",null,{"headings":[{"id":"section-3d胸部ct报告生成介绍文章的阅读顺序","text":"3D胸部CT报告生成介绍文章的阅读顺序","level":2},{"id":"section-报告生成任务的研究进展","text":"报告生成任务的研究进展","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[[["$","$L11","0",{"html":"$12","focusTables":false}]],false,false,false]}],"$L13"]}]]}],null,"$L14"]}],"p":"$@15","v":null,"s":"$7"}}]]
+<p data-desk-line="39">想对照不同论文的做法，可以从<a href="/research/ct-report-generation/paper-reading/">三维胸部 CT 报告生成论文阅读导读</a>进入 21 篇论文笔记。读到某种方法的实验结果时，先看看它使用的输入范围、生成目标和评价规则是否与这里相同。</p>
+<p data-desk-line="41"><a href="/research/">返回研究列表</a></p>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","article",null,{"className":"shell reading-page research-detail","children":[["$","header",null,{"className":"article-heading","children":[["$","$Le",null,{"children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/research/","children":["研究",["$","span",null,{"children":26}]]}],["$","$L10",null,{"className":"trail-current","href":"/research/#direction-medical-imaging","children":["医学影像处理",["$","span",null,{"children":26}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["三维胸部 CT 报告生成与临床事实核对"]}],["$","p",null,{"className":"article-deck","children":"从CT影像、mask与报告的关系讲起，介绍生成Findings需要保留的临床事实、视觉连接器的作用，以及两轮实验的比较方法"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-26","children":"2026-10-26"}]]}],["$","span",null,{"title":"按文章文字估算，不含图片与交互内容","children":["1,344"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算","children":["约 ",4," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","span",null,{"className":"status-tag","children":"第二轮 · 进行中"}],[["$","span","3D CT",{"children":"3D CT"}],["$","span","报告生成",{"children":"报告生成"}],["$","span","临床事实",{"children":"临床事实"}]]]}]]}],["$","nav",null,{"className":"topic-series-navigation","aria-label":"主题系列内容","children":[["$","h2",null,{"children":"研究说明"}],["$","ol",null,{"children":[["$","li","ct-task-and-clinical-facts",{"children":[["$","span",null,{"children":1}],["$","$Lf",null,{"href":"/research/ct-report-generation/task-and-clinical-facts/","children":"CT 报告中的临床事实与评价指标"}]]}],["$","li","ct-volume-and-visual-connector",{"children":[["$","span",null,{"children":2}],["$","$Lf",null,{"href":"/research/ct-report-generation/volume-and-visual-connector/","children":"三维 CT 的输入处理与视觉连接器"}]]}],["$","li","ct-rounds-and-evaluation",{"children":[["$","span",null,{"children":3}],["$","$Lf",null,{"href":"/research/ct-report-generation/rounds-and-evaluation/","children":["CT 报告生成的",["$","span",null,{"className":"series-phrase","children":"两轮实验与事实评价"}]]}]]}]]}],[["$","div","ct-paper-reading-overview",{"className":"paper-series-entrance","children":[["$","h2",null,{"children":["$","$Lf",null,{"href":"/research/ct-report-generation/paper-reading/","children":"3D胸部CT论文阅读"}]}],["$","p",null,{"children":"先说明CT、mask、报告与临床事实之间的关系，再按数据、区域信息、生成方法、检索和视觉token组织21篇论文随笔，给出阅读顺序与比较方法。"}],["$","$Lf",null,{"className":"text-link","href":"/research/ct-report-generation/paper-reading/","children":["查看导读与 ",21," 篇论文笔记"]}]]}]]]}],"$undefined",["$","$L11",null,{"headings":[{"id":"section-报告里写了评分程序读到了吗","text":"报告里写了，评分程序读到了吗","level":2},{"id":"section-研究进展与专题阅读","text":"研究进展与专题阅读","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,[["$","$L12","0",{"html":"$13","focusTables":false}]],false,false,false]}],"$L14"]}]]}],null,"$L15"]}],"p":"$@16","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"topic","t":"d","k":"ct-report-generation","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"research","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"3D胸部CT报告生成：研究任务、视觉表示与实验进展 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从CT影像、mask与报告的关系讲起，介绍生成Findings需要保留的临床事实、视觉连接器的作用，以及两轮实验的比较方法。"}],["$","link","2",{"rel":"canonical","href":"/research/ct-report-generation/"}]]}]}],null]}],null]}],"p":"$@1b","v":null,"s":"$7"}},"a":"$@1c","u":"$@1d","b":"ujNik9gtf2OWvA9nvhsIm"}
-1e:I[887,[],"OutletBoundary"]
-13:["$","$L10",null,{"headings":"$a:0:1:d:r:props:children:0:props:children:3:props:headings"}]
-14:["$","$L1e",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]
-1d:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"三维胸部 CT 报告生成与临床事实核对 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从CT影像、mask与报告的关系讲起，介绍生成Findings需要保留的临床事实、视觉连接器的作用，以及两轮实验的比较方法。"}],["$","link","2",{"rel":"canonical","href":"/research/ct-report-generation/"}]]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$7"}},"a":"$@1d","u":"$@1e","b":"MZK1n_8nIDUkrOvp35qJe"}
+1f:I[7884,[],"OutletBoundary"]
+14:["$","$L11",null,{"headings":"$a:0:1:d:r:props:children:0:props:children:3:props:headings"}]
+15:["$","$L1f",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1e:true
 7:300
-1f:null
+20:null
 7:C
-1c:0
+1d:0
 9:"$undefined"
 5:"$undefined"
-1b:"$undefined"
-15:"$undefined"
+1c:"$undefined"
+16:"$undefined"

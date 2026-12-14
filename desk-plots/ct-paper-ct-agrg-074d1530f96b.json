@@ -1,0 +1,1 @@
+{"id":"ct-paper-ct-agrg","topic":"RESEARCH","plots":[{"title":"multi-abnormality嵌入构造","type":"flow","nodes":["18个异常槽位","当前hᵢ填入对应位","其余17位补零","MLP映射成eᵢ"],"caption":"用18×1024稀疏槽位同时保留当前异常视觉特征与类别位置信息。","at":29},{"title":"消融各模块的F1增量","type":"flow","nodes":["基础设置 23.80","加多任务分类 46.11","加位置编码 47.22","换医学LLM 50.11"],"caption":"多任务分类带来F1最大跃升，但消融的基础设置与主表CT2Rep不是同一行。","at":63}],"split":0}

@@ -1,31 +1,34 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-12:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-1b:"ViewportBoundary"
-1c:I[887,[],"$1b"]
-1d:"MetadataBoundary"
-1e:I[887,[],"$1d"]
-1f:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+13:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+1d:"ViewportBoundary"
+1e:I[7884,[],"$1d"]
+1f:"MetadataBoundary"
+20:I[7884,[],"$1f"]
+21:"$Sreact.suspense"
 6:X
 6:C
 7:X
-13:T1414,<p>本部分主要是继承的应用实例：</p>
-<p>考察一个点、圆、圆柱体的层次结构。</p>
-<img src="https://s1.ax1x.com/2023/04/05/pp5dacj.png" width="406" height="411" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-<p>为其各自设计输出运算符的友元重载。</p>
-<p>Point数据成员为x和y，能够重写点位置和获得点位置，能输出点位置；</p>
-<p>Circle继承Point，除了Point的成员和功能外，同时拥有自己的数据成员radius，能够获得和重写radius，也可以计算并获得出其面积；</p>
-<p>Cylinder继承Circle，除了Circle的成员和功能外，同时拥有自己的数据成员weight，能够获得和重写weight，也可以计算并获得出其面积；</p>
-<div class="code-block"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre><code>#include&#x3C;iostream>
+14:T18d3,<p data-desk-line="2">前两篇分别讲了<a href="/blog/cpp-inheritance-1/">继承的访问规则</a>和<a href="/blog/cpp-inheritance-2/">构造顺序</a>。这次把点（Point）、圆（Circle）和圆柱体（Cylinder）放进一个例子里，看看坐标如何传给下一层，圆柱体算体积时怎样复用圆的面积公式，两个同名的 area() 又会调用哪一个。</p>
+<p data-desk-line="4">这里用<strong>多层公有继承</strong>练习语法。实际设计几何类型时，还要考虑能不能把派生对象当作基类对象使用。比如圆有一个圆心，也可以让它直接保存一个点对象。</p>
+<p data-desk-line="6">考察一个点、圆、圆柱体的层次结构。</p>
+<img src="/images/desk-archive/14-pp5dacj.png" data-desk-line="8" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<p data-desk-line="10">为了能用 cout 输出对象，三个类分别把对应的<a href="/blog/cpp-operator-overloading-2/">输出运算符</a> &#x3C;&#x3C; 声明为友元。输出函数读取坐标时，除了看成员的访问权限，还得看它是哪一个类的友元、通过哪种对象访问。友元关系本身不会沿着继承链传递。</p>
+<p data-desk-line="12">Point 数据成员为 protected 权限的 x 和 y，提供带默认参数的构造函数、修改坐标接口以及只读取值函数，并支持通过 cout 直接输出坐标；</p>
+<p data-desk-line="14">Circle 公有继承 Point，在复用坐标成员和接口的基础上新增 protected 成员 radius（设置半径时把非正数规整为零），并补充求圆面积的 area() 成员函数；</p>
+<p data-desk-line="16">Cylinder 公有继承 Circle，增加了 height 和体积计算函数 volume()。这里的 Circle::area() 没有声明为虚函数，Cylinder::area() <strong>隐藏了同名的基类函数</strong>，计算底面积时仍可用 Circle::area()。</p>
+<div class="code-block" data-desk-line="18"><div class="code-toolbar"><span>text</span><button type="button" data-copy-code="true" aria-label="复制代码">复制代码</button></div><pre data-desk-line="18"><code>#include&#x3C;iostream>
 #include&#x3C;iomanip>
+#include&#x3C;cmath>
 using namespace std;
 class Point
 {
@@ -49,7 +52,7 @@ class Circle :public Point
 protected:
 	double radius;
 public:
-	Circle(double r = 0.0, double d1 = 0.0, double d2 = 0.0):radius(r),Point(d1,d2) {}
+	Circle(double r = 0.0, double d1 = 0.0, double d2 = 0.0):Point(d1,d2),radius(r) {}
 	void setRadius(double r) 
 	{
 		radius = (r > 0 ? r : 0);
@@ -67,7 +70,7 @@ class Cylinder :public Circle
 protected:
 	double height;
 public:
-	Cylinder(double h=0.0,double r=0.0,double d1=0.0,double d2=0.0):height(h),Circle(r,d1,d2){}
+	Cylinder(double h=0.0,double r=0.0,double d1=0.0,double d2=0.0):Circle(r,d1,d2),height(h){}
 	void setHeight(double h) 
 	{
 		height = (h > 0 ? h : 0);
@@ -121,7 +124,7 @@ int main()
 	cout &#x3C;&#x3C; endl;
 	c.setRadius(8);
 	c.setPoint(1, 2);
-	cout &#x3C;&#x3C; "chaneg Circle c:" &#x3C;&#x3C; endl;
+	cout &#x3C;&#x3C; "change Circle c:" &#x3C;&#x3C; endl;
 	cout &#x3C;&#x3C; c;
 	cout &#x3C;&#x3C; "c area:" &#x3C;&#x3C; c.area() &#x3C;&#x3C; endl;
 	cout &#x3C;&#x3C; endl;
@@ -130,12 +133,12 @@ int main()
 	cout &#x3C;&#x3C; "cy:" &#x3C;&#x3C; endl;
 	cout &#x3C;&#x3C; cy;
 	cout &#x3C;&#x3C; "cy area:" &#x3C;&#x3C; cy.area() &#x3C;&#x3C; endl;
-	cout &#x3C;&#x3C; "cy volume:" &#x3C;&#x3C; cy.area() &#x3C;&#x3C; endl;
+	cout &#x3C;&#x3C; "cy volume:" &#x3C;&#x3C; cy.volume() &#x3C;&#x3C; endl;
 	cout &#x3C;&#x3C; endl;
 	cy.setHeight(5);
 	cy.setRadius(2);
 	cy.setPoint(3, 4);
-	cout &#x3C;&#x3C; "chaneg Cylinder cy:" &#x3C;&#x3C; endl;
+	cout &#x3C;&#x3C; "change Cylinder cy:" &#x3C;&#x3C; endl;
 	cout &#x3C;&#x3C; cy;
 	cout &#x3C;&#x3C; "cy area:" &#x3C;&#x3C; cy.area() &#x3C;&#x3C; endl;
 	cout &#x3C;&#x3C; "cy volume:" &#x3C;&#x3C; cy.volume() &#x3C;&#x3C; endl;
@@ -155,7 +158,7 @@ int main()
 //	Radius : 8.10
 //	c area : 206.12
 //
-//	chaneg Circle c :
+//	change Circle c :
 //Circle:
 //Center: (1.00, 2.00)
 //Radius : 8.00
@@ -167,34 +170,36 @@ int main()
 //	Radius : 2.50
 //	Height : 5.50
 //	cy area : 125.66
-//	cy volume : 125.66
+//	cy volume : 107.99
 //
-//	chaneg Cylinder cy :
+//	change Cylinder cy :
 //Cylinder:
 //Center: (3.00, 4.00)
 //Radius : 2.00
 //Height : 5.00
 //cy area : 87.96
 //cy volume : 62.83
-</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"c++类——继承(三)"}],["$","p",null,{"className":"article-deck","children":"以点、圆和圆柱体组成继承层次，展示成员访问、面积计算与输出运算符重载"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2023-04-05","children":"2023-04-05"}]]}],null,["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"651"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",3," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L10","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",["$","$L12",null,{"html":"$13","zoomImages":false}],"$undefined","$L14","$L15","$L16"]}],"$L17"]}]]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$7"}}]]
+</code></pre></div>a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#foundations","children":["编程语言知识点",["$","span",null,{"children":57}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["c++类——继承(三)"]}],["$","p",null,{"className":"article-deck","children":"以点、圆和圆柱体组成继承层次，展示成员访问、面积计算与输出运算符重载"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2023-04-05","children":"2023-04-05"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"886"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",4," 分钟"]}],null]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","C++",{"href":"/blog/#tag=C%2B%2B","children":"C++"}],["$","$L11","编程语言知识点",{"href":"/blog/#tag=%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80%E7%9F%A5%E8%AF%86%E7%82%B9","children":"编程语言知识点"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[null,"$undefined",null,["$","$L13",null,{"html":"$14","zoomImages":false}],"$undefined","$L15","$L16","$L17"]}],"$L18"]}]]}],["$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"cpp-inheritance-3","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——继承(三) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"以点、圆和圆柱体组成继承层次，展示成员访问、面积计算与输出运算符重载。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-inheritance-3/"}]]}]}],null]}],null]}],"p":"$@20","v":null,"s":"$7"}},"a":"$@21","u":"$@22","b":"ujNik9gtf2OWvA9nvhsIm"}
-23:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-24:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-14:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$Lf",null,{"href":"/blog/cpp-polymorphism-3/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——多态(三)"]}],["$","$Lf",null,{"href":"/blog/cpp-inheritance-2/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——继承(二)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$Lf",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$Lf",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
-15:["$","$L23",null,{"contentId":"cpp-inheritance-3"}]
-16:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-17:["$","$L11",null,{"headings":[]}]
-18:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
-22:true
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"c++类——继承(三) | 07xiaohei"}],["$","meta","1",{"name":"description","content":"以点、圆和圆柱体组成继承层次，展示成员访问、面积计算与输出运算符重载。"}],["$","link","2",{"rel":"canonical","href":"/blog/cpp-inheritance-3/"}]]}]}],null]}],null]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"MZK1n_8nIDUkrOvp35qJe"}
+25:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+26:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+15:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"前后篇（按原发布日期从新到旧）","children":[["$","$L10",null,{"href":"/blog/cpp-polymorphism-3/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"c++类——多态(三)"]}],["$","$L10",null,{"href":"/blog/cpp-inheritance-2/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"c++类——继承(二)"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","cpp-casts",{"children":[["$","$L10",null,{"href":"/blog/cpp-casts/","data-reading-start":"true","children":"C++ 类型转换：四种转换符"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-1",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-1/","data-reading-start":"true","children":"c++类——模版(一)"}],["$","span",null,{"children":"编程语言知识点"}]]}],["$","li","cpp-templates-2",{"children":[["$","$L10",null,{"href":"/blog/cpp-templates-2/","data-reading-start":"true","children":"c++类——模版(二)"}],["$","span",null,{"children":"编程语言知识点"}]]}]]}]]}]]}]
+16:["$","$L25",null,{"contentId":"cpp-inheritance-3"}]
+17:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+18:["$","$L12",null,{"headings":[]}]
+19:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1b:["$","$L26",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+24:true
 7:300
-25:null
+27:null
 7:C
-21:0
+23:0
 9:"$undefined"
 5:"$undefined"
-20:"$undefined"
-1a:"$undefined"
+22:"$undefined"
+1c:"$undefined"

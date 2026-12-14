@@ -1,39 +1,43 @@
 2:"$Sreact.fragment"
-3:I[9630,[],""]
-4:I[1380,[],""]
-b:"static/chunks/5587-bf231f55b3fd3ee7.js"
-c:"static/chunks/8612-b99ba8072dd9edd6.js"
-d:"static/chunks/182-3013bbb685a41e87.js"
-e:"static/chunks/app/blog/%5Bslug%5D/page-2e2f431317da6727.js"
-f:I[3498,["5587","$b","8612","$c","182","$d","5953","$e"],"default"]
-10:I[6279,["5587","$b","8612","$c","182","$d","5953","$e"],"FilterLink"]
-11:I[5128,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleToc"]
-1e:"ViewportBoundary"
-1f:I[887,[],"$1e"]
-20:"MetadataBoundary"
-21:I[887,[],"$20"]
-22:"$Sreact.suspense"
+3:I[2457,[],""]
+4:I[6653,[],""]
+b:"static/chunks/7628-37e7d1a8f90a1806.js"
+c:"static/chunks/6226-8309c937cc21cee7.js"
+d:"static/chunks/6284-d96320dc5f08f567.js"
+e:"static/chunks/app/blog/%5Bslug%5D/page-5b5fcdca34bf8310.js"
+f:I[5100,["7628","$b","6226","$c","6284","$d","5953","$e"],"TrailDisclosure"]
+10:I[1495,["7628","$b","6226","$c","6284","$d","5953","$e"],"default"]
+11:I[7717,["7628","$b","6226","$c","6284","$d","5953","$e"],"FilterLink"]
+12:I[6455,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleToc"]
+20:"ViewportBoundary"
+21:I[7884,[],"$20"]
+22:"MetadataBoundary"
+23:I[7884,[],"$22"]
+24:"$Sreact.suspense"
 6:X
 6:C
 7:X
-a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","nav",null,{"className":"content-trail","aria-label":"内容路径","children":[["$","$Lf",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$Lf",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$Lf",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L10",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"}],["$","p",null,{"className":"article-deck","children":"从分区、处理进度和失败重试理解顺序约束，再估算积压消化时间与扩容边界"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],"发布于 ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"1,836"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",6," 分钟"]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L10","消息队列",{"href":"/blog/#tag=%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97","children":"消息队列"}]]}],"$undefined"]}],["$","$L11",null,{"headings":[{"id":"section-消息积压的位置与有效处理速度","text":"消息积压的位置与有效处理速度","level":2},{"id":"section-分区读取顺序与业务提交顺序","text":"分区读取顺序与业务提交顺序","level":2},{"id":"section-失败重试对后续事件的影响","text":"失败重试对后续事件的影响","level":2},{"id":"section-根据生产与消费速度估算积压消化时间","text":"根据生产与消费速度估算积压消化时间","level":2},{"id":"section-实际处理积压时的顺序","text":"实际处理积压时的顺序","level":2},{"id":"section-面试追问顺序可靠性与积压处理","text":"面试追问：顺序、可靠性与积压处理","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$Lf",null,{"href":"/blog/series/distributed-services/","children":"分布式系统与服务设计"}],["$","span",null,{"children":[5," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s08-outbox-delivery",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}]}],["$","li","backend-agent-s08-consensus-leases",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-consensus-leases/","children":"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"}]}],["$","li","backend-agent-s08-rate-limits",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-rate-limits/","children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"}]}],["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}]}],["$","li","backend-agent-s08-05-queue-backlog-order",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-05-queue-backlog-order/","aria-current":"page","children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"}]}],["$","li","backend-agent-s08-06-sharding-migration",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","children":"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"}]}],"$L12","$L13","$L14","$L15"]}]]}]]}],"$undefined","$L16","$undefined","$L17","$L18","$L19"]}],"$L1a"]}]]}],["$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$7"}}]]
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"shell reading-page","children":[["$","header",null,{"className":"article-heading","children":[["$","$Lf",null,{"children":[["$","$L10",null,{"href":"/","aria-label":"主页","children":["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","path",null,{"d":"m3 10 9-7 9 7"}],["$","path",null,{"d":"M5 9v11h14V9M9 20v-7h6v7"}]]}]}],["$","$L10",null,{"href":"/archives/","children":["归档",["$","span",null,{"children":208}]]}],["$","$L10",null,{"href":"/blog/","children":["文章",["$","span",null,{"children":178}]]}],["$","$L11",null,{"className":"trail-current","href":"/blog/#backend","children":["后端与数据库",["$","span",null,{"children":34}]]}],"$undefined"]}],["$","h1",null,{"tabIndex":-1,"children":["分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"]}],["$","p",null,{"className":"article-deck","children":"从分区、处理进度和失败重试理解顺序约束，再估算积压消化时间与扩容边界"}],["$","div",null,{"className":"article-meta","children":[["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":[["$","rect",null,{"x":"3","y":"5","width":"18","height":"16","rx":"3"}],["$","path",null,{"d":"M7 3v4m10-4v4M3 11h18M7 15h2m4 0h2m-8 3h2"}]]}],["$","span",null,{"className":"publication-label","children":"发布于"}]," ",["$","time",null,{"dateTime":"2026-10-25","children":"2026-10-25"}]]}],["$","span",null,{"children":[["$","svg",null,{"width":"20","height":"20","viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":"1.7","strokeLinecap":"round","strokeLinejoin":"round","aria-hidden":"true","children":["$","path",null,{"d":"M12 5v15M3 4h5a4 4 0 0 1 4 3 4 4 0 0 1 4-3h5v15h-5a4 4 0 0 0-4 2 4 4 0 0 0-4-2H3Z"}]}],"2,943"," 字"]}],["$","span",null,{"title":"按正文约每分钟350个汉字或200个英文词估算，含代码","children":["阅读约 ",9," 分钟"]}],["$","span",null,{"children":["更新于 ",["$","time",null,{"dateTime":"2026-10-27","children":"2026-10-27"}]]}]]}],["$","div",null,{"className":"tag-list","children":[["$","$L11","消息队列",{"href":"/blog/#tag=%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97","children":"消息队列"}]]}],"$undefined"]}],["$","$L12",null,{"headings":[{"id":"section-消息积压的位置与有效处理速度","text":"消息积压的位置与有效处理速度","level":2},{"id":"section-分区读取顺序与业务提交顺序","text":"分区读取顺序与业务提交顺序","level":2},{"id":"section-失败重试对后续事件的影响","text":"失败重试对后续事件的影响","level":2},{"id":"section-根据生产与消费速度估算积压消化时间","text":"根据生产与消费速度估算积压消化时间","level":2},{"id":"section-实际处理积压时的顺序","text":"实际处理积压时的顺序","level":2},{"id":"section-面试追问顺序可靠性与积压处理","text":"面试追问：顺序、可靠性与积压处理","level":2}],"mobile":true}],["$","div",null,{"className":"reading-grid","children":[["$","div",null,{"className":"reading-content","children":[["$","nav",null,{"className":"series-reading","aria-label":"系列阅读顺序","children":[["$","div",null,{"children":[["$","$L10",null,{"href":"/blog/series/distributed-services/","children":"分布式系统与服务设计"}],["$","span",null,{"children":[5," / ",10," 篇"]}]]}],["$","details",null,{"children":[["$","summary",null,{"children":["本系列目录",["$","span",null,{"children":"按知识顺序阅读"}]]}],["$","ol",null,{"children":[["$","li","backend-agent-s08-outbox-delivery",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}]}],["$","li","backend-agent-s08-consensus-leases",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-consensus-leases/","children":"分布式系统02｜分布式系统的写入协调：CAP、Raft与租约失效"}]}],["$","li","backend-agent-s08-rate-limits",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-rate-limits/","children":"分布式系统03｜请求限流的算法与额度：窗口、令牌桶、漏桶及多实例协调"}]}],["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}]}],["$","li","backend-agent-s08-05-queue-backlog-order",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-05-queue-backlog-order/","aria-current":"page","children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件"}]}],["$","li","backend-agent-s08-06-sharding-migration",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","children":"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"}]}],"$L13","$L14","$L15","$L16"]}]]}]]}],"$undefined",null,"$L17","$undefined","$L18","$L19","$L1a"]}],"$L1b"]}]]}],["$L1c","$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$7"}}]]
 8:[["children",{"s":{"n":"slug","t":"d","k":"backend-agent-s08-05-queue-backlog-order","s":["cpp-casts","merge-sort","series"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
 1:[["children",{"s":"blog","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
-0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从分区、处理进度和失败重试理解顺序约束，再估算积压消化时间与扩容边界。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s08-05-queue-backlog-order/"}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$7"}},"a":"$@24","u":"$@25","b":"ujNik9gtf2OWvA9nvhsIm"}
-26:I[4711,["5587","$b","8612","$c","182","$d","5953","$e"],"ArticleBody"]
-28:I[2708,["5587","$b","8612","$c","182","$d","5953","$e"],"FeedbackForm"]
-29:I[887,[],"OutletBoundary"]
-:HL["/_next/static/css/0d4edec444d587ad.css","style"]
-12:["$","li","backend-agent-s08-07-circuit-breaker",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-07-circuit-breaker/","children":"分布式系统07｜熔断、超时与隔离：下游变慢时的请求和资源控制"}]}]
-13:["$","li","backend-agent-s08-08-jwt-csrf",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","children":"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"}]}]
-14:["$","li","backend-agent-s08-09-resumable-upload",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-09-resumable-upload/","children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"}]}]
-15:["$","li","backend-agent-s08-10-api-compatibility",{"children":["$","$Lf",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","children":"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"}]}]
-27:T217e,<span id="section-先确定消息排在哪里又卡在哪一步" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-消息积压的位置与有效处理速度">消息积压的位置与有效处理速度</h2>
-<p>假设订单服务每秒发出100条消息，库存消费者每秒只能处理80条，那么队列每秒就增加20条待处理消息。<strong>消息积压是生产与有效处理速度长期不匹配的结果。</strong>判断积压原因时，需要观察<strong>业务成功完成的速度</strong>，并结合CPU、下游等待和错误记录定位处理瓶颈。</p>
-<p>排查时先区分几个位置：消息是否还在生产端等待发送，是否已经写入Broker，消费者是否已经拉取，以及业务是否已经提交。Kafka中的<strong>消费位点（offset）</strong>表示分区中的位置；消费端保存的提交位点通常表示恢复时从哪个位置继续读取。已经拉进内存的数据，也可能还没完成业务处理。</p>
-<p>Kafka的分区分别维护有序日志。消费者组分配的是这些分区；增加实例能否提高吞吐，取决于有没有可分配的分区，以及瓶颈是不是数据库、网络或某个热点Key。<a href="https://kafka.apache.org/41/design/design/" rel="noopener noreferrer">Kafka设计说明</a></p>
-<span id="section-分区有序为什么业务结果还是可能乱序" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分区读取顺序与业务提交顺序">分区读取顺序与业务提交顺序</h2>
-<p>以同一订单的三条事件为例：</p>
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"分布式系统05｜消息积压与顺序消费：分区约束、失败重试和扩容条件 | 07xiaohei"}],["$","meta","1",{"name":"description","content":"从分区、处理进度和失败重试理解顺序约束，再估算积压消化时间与扩容边界。"}],["$","link","2",{"rel":"canonical","href":"/blog/backend-agent-s08-05-queue-backlog-order/"}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$7"}},"a":"$@26","u":"$@27","b":"MZK1n_8nIDUkrOvp35qJe"}
+28:I[3585,["7628","$b","6226","$c","6284","$d","5953","$e"],"ArticleBody"]
+2a:I[950,["7628","$b","6226","$c","6284","$d","5953","$e"],"FeedbackForm"]
+2b:I[7884,[],"OutletBoundary"]
+:HL["/_next/static/css/63571efd6a4341f0.css","style"]
+:HL["/_next/static/css/44f096a7b810ba69.css","style"]
+13:["$","li","backend-agent-s08-07-circuit-breaker",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-07-circuit-breaker/","children":"分布式系统07｜熔断、超时与隔离：下游变慢时的请求和资源控制"}]}]
+14:["$","li","backend-agent-s08-08-jwt-csrf",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-08-jwt-csrf/","children":"分布式系统08｜JWT、Cookie与CSRF：身份传递、权限校验与请求防护"}]}]
+15:["$","li","backend-agent-s08-09-resumable-upload",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-09-resumable-upload/","children":"分布式系统09｜弱网分片上传：进度确认、断点续传与资源控制"}]}]
+16:["$","li","backend-agent-s08-10-api-compatibility",{"children":["$","$L10",null,{"href":"/blog/backend-agent-s08-10-api-compatibility/","children":"分布式系统10｜接口版本与数据库迁移：新旧客户端并存及兼容性验证"}]}]
+29:T3271,<span id="section-先确定消息排在哪里又卡在哪一步" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-消息积压的位置与有效处理速度" data-desk-line="2">消息积压的位置与有效处理速度</h2>
+<p data-desk-line="4">消息队列里等待处理的订单越来越多，给消费端多加几台机器有用吗？如果每个消费者都在等数据库返回结果，继续增加并发，数据库的等待时间反而可能更长。要判断从哪里开始处理，先看订单进来以后，有多少真正完成了库存更新。</p>
+<p data-desk-line="6">假设订单服务每秒发出 100 条消息，库存服务每秒成功处理 80 条，队列里每秒就会多出 20 条待处理消息。<strong>当消息的生产速度持续超过有效处理速度时，积压就会不断增加。</strong></p>
+<p data-desk-line="8">这里要看的是<strong>业务成功完成的速度</strong>。从队列里取出了消息，后续更新库存仍有可能失败。对比这两个环节的速率，再看 CPU、数据库等待和错误日志，就更容易判断是不是需要扩容。</p>
+<p data-desk-line="10">动手排查积压时，先要看清消息停在整条链路的哪一段：是还留在生产端等待发送、已经写进了 Broker 队列、已经被消费者拉进本地内存，还是连业务数据库都已经提交好了。以 Kafka 为例，分区里的<strong>消费位点（offset）</strong>标明的是消息在日志中的位置，而消费端提交上去的位点记录的是进程崩溃恢复后该从哪里接着读——哪怕消费者已经把一批消息拉进了进程内存，只要业务还没提交成功，这批数据就还不算真正处理完。</p>
+<p data-desk-line="12">Kafka的分区分别维护有序日志。消费者组分配的是这些分区；增加实例能否提高吞吐，取决于有没有可分配的分区，以及瓶颈是不是数据库、网络或某个热点Key。<a href="https://kafka.apache.org/41/design/design/" rel="noopener noreferrer">Kafka设计说明</a></p>
+<span id="section-分区有序为什么业务结果还是可能乱序" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-分区读取顺序与业务提交顺序" data-desk-line="14">分区读取顺序与业务提交顺序</h2>
+<p data-desk-line="16">以同一订单的三条事件为例：</p>
 
 
 
@@ -59,50 +63,51 @@ a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$",
 
 
 
-<table><thead><tr><th>分区内顺序</th><th align="right">业务版本</th><th>含义</th></tr></thead><tbody><tr><td>offset=20</td><td align="right">1</td><td>创建</td></tr><tr><td>offset=21</td><td align="right">2</td><td>支付</td></tr><tr><td>offset=22</td><td align="right">3</td><td>发货</td></tr></tbody></table>
-<p>消费者按20、21、22拉取以后，如果把它们交给三个线程，完成顺序可能变成21、20、22。<strong>线程并行处理可能改变业务提交顺序</strong>，即使消息原本按分区顺序被读取。需要同一订单顺序处理时，应让同一订单使用稳定的分区Key，并在消费执行层保持该Key的串行关系。</p>
-<p>如果不同订单互不影响，可以按订单ID分组调度，组与组之间并行。同一分区内部采用这种方式时，还需要维护<strong>连续完成位置</strong>：20未完成、21已经完成，仍不能把恢复位置推进到22，否则重启后20会被跳过。</p>
-<p>一种直观的记录方式是保存已完成集合：完成21时记录<code>{21}</code>，提交位置仍停在20；20完成后，20和21连续完成，才推进到22。真实实现还要处理再均衡、旧任务取消与内存上限。</p>
-<p>生产端也会影响顺序。例如重试时后发批次先成功，可能改变应用期望的顺序。Kafka的幂等生产者及其配套配置能够处理特定的重试重复和顺序问题；要同时核对<code>enable.idempotence</code>、<code>acks</code>、重试和<code>max.in.flight.requests.per.connection</code>，不能只把某个参数名称记住。<a href="https://kafka.apache.org/41/configuration/producer-configs/" rel="noopener noreferrer">Kafka生产者配置</a></p>
-<span id="section-失败重试怎样影响后续消息" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-失败重试对后续事件的影响">失败重试对后续事件的影响</h2>
-<p>如果支付事件21处理失败，发货事件22能不能继续，取决于业务。</p>
-<p><strong>严格依赖前一状态的事件应等待前一事件处理成功，或进入明确的人工处理流程。</strong>直接把21扔到延迟队列、立即消费22，虽然主队列变快了，却打破了顺序。如果22是带版本号的完整快照，可以按业务规则忽略旧版本；如果是“余额减10”这样的增量事件，就不能随意丢掉较早的一条。</p>
-<p>死信队列保存的是无法在正常重试流程完成的消息，不代表业务已经成功。需要保存失败原因、原事件ID、业务Key、重试次数和恢复方法，并让监控能够发现长期未处理的消息。重放时继续沿用原幂等标识，避免把一次失败变成两次扣减。</p>
-<span id="section-用一个算例判断积压能否消化" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据生产与消费速度估算积压消化时间">根据生产与消费速度估算积压消化时间</h2>
-<p>设积压量为B，生产速度为λ，总有效消费速度为μ。速度近似稳定且μ>λ时：</p>
+<table data-desk-line="18"><thead><tr><th>分区内顺序</th><th align="right">业务版本</th><th>含义</th></tr></thead><tbody><tr><td>offset=20</td><td align="right">1</td><td>创建</td></tr><tr><td>offset=21</td><td align="right">2</td><td>支付</td></tr><tr><td>offset=22</td><td align="right">3</td><td>发货</td></tr></tbody></table>
+<p data-desk-line="24">对照上面这张同一订单的三条事件表来看多线程陷阱：就算消费者严格按分区日志里的 20、21、22 顺序把消息拉了下来，如果为了提速在本地把它们同时交给三个工作线程并行处理，由于不同线程调度和数据库耗时不同，最终完成提交的顺序完全可能变成 21、20、22（先支付后创建）。<strong>本地多线程并行处理会打乱业务提交顺序</strong>，即使分区读取原本是有序的。因此需要同一个订单严格按序执行时，不仅生产端要给同一订单固定分区 Key，消费端在执行层面也必须保证同一个 Key 内部串行处理。</p>
+<p data-desk-line="26">如果不同订单之间的业务互不干扰，消费端可以按订单 ID 把任务拆进多个内部执行队列，组内串行、组与组之间并行提速。不过在同一个分区内这么并发调度时，提交消费位点必须格外小心，一定要维护<strong>连续完成位置</strong>：比如消息 20 还在执行没完成，后面的消息 21 却已经率先完成了，这时候绝对不能把提交位点向前推进到 22，否则一旦进程在此时重启，尚未完成的消息 20 就会被直接跳过。</p>
+<p data-desk-line="28">一种直观的做法是在内存里维护一个已完成集合：当 21 先完成时先记进集合 <code>{21}</code>，同时把提交位点仍旧停留在 20；直到 20 也真正完成了，发现 20 和 21 已经连续完成，才把提交位点一起推进到 22。落到真实工程里，这套跟踪机制还需要同时处理分区再均衡（rebalance）、旧任务取消以及追踪集合的内存上限。</p>
+<p data-desk-line="30">生产端也会影响顺序。例如重试时后发批次先成功，可能改变应用期望的顺序。Kafka的幂等生产者及其配套配置能够处理特定的重试重复和顺序问题；要同时核对<code>enable.idempotence</code>、<code>acks</code>、重试和<code>max.in.flight.requests.per.connection</code>，不能只把某个参数名称记住。<a href="https://kafka.apache.org/41/configuration/producer-configs/" rel="noopener noreferrer">Kafka生产者配置</a></p>
+<span id="section-失败重试怎样影响后续消息" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-失败重试对后续事件的影响" data-desk-line="32">失败重试对后续事件的影响</h2>
+<p data-desk-line="34">消费端不仅可能乱序完成，还会遇到部分消息失败。回到前面那张订单表来看：假设支付事件 21 在消费时突然处理失败了，排在它后面的发货事件 22 能不能接着往下消费，完全取决于业务本身的因果约束。</p>
+<p data-desk-line="36"><strong>对前序状态有严格依赖的事件，必须等待前一条处理成功后再推进，或者整条链路进入明确的人工处理流程。</strong> 如果为了不堵主队列而直接把失败的 21 放进延迟队列、转头先把 22 消费掉，虽然队列看起来跑快了，但业务状态顺序已经被彻底破坏。当然，具体怎么处理也要看事件载荷的性质：如果 22 携带的是带版本号的完整最新快照，消费端还可以按版本号规则忽略晚到的旧版本；但如果是像“余额减 10”这样依赖前后累加的增量事件，就不能随意跳过较早的那一条。</p>
+<p data-desk-line="38">对于多次重试后依然过不去、被送进死信队列的消息，必须明确一点：进死信队列只是把异常隔离出来，并不代表业务已经处理完或可以忽略。死信记录里应当保存完整失败原因、原事件 ID、业务 Key、已重试次数和人工恢复入口，同时配好告警防止长期积压无人处理；后续修复问题并重新投递重放时，也要继续沿用原来的幂等标识，避免先前部分成功的动作被重复扣减两次。</p>
+<span id="section-用一个算例判断积压能否消化" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-根据生产与消费速度估算积压消化时间" data-desk-line="40">根据生产与消费速度估算积压消化时间</h2>
+<p data-desk-line="42">排查和恢复时，最关心的问题是“还需要多久才能把积压消化完”。用一个简单的速率差公式就能估算大概时长：设当前积压量为 B，上游生产速度为 λ，消费端总有效消费速度为 μ，在速率近似稳定且 μ>λ 的前提下：</p>
 <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>T</mi><mo>≈</mo><mfrac><mi>B</mi><mrow><mi>μ</mi><mo>−</mo><mi>λ</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">T \approx \frac{B}{\mu-\lambda}</annotation></semantics></math></span>
-<p>假设已有12000条积压，生产速度100条/秒，优化后消费速度150条/秒，则净消化速度50条/秒，预计需要240秒。<strong>150条/秒中有100条/秒在处理新消息，只有剩余50条/秒用于清理历史积压。</strong></p>
-<p>如果消费者处理能力是80条/秒，积压不会自行清空；如果生产已经停止，则可以用<code>B/μ</code>估算。这里的速度都应使用业务成功完成的吞吐，不能把拉取量当成处理量。</p>
-<p>再看分区限制：某主题有4个分区，每个分区串行处理约40条/秒，且数据均匀、下游容量足够，那么总能力粗略为160条/秒。在一个消费者组里增加到8个实例，也不会让4个分区自然变成8路独立消费。若80%的流量都属于一个订单Key，新增分区通常也不能把这个Key自动拆开。</p>
-<p>这些数字用于容量推演，实际消化速度还要结合分区分布与下游处理能力测量。</p>
-<h2 id="section-实际处理积压时的顺序">实际处理积压时的顺序</h2>
-<p>先看积压量和最老消息年龄，再按分区定位热点；对比生产速率、成功处理速率、重试量和下游等待时间。由数据库慢查询导致的积压，应先限制消费者并发并修复查询，否则扩容可能进一步压垮数据库。</p>
-<p>业务逻辑本身可并行时，可以增加合适数量的消费者或分区。调整分区数量也可能改变Key到分区的映射，因此需要考虑新旧消息跨分区期间的顺序。不能在要求严格有序的系统里直接扩分区后假定行为完全不变。</p>
-<p>还要核对消息保留期限。<strong>积压的恢复时间必须小于有效保留窗口，并为再次失败留出余量。</strong>接近过期时，应优先保存待处理数据，选择业务允许的降级方式，不能通过提前提交位点制造“积压已清零”的表象。</p>
-<span id="section-面试追问顺序与可靠性分别怎样保证" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问顺序可靠性与积压处理">面试追问：顺序、可靠性与积压处理</h2>
-<p><span id="q-FQ-doxcnmvUT2o85CTau03hlrqcpIe" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnmvUT2o85CTau03hlrqcpIe"></a></p>
-<blockquote>
+<p data-desk-line="48">代入一组数值算一算：假设队列里已经攒了 12000 条积压，上游生产速度还是 100 条/秒，优化或扩容后消费端有效速度提升到了 150 条/秒，那么每过一秒净消化的积压只有 50 条/秒，全部追平大概需要 240 秒。<strong>容易算错的地方在于，这 150 条/秒的处理能力里有 100 条/秒要用来应付不断进来的新消息，真正能腾出来清理历史积压的只有剩下的 50 条/秒。</strong></p>
+<p data-desk-line="50">反过来，如果消费端有效处理能力只有 80 条/秒（依然低于生产速度），积压只会越堆越多，永远不会自己清空；而如果上游生产已经彻底停下来了，才能直接用 <code>B/μ</code> 来估算清空时间。计算这些数字时，用的都必须是业务真正成功提交的吞吐率，不能把“消费者刚从 Broker 拉进内存的速度”当成真实消化速度。</p>
+<p data-desk-line="52">估算完净速度，再看扩容时最容易碰壁的分区约束：假设一个主题配置了 4 个分区，每个分区内部按顺序大约能处理 40 条/秒，在流量分布均匀且下游数据库承载得住的理想条件下，整组消费上限粗略是 160 条/秒。这时如果只把同一个消费者组里的应用实例加到 8 台，多出来的实例也分不到分区，4 个分区并不会自己裂变成 8 路并行消费；更何况，如果全量请求里 80% 都集中在某一个热点订单 Key 上，就算去把主题分区数改大，同一个 Key 的消息还是会落进同一个分区，一样拆不开。</p>
+<p data-desk-line="54">上面这一组数值只是用于评估扩容上限的容量推演；真正跑起来时消化速度能不能达到预期，依然要结合各分区的实际负载倾斜情况和下游数据库的承载能力来实测确认。</p>
+<h2 id="section-实际处理积压时的顺序" data-desk-line="56">实际处理积压时的顺序</h2>
+<p data-desk-line="58">真遇到线上积压要动手处置时，按固定顺序排错比直接加机器更稳妥：先看积压总量和最老那条消息已经滞留了多久，再按分区查看是不是只有个别分区堆起了热点，然后把生产速率、业务成功处理速率、失败重试次数和下游耗时拉出来对比。如果查明积压是由下游数据库慢查询导致的，这时候最该做的是先限住消费端并发、把慢查询修好；盲目扩容消费者只会同时放过去更多慢查询，把数据库连接彻底耗尽。</p>
+<p data-desk-line="60">只有确认瓶颈确实出在消费并发不足、且业务逻辑也允许并行时，增加分区和消费者数量才能有效提速。不过调整分区数会改变 Key 取模映射到的目标分区号，在旧消息还没消费完、新消息已经写进新分区的切换期间，同一 Key 的前后消息可能短暂落在不同分区里；因此在要求严格全局按序的业务里，不能改完分区数量后就以为顺序语义还跟以前完全一样。</p>
+<p data-desk-line="62">最后别忘了盯紧 Broker 的消息保留期限。<strong>估算出来的积压消化时间必须小于当前还剩下的保留窗口，同时还要为中途再次出现故障或重试留出安全余量。</strong> 一旦积压消息快到过期清理线了，应当先把待处理数据转存保留下来，或者启动业务允许的降级旁路，绝不能为了消除告警就强行提前提交消费位点，制造出“积压已经清零”的假象。</p>
+<span id="section-面试追问顺序与可靠性分别怎样保证" class="legacy-anchor" aria-hidden="true"></span><h2 id="section-面试追问顺序可靠性与积压处理" data-desk-line="64">面试追问：顺序、可靠性与积压处理</h2>
+<p data-desk-line="66"><span id="q-FQ-doxcnmvUT2o85CTau03hlrqcpIe" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnmvUT2o85CTau03hlrqcpIe"></a></p>
+<blockquote data-desk-line="68">
 <p>Kafka 如何保证消息的顺序性和可靠性？</p>
 </blockquote>
-<p><strong>回答：</strong>顺序保证以分区为范围，同一业务对象需要稳定分区Key，并在消费端保持相应执行顺序。生产端要配合幂等和重试配置，Broker端结合副本、确认与最小同步副本要求控制持久性，消费端在业务处理成功后推进连续完成位点，并用幂等处理应对重放。Kafka内的事务语义也不能自动覆盖任意外部数据库写入；外部系统仍需协调事务或去重。</p>
-<p><span id="q-FQ-doxcnTIpQwbdtVGtrBemjEtmoEd" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnTIpQwbdtVGtrBemjEtmoEd"></a></p>
-<blockquote>
+<p data-desk-line="70"><strong>回答：</strong>顺序保证以分区为范围，同一业务对象需要稳定分区Key，并在消费端保持相应执行顺序。生产端要配合幂等和重试配置，Broker端结合副本、确认与最小同步副本要求控制持久性，消费端在业务处理成功后推进连续完成位点，并用幂等处理应对重放。Kafka内的事务语义也不能自动覆盖任意外部数据库写入；外部系统仍需协调事务或去重。</p>
+<p data-desk-line="72"><span id="q-FQ-doxcnTIpQwbdtVGtrBemjEtmoEd" class="legacy-anchor" aria-hidden="true"></span><a id="user-content-q-FQ-doxcnTIpQwbdtVGtrBemjEtmoEd"></a></p>
+<blockquote data-desk-line="74">
 <p>MQ 的消息积压如何处理？</p>
 </blockquote>
-<p><strong>回答：</strong>先区分突发流量与持续能力不足，再定位具体分区和下游瓶颈。用生产/消费速率估算净消化时间，按分区数、Key顺序约束与下游容量决定是否扩容。对失败消息进行有界重试和可追踪的隔离，同时检查保留期限。扩容、批处理和降级都需要保持业务语义。</p>
-<p>原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>16:["$","$L26",null,{"html":"$27","zoomImages":false}]
-17:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$Lf",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"]}],["$","$Lf",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","data-reading-start":"true","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s08-outbox-delivery",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","data-reading-start":"true","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s05-streaming",{"children":[["$","$Lf",null,{"href":"/blog/backend-agent-s05-streaming/","data-reading-start":"true","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
-18:["$","$L28",null,{"contentId":"backend-agent-s08-05-queue-backlog-order"}]
-19:["$","div",null,{"className":"related-note","children":[["$","$Lf",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
-1a:["$","$L11",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
-1b:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0d4edec444d587ad.css","precedence":"next"}]
-1c:["$","$L29",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
-25:true
+<p data-desk-line="76"><strong>回答：</strong>先区分突发流量与持续能力不足，再定位具体分区和下游瓶颈。用生产/消费速率估算净消化时间，按分区数、Key顺序约束与下游容量决定是否扩容。对失败消息进行有界重试和可追踪的隔离，同时检查保留期限。扩容、批处理和降级都需要保持业务语义。</p>
+<p data-desk-line="78">原问及来源见<a href="/media/backend-agent-series/questions.json">逐题映射</a>。</p>17:["$","$L28",null,{"html":"$29","zoomImages":false}]
+18:["$","section",null,{"className":"article-continuation","aria-label":"继续阅读","children":[["$","nav",null,{"className":"article-neighbors","aria-label":"系列前后篇（按阅读顺序）","children":[["$","$L10",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","data-reading-start":"true","children":[["$","span",null,{"children":"上一篇"}],"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"]}],["$","$L10",null,{"href":"/blog/backend-agent-s08-06-sharding-migration/","data-reading-start":"true","children":[["$","span",null,{"children":"下一篇"}],"分布式系统06｜分片扩容与热点数据：迁移流程、读写切换及容量估算"]}]]}],["$","div",null,{"className":"related-articles","children":[["$","h2",null,{"children":"继续读这些"}],["$","p",null,{"children":"按共同标签与分类选择"}],["$","ul",null,{"className":"content-collection","children":[["$","li","backend-agent-s08-04-cdc-transaction-message",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s08-04-cdc-transaction-message/","data-reading-start":"true","children":"分布式系统04｜CDC与事务消息：已提交事件的发现、投递与恢复"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s08-outbox-delivery",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s08-outbox-delivery/","data-reading-start":"true","children":"分布式系统01｜消息的可靠投递：Outbox、确认机制与业务幂等"}],["$","span",null,{"children":"后端与数据库"}]]}],["$","li","backend-agent-s05-streaming",{"children":[["$","$L10",null,{"href":"/blog/backend-agent-s05-streaming/","data-reading-start":"true","children":"网络与操作系统03｜任务进度传输：SSE、WebSocket与断线恢复"}],["$","span",null,{"children":"后端与数据库"}]]}]]}]]}]]}]
+19:["$","$L2a",null,{"contentId":"backend-agent-s08-05-queue-backlog-order"}]
+1a:["$","div",null,{"className":"related-note","children":[["$","$L10",null,{"href":"/blog/","children":"返回技术笔记"}],false]}]
+1b:["$","$L12",null,{"headings":["$a:0:1:d:r:props:children:0:props:children:1:props:headings:0","$a:0:1:d:r:props:children:0:props:children:1:props:headings:1","$a:0:1:d:r:props:children:0:props:children:1:props:headings:2","$a:0:1:d:r:props:children:0:props:children:1:props:headings:3","$a:0:1:d:r:props:children:0:props:children:1:props:headings:4","$a:0:1:d:r:props:children:0:props:children:1:props:headings:5"]}]
+1c:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/63571efd6a4341f0.css","precedence":"next"}]
+1d:["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/44f096a7b810ba69.css","precedence":"next"}]
+1e:["$","$L2b",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+27:true
 7:300
-2a:null
+2c:null
 7:C
-24:0
+26:0
 9:"$undefined"
 5:"$undefined"
-23:"$undefined"
-1d:"$undefined"
+25:"$undefined"
+1f:"$undefined"
